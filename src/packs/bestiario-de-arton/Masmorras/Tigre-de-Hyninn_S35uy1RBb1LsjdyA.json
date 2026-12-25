@@ -121,7 +121,7 @@
       "ataquesad": ""
     },
     "tracos": {
-      "tamanho": "med",
+      "tamanho": "gra",
       "resistencias": {
         "perda": {
           "value": 0,
@@ -430,7 +430,7 @@
       "furt": {
         "value": 16,
         "atributo": "des",
-        "outros": 8,
+        "outros": 10,
         "treinado": true,
         "st": true,
         "pda": false,
@@ -752,8 +752,8 @@
       "fit": "contain",
       "alphaThreshold": 0.75
     },
-    "width": 1,
-    "height": 1,
+    "width": 2,
+    "height": 2,
     "lockRotation": false,
     "rotation": 0,
     "alpha": 1,
@@ -877,7 +877,7 @@
                 ""
               ],
               [
-                "+11",
+                "+12",
                 "",
                 ""
               ]
@@ -1017,7 +1017,7 @@
                 ""
               ],
               [
-                "+11",
+                "+12",
                 "",
                 ""
               ]
@@ -1157,7 +1157,7 @@
                 ""
               ],
               [
-                "+11",
+                "+12",
                 "",
                 ""
               ]

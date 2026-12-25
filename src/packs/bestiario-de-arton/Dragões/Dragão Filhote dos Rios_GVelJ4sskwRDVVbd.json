@@ -61,7 +61,7 @@
         "climb": 0,
         "fly": 0,
         "swim": 18,
-        "walk": 9,
+        "walk": 12,
         "unit": "m",
         "hover": false
       },
@@ -121,7 +121,7 @@
       "ataquesad": ""
     },
     "tracos": {
-      "tamanho": "med",
+      "tamanho": "gra",
       "resistencias": {
         "perda": {
           "value": 0,
@@ -622,7 +622,7 @@
       "refl": {
         "value": 6,
         "atributo": "des",
-        "outros": 0,
+        "outros": 1,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -749,8 +749,8 @@
       "fit": "contain",
       "alphaThreshold": 0.75
     },
-    "width": 1,
-    "height": 1,
+    "width": 2,
+    "height": 2,
     "lockRotation": false,
     "rotation": 0,
     "alpha": 1,
@@ -878,7 +878,7 @@
                 ""
               ],
               [
-                "+8",
+                "+9",
                 ""
               ]
             ],
@@ -1014,7 +1014,7 @@
                 ""
               ],
               [
-                "+8",
+                "+9",
                 ""
               ]
             ],

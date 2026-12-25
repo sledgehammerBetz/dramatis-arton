@@ -452,7 +452,7 @@
       "inic": {
         "value": 4,
         "atributo": "des",
-        "outros": 0,
+        "outros": 2,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -543,7 +543,7 @@
       "mist": {
         "value": 5,
         "atributo": "int",
-        "outros": 1,
+        "outros": 2,
         "treinado": false,
         "st": true,
         "pda": false,
@@ -582,7 +582,7 @@
       "perc": {
         "value": 7,
         "atributo": "sab",
-        "outros": 3,
+        "outros": 2,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -634,7 +634,7 @@
       "reli": {
         "value": 7,
         "atributo": "sab",
-        "outros": 3,
+        "outros": 2,
         "treinado": false,
         "st": true,
         "pda": false,

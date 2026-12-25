@@ -58,7 +58,7 @@
       },
       "movement": {
         "burrow": 0,
-        "climb": 0,
+        "climb": 9,
         "fly": 0,
         "swim": 0,
         "walk": 9,
@@ -426,7 +426,7 @@
       "furt": {
         "value": 10,
         "atributo": "des",
-        "outros": 0,
+        "outros": -2,
         "treinado": true,
         "st": false,
         "pda": true,

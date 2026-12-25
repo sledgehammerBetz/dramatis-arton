@@ -26,13 +26,13 @@
       "int": {
         "value": 0,
         "bonus": 0,
-        "base": 0,
+        "base": -1,
         "racial": 0
       },
       "sab": {
         "value": 0,
         "bonus": 0,
-        "base": 0,
+        "base": 2,
         "racial": 0
       },
       "car": {
@@ -580,7 +580,7 @@
       "perc": {
         "value": 9,
         "atributo": "sab",
-        "outros": 2,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -645,7 +645,7 @@
       "sobr": {
         "value": 9,
         "atributo": "sab",
-        "outros": 2,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -658,7 +658,7 @@
       "vont": {
         "value": 0,
         "atributo": "sab",
-        "outros": 11,
+        "outros": 9,
         "treinado": false,
         "st": false,
         "pda": false,

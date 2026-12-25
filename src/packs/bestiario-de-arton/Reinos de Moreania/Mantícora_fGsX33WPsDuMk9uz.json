@@ -121,7 +121,7 @@
       "ataquesad": ""
     },
     "tracos": {
-      "tamanho": "med",
+      "tamanho": "gra",
       "resistencias": {
         "perda": {
           "value": 0,
@@ -749,8 +749,8 @@
       "fit": "contain",
       "alphaThreshold": 0.75
     },
-    "width": 1,
-    "height": 1,
+    "width": 2,
+    "height": 2,
     "lockRotation": false,
     "rotation": 0,
     "alpha": 1,

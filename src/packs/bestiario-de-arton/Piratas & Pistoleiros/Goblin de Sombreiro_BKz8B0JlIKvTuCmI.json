@@ -58,7 +58,7 @@
       },
       "movement": {
         "burrow": 0,
-        "climb": 0,
+        "climb": 9,
         "fly": 0,
         "swim": 0,
         "walk": 9,
@@ -663,7 +663,7 @@
       "vont": {
         "value": 0,
         "atributo": "sab",
-        "outros": 1,
+        "outros": 3,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -879,7 +879,7 @@
                 ""
               ],
               [
-                "+9",
+                "+14",
                 ""
               ]
             ],

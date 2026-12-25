@@ -66,7 +66,7 @@
         "hover": false
       },
       "defesa": {
-        "base": 32,
+        "base": 31,
         "value": 10,
         "outros": 0,
         "atributo": "des",
@@ -452,7 +452,7 @@
       "inic": {
         "value": 15,
         "atributo": "des",
-        "outros": 5,
+        "outros": 9,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -582,7 +582,7 @@
       "perc": {
         "value": 13,
         "atributo": "sab",
-        "outros": 3,
+        "outros": 4,
         "treinado": false,
         "st": false,
         "pda": false,

@@ -60,7 +60,7 @@
         "burrow": 0,
         "climb": 0,
         "fly": 0,
-        "swim": 0,
+        "swim": 9,
         "walk": 9,
         "unit": "m",
         "hover": false
@@ -452,7 +452,7 @@
       "inic": {
         "value": 7,
         "atributo": "des",
-        "outros": 0,
+        "outros": 4,
         "treinado": false,
         "st": false,
         "pda": false,

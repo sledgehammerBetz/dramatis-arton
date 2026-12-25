@@ -108,7 +108,7 @@
         "public": ""
       },
       "raca": "",
-      "tipo": "hum",
+      "tipo": "con",
       "divindade": "",
       "equipamento": "",
       "resistencias": "imunidade a medo, resistência a magia +2",
@@ -455,7 +455,7 @@
       "inic": {
         "value": 16,
         "atributo": "des",
-        "outros": 3,
+        "outros": 4,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -585,7 +585,7 @@
       "perc": {
         "value": 9,
         "atributo": "sab",
-        "outros": -4,
+        "outros": 0,
         "treinado": false,
         "st": false,
         "pda": false,

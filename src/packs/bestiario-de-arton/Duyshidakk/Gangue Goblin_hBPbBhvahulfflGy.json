@@ -8,7 +8,7 @@
       "for": {
         "value": 0,
         "bonus": 0,
-        "base": 3,
+        "base": 1,
         "racial": 0
       },
       "des": {
@@ -26,7 +26,7 @@
       "int": {
         "value": 0,
         "bonus": 0,
-        "base": 0,
+        "base": -1,
         "racial": 0
       },
       "sab": {
@@ -530,7 +530,7 @@
       "luta": {
         "value": 5,
         "atributo": "for",
-        "outros": 0,
+        "outros": 2,
         "treinado": false,
         "st": false,
         "pda": false,
