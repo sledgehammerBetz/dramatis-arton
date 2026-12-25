@@ -140,7 +140,7 @@ function gerar(ficha, pasta) {
   const fonte = `${ficha.fonte.replace(/^T20 - /, "")} (pág. ${ficha.pagina})`;
   const ator = {
     folder: pasta, name: ficha.nome, type: "npc", img: imagem(ficha), system: copia(MODELO.system), prototypeToken: copia(MODELO.prototypeToken),
-    items: [], effects: [], flags: { "bestiario-de-arton": { fonte } }, _stats: copia(MODELO._stats), ownership: { default: 0 }, _id: id(`${ficha.fonte}/${ficha.nome}`), sort: 0
+    items: [], effects: [], flags: { "dramatis-arton": { fonte } }, _stats: copia(MODELO._stats), ownership: { default: 0 }, _id: id(`${ficha.fonte}/${ficha.nome}`), sort: 0
   };
   const s = ator.system, tipo = semAcento(ficha.tipo);
 

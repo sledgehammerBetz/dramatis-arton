@@ -1,12 +1,13 @@
 {
   "name": "dramatis-arton",
-  "version": "0.8.6",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Ferramentas de build do Dramatis Arton (módulo Foundry VTT).",
   "scripts": {
     "extract": "node tools/extract-all.mjs",
     "build": "node tools/build.mjs",
+    "check": "node tools/check.mjs",
     "compare": "node tools/compare.mjs",
     "zip": "node tools/zip.mjs",
     "fichas": "node tools/fichas/extrair.mjs",
