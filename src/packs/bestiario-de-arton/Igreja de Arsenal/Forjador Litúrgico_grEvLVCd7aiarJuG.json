@@ -66,7 +66,7 @@
         "hover": false
       },
       "defesa": {
-        "base": 32,
+        "base": 31,
         "value": 10,
         "outros": 0,
         "atributo": "des",
@@ -439,7 +439,7 @@
       "guer": {
         "value": 13,
         "atributo": "int",
-        "outros": -2,
+        "outros": 2,
         "treinado": true,
         "st": true,
         "pda": false,
@@ -452,7 +452,7 @@
       "inic": {
         "value": 9,
         "atributo": "des",
-        "outros": 0,
+        "outros": 4,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -582,7 +582,7 @@
       "perc": {
         "value": 12,
         "atributo": "sab",
-        "outros": 3,
+        "outros": 4,
         "treinado": false,
         "st": false,
         "pda": false,

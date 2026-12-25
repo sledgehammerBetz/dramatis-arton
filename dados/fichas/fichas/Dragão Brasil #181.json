@@ -1,0 +1,262 @@
+[
+  {
+    "nome": "Vecna",
+    "nd": "7",
+    "tipo": "Monstro Médio",
+    "pagina": 44,
+    "iniciativa": 9,
+    "percepcao": 18,
+    "sentidos": "",
+    "defesa": 31,
+    "fort": 14,
+    "ref": 9,
+    "von": 20,
+    "defesas": "cura acelerada 10",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 64,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pancada x2 +24 (1d6+11)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Poderes Psíquicos",
+        "acao": null,
+        "texto": "Vecna lança magias como um conjurador arcano de 9º nível (CD 26). Ele não precisa de gestos ou palavras para lançar suas magias, como se estivesse sob efeito do poder Magia Sutil, mas sem afetar o custo em PM."
+      },
+      {
+        "nome": "Adaga Mental",
+        "acao": "Padrão, 9 PM",
+        "texto": "Uma criatura em alcance curto sofre 6d6 pontos de dano mental e fica pasma por uma rodada (Vontade reduz à metade, evita a condição pasmo e impede que a criatura fique pasma novamente por esta magia até o final da cena)."
+      },
+      {
+        "nome": "Outras Magias",
+        "acao": null,
+        "texto": "1º — Hipnotismo, Sono; 2º — Camuflagem Ilusória, Desespero Esmagador, Ligação Telepática; 3º — Imobilizar, Miragem, Telecinesia."
+      },
+      {
+        "nome": "Poder da Música",
+        "acao": null,
+        "texto": "Se uma criatura que estiver sob efeito de uma magia de Vecna ouvir uma música que aprecie, poderá repetir o teste de resistência da magia no início de cada um dos seus turnos, enquanto estiver ouvindo a música. Um bardo que saiba disso pode gastar uma ação padrão para tocar a música favorita da vítima; esse é um teste de Atuação (CD 26). Se passar, encerra o efeito da magia sobre a vítima, como se ela tivesse passado no teste de resistência."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": 14,
+      "con": 14,
+      "int": 30,
+      "sab": 22,
+      "car": 22
+    },
+    "pericias": "Intuição +19, Investigação +19",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #181",
+    "paginaPdf": 44,
+    "nivel": 4
+  },
+  {
+    "nome": "Acharion",
+    "nd": "4",
+    "tipo": "Osteon Médio",
+    "pagina": 48,
+    "iniciativa": 6,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 6,
+    "ref": 10,
+    "von": 15,
+    "defesas": "imunidade a doenças, fadiga, sangramento, sono, trevas e venenos; resistência a corte, frio e perfuração 5",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 41,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +12 (1d4, 19/x2)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ergam-se!",
+        "acao": "Completa, 3 PM",
+        "texto": "Acharion ergue dois servos mortos-vivos que funcionam como aliados iniciantes, cada um de um tipo diferente à escolha dele, entre fortão, guardião ou montaria (cavalo). A combinação mais comum é um guardião (+2 em Defesa) e um fortão (+1d8 em rolagens de dano corpo a corpo). Os servos permanecem até o fim da cena ou até serem sacrificados."
+      },
+      {
+        "nome": "Sacrificar Servo",
+        "acao": "Reação",
+        "texto": "Quando sofre dano, Acharion sacrifica um de seus servos erguidos pela habilidade Ergam-se para reduzir esse dano a 0."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Acharion lança magias como um conjurador arcano de 6º nível (CD 18). Armadura Arcana (Padrão, 5 PM) Acharion recebe +5 na Defesa por um dia. Ele geralmente lança esta magia no início de cada dia. Armadura Arcana (Reação, 2 PM) Acharion recebe +6 na Defesa contra o próximo ataque que sofrer até o fim do turno atual. Crânio Voador de Vladislav (Padrão, 6 PM) Uma criatura em alcance médio sofre 7d8+7 pontos de dano de trevas (Fortitude reduz à metade). Outras Magias 1º — Escuridão, Raio do Enfraquecimento, Teia; 2º — Dissipar Magia."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 14,
+      "con": 12,
+      "int": 20,
+      "sab": 10,
+      "car": 9
+    },
+    "pericias": "Atletismo +12, Cavalgar +10, Cura +7, Diplomacia +12, Guerra +7, Luta +12, Conhecimento +12, Misticismo +12",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #181",
+    "paginaPdf": 48,
+    "nivel": 4
+  },
+  {
+    "nome": "Destruidor Vulcânico",
+    "nd": "3",
+    "tipo": "Construto Grande",
+    "pagina": 48,
+    "iniciativa": 1,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 14,
+    "ref": 3,
+    "von": 3,
+    "defesas": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Dois pistões pressurizados +14 (1d10+5 impacto)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Pistões",
+        "acao": null,
+        "texto": "Sempre que ataca com um de seus pistões, o destruidor vulcânico acumula uma carga de vapor."
+      },
+      {
+        "nome": "Erupção de Vapor",
+        "acao": "Reação",
+        "texto": "Quando acumula quatro cargas de vapor, o destruidor vulcânico causa uma erupção. Todas as criaturas em alcance curto sofrem 4d10 pontos de dano de fogo (Reflexos CD 18 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 10,
+      "con": 20,
+      "int": 12,
+      "sab": 10,
+      "car": 5
+    },
+    "pericias": "Atletismo +8",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #181",
+    "paginaPdf": 48,
+    "nivel": 4
+  },
+  {
+    "nome": "Cayden Amaldiçoado",
+    "nd": "7",
+    "tipo": "Humanoide Médio",
+    "pagina": 49,
+    "iniciativa": 15,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 30,
+    "fort": 7,
+    "ref": 20,
+    "von": 12,
+    "defesas": "",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Chute +20 (1d8+13 impacto) ou espada óssea +20 (2d8+13 corte, 19).",
+    "aDistancia": "Duas flechas ósseas +20 (2d8+8 perfuração, 19/x3).",
+    "habilidades": [
+      {
+        "nome": "Coice Evasivo",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando um personagem termina seu turno adjacente a Cayden, ele pode fazer um ataque de chute. Caso acerte, se apoia no alvo, salta e cai em qualquer espaço vago em alcance curto."
+      },
+      {
+        "nome": "Aproveitar Brechas",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando um oponente adjacente a Cayden se move voluntariamente para fora do seu alcance, Cayden pode fazer um ataque de espada óssea contra esse oponente."
+      },
+      {
+        "nome": "Corrente Necromântica",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando acerta um ataque com flecha óssea em um alvo em alcance curto, Cayden causa 1d12 pontos de dano de trevas adicionais. Além disso, o alvo é puxado até ficar adjacente a Cayden (Reflexos CD 24 evita ser puxado)."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 26,
+      "con": 18,
+      "int": 14,
+      "sab": 22,
+      "car": 14
+    },
+    "pericias": "Acrobacia +15, Furtividade +15, Intuição +13",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #181",
+    "paginaPdf": 49,
+    "nivel": 4
+  },
+  {
+    "nome": "Bandido de Estrada",
+    "nd": "2",
+    "tipo": "Humanoide Médio",
+    "pagina": 50,
+    "iniciativa": 2,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 11,
+    "ref": 5,
+    "von": 0,
+    "defesas": "",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda +14 (1d10+3, 19)",
+    "aDistancia": "Besta pesada +13 (1d10, 19)",
+    "habilidades": [
+      {
+        "nome": "Golpe Desleal",
+        "acao": null,
+        "texto": "Quando ataca um alvo que esteja sendo flanqueado, o bandido de estrada causa +1d10 pontos de dano."
+      },
+      {
+        "nome": "Morte Que Vem de Cima",
+        "acao": null,
+        "texto": "Ao saltar de uma posição elevada para atacar um inimigo em alcance curto, o bandido de estrada não sofre dano por queda e causa +1d10 pontos de dano."
+      },
+      {
+        "nome": "Sede de Sangue",
+        "acao": null,
+        "texto": "Sempre que atinge um alvo ferido, o bandido de estrada causa +1d10 pontos de dano."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 12,
+      "con": 14,
+      "int": 9,
+      "sab": 10,
+      "car": 8
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #181",
+    "paginaPdf": 50,
+    "nivel": 4
+  }
+]

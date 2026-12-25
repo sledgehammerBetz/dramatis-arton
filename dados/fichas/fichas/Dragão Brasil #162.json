@@ -1,0 +1,907 @@
+[
+  {
+    "nome": "Alenka",
+    "nd": "10",
+    "tipo": "Medusa 20, Médio",
+    "pagina": 33,
+    "iniciativa": 21,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 30,
+    "fort": 22,
+    "ref": 22,
+    "von": 11,
+    "defesas": "resistência a veneno 10",
+    "pv": 184,
+    "pvTexto": "184",
+    "pm": 40,
+    "deslocamento": "9m",
+    "corpoACorpo": "Duas espadas curtas +22 (1d6+8, 19).",
+    "aDistancia": "Adaga +22 (1d4+6 e veneno 19).",
+    "habilidades": [
+      {
+        "nome": "Natureza Venenosa",
+        "acao": "movimento 1 PM",
+        "texto": "Envenena uma arma que esteja empunhando. A arma causa +1d12 pon tos de dano de veneno. O veneno dura até Alenka acertar um ataque ou até o fim da cena (o que vier primeiro)."
+      },
+      {
+        "nome": "Olhar Atordoante",
+        "acao": "movimento, 1 PM",
+        "texto": "Uma criatura em alcance curto é forçada a fazer um teste de Fortitude (CD 23). Se a criatura falhar, fica atordoada por 1 rodada. Se passar, fica imune a esta habilidade por um dia."
+      },
+      {
+        "nome": "Benção das Trevas",
+        "acao": "movimento, 2 PM",
+        "texto": "A graça de Lamashtu dobra o total de pontos de vida de Alenka para 368. Além disso, sempre que faz um ataque com suas espadas ela causa 1d6 pontos de dano adicionais e 1d4 pontos de dano adicionais com suas adagas."
+      },
+      {
+        "nome": "Ataque Furtivo",
+        "acao": "passiva",
+        "texto": "Alenka causa +2d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que esteja flanqueando."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 22,
+      "con": 22,
+      "int": 12,
+      "sab": 13,
+      "car": 16
+    },
+    "pericias": "Acrobacia +17, Furtividade +17, Jogatina +19, Ladinagem +17, Religião +17",
+    "equipamento": "Couraça reforçada, duas espadas curtas atrozes, quatro adagas, quatro doses de peçonha cegante: CD 20, vítima fica cega (ofuscada). 3D&T | 15N Kit: Cultista do Mal (Benção das Trevas). F3, H5, R3, A2, PdF2, 15 PVs, 15 PMs. Vantagens: Ataque Múltiplo, Paralisia, Patrono (culto de Lamashtu). Perícias: Crime. Desvantagens: Dependência (seguir as ordens de Lamashtu), Segredo (cultista). Bênção das Trevas: Alenka pode gastar 5 PMs e um movimento para invocar (em voz alta) o nome de Lamashtu. Isto fornece um bônus de +2 em uma característica à sua escolha (normalmente Habilidade), por 3 turnos",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 33,
+    "nivel": 4
+  },
+  {
+    "nome": "Cultista de Castaria",
+    "nd": "8",
+    "tipo": "Humano 14",
+    "pagina": 33,
+    "iniciativa": 12,
+    "percepcao": 12,
+    "sentidos": "",
+    "defesa": 22,
+    "fort": 20,
+    "ref": 12,
+    "von": 13,
+    "defesas": "",
+    "pv": 84,
+    "pvTexto": "84",
+    "pm": 14,
+    "deslocamento": "9m",
+    "corpoACorpo": "machado de batalha +20 (1d8+4, x3).",
+    "aDistancia": "machadinha +16 (1d6+4, x3).",
+    "habilidades": [],
+    "atributos": {
+      "for": 18,
+      "des": 10,
+      "con": 18,
+      "int": 10,
+      "sab": 12,
+      "car": 10
+    },
+    "pericias": "Enganação +16, Intimidação +17, Intuição +17. Benção das Trevas (movimento, 2 PM) A graça de Lamashtu dobra o total de pontos de vida dos cultistas para 168. Além disso, sempre que fazem ataques, causam 1d8 pontos de dano adicionais com seus machados de batalha e 1d6 pontos de dano adicionais com suas machadinhas. Corte Cruel (reação, 1 PM) Quando um inimigo dentro do alcance do cultista é atingido pelo ataque de um aliado dele, o cultista pode fazer um ataque com machado de batalha como reação. Sem Piedade (passiva) Sempre que o cultista ataca uma criatura atordoada ou cega com uma arma corpo-a-corpo, causa 1d12 pontos de dano adicionais",
+    "equipamento": "Armadura completa, escudo pesado, machado de batalha, 2 machadinhas. 3D&T | 12N Kits: Cultista do Mal (Benção das Trevas), Guerreiro (Armadura Completa). F3, H2, R3, A4, PdF1, 15 PVs, 15 PMs. Vantagens: Patrono (culto de Lamashtu). Perícias: Manipulação. Desvantagens: Dependência (seguir as ordens de Lamashtu), Segredo (cultista)",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 33,
+    "nivel": 4
+  },
+  {
+    "nome": "O Mandaloriano",
+    "nd": "8",
+    "tipo": "Humano 21, Médio",
+    "pagina": 42,
+    "iniciativa": 20,
+    "percepcao": 18,
+    "sentidos": "",
+    "defesa": 27,
+    "fort": 20,
+    "ref": 20,
+    "von": 14,
+    "defesas": ".",
+    "pv": 176,
+    "pvTexto": "176, RD 5.",
+    "pm": 63,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "ataque desarmado +20 (1d4+4) ou adaga +20 (1d4+4, 19).",
+    "aDistancia": "mosquete +20 (2d8+2, 19, x3) ou pistola +20 (2d6+2, 19, x3).",
+    "habilidades": [
+      {
+        "nome": "Arpéu",
+        "acao": "livre, 1 PM",
+        "texto": "O mandaloriano dispara um cabo com arpéu, adquirindo deslocamento de escalada 12m até o começo do seu próximo turno."
+      },
+      {
+        "nome": "Ave Cantante",
+        "acao": "padrão, 11 PM",
+        "texto": "O mandaloriano dispara mísseis minúsculos contra oponentes ao seu redor. Qual quer criatura dentro de uma esfera de 6 metros a partir do mandaloriano sofre 10d6 pontos de dano de fogo. Um teste de resistência de Reflexos (CD 24) reduz o dano à metade. O mandaloriano pode optar por excluir qualquer criatura dentro da área do efeito da ave cantante."
+      },
+      {
+        "nome": "Como Deve Ser",
+        "acao": "reação, 5 PM",
+        "texto": "Role de novo uma joga da de ataque que tenha errado o alvo."
+      },
+      {
+        "nome": "Corda Mandaloriana",
+        "acao": "padrão, 3 PM",
+        "texto": "O mandaloriano faz um ataque à distância (+20) contra uma criatura Grande ou menor a até 18 metros. Caso acerte, o alvo faz um teste de resistência de Reflexos. Caso tenha su Quantos midi-chlorians tem essa fofura? cesso, o alvo fica enredado. Caso falhe, fica agarrado. Com sucesso ou falha, o alvo pode escapar com uma ação padrão e um teste bem-sucedido de Atletismo ou Acrobacia (CD 24)."
+      },
+      {
+        "nome": "Fênix Ascendente",
+        "acao": "livre, 3 PM",
+        "texto": "O mandaloriano ativa sua mochila a jato e adquire deslocamento de voo 18m até o começo do seu próximo turno."
+      },
+      {
+        "nome": "Lança-Chamas",
+        "acao": "padrão, 7 PM",
+        "texto": "O mandaloriano dispa ra um jato de chamas de 6m, causando 6d6 pontos de dano de todos a todos na área de efeito. Um teste de Reflexos (CD 24) diminui esse dano à metade."
+      },
+      {
+        "nome": "Visor Mandaloriano",
+        "acao": "movimento, 7 PM",
+        "texto": "Graças a seu visor, o mandaloriano pode ver através de camuflagem (normal e total), escuridão (normal e mágica) e magias de ilusão e transmutação (enxergando a verdade como formas translúcidas ou sobrepostas) até o começo do seu próximo turno."
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 18,
+      "con": 18,
+      "int": 13,
+      "sab": 14,
+      "car": 12
+    },
+    "pericias": "Atletismo +20, Furtividade +12, Intimidação +17, Pilotagem +20, Sobrevivência +18",
+    "equipamento": "adaga, armadura mandaloriana defensora, mosquete, pistola. 3D&T 25N F2, H3, R2, A3, PdF3; 10 PVs, 10 PMs Vantagens: Ataque Especial (PdF, Amplo), Energia Extra I, Sentidos Especiais (Ver o Invisível, Infravisão), Voo. Perícias: Furtividade, Intimidação, Pilotagem, Repa ros; Sobrevivência. Desvantagens: Código de Honra dos Heróis e da Gratidão, Protegido Indefeso (Grogu). Equipamento: armadura de adamante A+2. THIAGO ROSA TESOUROS ANCESTRAIS A segunda, A segunda, enorme e última enorme e última parte de uma das parte de uma das aventuras mais aventuras mais clássicas de clássicas de Tormenta Tormenta, , agora para agora para 3D&T 3D&T e e T20 T20 TESOUROS ANCESTRAIS por Marlon Teske, Cassaro, por Marlon Teske, Cassaro, Saladino e Eduardo “Cavaleiro Morto” Saladino e Eduardo “Cavaleiro Morto” Arte por Marcelo Cassaro Arte por Marcelo Cassaro",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 42,
+    "nivel": 4
+  },
+  {
+    "nome": "Sandro Galtran, o “Ladrão”",
+    "nd": "—",
+    "tipo": "Humano 3, Médio",
+    "pagina": 51,
+    "iniciativa": 7,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 20,
+    "fort": 5,
+    "ref": 7,
+    "von": 0,
+    "defesas": "",
+    "pv": 36,
+    "pvTexto": "36",
+    "pm": 9,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Kailash +12 (1d4+8).",
+    "aDistancia": "Kailash +12 (1d4+8 ou funciona como uma rede).",
+    "habilidades": [
+      {
+        "nome": "Ataque Especial",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando faz um ataque, Sandro pode gastar 1 PM para receber +4 no teste de ataque ou na rolagem de dano."
+      },
+      {
+        "nome": "Durão",
+        "acao": "Livre, 2 PM",
+        "texto": "Quando sofre dano, Sandro reduz esse dano à metade."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 18,
+      "con": 15,
+      "int": 10,
+      "sab": 8,
+      "car": 15
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 51,
+    "nivel": 4
+  },
+  {
+    "nome": "Niele, a Arquimaga",
+    "nd": "???",
+    "tipo": "Elfa 3, Médio",
+    "pagina": 52,
+    "iniciativa": 6,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 5,
+    "ref": 6,
+    "von": 3,
+    "defesas": "",
+    "pv": 24,
+    "pvTexto": "24",
+    "pm": 15,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Olho de Sszzaas +3 ou +7 (1d6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Eclético",
+        "acao": "Livre, 1 PM",
+        "texto": "Niele pode gastar 1 PM para receber todos os benefícios de ser treinado em uma perícia por um teste."
+      },
+      {
+        "nome": "Esgrima Mágica",
+        "acao": null,
+        "texto": "Enquanto estiver sob efeito de Inspiração, Niele pode substituir testes de Luta por testes de Atuação, mas apenas se estiver empunhando armas leves ou de uma mão."
+      },
+      {
+        "nome": "Golpe Mágico",
+        "acao": null,
+        "texto": "Enquanto estiver sob efeito de Inspiração, sempre que Niele acertar um ataque corpo a corpo em um inimigo, recebe 2 PM temporários. Ela pode ganhar um máximo de 3 PM temporários por cena. PM temporários desaparecem no final da cena."
+      },
+      {
+        "nome": "Inspiração",
+        "acao": "Padrão, 2 PM",
+        "texto": "Niele pode gastar uma ação padrão e 2 PM para inspirar as pessoas com sua música (ou outro tipo de arte, como dança). Ela e todos os seus aliados em alcance curto ganham +1 em testes de perícia até o fim da cena."
+      },
+      {
+        "nome": "Olho de Sszzaas",
+        "acao": null,
+        "texto": "O cajado permite a Niele lançar qualquer magia que conheça ou tenha ouvido falar — seja arcana ou divina — como se fosse uma habilidade mágica, sem precisar gastar PM. Ela ainda pode usar aprimoramentos, mas precisa pagar por eles. Lançar uma magia exige um teste de Misticismo (CD 20 + o custo em PM da magia, incluindo aprimoramentos). Se o teste falhar, a magia não funciona ou provoca algum efeito imprevisível (alvo trocado, efeito invertido, Teletransporte para um local diferente...) ou assim parece. Na verdade, sempre que uma magia “falha”, isso quer dizer que Sszzaas está no controle — e as coisas estão saindo exatamente como ele planejou, seguindo algum plano intrincado e desconhecido pelo portador do cajado."
+      },
+      {
+        "nome": "Sortuda",
+        "acao": "Livre, 3 PM",
+        "texto": "Niele pode gastar 3 PM para rolar novamente um teste recém realizado (apenas uma vez por teste)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Criar Ilusão, Compreensão, Luz. CD 15."
+      }
+    ],
+    "atributos": {
+      "for": 11,
+      "des": 16,
+      "con": 14,
+      "int": 14,
+      "sab": 10,
+      "car": 19
+    },
+    "pericias": "Atuação +7, Enganação +7, Diplomacia +7, Furtividade +6, Jogatina +7, Misticismo +5",
+    "equipamento": "Olho de Sszzaas, braceletes de ouro",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 52,
+    "nivel": 4
+  },
+  {
+    "nome": "Arkam, o Guerreiro do Braço Metálico",
+    "nd": "9",
+    "tipo": "Humano 15, Médio",
+    "pagina": 53,
+    "iniciativa": 16,
+    "percepcao": 14,
+    "sentidos": "",
+    "defesa": 28,
+    "fort": 23,
+    "ref": 25,
+    "von": 15,
+    "defesas": "",
+    "pv": 150,
+    "pvTexto": "150",
+    "pm": 45,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Mangual +25 (1d12+17, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Especial",
+        "acao": "Livre, 1 PM+",
+        "texto": "Quando faz um ataque, para cada PM gasto Arkam pode receber +4 no teste de ataque ou na rolagem de dano, ele pode dividir os bônus igualmente."
+      },
+      {
+        "nome": "Ataque Extra",
+        "acao": "Livre, 2 PM",
+        "texto": "Quando usa a ação atacar, Arkam pode gastar 2 PM para realizar um ataque adicional com a mesma arma."
+      },
+      {
+        "nome": "Ataque Reflexo",
+        "acao": "Reação, 1 PM",
+        "texto": "Gastando 1 PM, Arkam pode fazer um ataque corpo a corpo contra um alvo adjacente que esteja desprevenido ou que se mova para fora de seu alcance."
+      },
+      {
+        "nome": "Durão",
+        "acao": "Livre, 2 PM",
+        "texto": "Quando sofre dano, Arkam reduz esse dano à metade."
+      },
+      {
+        "nome": "Mestre em Arma Mangual",
+        "acao": "Livre, 2 PM",
+        "texto": "Arkam pode gastar 2 PM para rolar novamente um teste de ataque recém realizado."
+      },
+      {
+        "nome": "Trespassar",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando Arkam faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode gastar 1 PM para fazer um ataque adicional contra outra criatura dentro do seu alcance."
+      }
+    ],
+    "atributos": {
+      "for": 24,
+      "des": 16,
+      "con": 16,
+      "int": 13,
+      "sab": 13,
+      "car": 14
+    },
+    "pericias": "Atletismo +21, Cavalgar +16, Diplomacia +15, Guerra +14, Intimidação +15, Nobreza +14, Ofícios (Armeiro) +14",
+    "equipamento": "Mangual de adamante pungente maciço formidável, couro batido reforçado defensor, braço metálico (funciona como um escudo pesado reforçado defensor e um cinto da força do gigante)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 53,
+    "nivel": 4
+  },
+  {
+    "nome": "Mestre Arsenal",
+    "nd": "12",
+    "tipo": "Humano 22, Médio",
+    "pagina": 54,
+    "iniciativa": 20,
+    "percepcao": 22,
+    "sentidos": "",
+    "defesa": 33,
+    "fort": 27,
+    "ref": 25,
+    "von": 27,
+    "defesas": "cura acelerada 5, resistência a dano 5, resistência a ácido, eletricidade, fogo e frio 10",
+    "pv": 201,
+    "pvTexto": "201",
+    "pm": 95,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Martelo do Trovão +30 (1d10+20 mais 1d6 de eletricidade, x4).",
+    "aDistancia": "Martelo do Trovão +26 (1d10+15 mais 1d6 de eletricidade, x4). Ataque Especial (Livre, 1 PM+). Quando faz um ataque, para cada PM gasto Arsenal pode receber +4 no teste de ataque ou na rolagem de dano, ele pode dividir os bônus igualmente.",
+    "habilidades": [
+      {
+        "nome": "Ataque Extra",
+        "acao": "Livre, 2 PM",
+        "texto": "Quando usa a ação atacar, Arsenal pode gastar 2 PM para realizar um ataque adicional com a mesma arma."
+      },
+      {
+        "nome": "Ataque Reflexo",
+        "acao": "Reação, 1 PM",
+        "texto": "Gastando 1 PM, Arsenal pode fazer um ataque corpo a corpo contra um alvo adjacente que esteja desprevenido ou que se mova para fora de seu alcance."
+      },
+      {
+        "nome": "Durão",
+        "acao": "Livre, 2 PM",
+        "texto": "Quando sofre dano, Arsenal reduz esse dano à metade."
+      },
+      {
+        "nome": "Prece de Combate",
+        "acao": "Livre, 2 PM",
+        "texto": "Quando lança uma magia divina com tempo de conjuração de uma ação padrão em si mesmo, Arsenal pode gastar +2 PM para lançá-la como uma ação de movimento."
+      },
+      {
+        "nome": "Romper Resistências",
+        "acao": "Livre, 2 PM",
+        "texto": "Quando faz um Ataque Especial, Arsenal pode gastar 2 PM adicionais para ignorar qualquer resistência a dano de uma criatura."
+      },
+      {
+        "nome": "Sangue de Ferro",
+        "acao": "Livre, 2 PM",
+        "texto": "Arsenal recebe +2 em rolagens de dano e resistência a dano 5 até o fim da cena."
+      },
+      {
+        "nome": "Trespassar",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando Arsenal faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode gastar 1 PM para fazer um ataque adicional contra outra criatura dentro do seu alcance."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Arma Mágica, Arma Espiritual, Bênção, Comando, Curar Ferimentos, Escudo da Fé; 2º — Dissipar Magia, Oração, Marca da Obediência, Salto Dimensional, Soco de Arsenal, 3º — Coluna de Chamas, Imobilizar, Pele de Pedra, Potência Divina, Teletransporte. CD 26."
+      }
+    ],
+    "atributos": {
+      "for": 28,
+      "des": 16,
+      "con": 16,
+      "int": 18,
+      "sab": 20,
+      "car": 16
+    },
+    "pericias": "Atletismo +26, Cavalgar +20, Cura +22, Guerra +21, Intimidação +20, Intuição + 22, Misticismo +21, Ofícios (Armeiro) +21, Pilotagem +21, Religião +22",
+    "equipamento": "Martelo do Trovão (martelo de guerra de adamante atroz pungente maciço de arremesso elétrico formidável lancinante), armadura de arsenal (armadura completa de adamante equilibrada reforçada selada guardião opaco protetor, com as habilidades dos seguintes itens anel da regeneração, anel da liberdade, elmo do teletransporte e cinto da força do gigante, trate a armadura como um único item mágico)",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 54,
+    "nivel": 4
+  },
+  {
+    "nome": "Zarnee Cuprumzior Zrik",
+    "nd": "10",
+    "tipo": "Monstro (dragão) 17, Enorme",
+    "pagina": 54,
+    "iniciativa": 16,
+    "percepcao": 18,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 33,
+    "fort": 17,
+    "ref": 16,
+    "von": 17,
+    "defesas": "imunidade a ácido, paralisia, metamorfose e sono, resistência a dano 10, resistência a magia +3,",
+    "pv": 221,
+    "pvTexto": "221",
+    "pm": 21,
+    "deslocamento": "12m (8q), escalar 12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +22 (3d6+6, 18) e 2 garras +20 (2d6+6, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "A simples visão de Zarnee amedronta o mais valente dos aventureiros. Uma criatura que comece seu turno em alcance longo do dragão fica apavorada (se tiver 5 níveis ou menos) ou abalada (se tiver 6 níveis ou mais) até o fim da cena (Vontade CD 21 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por 24 horas."
+      },
+      {
+        "nome": "Metamorfose",
+        "acao": "Padrão, 3 PM",
+        "texto": "Zarnee pode se transformar em outras criaturas, como a magia Metamorfose. Ele costuma usar esta habilidade para se infiltrar em sociedades humanóides, aprender sobre seus costumes ou apenas quando não quer ser reconhecido. Um dragão morto reverte à sua forma original."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão, 3 PM",
+        "texto": "Cone médio. São dois tipos de sopro, no primeiro criaturas na área sofrem 12d12 pontos de dano de ácido (Ref CD 21 reduz o dano à metade), no segundo criaturas na área sofrem a magia Imobilizar (Von CD 21). Zarnee não pode usar esta habilidade duas rodadas seguidas."
+      },
+      {
+        "nome": "TESOUROS ANCESTRAIS Trespassar",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando Zarnee faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode gastar 1 PM para fazer um ataque adicional contra outra criatura dentro do seu alcance."
+      },
+      {
+        "nome": "Magia Inerente",
+        "acao": null,
+        "texto": "1º — Armadura Arcana, Curar Ferimentos, Enfeitiçar; 2º — Dissipar Magia, Velocidade; 3º — Controlar Terra, Globo de Invulnerabilidade. CD 21."
+      }
+    ],
+    "atributos": {
+      "for": 23,
+      "des": 14,
+      "con": 19,
+      "int": 18,
+      "sab": 17,
+      "car": 16
+    },
+    "pericias": "Enganação +17, Intimidação +17, Misticismo +18",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 54,
+    "nivel": 4
+  },
+  {
+    "nome": "O Paladino de Arton",
+    "nd": "16",
+    "tipo": "Espírito 24, Médio",
+    "pagina": 55,
+    "iniciativa": 22,
+    "percepcao": 25,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 39,
+    "fort": 49,
+    "ref": 47,
+    "von": 50,
+    "defesas": "imunidade a ácido, efeitos de encantamento, eletricidade, fogo, frio e venenos., resistência a dano 65, resistência a magia +5",
+    "pv": 351,
+    "pvTexto": "351",
+    "pm": 114,
+    "deslocamento": "12m (8q), voo 18m (12q)",
+    "corpoACorpo": "Vingadora sagrada +40 (1d12+31, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Sagrada",
+        "acao": "Livre, 1 PM",
+        "texto": "O Paladino pode gastar 1 PM para gerar uma aura com alcance médio a partir dele. A aura emite uma luz dourada e agradável, que ilumina como uma tocha. Além disso, ele e os aliados TESOUROS ANCESTRAIS dentro da aura recebem: • +6 de bônus nos testes de perícias e resistências; • No início de seus turnos curam 11 PVs; • Podem rolar novamente qualquer teste de resistência contra magia recém realizado. • Manter a aura custa 1 PM por turno."
+      },
+      {
+        "nome": "Coragem Total",
+        "acao": null,
+        "texto": "Paladino é imune a efeitos de medo."
+      },
+      {
+        "nome": "Cura pelas Mãos",
+        "acao": "Movimento, 5 PM",
+        "texto": "O Paladino pode gastar uma ação de movimento e 5 PMs para curar 10d6+5 pontos de vida de um alvo em alcance curto. Esta habilidade pode causar dano de luz a mortos-vivos (Fortitude CD 28 reduz o dano à metade). O Paladino também pode gastar +1 PM quando usa Cura pelas Mãos para anular uma condição afetando o alvo, entre abalado, apavorado, atordoado, cego, doente, exausto, fatigado ou surdo."
+      },
+      {
+        "nome": "Golpe Divino",
+        "acao": "Livre, 6 PM",
+        "texto": "Quando faz um ataque corpo a corpo, o Paladino pode gastar de 6 PMs para desferir um golpe destruidor. Ele soma +6 no teste de ataque e +5d12 na rolagem de dano."
+      },
+      {
+        "nome": "Indetectabilidade",
+        "acao": null,
+        "texto": "Os rubis da virtude tornam o Paladino mais difícil de observar por meios mágicos. Um conjurador que lance uma magia de adivinhação contra o Paladino deve passar em um teste de Misticismo (CD 45) ou a magia não terá efeito."
+      },
+      {
+        "nome": "Retribuição",
+        "acao": null,
+        "texto": "Quando alguém causa dano ao Paladino, sofre a mesma quantidade de dano (Fortitude CD 28 reduz o dano à metade)."
+      },
+      {
+        "nome": "Surto Heróico",
+        "acao": "Livre, 5 PM",
+        "texto": "Uma vez por rodada, o Paladino pode gastar 5 PM para realizar uma ação padrão ou de movimento adicional."
+      },
+      {
+        "nome": "Trespassar",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando Paladino faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode gastar 1 PM para fazer um ataque adicional contra outra criatura dentro do seu alcance."
+      },
+      {
+        "nome": "Vingadora Sagrada",
+        "acao": null,
+        "texto": "Aliados em alcance curto recebem +5 nos testes de resistência contra magia."
+      },
+      {
+        "nome": "“Cadê aquele",
+        "acao": null,
+        "texto": "“Cadê aquele ladrão safado?” ladrão safado?”"
+      },
+      {
+        "nome": "“Cadê o Tork?”",
+        "acao": null,
+        "texto": "“Cadê o Tork?”"
+      },
+      {
+        "nome": "TESOUROS ANCESTRAIS Magias",
+        "acao": null,
+        "texto": "1º — Curar Ferimentos; 2º — Dissipar Magia; 3º — Potência Divina; 4º — Libertação; 5º — Segunda Chance. CD 29."
+      }
+    ],
+    "atributos": {
+      "for": 27,
+      "des": 19,
+      "con": 22,
+      "int": 19,
+      "sab": 24,
+      "car": 22
+    },
+    "pericias": "Atletismo +28, Cavalgar +22, Conhecimento + 22, Cura + 25, Diplomacia +24, Intimidação + 24, Intuição + 25, Religião +25",
+    "equipamento": "Vingadora Sagrada (espada bastarda de adamante atroz precisa pungente vingadora sagrada), armadura completa de adamante equilibrada reforçada selada guardião, 20 rubis da virtude incrustados no seu corpo",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 55,
+    "nivel": 4
+  },
+  {
+    "nome": "Orc Furioso",
+    "nd": "1/3",
+    "tipo": "Orc 2, Médio",
+    "pagina": 56,
+    "iniciativa": 3,
+    "percepcao": 0,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 5,
+    "ref": 1,
+    "von": 0,
+    "defesas": "",
+    "pv": 8,
+    "pvTexto": "8",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de Batalha +7 (1d8+5, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Sensibilidade a Luz",
+        "acao": null,
+        "texto": "Quando exposto a luz do sol ou similar, o orc furioso fica ofuscado."
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 11,
+      "con": 14,
+      "int": 8,
+      "sab": 9,
+      "car": 8
+    },
+    "pericias": "Intimidação +4, Sobrevivência +0 (+2 em subterrâneos)",
+    "equipamento": "Couro batido, escudo leve, machado de batalha",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 56,
+    "nivel": 4
+  },
+  {
+    "nome": "Troglodita do Pântano",
+    "nd": "1",
+    "tipo": "Trog 2, Médio",
+    "pagina": 56,
+    "iniciativa": 2,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 13,
+    "fort": 6,
+    "ref": 4,
+    "von": 1,
+    "defesas": "",
+    "pv": 26,
+    "pvTexto": "26",
+    "pm": 2,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de batalha +6 (1d8+3, x3) e mordida +6 (1d6+3).",
+    "aDistancia": "Azagaia +2 (1d6+3).",
+    "habilidades": [
+      {
+        "nome": "Mau Cheiro",
+        "acao": "Padrão, 2 PM",
+        "texto": "O troglodita do pântano expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto devem passar em um teste de Fortitude contra veneno (CD 14) ou ficarão enjoadas durante 1d6 rodadas. Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia."
+      },
+      {
+        "nome": "Sangue Frio",
+        "acao": null,
+        "texto": "O troglodita do pântano sofre 1 ponto de dano adicional por dado de dano de frio."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 12,
+      "con": 16,
+      "int": 7,
+      "sab": 10,
+      "car": 8
+    },
+    "pericias": "Furtividade +6",
+    "equipamento": "Azagaias x2, escudo leve, machado de batalha",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 56,
+    "nivel": 4
+  },
+  {
+    "nome": "Esqueleto Demônio",
+    "nd": "4",
+    "tipo": "Espírito 10, Médio",
+    "pagina": 57,
+    "iniciativa": 11,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 20,
+    "fort": 13,
+    "ref": 11,
+    "von": 9,
+    "defesas": "resistência a dano 10, resistência a fogo e frio 20, imunidade a ácido, eletricidade e venenos.",
+    "pv": 80,
+    "pvTexto": "80",
+    "pm": 10,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "2 Tridentes +16 (1d10+11).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Se o demônio esqueleto acerta um ataque com o tridente, pode fazer a manobra derrubar (bônus +18)."
+      },
+      {
+        "nome": "Magia Inerente",
+        "acao": null,
+        "texto": "1º — Escuridão, Explosão de Chamas, Raio do Enfraquecimento. CD 17"
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 15,
+      "con": 19,
+      "int": 14,
+      "sab": 10,
+      "car": 6
+    },
+    "pericias": "Atletismo +14, Intimidação +7, Intuição +9, Misticismo +11",
+    "equipamento": "Couraça, tridente aumentado e cruel",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 57,
+    "nivel": 4
+  },
+  {
+    "nome": "Mordomo Zumbi",
+    "nd": "3",
+    "tipo": "Morto-vivo 9, Grande",
+    "pagina": 57,
+    "iniciativa": 5,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 13,
+    "fort": 13,
+    "ref": 5,
+    "von": 9,
+    "defesas": "resistência a dano 10",
+    "pv": 81,
+    "pvTexto": "81",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "2 Garras +11 (1d8+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Olhar Petrificante",
+        "acao": null,
+        "texto": "No início de seu turno, cada personagem em alcance curto do mordomo zumbi deve fazer um teste de Reflexos (CD 19). Se passar, desvia o TESOUROS ANCESTRAIS olhar. Se falhar, fica lento. Se já estiver lento, fica petrificado permanentemente. Um personagem pode fechar os olhos para ficar imune a esta habilidade, mas sofrerá os efeitos de estar cego. Efeitos que removem paralisia revertem a petrificação."
+      }
+    ],
+    "atributos": {
+      "for": 17,
+      "des": 12,
+      "con": 20,
+      "int": 14,
+      "sab": 12,
+      "car": 11
+    },
+    "pericias": "Diplomacia +8, Nobreza +10",
+    "equipamento": "Traje de Mordomo",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 57,
+    "nivel": 4
+  },
+  {
+    "nome": "Cabeças Voadoras",
+    "nd": "3",
+    "tipo": "Monstro (bando) 2, Grande",
+    "pagina": 58,
+    "iniciativa": 2,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 6,
+    "ref": 4,
+    "von": 2,
+    "defesas": "",
+    "pv": 130,
+    "pvTexto": "130",
+    "pm": 2,
+    "deslocamento": "6m (4q), voo 12m (8q)",
+    "corpoACorpo": "Mordida +13 (2d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Sopro",
+        "acao": "Padrão, 2 PM",
+        "texto": "As cabeças voadoras cospem fogo em um cone com alcance curto. Criaturas na área sofrem 4d6+3 pontos de dano de fogo (Ref CD 14 reduz à metade)."
+      },
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque das cabeças voadoras exceder a Defesa do inimigo por 10 ou mais, ela causa o dobro do dano. Se um ataque das cabeças voadoras errar, ela ainda assim causa metade do dano."
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "As cabeças voadoras são imunes a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano por efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte a turba pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno)."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 12,
+      "con": 16,
+      "int": 7,
+      "sab": 12,
+      "car": 9
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Gema para o portal na sala 10 Verme gigante Um verme monstruoso, que é na verdade o antigo mago Zolkan, vítima de um dos seus experimentos que saiu errado. Apenas um poder equivalente a magia Desejo seria capaz de libertá-lo desse sofrimento",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 58,
+    "nivel": 4
+  },
+  {
+    "nome": "Verme Gigante",
+    "nd": "6",
+    "tipo": "Monstro 13, Enorme",
+    "pagina": 58,
+    "iniciativa": 9,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 17,
+    "ref": 10,
+    "von": 6,
+    "defesas": "",
+    "pv": 221,
+    "pvTexto": "221",
+    "pm": 0,
+    "deslocamento": "15m (10q), escavar 6m (4q)",
+    "corpoACorpo": "Mordida +24 (2d8+12 mais 2d6 de ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando o verme gigante acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29)."
+      },
+      {
+        "nome": "Aura Ácida",
+        "acao": null,
+        "texto": "Quando enfurecida, a criatura exala ácido. No início de cada turno do verme gigante, todas as criaturas em alcance curto sofrem 4d6+7 pontos de dano de ácido."
+      },
+      {
+        "nome": "Engolir",
+        "acao": "Padrão",
+        "texto": "Se o verme gigante começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 2d6+12 pontos de dano de impacto, mais 4d6+7 pontos de dano de ácido, no início de cada turno do verme gigante. Uma criatura engolida pode escapar causando 20 pontos de dano ao estômago do verme gigante (Defesa 10). Isso faz com que a criatura seja regurgitada e fique caída na frente do verme gigante."
+      }
+    ],
+    "atributos": {
+      "for": 34,
+      "des": 10,
+      "con": 25,
+      "int": 2,
+      "sab": 10,
+      "car": 6
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum Minotauros do labirinto Estes minotauros pertencem a uma variedade mais selvagem, não têm com Tapista, nem seguem seus costumes",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 58,
+    "nivel": 4
+  },
+  {
+    "nome": "Minotauro do Labirinto",
+    "nd": "1",
+    "tipo": "Minotauro 4, Médio",
+    "pagina": 58,
+    "iniciativa": 2,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 6,
+    "ref": 4,
+    "von": 2,
+    "defesas": "",
+    "pv": 48,
+    "pvTexto": "48",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado Taurico +9 (2d8+5, x3) e chifres +8 (1d6+5). Faro. O minotauro do labirinto tem olfato apurado. Ele não fica desprevenido e sofre apenas camuflagem (em vez de camuflagem total) contra inimigos em alcance curto que não possa ver. Medo de Altura. Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o minotauro do labirinto fica abalado",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 20,
+      "des": 10,
+      "con": 15,
+      "int": 8,
+      "sab": 10,
+      "car": 9
+    },
+    "pericias": "Atletismo +9",
+    "equipamento": "Machado Taurico, couraça",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #162",
+    "paginaPdf": 58,
+    "nivel": 4
+  }
+]

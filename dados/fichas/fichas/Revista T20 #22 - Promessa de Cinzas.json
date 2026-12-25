@@ -1,0 +1,111 @@
+[
+  {
+    "nome": "Slark Fullgori",
+    "nd": "1",
+    "tipo": "Humanoide (slark) Médio",
+    "pagina": 25,
+    "iniciativa": 7,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 12,
+    "fort": 8,
+    "ref": 1,
+    "von": 4,
+    "defesas": "redução de ácido e luz 5",
+    "pv": 15,
+    "pvTexto": "15",
+    "pm": 0,
+    "deslocamento": "6m (4q), escalada 6m (4q)",
+    "corpoACorpo": "Garras +10 (1d6+9, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Queda Livre",
+        "acao": "Completa",
+        "texto": "O slark fullgori não precisa estar em terreno elevado para usar esta habilidade — o Fullgor retorce as leis naturais dos deuses, permite “cair” em qualquer direção. Ele ainda recebe +2 por “terreno elevado” para este ataque."
+      },
+      {
+        "nome": "Saliva Luminosa",
+        "acao": "Padrão",
+        "texto": "O slark cospe em uma criatura em alcance curto. A criatura fica cega por 1 rodada, sofre 1d6 pontos de dano de luz e qualquer fonte de iluminação mundana que esteja empunhando se apaga (Ref CD 14 evita). O dano de luz persiste por 1 rodada adicional, exceto se o personagem usar uma ação padrão para “apagar” a luz."
+      },
+      {
+        "nome": "Detonação Fulgurante",
+        "acao": "Reação",
+        "texto": "Quando o slark sofre um acerto crítico, o local do ferimento explode em luz líquida, e criaturas adjacentes sofrem 1d6 pontos de dano de luz e ficam cegas por 1 rodada (Ref CD 14 reduz à metade e evita a condição). O dano de luz persiste por 1 rodada adicional, exceto se o personagem usar uma ação padrão para “apagar” a luz."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 3,
+      "con": 2,
+      "int": -1,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Furtividade +8",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #22 - Promessa de Cinzas",
+    "paginaPdf": 25,
+    "nivel": 1
+  },
+  {
+    "nome": "Avatar da Promessa",
+    "nd": "3",
+    "tipo": "Espírito (fullgori) Médio",
+    "pagina": 25,
+    "iniciativa": 7,
+    "percepcao": 5,
+    "sentidos": "percepção às cegas",
+    "defesa": 20,
+    "fort": 12,
+    "ref": 9,
+    "von": 6,
+    "defesas": "redução de dano 5, resistência a magia divina +5",
+    "pv": 120,
+    "pvTexto": "120",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Promessa das Cinzas +14 (1d10+9, x3, mais 1d6 luz).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Investida Fulgaz",
+        "acao": "Completa",
+        "texto": "O Avatar da Promessa faz uma investida contra uma criatura. Se acertar esse ataque, ele causa +2d6 pontos de dano de luz e a vítima fica ofuscada."
+      },
+      {
+        "nome": "Julgamento Brutal",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, o Avatar faz um ataque corpo a corpo contra uma criatura que entre em seu alcance natural."
+      },
+      {
+        "nome": "Promessa das Cinzas",
+        "acao": null,
+        "texto": "Enquanto o Avatar estiver empunhando essa alabarda mágica, seu alcance natural é de 3m, ele causa +5 pontos de dano e +1d6 pontos de dano de luz (já contabilizados)."
+      },
+      {
+        "nome": "Apego Fanático",
+        "acao": null,
+        "texto": "Se sofrer a manobra desarmar, o Avatar fica abalado (mesmo sendo imune a medo) por 1 rodada, mas não solta a Promessa das Cinzas. Se sofrer uma segunda manobra desarmar enquanto estiver abalado, ele solta a arma. Enquanto estiver sem a Promessa das Cinzas, o Avatar fica debilitado, lento e tem vulnerabilidade a todo tipo de dano até empunhar novamente a arma."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 3,
+      "int": null,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "Promessa das Cinzas",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #22 - Promessa de Cinzas",
+    "paginaPdf": 25,
+    "nivel": 1
+  }
+]

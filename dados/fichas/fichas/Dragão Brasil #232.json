@@ -1,0 +1,811 @@
+[
+  {
+    "nome": "Lobisomem Predador Urbano",
+    "nd": "4",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 18,
+    "iniciativa": 10,
+    "percepcao": 5,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 23,
+    "fort": 4,
+    "ref": 16,
+    "von": 10,
+    "defesas": "evasão, redução de dano 5/mitral",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Conforme sua forma (veja Mudança de Forma). • Humanoide. Duas adagas +16 (1d4+4, 19). • Híbrida. Duas garras +16 (1d6+4) e mordida +16 (1d6+4). • Lobo. Mordida +16 (2d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ATAQUE FURTIVO",
+        "acao": null,
+        "texto": "+2d6."
+      },
+      {
+        "nome": "EMPATIA COM LOBOS",
+        "acao": null,
+        "texto": "O lobisomem predador urbano pode usar Adestramento para mudar atitude e persuasão com lobos e lobos-das-cavernas."
+      },
+      {
+        "nome": "MALDIÇÃO DA LICANTROPIA",
+        "acao": null,
+        "texto": "Um humanoide que sofra dano da mordida do lobisomem contrai licantropia (Fort CD 18 evita; veja Licantropia)."
+      },
+      {
+        "nome": "MUDANÇA DE FORMA",
+        "acao": "COMPLETA",
+        "texto": "O lobisomem muda de forma, entre humanoide, híbrida ou de lobo (as estatísticas padrão são para humanoide). Para mais detalhes, veja Formas de Licantropo. • Forma Híbrida. O lobisomem recebe +2 em Força (já contabilizado nos ataques) e os ataques listados acima. • Forma de Lobo. O lobisomem recebe +2 em Força e os ataques listados acima, e seu deslocamento se torna 15m. Além disso, sempre que acerta um ataque de mordida, ele pode fazer a manobra derrubar (teste +16) como uma ação livre."
+      },
+      {
+        "nome": "AVERSÃO A MITRAL",
+        "acao": null,
+        "texto": "O lobisomem sofre 1 ponto de dano adicional por dado de dano de ataques com armas de mitral e perde 1d6 pontos de vida por rodada se estiver empunhando ou vestindo um item de mitral."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 4,
+      "con": 1,
+      "int": 0,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Adestramento +6 (+11 com lobos), Enganação +9, Furtividade +10, Jogatina +6, Ladinagem +8",
+    "equipamento": "Adaga x2, capa esvoaçante, gázua",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 18,
+    "nivel": 2
+  },
+  {
+    "nome": "Lobisomem Caçador de Recompensas",
+    "nd": "9",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 19,
+    "iniciativa": 10,
+    "percepcao": 10,
+    "sentidos": "(+12 em subterrâneo), faro, visão no escuro",
+    "defesa": 34,
+    "fort": 22,
+    "ref": 9,
+    "von": 15,
+    "defesas": "imunidade a medo, redução de dano 5/mitral",
+    "pv": 355,
+    "pvTexto": "355",
+    "pm": 0,
+    "deslocamento": "9m (6q), sem redução por terreno difícil",
+    "corpoACorpo": "Conforme sua forma (veja Mudança de Forma). • Humanoide. Lança x2 +26 (4d6+15). • Híbrida. Lança +28 (4d6+17), garra +28 (2d6+8) e mordida +28 (2d6+8) ou duas garras +28 (2d6+8) e mordida +28 (2d6+8). • Lobo. Mordida +28 (4d6+16).",
+    "aDistancia": "Besta leve x2 +27 (2d8+13, 19, mais veneno).",
+    "habilidades": [
+      {
+        "nome": "EMPATIA COM LOBOS",
+        "acao": null,
+        "texto": "O lobisomem caçador de recompensas pode usar Adestramento para mudar atitude e persuasão com lobos e lobos-das-cavernas."
+      },
+      {
+        "nome": "MALDIÇÃO DA LICANTROPIA",
+        "acao": null,
+        "texto": "Um humanoide que sofra dano da mordida do lobisomem contrai licantropia (Fort CD 28 evita; veja o quadro)."
+      },
+      {
+        "nome": "MARCA DA PRESA",
+        "acao": "LIVRE",
+        "texto": "Uma vez por rodada, o lobisomem analisa uma criatura em alcance longo. Até o fim da cena, ele recebe +3 em testes de perícia, +3 na margem de ameaça e +1d12 em rolagens de dano contra essa criatura (esses bônus são dobrados contra humanoides e monstros). ND 9"
+      },
+      {
+        "nome": "MUDANÇA DE FORMA",
+        "acao": "COMPLETA",
+        "texto": "O lobisomem muda de forma, entre humanoide, híbrida ou de lobo (as estatísticas padrão são para humanoide). Para mais detalhes, veja Formas de Licantropo. • Forma Híbrida. O lobisomem recebe +2 em Força (já contabilizado nos ataques) e os ataques listados acima. • Forma de Lobo. O lobisomem recebe +2 em Força e os ataques listados acima, e seu deslocamento se torna 15m. Além disso, sempre que acerta um ataque de mordida, ele pode fazer a manobra derrubar (teste +28) como uma ação livre."
+      },
+      {
+        "nome": "VENENO",
+        "acao": null,
+        "texto": "Peçonha potente (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 28 reduz a duração para 1 rodada)."
+      },
+      {
+        "nome": "AVERSÃO A MITRAL",
+        "acao": null,
+        "texto": "O lobisomem sofre 1 ponto de dano adicional por dado de dano de ataques com armas de mitral e perde 1d6 pontos de vida por rodada se estiver empunhando ou vestindo um item de mitral."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 3,
+      "int": 0,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "Adestramento +7 (+12 com lobos), Atletismo +13, Investigação +10, Intimidação +7, Intuição +10, Sobrevivência +12",
+    "equipamento": "Besta leve, capa pesada, couraça, lança, virotes x20",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 19,
+    "nivel": 2
+  },
+  {
+    "nome": "Licantropo Onça Pirata de Rio",
+    "nd": "7",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 21,
+    "iniciativa": 14,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 30,
+    "fort": 13,
+    "ref": 19,
+    "von": 9,
+    "defesas": "evasão, redução de dano 5/mitral",
+    "pv": 270,
+    "pvTexto": "270",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Conforme sua forma (veja Mudança de Forma). • Humanoide. Cimitarra x2 +24 (4d8+10, 18). • Híbrida. Cimitarra +24 (4d8+10, 18), garra +24 (2d8+5) e mordida +24 (2d8+5) ou duas garras +24 (2d8+5) e mordida +24 (2d8+5). • Onça. Mordida +24 (4d8+10).",
+    "aDistancia": "Pistola x2 +23 (6d6+10, 18/x3).",
+    "habilidades": [
+      {
+        "nome": "CORRER PELO CORDAME",
+        "acao": "COMPLETA",
+        "texto": "O licantropo onça pirata de rio percorre até seu deslocamento, ignorando terreno difícil, e faz um ataque corpo a corpo com +2 no teste de ataque e +1d6 na rolagem de dano."
+      },
+      {
+        "nome": "EMBOSCAR",
+        "acao": "LIVRE",
+        "texto": "Na primeira rodada de combate, se estiver em sua forma híbrida ou de onça, o licantropo onça pode realizar uma ação padrão adicional."
+      },
+      {
+        "nome": "EMPATIA COM ONÇAS",
+        "acao": null,
+        "texto": "O licantropo onça pode usar Adestramento para mudar atitude e persuasão com onças."
+      },
+      {
+        "nome": "MALDIÇÃO DA LICANTROPIA",
+        "acao": null,
+        "texto": "Um humanoide que sofra dano da mordida do licantropo onça contrai licantropia (Fort CD 28 evita; veja o quadro). ND 7"
+      },
+      {
+        "nome": "MUDANÇA DE FORMA",
+        "acao": "COMPLETA",
+        "texto": "O licantropo onça muda de forma, entre humanoide, híbrida ou de onça (as estatísticas padrão são para humanoide). Para mais detalhes, veja Formas de Licantropo. • Forma Híbrida. O licantropo onça recebe os ataques listados acima e pode usar Emboscar • Forma de Onça. O licantropo onça recebe deslocamento 15m (natação 6m) e os ataques listados acima, e pode usar Emboscar."
+      },
+      {
+        "nome": "PERNAS DO MAR",
+        "acao": null,
+        "texto": "Quando está se equilibrando ou escalando, o licantropo onça não fica desprevenido e seu deslocamento não é reduzido à metade."
+      },
+      {
+        "nome": "SAQUE RÁPIDO",
+        "acao": null,
+        "texto": "O licantropo onça pode sacar ou guardar itens como uma ação livre e recarregar sua pistola como uma ação de movimento."
+      },
+      {
+        "nome": "AVERSÃO A MITRAL",
+        "acao": null,
+        "texto": "O licantropo onça sofre 1 ponto de dano adicional por dado de dano de ataques com armas de mitral e perde 1d6 pontos de vida por rodada se estiver empunhando ou vestindo um item de mitral."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 5,
+      "con": 2,
+      "int": 0,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Acrobacia +14, Adestramento +11 (+16 com onças), Atletismo +11, Intimidação +13, Pilotagem +11",
+    "equipamento": "Balas x20, bandana aprimorada, cimitarra, pistola",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 21,
+    "nivel": 2
+  },
+  {
+    "nome": "Licantropo Onça Lutador de Arena",
+    "nd": "11",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 22,
+    "iniciativa": 12,
+    "percepcao": 12,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 40,
+    "fort": 22,
+    "ref": 18,
+    "von": 13,
+    "defesas": "evasão, redução de dano 5/mitral",
+    "pv": 530,
+    "pvTexto": "530",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Conforme sua forma (veja Mudança de Forma). • Humanoide. Ataque desarmado x2 +34 (4d10+20, 19/x3). • Híbrida. Duas garras +34 (4d10+20, 19/x3) e mordida +24 (4d10+20, 19/x3). • Onça. Mordida x2 +34 (4d10+20, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "EMBOSCAR",
+        "acao": "LIVRE",
+        "texto": "Na primeira rodada de combate, se estiver em sua forma híbrida ou de onça, o licantropo onça pode realizar uma ação padrão adicional."
+      },
+      {
+        "nome": "EMPATIA COM ONÇAS",
+        "acao": null,
+        "texto": "O licantropo onça pode usar Adestramento para mudar atitude e persuasão com onças."
+      },
+      {
+        "nome": "MALDIÇÃO DA LICANTROPIA",
+        "acao": null,
+        "texto": "Um humanoide que sofra dano da mordida do licantropo onça contrai licantropia (Fort CD 31 evita; veja o quadro)."
+      },
+      {
+        "nome": "MUDANÇA DE FORMA",
+        "acao": "COMPLETA",
+        "texto": "O licantropo onça muda de forma, entre humanoide, híbrida ou de onça (as estatísticas padrão são para humanoide). Para mais detalhes, veja Formas de Licantropo. ND 11 • Forma Híbrida. O licantropo onça recebe os ataques listados acima e pode usar Emboscar • Forma de Onça. O licantropo onça recebe deslocamento 15m (natação 6m) e os ataques listados acima e pode usar Emboscar."
+      },
+      {
+        "nome": "PRESAS DE ADAMANTE",
+        "acao": null,
+        "texto": "Os ataques do licantropo onça ignoram até 10 pontos da redução de dano dos alvos."
+      },
+      {
+        "nome": "RASTEIRA",
+        "acao": "LIVRE",
+        "texto": "Uma vez por rodada, quando acerta um ataque corpo a corpo, o licantropo onça pode fazer uma manobra derrubar contra o alvo (teste +34)."
+      },
+      {
+        "nome": "VOADORA FERAL",
+        "acao": null,
+        "texto": "Quando faz uma investida, o licantropo onça causa +1d6 pontos de dano por cada 3m que percorreu para chegar ao alvo."
+      },
+      {
+        "nome": "AVERSÃO A MITRAL",
+        "acao": null,
+        "texto": "O licantropo onça sofre 1 ponto de dano adicional por dado de dano de ataques com armas de mitral e perde 1d6 pontos de vida por rodada se estiver empunhando ou vestindo um item de mitral."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 3,
+      "con": 4,
+      "int": 0,
+      "sab": 3,
+      "car": 0
+    },
+    "pericias": "Acrobacia +14, Adestramento +9 (+14 com onças), Atletismo +16",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 22,
+    "nivel": 2
+  },
+  {
+    "nome": "Licantropo Rato Comedor de Restos",
+    "nd": "1",
+    "tipo": "Humanoide (goblin) Pequeno",
+    "pagina": 23,
+    "iniciativa": 5,
+    "percepcao": 0,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 15,
+    "fort": 5,
+    "ref": 10,
+    "von": 1,
+    "defesas": "redução de dano 5/mitral",
+    "pv": 10,
+    "pvTexto": "10",
+    "pm": 0,
+    "deslocamento": "9m (6q), escalada 9m",
+    "corpoACorpo": "Conforme sua forma (veja Mudança de Forma). • Humanoide. Adaga x2 +11 (1d4+3, 19). • Híbrida. Adaga x2 +11 (1d4+3, 19) e mordida +11 (1d6+3). • Rato. Mordida +11 (1d6+3).",
+    "aDistancia": "Besta leve +11 (1d8+3, 19).",
+    "habilidades": [
+      {
+        "nome": "DENTES DE ROEDOR",
+        "acao": null,
+        "texto": "Quando o licantropo rato comedor de restos faz um acerto crítico com sua mordida, deixa a armadura da vítima avariada ou, se ela estiver sem armadura, aumenta em +1 o multiplicador desse crítico."
+      },
+      {
+        "nome": "EMPATIA COM RATOS",
+        "acao": null,
+        "texto": "O licantropo rato pode usar Adestramento para mudar atitude e persuasão com ratos."
+      },
+      {
+        "nome": "MALDIÇÃO DA LICANTROPIA",
+        "acao": null,
+        "texto": "Um humanoide que sofra dano da mordida do licantropo rato contrai licantropia (Fort CD 14 evita; veja o quadro). ND 1"
+      },
+      {
+        "nome": "MUDANÇA DE FORMA",
+        "acao": "COMPLETA",
+        "texto": "O licantropo rato muda de forma, entre humanoide, híbrida ou de rato (as estatísticas padrão são para humanoide). Para mais detalhes, veja Formas de Licantropo. • Forma Híbrida. O licantropo rato recebe os ataques listados acima. • Forma de Rato. O licantropo rato se torna Minúsculo, seu deslocamento se torna 12m, seu deslocamento de escalada se torna 12m e ele recebe os ataques listados acima."
+      },
+      {
+        "nome": "AVERSÃO A MITRAL",
+        "acao": null,
+        "texto": "O licantropo rato sofre 1 ponto de dano adicional por dado de dano de ataques com armas de mitral e perde 1d6 pontos de vida por rodada se estiver empunhando ou vestindo um item de mitral."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 1,
+      "int": 1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Adestramento +1 (+6 com ratos), Enganação +1, Furtividade +7, Ladinagem +5, Sobrevivência +2",
+    "equipamento": "Adaga x3, armadura de couro",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 23,
+    "nivel": 2
+  },
+  {
+    "nome": "Licantropo Rato Infiltrador Veterano",
+    "nd": "7",
+    "tipo": "Humanoide (hobgoblin) Médio",
+    "pagina": 24,
+    "iniciativa": 11,
+    "percepcao": 8,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 32,
+    "fort": 14,
+    "ref": 20,
+    "von": 7,
+    "defesas": "redução de dano 5/mitral",
+    "pv": 270,
+    "pvTexto": "270",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Conforme sua forma (veja Mudança de Forma). • Humanoide. Corrente com espinhos x2 +24 (4d4+14, 18). • Híbrida. Corrente com espinhos x2 +24 (4d4+14, 18) e mordida +11 (3d6+14). • Rato. Mordida +24 (3d6+14).",
+    "aDistancia": "Arco longo x2 +24 (3d8+14, x3).",
+    "habilidades": [
+      {
+        "nome": "DENTES DE ROEDOR",
+        "acao": null,
+        "texto": "Quando o licantropo rato infiltrador veterano faz um acerto crítico com sua mordida, deixa a armadura da vítima avariada ou, se ela estiver sem armadura, aumenta em +1 o multiplicador desse crítico."
+      },
+      {
+        "nome": "EMPATIA COM RATOS",
+        "acao": null,
+        "texto": "O licantropo rato pode usar Adestramento para mudar atitude e persuasão com ratos."
+      },
+      {
+        "nome": "MALDIÇÃO DA LICANTROPIA",
+        "acao": null,
+        "texto": "Um humanoide que sofra dano da mordida do licantropo rato contrai licantropia (Fort CD 24 evita; veja o quadro)."
+      },
+      {
+        "nome": "MUDANÇA DE FORMA",
+        "acao": "COMPLETA",
+        "texto": "O licantropo rato muda de forma, entre humanoide, híbrida ou de rato (as estatísticas padrão são para humanoide). Para mais detalhes, veja Formas de Licantropo. • Forma Híbrida. O licantropo rato recebe deslocamento de escalada 6m e os ataques listados acima. • Forma de Rato. O licantropo rato se torna Minúsculo e recebe deslocamento de escalada 6m e os ataques listados acima."
+      },
+      {
+        "nome": "AVERSÃO A MITRAL",
+        "acao": null,
+        "texto": "O licantropo rato sofre 1 ponto de dano adicional por dado de dano de ataques com armas de mitral e perde 1d6 pontos de vida por rodada se estiver empunhando ou vestindo um item de mitral."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 4,
+      "con": 3,
+      "int": 1,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Acrobacia +11, Adestramento +9 (+14 com ratos), Atletismo +9, Enganação +9, Furtividade +11 (+13 em cidades), Guerra +8, Ladinagem +11, Sobrevivência +8",
+    "equipamento": "Arco longo, armadura de couro, corrente de espinhos precisa, manto camuflado (urbano), pó do desaparecimento",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 24,
+    "nivel": 2
+  },
+  {
+    "nome": "Licantropo Selako Farejador de Sangue",
+    "nd": "3",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 25,
+    "iniciativa": 4,
+    "percepcao": 4,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 21,
+    "fort": 15,
+    "ref": 10,
+    "von": 2,
+    "defesas": "redução de dano 5/mitral",
+    "pv": 115,
+    "pvTexto": "115",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 9m",
+    "corpoACorpo": "Conforme sua forma (veja Mudança de Forma). • Humanoide. Lança x2 +14 (1d6+3). • Híbrida. Lança +14 (1d6+3), garra +14 (1d6+3) e mordida +14 (1d10+3, x3) ou duas garras +14 (1d6+3) e mordida +14 (1d10+3, x3). • Selako. Mordida +14 (2d10+10).",
+    "aDistancia": "Azagaia +14 (1d6+3).",
+    "habilidades": [
+      {
+        "nome": "DENTES AFIADOS",
+        "acao": null,
+        "texto": "Quando o licantropo selako farejador de sangue faz um acerto crítico contra uma criatura com sua mordida, a vítima fica sangrando."
+      },
+      {
+        "nome": "FARO DO SELAKO",
+        "acao": null,
+        "texto": "O licantropo selako não fica desprevenido contra inimigos que estejam sangrando."
+      },
+      {
+        "nome": "EMPATIA COM SELAKOS",
+        "acao": null,
+        "texto": "O licantropo selako pode usar Adestramento para mudar atitude e persuasão com selakos."
+      },
+      {
+        "nome": "MALDIÇÃO DA LICANTROPIA",
+        "acao": null,
+        "texto": "Um humanoide que sofra dano da mordida do licantropo selako contrai licantropia (Fort CD 17 evita; veja o quadro)."
+      },
+      {
+        "nome": "MUDANÇA DE FORMA",
+        "acao": "COMPLETA",
+        "texto": "O licantropo selako muda de forma, entre humanoide, híbrida ou de selako (as estatísticas padrão são para humanoide). Para mais detalhes, veja Formas de Licantropo. • Forma Híbrida. O licantropo selako se torna Grande. Além disso, recebe deslocamento de natação 9m e os ataques listados acima. • Forma de Selako. O licantropo selako se torna Grande, seu deslocamento se torna natação 18m e ele recebe os ataques listados acima."
+      },
+      {
+        "nome": "AVERSÃO A MITRAL",
+        "acao": null,
+        "texto": "O licantropo selako sofre 1 ponto de dano adicional por dado de dano de ataques com armas de mitral e perde 1d6 pontos de vida por rodada se estiver empunhando ou vestindo um item de mitral."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 3,
+      "con": 2,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Adestramento +2 (+7 com selakos), Atletismo +6, Intimidação +2",
+    "equipamento": "Azagaia x3, lança",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 25,
+    "nivel": 2
+  },
+  {
+    "nome": "Licantropo Selako Terror dos Mares",
+    "nd": "9",
+    "tipo": "Humanoide (elfo-do-mar) Médio",
+    "pagina": 26,
+    "iniciativa": 4,
+    "percepcao": 4,
+    "sentidos": "faro, percepção às cegas (apenas embaixo d’água), visão no escuro",
+    "defesa": 34,
+    "fort": 20,
+    "ref": 15,
+    "von": 10,
+    "defesas": "redução de corte 5, redução de dano 5/mitral",
+    "pv": 115,
+    "pvTexto": "115",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 9m",
+    "corpoACorpo": "Conforme sua forma (veja Mudança de Forma). • Humanoide. Tridente x2 +27 (2d6+17, x3). • Híbrida. Tridente +27 (2d6+17, x3), garra +27 (2d6+17) e mordida +27 (2d10+17, x3) ou duas garras +27 (2d6+17) e mordida +27 (2d10+17, x3). • Selako. Mordida +27 (2d10+10).",
+    "aDistancia": "Azagaia +27 (2d6+17).",
+    "habilidades": [
+      {
+        "nome": "CAÇADOR SUBMARINO",
+        "acao": null,
+        "texto": "Quando faz um teste de perícia (exceto testes de ataque) em um terreno aquático, o licantropo selako terror dos mares rola dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "DENTES AFIADOS",
+        "acao": null,
+        "texto": "Os ataques de mordida do licantropo selako ignoram 5 pontos de redução de dano. Além disso, quando faz um acerto crítico com sua mordida contra uma criatura, a vítima fica sangrando."
+      },
+      {
+        "nome": "DESTRUIDOR",
+        "acao": null,
+        "texto": "O licantropo selako causa dano dobrado contra objetos. Além disso, quando faz um acerto crítico, pode fazer uma manobra quebrar como uma ação livre (teste +31)."
+      },
+      {
+        "nome": "FARO DO SELAKO",
+        "acao": null,
+        "texto": "O licantropo selako não fica desprevenido contra inimigos que estejam sangrando."
+      },
+      {
+        "nome": "EMPATIA COM SELAKOS",
+        "acao": null,
+        "texto": "O licantropo selako pode usar Adestramento para mudar atitude e persuasão com selakos."
+      },
+      {
+        "nome": "MALDIÇÃO DA LICANTROPIA",
+        "acao": null,
+        "texto": "Um humanoide que sofra dano da mordida do licantropo selako contrai licantropia (Fort CD 28 evita; veja o quadro)."
+      },
+      {
+        "nome": "MUDANÇA DE FORMA",
+        "acao": "COMPLETA",
+        "texto": "O licantropo selako muda de forma, entre humanoide, híbrida ou de selako (as estatísticas padrão são para humanoide). Para mais detalhes, veja Formas de Licantropo. • Forma Híbrida. O licantropo selako se torna Grande. Além disso, recebe deslocamento de natação 9m e os ataques listados acima. • Forma de Selako. O licantropo selako se torna Grande, seu deslocamento se torna natação 18m e ele recebe os ataques listados acima."
+      },
+      {
+        "nome": "AVERSÃO A MITRAL",
+        "acao": null,
+        "texto": "O licantropo selako sofre 1 ponto de dano adicional por dado de dano de ataques com armas de mitral e perde 1d6 pontos de vida por rodada se estiver empunhando ou vestindo um item de mitral."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 4,
+      "con": 3,
+      "int": 0,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Adestramento +8 (+13 com selakos), Atletismo +12, Furtividade +10 (+8 em forma híbrida ou de fera), Intimidação +8, Sobrevivência +10 (+12 embaixo d’água)",
+    "equipamento": "Azagaia x3, couraça de lanajuste sob medida (veja Ameaças de Arton, p. 400), tridente maciço",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 26,
+    "nivel": 2
+  },
+  {
+    "nome": "Licantropo Texugo Furioso",
+    "nd": "5",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 28,
+    "iniciativa": 4,
+    "percepcao": 6,
+    "sentidos": "(+8 em subterrâneo), faro, visão no escuro",
+    "defesa": 23,
+    "fort": 17,
+    "ref": 5,
+    "von": 11,
+    "defesas": "redução de dano 5/mitral",
+    "pv": 205,
+    "pvTexto": "205",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Conforme sua forma (veja Mudança de Forma). • Humanoide. Machado de guerra +17 (2d12+16, x3). • Híbrida. Duas garras x2 +17 (2d6+10) e mordida +17 (2d6+10). • Texugo. Mordida +17 (4d6+16).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "DURÃO",
+        "acao": "REAÇÃO",
+        "texto": "Uma vez por rodada, se estiver em sua forma híbrida ou de texugo, quando sofre dano o licantropo texugo furioso reduz esse dano à metade."
+      },
+      {
+        "nome": "EMPATIA COM TEXUGOS",
+        "acao": null,
+        "texto": "O licantropo texugo pode usar Adestramento para mudar atitude e persuasão com texugos."
+      },
+      {
+        "nome": "FÚRIA",
+        "acao": "LIVRE",
+        "texto": "O licantropo texugo recebe +2 em testes de ataque e em rolagens de dano. Esse efeito se encerra se ele terminar 1 rodada e não tiver atacado nem sido alvo de um efeito hostil. Recarga (movimento)."
+      },
+      {
+        "nome": "MALDIÇÃO DA LICANTROPIA",
+        "acao": null,
+        "texto": "Um humanoide que sofra dano da mordida do licantropo texugo contrai licantropia (Fort CD 20 evita; veja o quadro)."
+      },
+      {
+        "nome": "MUDANÇA DE FORMA",
+        "acao": "COMPLETA",
+        "texto": "O licantropo texugo muda de forma, entre humanoide, híbrida ou de texugo (as estatísticas padrão são para humanoide). Para mais detalhes, veja Formas de Licantropo. • Forma Híbrida. O licantropo texugo recebe os ataques listados acima e pode usar Durão. • Forma de Texugo. O licantropo texugo se torna Pequeno, recebe deslocamento de 12m (escalada 3m) e os ataques listados acima e pode usar Durão. ND 5"
+      },
+      {
+        "nome": "AVERSÃO A MITRAL",
+        "acao": null,
+        "texto": "O licantropo texugo sofre 1 ponto de dano adicional por dado de dano de ataques com armas de mitral e perde 1d6 pontos de vida por rodada se estiver empunhando ou vestindo um item de mitral."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 5,
+      "int": 0,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Adestramento +4 (+9 com texugos), Atletismo +6, Sobrevivência +6",
+    "equipamento": "Gibão de peles, machado de guerra",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 28,
+    "nivel": 2
+  },
+  {
+    "nome": "Licantropo Texugo Servo da Noite",
+    "nd": "8",
+    "tipo": "Humanoide (hynne) Pequeno",
+    "pagina": 29,
+    "iniciativa": 12,
+    "percepcao": 13,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 29,
+    "fort": 8,
+    "ref": 15,
+    "von": 21,
+    "defesas": "redução de dano 5/mitral",
+    "pv": 215,
+    "pvTexto": "215",
+    "pm": 45,
+    "deslocamento": "6m (4q), sem redução por terreno difícil natural",
+    "corpoACorpo": "Conforme sua forma (veja Mudança de Forma). • Humanoide. Clava +24 (2d6+15). • Híbrida. Duas garras x2 +24 (2d6+15, 19) e mordida +17 (2d6+15, 19). • Texugo. Mordida +24 (2d8+15, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ARMADURA DE OSSOS",
+        "acao": "MOVIMENTO, 2 PM",
+        "texto": "O licantropo texugo servo da noite recebe +2 na Defesa e em Intimidação, e redução de corte, frio e trevas 5 até o fim da cena. e"
+      },
+      {
+        "nome": "DURÃO",
+        "acao": "REAÇÃO",
+        "texto": "Uma vez por rodada, se estiver em sua forma híbrida ou de texugo, quando sofre dano o licantropo texugo servo da noite reduz esse dano à metade."
+      },
+      {
+        "nome": "EMPATIA COM TEXUGOS",
+        "acao": null,
+        "texto": "O licantropo texugo pode usar Adestramento para mudar atitude e persuasão com texugos."
+      },
+      {
+        "nome": "MAGIA NATURAL",
+        "acao": null,
+        "texto": "O licantropo texugo pode lançar magias e empunhar catalisadores e esotéricos em sua forma de texugo."
+      },
+      {
+        "nome": "MALDIÇÃO DA LICANTROPIA",
+        "acao": null,
+        "texto": "Um humanoide que sofra dano da mordida do licantropo texugo contrai licantropia (Fort CD 28 evita; veja o quadro)."
+      },
+      {
+        "nome": "MUDANÇA DE FORMA",
+        "acao": "COMPLETA",
+        "texto": "O licantropo texugo muda de forma, entre humanoide, híbrida ou de texugo (as estatísticas padrão são para humanoide). Para mais detalhes, veja Formas de Licantropo. • Forma Híbrida. O licantropo texugo recebe os ataques listados acima e pode usar Durão. • Forma de Texugo. O licantropo texugo se torna Pequeno, recebe deslocamento de 12m (escalada 3m) e os ataques listados acima e pode usar Durão. ND 8"
+      },
+      {
+        "nome": "SORTE SALVADORA",
+        "acao": null,
+        "texto": "Quando o licantropo texugo faz um teste de resistência, ele rola dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "VISÃO NAS TREVAS",
+        "acao": null,
+        "texto": "O licantropo texugo enxerga no escuro mesmo em magias de escuridão."
+      },
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "Como um druida de Tenebra de 8º nível (CD 28). • Armamento da Natureza (Movimento, 8 PM) Uma das armas do licantropo texugo se torna mágica e seu dano aumenta em dois passos (de 1d6 para 1d10 ou de 1d8 para 1d12) até o fim da cena. • Curar Ferimentos (Padrão, 8 PM) Uma criatura adjacente cura 9d8+9 PV. • Miasma Mefítico (Padrão, 7 PM) Uma nuvem de 6m de raio se forma em alcance médio. Criaturas na área sofrem 7d6 pontos de dano de ácido e ficam enjoadas por 1 rodada (Fort reduz à metade e evita a condição). • Toque Vampírico (Padrão, 7 PM) O licantropo texugo faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 8d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado."
+      },
+      {
+        "nome": "AVERSÃO A MITRAL",
+        "acao": null,
+        "texto": "O licantropo texugo sofre 1 ponto de dano adicional por dado de dano de ataques com armas de mitral e perde 1d6 pontos de vida por rodada se estiver empunhando ou vestindo um item de mitral."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 4,
+      "con": 1,
+      "int": 1,
+      "sab": 5,
+      "car": 2
+    },
+    "pericias": "Adestramento +10 (+15 com texugos), Atletismo +12, Enganação +12, Misticismo +9, Religião +13, Sobrevivência +15",
+    "equipamento": "Armadura de couro, clava, símbolo sagrado de Tenebra, terra de cemitério x3",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 29,
+    "nivel": 2
+  },
+  {
+    "nome": "Xamã Finntroll",
+    "nd": "2",
+    "tipo": "Monstro (finntroll) Médio",
+    "pagina": 47,
+    "iniciativa": 5,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 7,
+    "ref": 2,
+    "von": 13,
+    "defesas": "cura acelerada 5/ácido ou fogo",
+    "pv": 50,
+    "pvTexto": "50",
+    "pm": 13,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Garras x2 +10 (1d6+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "NATUREZA VEGETAL",
+        "acao": null,
+        "texto": "O xamã finntroll é imune a atordoamento e metamorfose, mas é afetado especificamente por efeitos que afetem plantas monstruosas. No caso de magias sem teste de resistência, ele tem direito a um teste de Fortitude (CD da magia) para evitar o efeito. Urro Divino (Livre, 1 PM) Quando faz um ataque ou lança uma magia, o xamã finntroll soma sua Constituição às rolagens de dano desse ataque ou magia."
+      },
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "Como um clérigo de Megalokk de 2º nível (CD 18). • Amedrontar (Padrão, 1 PM) Um animal ou humanoide em alcance curto fica apavorado por 1 rodada e depois abalado pelo resto da cena. • Curar Ferimentos (Padrão, 2 PM) Uma criatura adjacente cura 3d8+3 PV. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa até seu próximo turno. • Perdição (Padrão, 1 PM) Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena."
+      },
+      {
+        "nome": "INTOLERÂNCIA A LUZ",
+        "acao": null,
+        "texto": "Quando exposto à luz do sol ou similar, o finntroll fica ofuscado e não consegue usar sua cura acelerada."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": 4,
+      "int": 1,
+      "sab": 3,
+      "car": 0
+    },
+    "pericias": "Adestramento +3, Atletismo +2, Intimidação +3, Religião +6",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 47,
+    "nivel": 2
+  },
+  {
+    "nome": "Ginete de Troll Purista",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 47,
+    "iniciativa": 4,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 20,
+    "fort": 13,
+    "ref": 7,
+    "von": 2,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Lança montada +12 (2d8+8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "CORCEL TROLL",
+        "acao": null,
+        "texto": "O ginete de troll purista cavalga um troll treinado, um parceiro montaria Grande. Enquanto estiver montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra (apenas para se deslocar) e os seguintes ataques (em adição à sua lança). • Corpo a Corpo. Duas garras +12 (1d6+3)."
+      },
+      {
+        "nome": "INVESTIDA ATROZ",
+        "acao": "COMPLETA",
+        "texto": "O ginete faz uma investida e ataca com sua lança montada e todos os ataques da sua montaria. Todos os ataques recebem o bônus de +2 da investida, mas devem ser feitos contra a mesma criatura."
+      },
+      {
+        "nome": "ÓDIO PURO",
+        "acao": null,
+        "texto": "O ginete recebe +5 em testes de Vontade quando está seguindo ordens de um superior e +2 em rolagens de dano contra humanoides não humanos."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": 0,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Cavalgar +4, Guerra +3, Intimidação +3",
+    "equipamento": "Escudo pesado, lança, meia armadura",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #232",
+    "paginaPdf": 47,
+    "nivel": 2
+  }
+]

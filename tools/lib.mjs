@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const SRC = path.join(ROOT, "src", "packs");
 export const PACKS = path.join(ROOT, "packs");
-export const MODULE_ID = "bestiario-de-arton";
+export const MODULE_ID = "dramatis-arton";
 
 /** Lê o module.json. */
 export function readModule() {

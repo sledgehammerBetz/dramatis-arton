@@ -1,0 +1,349 @@
+[
+  {
+    "nome": "Cassiella semi-fullgori",
+    "nd": "7",
+    "tipo": "Espírito (suraggel) Médio",
+    "pagina": 18,
+    "iniciativa": 8,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 31,
+    "fort": 20,
+    "ref": 14,
+    "von": 7,
+    "defesas": "redução de dano 5",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa x2 +24 (2d8+10, 19, mais 1d6 de luz) e escudo pesado +24 (1d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Escudo pesado (teste +29)."
+      },
+      {
+        "nome": "Durão",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando sofre dano, Cassiella reduz este dano à metade."
+      },
+      {
+        "nome": "Espada Luminosa",
+        "acao": "Completa",
+        "texto": "Cassiella faz um ataque com sua espada longa contra todas as criaturas em alcance curto (ela faz um único teste de ataque e compara o resultado com a Defesa de cada inimigo na área). Se acertar, causa o dano do ataque mais +3d6 de luz, e todas as criaturas ficam ofuscadas por 1 rodada. Recarga (padrão)."
+      },
+      {
+        "nome": "Luz Sagrada",
+        "acao": "Padrão",
+        "texto": "Cassiella pode fazer um objeto empunhado emitir luz como uma tocha (mas sem calor) ou criar uma luz forte que deixa todas as criaturas em alcance curto ofuscadas (Vontade CD 24 evita e torna a criatura imune a esta habilidade até o fim da cena). e"
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 1,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Atletismo +12, Guerra +7",
+    "equipamento": "Armadura completa delicada selada, escudo pesado reforçado, espada longa pungente",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #27 - Dia e Noite",
+    "paginaPdf": 18,
+    "nivel": 1
+  },
+  {
+    "nome": "Cassiella fullgori",
+    "nd": "8",
+    "tipo": "Espírito (fullgori) Médio",
+    "pagina": 18,
+    "iniciativa": 10,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 33,
+    "fort": 21,
+    "ref": 15,
+    "von": 8,
+    "defesas": "imunidade a fogo e luz, redução de dano 10, resistência a magia divina +5",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "6m (4q), voo 15m (10q)",
+    "corpoACorpo": "Espada longa x2 +26 (2d8+10, 19, mais 2d6 de luz).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Asa-Escudo",
+        "acao": null,
+        "texto": "Se não estiver voando, Cassiella usa suas asas como um escudo, reduzindo todo dano sofrido à metade. Se um personagem atacar especificamente uma de suas asas (Defesa 38) e causar pelo menos 50 pontos de dano, Cassiella fica caída e perde tanto esta habilidade quanto seu deslocamento de voo. Recarga (Padrão)."
+      },
+      {
+        "nome": "Azagaias Fullgori",
+        "acao": "Padrão",
+        "texto": "Cassiella projeta lanças de luz em duas criaturas em alcance médio, causando 4d8+4 pontos de dano de luz e deixando-as ofuscadas por 1 rodada (Reflexos CD 26 reduz à metade e evita a condição). Recarga (movimento)."
+      },
+      {
+        "nome": "Luz Fustigante",
+        "acao": null,
+        "texto": "No início de cada turno de Cassiella, criaturas em um raio de 9m sofrem 2d8 pontos de dano, metade fogo e metade luz, e ficam em chamas (Ref CD 26 reduz à metade e evita as condições)."
+      },
+      {
+        "nome": "Rasante Luminoso",
+        "acao": null,
+        "texto": "Quando executa uma investida voando contra uma criatura no solo, Cassiella causa +4d6 pontos de dano de luz."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 2,
+      "con": 4,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Armadura completa delicada selada, escudo pesado reforçado, espada longa pungente",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #27 - Dia e Noite",
+    "paginaPdf": 18,
+    "nivel": 1
+  },
+  {
+    "nome": "Enxame Trog",
+    "nd": "5",
+    "tipo": "Monstro (trog) Enorme",
+    "pagina": 19,
+    "iniciativa": 3,
+    "percepcao": 0,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 10,
+    "ref": 5,
+    "von": 1,
+    "defesas": "",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Enxame",
+        "acao": null,
+        "texto": "6d6 pontos de dano de perfuração."
+      },
+      {
+        "nome": "Mau Cheiro Coletivo",
+        "acao": null,
+        "texto": "O enxame está constantemente expelindo seu gás fétido, e todas as criaturas (exceto trogs) que comecem seu turno em alcance curto do enxame ficam enjoadas (Fort CD 20 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno."
+      },
+      {
+        "nome": "Sange Frio",
+        "acao": null,
+        "texto": "O enxame trog sofre 1 ponto de dano adicional por dado de dano de frio."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": -2,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Furtividade +5",
+    "equipamento": "",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #27 - Dia e Noite",
+    "paginaPdf": 19,
+    "nivel": 1
+  },
+  {
+    "nome": "Troggore",
+    "nd": "3",
+    "tipo": "Monstro (trog) Médio",
+    "pagina": 19,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 15,
+    "ref": 9,
+    "von": 3,
+    "defesas": "",
+    "pv": 80,
+    "pvTexto": "80",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança +14 (1d6+5) e mordida +14 (1d6+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Escolhido de Tenebra",
+        "acao": null,
+        "texto": "O troggore não sofre penalidade em testes de Furtividade por se mover ao seu deslocamento normal e reduz a penalidade por atacar e fazer outras ações chamativas para –10."
+      },
+      {
+        "nome": "Mau Cheiro",
+        "acao": "Padrão",
+        "texto": "O troggore expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fort CD 17 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno."
+      },
+      {
+        "nome": "Sanguinolência",
+        "acao": null,
+        "texto": "O troggore causa +2 pontos de dano contra criaturas que já tenha causado dano nesta cena."
+      },
+      {
+        "nome": "Sangue Frio",
+        "acao": null,
+        "texto": "O troggore sofre 1 ponto de dano adicional por dado de dano de frio."
+      },
+      {
+        "nome": "Sensibilidade a Luz",
+        "acao": null,
+        "texto": "Quando exposto à luz do sol ou similar, o troggore fica ofuscado."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 3,
+      "int": -2,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Furtividade +10",
+    "equipamento": "Lança",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #27 - Dia e Noite",
+    "paginaPdf": 19,
+    "nivel": 1
+  },
+  {
+    "nome": "Bando Troggore",
+    "nd": "5",
+    "tipo": "Monstro (trog) Grande",
+    "pagina": 19,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 15,
+    "ref": 9,
+    "von": 3,
+    "defesas": "",
+    "pv": 180,
+    "pvTexto": "180",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "[Bando] Lança +17 (2d6+10) e mordida +17 (2d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Mau Cheiro",
+        "acao": "Padrão",
+        "texto": "O bando troggore expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fort CD 17 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno."
+      },
+      {
+        "nome": "Devoção Protetora",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando Urrash das Sombras Frias sofre dano, o bando troggore sofre todo o dano que ele sofreria."
+      },
+      {
+        "nome": "Dia e Noite Sanguinolência",
+        "acao": null,
+        "texto": "O bando troggore causa +2 pontos de dano contra criaturas que já tenha causado dano nesta cena."
+      },
+      {
+        "nome": "Sangue Frio",
+        "acao": null,
+        "texto": "O bando troggore sofre 1 ponto de dano adicional por dado de dano de frio."
+      },
+      {
+        "nome": "Sensibilidade a Luz",
+        "acao": null,
+        "texto": "Quando exposto à luz do sol ou similar, o bando troggore fica ofuscado."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 3,
+      "int": -2,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Furtividade +9",
+    "equipamento": "Lança x1d6",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #27 - Dia e Noite",
+    "paginaPdf": 19,
+    "nivel": 1
+  },
+  {
+    "nome": "Urrash das Sombras Frias",
+    "nd": "5",
+    "tipo": "Monstro (trog) Médio",
+    "pagina": 20,
+    "iniciativa": 5,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 11,
+    "ref": 7,
+    "von": 15,
+    "defesas": "",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 29,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança +15 (2d6+8) e mordia +15 (2d6+8, mais 2d6 de trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Passo Sombrio",
+        "acao": "Movimento",
+        "texto": "Urrash pode se teleportar para um espaço desocupado em alcance curto. Ele não pode usar este poder se estiver imóvel. e Visão nas Trevas Urrash enxerga no escuro mesmo em magias de escuridão."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Tenebra de 5º nível (CD 22). • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Escuridão (Padrão, 3 PM) Uma criatura em alcance curto fica cega pela cena (Fort reduz para 1 rodada)."
+      },
+      {
+        "nome": "Dia e Noite Devoção à Tenebra",
+        "acao": null,
+        "texto": "Quando exposto a luz solar direta, Urrash • Infligir Ferimentos (Padrão, 5 PM) Uma criatura adjacente sofre 4d8+4 pontos de dano de trevas (Fort reduz à metade). • Perdição (Padrão, 3 PM) Criaturas escolhidas em alcance curto sofrem –2 em testes de ataque e rolagens de dano até o fim da cena. • Profanar (Padrão, 1 PM) Uma esfera de 9m em alcance longo se enche com energia negativa por 1 dia. Dentro dela, todo dano de trevas é maximizado. • Toque Vampírico (Padrão, 5 PM) Uma criatura adjacente sofre 8d6 pontos de dano de trevas e Urrash recupera PV iguais à metade do dano causado (Fort reduz à metade). fica enjoado e perde todos seus PM."
+      },
+      {
+        "nome": "Sangue Frio",
+        "acao": null,
+        "texto": "Urrash sofrem 1 ponto de dano adicional por dado de dano de frio."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 1,
+      "con": 2,
+      "int": -1,
+      "sab": 4,
+      "car": 2
+    },
+    "pericias": "Conhecimento +3, Furtividade +10, Intimidação +6, Intuição +8, Religião +8",
+    "equipamento": "Lança, símbolo sagrado de Tenebra",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #27 - Dia e Noite",
+    "paginaPdf": 20,
+    "nivel": 1
+  }
+]

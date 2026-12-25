@@ -1,0 +1,74 @@
+[
+  {
+    "nome": "Dillan",
+    "nd": "8",
+    "tipo": "Refugiado, Médio",
+    "pagina": 45,
+    "iniciativa": 28,
+    "percepcao": 12,
+    "sentidos": "",
+    "defesa": 26,
+    "fort": 10,
+    "ref": 19,
+    "von": 16,
+    "defesas": "imunidade a eletricidade CHEFE DE FASE",
+    "pv": 74,
+    "pvTexto": "74",
+    "pm": 120,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Adaga +13 (1d4 19/x2)",
+    "aDistancia": "Raio Arcano (Médio, 4d8+7, CD 25); Pistola Certeira Precisa +14 (2d6 18/x3); Relâmpago (2 PM, 6d6+13, Ref CD 25)",
+    "habilidades": [
+      {
+        "nome": "Poderes",
+        "acao": null,
+        "texto": "Arcano de Batalha, Envolto em Mistério, Herança Aprimorada, Herança Avançada, Insolência (+3), Magia Ilimitada, Pistoleiro, Presença Paralisante, Raio Arcano, Raio Elemental, Raio Poderoso."
+      },
+      {
+        "nome": "Herança Dracônica",
+        "acao": "Ar",
+        "texto": "Dillan soma o dobro do seu modificador de Carisma em seus pontos de vida e é imune a dano elétrico. Suas magias do tipo Ar ou Eletricidade –1 PM e causam +1 ponto de dano por dado. Sempre que reduz um ou mais inimigos a 0 PV ou menos com uma magia de ar ou eletricidade, recebe uma quantidade de PM temporários igual ao círculo da magia."
+      },
+      {
+        "nome": "Audácia",
+        "acao": null,
+        "texto": "Quando faz um teste de perícia, Dillan pode gastar 2 PM para receber um bônus igual ao seu modificador de Carisma no teste (exceto testes de ataque)."
+      },
+      {
+        "nome": "Evasão",
+        "acao": null,
+        "texto": "Quando sofre um ataque que permite um teste de Reflexos para reduzir o dano à metade, Dillan não sofre nenhum dano se passar, mas ainda sofre dano normal se falhar."
+      },
+      {
+        "nome": "Esquiva Sagaz",
+        "acao": null,
+        "texto": "Defesa +1"
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Explosão Flamejante, Queda Suave, Raio do Enfraquecimento, Seta Infalível; 2º — Montaria Arcana, Relâmpago; 3º — Âncora Dimensional, Lendas e Histórias, Voo; 4º — Raio Polar, Talho Invisível. CD 25"
+      },
+      {
+        "nome": "Alma",
+        "acao": null,
+        "texto": "o golem guarda-costas está sempre ao lado de Dillan. Funciona como um aliado Veterano dos tipos Guardião e Vigilante."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 20,
+      "con": 12,
+      "int": 13,
+      "sab": 15,
+      "car": 24
+    },
+    "pericias": "Diplomacia +21, Intimidação +21, Misticismo +15",
+    "equipamento": "Botas Velozes, Braceletes de Bronze, Manto do Fascínio",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #159",
+    "paginaPdf": 45,
+    "nivel": 4
+  }
+]

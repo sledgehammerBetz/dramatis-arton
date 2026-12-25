@@ -426,7 +426,7 @@
       "furt": {
         "value": 10,
         "atributo": "des",
-        "outros": -2,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": true,
@@ -582,7 +582,7 @@
       "perc": {
         "value": 10,
         "atributo": "sab",
-        "outros": 2,
+        "outros": -3,
         "treinado": false,
         "st": false,
         "pda": false,

@@ -1,0 +1,179 @@
+[
+  {
+    "nome": "Soldado",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 3,
+    "iniciativa": 3,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 17,
+    "fort": 10,
+    "ref": 5,
+    "von": 2,
+    "defesas": "",
+    "pv": 15,
+    "pvTexto": "15",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Alabarda +10 (1d10+9, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Valentia",
+        "acao": null,
+        "texto": "Se um aliado do soldado em alcance curto for reduzido a 0 PV ou menos, o soldado recebe +2 em testes de ataque e rolagens de dano em seu próximo turno."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Atletismo +5",
+    "equipamento": "Alabarda, brunea",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Encartes",
+    "paginaPdf": 3,
+    "nivel": 1
+  },
+  {
+    "nome": "Guardião",
+    "nd": "3",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 3,
+    "iniciativa": 4,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 14,
+    "ref": 9,
+    "von": 6,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa x2 +16 (1d8+8, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Valentia",
+        "acao": null,
+        "texto": "Se um aliado do guardião em alcance curto for reduzido a 0 PV ou menos, o guardião recebe +2 em testes de ataque e rolagens de dano em seu próximo turno."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Atletismo +6",
+    "equipamento": "Escudo pesado, espada longa, meia armadura",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Encartes",
+    "paginaPdf": 3,
+    "nivel": 1
+  },
+  {
+    "nome": "Shatrur",
+    "nd": "6",
+    "tipo": "Humanoide (orc) Médio",
+    "pagina": 12,
+    "iniciativa": 8,
+    "percepcao": 4,
+    "sentidos": "(+8 no subterrâneo), sensibilidade a luz, visão no escuro",
+    "defesa": 27,
+    "fort": 16,
+    "ref": 12,
+    "von": 8,
+    "defesas": "imunidade a atordoado e cansaço, resistência a medo e mental +2",
+    "pv": 252,
+    "pvTexto": "252",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança +21 x2 (2d8+12, x3) e escudo pesado +21 (1d6+12).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bando do Rosnado",
+        "acao": null,
+        "texto": "Shatrur está sempre acompanhado de quatro orcs do Rosnado (veja abaixo), que não contam para o cálculo de XP e tesouro do encontro."
+      },
+      {
+        "nome": "Grito de Guerra",
+        "acao": "Padrão",
+        "texto": "Shatrur rosna e xinga seus comandados para que sejam mais cruéis e eficazes. Todos os orcs sob seu comando em alcance médio recebem +5 em testes de perícia e +1d10 em rolagens de dano por 1 rodada."
+      },
+      {
+        "nome": "Escudo Atordoante",
+        "acao": null,
+        "texto": "Uma criatura atingida por um ataque de escudo pesado de Shatrur fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita)."
+      },
+      {
+        "nome": "Estocada Atroz",
+        "acao": null,
+        "texto": "Uma criatura atingida por um ataque de lança de Shatrur fica sangrando (Fort CD 22 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 1,
+      "con": 5,
+      "int": 0,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Guerra +7",
+    "equipamento": "Couro batido reforçado, escudo pesado, lança",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Encartes",
+    "paginaPdf": 12,
+    "nivel": 1
+  },
+  {
+    "nome": "Orc do Rosnado",
+    "nd": "—",
+    "tipo": "Humanoide (orc) Médio",
+    "pagina": 12,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "(+3 no subterrâneo), sensibilidade a luz, visão no escuro",
+    "defesa": 15,
+    "fort": null,
+    "ref": null,
+    "von": null,
+    "defesas": "15, Fort -, Ref -, Von - (falha automaticamente em qualquer teste oposto ou de resistência)",
+    "pv": 1,
+    "pvTexto": "1",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada curta +9 (1d6+3, 19).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": -1,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Couro batido, espada curta",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Encartes",
+    "paginaPdf": 12,
+    "nivel": 1
+  }
+]

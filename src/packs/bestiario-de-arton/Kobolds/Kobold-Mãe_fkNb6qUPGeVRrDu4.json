@@ -32,7 +32,7 @@
       "sab": {
         "value": 0,
         "bonus": 0,
-        "base": 0,
+        "base": 3,
         "racial": 0
       },
       "car": {
@@ -584,7 +584,7 @@
       "perc": {
         "value": 15,
         "atributo": "sab",
-        "outros": 5,
+        "outros": 2,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -662,7 +662,7 @@
       "vont": {
         "value": 0,
         "atributo": "sab",
-        "outros": 6,
+        "outros": 3,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -1444,7 +1444,7 @@
         "startRound": 5,
         "startTurn": 1
       },
-      "disabled": false,
+      "disabled": true,
       "changes": [
         {
           "key": "system.modificadores.dano.geral",

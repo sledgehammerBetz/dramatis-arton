@@ -1,0 +1,401 @@
+[
+  {
+    "nome": "Acácia",
+    "nd": "5",
+    "tipo": "Humanoide (dahllan) Média",
+    "pagina": 21,
+    "iniciativa": 7,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 17,
+    "ref": 11,
+    "von": 6,
+    "defesas": "resistência a efeitos mentais e a medo",
+    "pv": 205,
+    "pvTexto": "205",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Ataque desarmado x2 +17 (2d6+13, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Amiga das Plantas",
+        "acao": null,
+        "texto": "Uma vez por cena, Acácia pode lançar a magia Controlar Plantas (CD 20) e."
+      },
+      {
+        "nome": "Armadura de Allihanna",
+        "acao": "Movimento",
+        "texto": "Acácia transforma sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena."
+      },
+      {
+        "nome": "O Último Sorriso Até Acertar",
+        "acao": null,
+        "texto": "Se Acácia errar um ataque desarmado, recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano desarmado contra o mesmo oponente. Os bônus terminam quando ela acertar um ataque ou no fim da cena, o que vier primeiro."
+      },
+      {
+        "nome": "Punhos de Adamante",
+        "acao": null,
+        "texto": "Os ataques desarmados de Acácia ignoram 10 pontos de redução de dano."
+      },
+      {
+        "nome": "Valentona",
+        "acao": null,
+        "texto": "Acácia recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 3,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Atletismo +10, Intimidação +10, Pilotagem +7",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #09 - O Último Sorriso",
+    "paginaPdf": 21,
+    "nivel": 1
+  },
+  {
+    "nome": "Alvolis",
+    "nd": "5",
+    "tipo": "Espírito (aggelus) Médio",
+    "pagina": 22,
+    "iniciativa": 7,
+    "percepcao": 3,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 5,
+    "ref": 11,
+    "von": 17,
+    "defesas": "resistência a efeitos mentais e a medo +5",
+    "pv": 145,
+    "pvTexto": "145",
+    "pm": 25,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +15 (1d4+4, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Inspiração",
+        "acao": "Movimento, 3 PM",
+        "texto": "Alvolis inspira a si mesmo e a todos os seus aliados em alcance curto com a música de sua harpa, concedendo +2 em testes de perícia até o fim da cena."
+      },
+      {
+        "nome": "Luz Sagrada",
+        "acao": null,
+        "texto": "Alvolis pode lançar Luz como uma magia divina (CD 22)."
+      },
+      {
+        "nome": "Pesquisa Abençoada",
+        "acao": null,
+        "texto": "Se passar uma hora pesquisando livros e anotações, Alvolis pode rolar novamente um teste de perícia baseada em Inteligência ou Sabedoria que tenha feito desde a última cena. Se tiver acesso a mais livros, recebe um bônus no teste: +2 para uma coleção particular ou biblioteca pequena e +5 para a biblioteca de um templo ou universidade. O Tritão Sorridente tem uma biblioteca pequena."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um bardo de 5º nível (CD 22). • Bola de Fogo (Padrão, 5 PM) Alvolis causa 8d6 pontos de dano de fogo em todas as criaturas em um raio de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 4 PM) Quando sofre dano, Alvolis recebe redução de dano 30 contra este dano. • Despedaçar (Padrão, 5 PM) Um alvo em alcance curto sofre 3d8+6 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena. • Explosão de Chamas (Padrão, 3 PM) Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Ref reduz dano à metade e evita a condição). • Sussurros Insanos (Padrão, 3 PM) Palavras desconexas proferidas por Alvolis deixam um humanoide em alcance curto confuso (Von evita a condição)."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": 1,
+      "int": 4,
+      "sab": 2,
+      "car": 5
+    },
+    "pericias": "Atuação +9, Conhecimento +10, Diplomacia +9, Intuição +8, Investigação +10, Misticismo +10, Nobreza +10",
+    "equipamento": "Adaga certeira, armadura de couro reforçada ajustada, harpa angelical aprimorada (tem o mesmo efeito básico do alaúde élfico)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #09 - O Último Sorriso",
+    "paginaPdf": 22,
+    "nivel": 1
+  },
+  {
+    "nome": "Ária /Aranzirius",
+    "nd": "8",
+    "tipo": "Monstro (dragão) Médio",
+    "pagina": 23,
+    "iniciativa": 11,
+    "percepcao": 11,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 31,
+    "fort": 21,
+    "ref": 8,
+    "von": 15,
+    "defesas": "imunidade a atordoamento, cansaço, eletricidade, metamorfose e paralisia, RD 5, resistência a magia +2, vulnerabilidade a ácido",
+    "pv": 320,
+    "pvTexto": "320",
+    "pm": 54,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Florete x2 +24 (2d6+7, 17/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Fintar",
+        "acao": "Movimento",
+        "texto": "Ária faz um teste de Enganação oposto ao teste de Reflexos de uma criatura em alcance curto. Se passar, a criatura fica desprevenida contra o próximo ataque de Ária, mas apenas até o fim de seu próximo turno."
+      },
+      {
+        "nome": "Forma Dracônica",
+        "acao": null,
+        "texto": "Quando Ária é reduzida a 0 PV, se transforma em Aranzirius, a sua forma dracônica verdadeira, com PV e PM restaurados. Nesta forma, Ária se torna uma criatura Grande e perde seu ataque de florete, mas recebe as habilidades abaixo. • Deslocamento 12m (8q), natação 24m (16q) • Corpo a Corpo Mordida +24 (3d6+30, 19) e duas garras +24 (1d8+10, 19). • Sopro (Padrão) Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 28 reduz à metade e evida a condição). Cada vez que rolar o valor máximo em um dado de dano do sopro, rola um dado extra e some ao dano total dessa habilidade. Recarga (movimento)."
+      },
+      {
+        "nome": "Magia de Combate",
+        "acao": null,
+        "texto": "Quando Ária lança uma magia, pode fazer dois ataques com seu florete."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma feiticeira de 8º nível (CD 28). • Armadura Arcana (Reação, 8 PM) Ária recebe +8 na Defesa contra o próximo ataque que sofrer. • Campo de Força (Reação, 4 PM) Quando sofre dano, Ária recebe redução de dano 30 contra este dano. • Dissipar Magia (Padrão, 3 PM) Ária escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Relâmpago (Padrão, 5 PM) Ária causa 8d6 pontos de dano de eletricidade em todas as criaturas em uma linha de 30m (Ref reduz à metade). • Toque Chocante (Padrão, 8 PM) Ária faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 7d8+7 pontos de dano de eletricidade. • Velocidade (Padrão, 3 PM, sustentada) Ária pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+      },
+      {
+        "nome": "Metamorfose Dracônica",
+        "acao": null,
+        "texto": "Ária pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Se morta, reverte à sua forma original. e O Último Sorriso Petreaoxina Quando usa a magia Relâmpago, Ária pode gastar 1 PM para, uma vez por cena, deixar um alvo inconsciente por 1d6 dias. e"
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 2,
+      "con": 6,
+      "int": 2,
+      "sab": 2,
+      "car": 6
+    },
+    "pericias": "Acrobacia +12, Diplomacia +16, Enganação +20, Furtividade +20, Ladinagem +20, Misticismo +12",
+    "equipamento": "Armadura de couro, florete maciço de mitral",
+    "tesouro": "Dobro, 2 peças de couro de dragão (CD 22 para extrair)",
+    "avisos": [],
+    "fonte": "Revista T20 #09 - O Último Sorriso",
+    "paginaPdf": 23,
+    "nivel": 1
+  },
+  {
+    "nome": "Amarthanaradan",
+    "nd": "1",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 23,
+    "iniciativa": 5,
+    "percepcao": 2,
+    "sentidos": "visão na penumbra",
+    "defesa": 14,
+    "fort": 0,
+    "ref": 5,
+    "von": 11,
+    "defesas": "",
+    "pv": 24,
+    "pvTexto": "24",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Adaga +7 (1d4, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Amarthanaradan causa 3d6 pontos de dano extra."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": -1,
+      "int": 2,
+      "sab": 0,
+      "car": 4
+    },
+    "pericias": "Atletismo +2, Atuação +6, Intuição +2",
+    "equipamento": "Adaga, alaúde élfico",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #09 - O Último Sorriso",
+    "paginaPdf": 23,
+    "nivel": 1
+  },
+  {
+    "nome": "Moggo Navalha",
+    "nd": "7",
+    "tipo": "Humanoide (hynne) Pequeno",
+    "pagina": 27,
+    "iniciativa": 12,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 29,
+    "fort": 14,
+    "ref": 20,
+    "von": 14,
+    "defesas": "evasão",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Navalha x2 +22 (2d4+6, 17).",
+    "aDistancia": "Mosquete +22 (3d8+13, 18/x4).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Moggo causa 10d6 pontos de dano extra."
+      },
+      {
+        "nome": "Dedos Rápidos e Precisos",
+        "acao": null,
+        "texto": "Moggo não sofre a penalidade padrão de –5 em ataques à distância contra alvos envolvidos em combate corpo a corpo. Também pode sacar e guardar itens, além de recarregar suas armas de disparo, como uma ação livre."
+      },
+      {
+        "nome": "Golpe Baixo",
+        "acao": null,
+        "texto": "Quando faz um acerto crítico com sua Navalha, Moggo pode fazer a manobra derrubar, desarmar ou empurrar como uma ação livre (teste +24)."
+      },
+      {
+        "nome": "Ordens",
+        "acao": "movimento",
+        "texto": "Moggo dá ordens para seus aliados em alcance médio, que recebem +2 em testes de perícia até o fim da cena."
+      },
+      {
+        "nome": "Sorte Salvadora",
+        "acao": "reação",
+        "texto": "Quando falha em um teste de resistência, Moggo pode, uma vez por rodada, fazer esse teste novamente."
+      },
+      {
+        "nome": "Tropas Dispensáveis",
+        "acao": "reação",
+        "texto": "Uma vez por rodada, quando é afetado por um ataque ou efeito, Moggo faz com que um aliado adjacente seja o alvo em seu lugar."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 5,
+      "con": 3,
+      "int": 3,
+      "sab": 0,
+      "car": 3
+    },
+    "pericias": "Acrobacia +18, Atletismo +12, Diplomacia +12, Enganação +12, Furtividade +16, Intimidação +14, Ladinagem +12",
+    "equipamento": "Navalha (conta como uma adaga veloz), sapatos de camurça aprimorados, tabardo aprimorado, traje da corte, mosquete preciso de adamante, 20 balas maciças",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Revista T20 #09 - O Último Sorriso",
+    "paginaPdf": 27,
+    "nivel": 1
+  },
+  {
+    "nome": "Trina",
+    "nd": "7",
+    "tipo": "Humanoide (sereia) Médio",
+    "pagina": 28,
+    "iniciativa": 15,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 29,
+    "fort": 7,
+    "ref": 20,
+    "von": 20,
+    "defesas": "",
+    "pv": 195,
+    "pvTexto": "195",
+    "pm": 34,
+    "deslocamento": "9m (6q), natação 12m (8q)",
+    "corpoACorpo": "Adaga +22 (4d4+17, 19).",
+    "aDistancia": "Adaga +22 (4d4+17, 19).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Trina causa 10d6 pontos de dano extra."
+      },
+      {
+        "nome": "Ambição Obstinada",
+        "acao": "3 PM",
+        "texto": "Trina rola novamente um teste recém realizado (apenas uma vez por teste)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma barda de 7º nível (CD 26). • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Despedaçar (Padrão, 7 PM) Um alvo em alcance curto sofre 4d8+8 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 4,
+      "con": 2,
+      "int": 2,
+      "sab": 2,
+      "car": 6
+    },
+    "pericias": "Acrobacia +13, Atletismo +11, Furtividade +15, Guerra +8, Intimidação +11",
+    "equipamento": "Adaga atroz",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Revista T20 #09 - O Último Sorriso",
+    "paginaPdf": 28,
+    "nivel": 1
+  },
+  {
+    "nome": "Zakkrad",
+    "nd": "7",
+    "tipo": "Humanoide (hobgoblin) Médio",
+    "pagina": 29,
+    "iniciativa": 15,
+    "percepcao": 10,
+    "sentidos": "visão no escuro",
+    "defesa": 31,
+    "fort": 13,
+    "ref": 20,
+    "von": 10,
+    "defesas": "resistência a medo +5, redução de dano 5",
+    "pv": 285,
+    "pvTexto": "285",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pistola-punhal x2 +24 (2d6+20, 17).",
+    "aDistancia": "Pistola-punhal +24 (3d6+20, 19/x3).",
+    "habilidades": [
+      {
+        "nome": "Apertar o Gatilho",
+        "acao": null,
+        "texto": "Quando ataca em corpo a corpo com sua pistola-punhal, Zakkrad pode disparar sua bala para causar +3d6 pontos de dano de perfuração. Esse dano é multiplicado em acertos críticos."
+      },
+      {
+        "nome": "Correntes da Guerra",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Zakkrad faz um teste de ataque oposto ao resultado desse ataque. Se vencer, ele bloqueia o golpe com as correntes do braço, evitando o dano, e usa a manobra derrubar (teste +24) contra o atacante."
+      },
+      {
+        "nome": "Encontrar Brecha",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando uma criatura a até 1,5m de Zakkrad fica desprevenida ou se move voluntariamente para fora desse alcance, ele faz um ataque corpo a corpo contra ela."
+      },
+      {
+        "nome": "Mãos Firmes",
+        "acao": null,
+        "texto": "Zakkrad não sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo, e pode sacar ou guardar itens, além de recarregar suas armas de fogo, como uma ação livre."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 6,
+      "con": 4,
+      "int": 1,
+      "sab": 3,
+      "car": -1
+    },
+    "pericias": "Acrobacia +13, Atletismo +11, Furtividade +15, Guerra +8, Intimidação +11",
+    "equipamento": "Pistola-punhal certeira precisa",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #09 - O Último Sorriso",
+    "paginaPdf": 29,
+    "nivel": 1
+  }
+]

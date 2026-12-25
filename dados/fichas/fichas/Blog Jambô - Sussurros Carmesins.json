@@ -1,0 +1,59 @@
+[
+  {
+    "nome": "Jeanna de Aharadak",
+    "nd": "3",
+    "tipo": "Humana, 7, Média",
+    "pagina": 5,
+    "iniciativa": 2,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 13,
+    "fort": 6,
+    "ref": 4,
+    "von": 2,
+    "defesas": "",
+    "pv": 21,
+    "pvTexto": "21",
+    "pm": 17,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga da Tormenta (1d4+3 mais 1d8 de trevas, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "DEFESAS DO TEMPLO",
+        "acao": "MOVIMENTO, 2 PM",
+        "texto": "Jeanna de Aharadak evoca as defesas divinas do templo. Isso funciona como a magia Arma Espiritual, mas também concede +5 em Defesa para Jeanna. Jeanna só pode usar esta habilidade dentro dos limites de seu templo."
+      },
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "1º — Abençoar Alimentos, Comando, Profanar, Curar Ferimentos, Santuário; 2º — Augúrio; CD 18."
+      },
+      {
+        "nome": "PARÓQUIA",
+        "acao": null,
+        "texto": "Enquanto estiver em seu templo, Jeanna recebe +2 em Defesa e testes de resistência e a CD para resistir às suas magias aumenta em +2 (já contabilizado). PERCEPÇÃO TEMPORAL (LIVRE, 3 PM) Jeanna de Aharadak soma seu bônus de Sabedoria (+3) a seus ataques, Defesa e testes de Reflexos até o fim da cena."
+      },
+      {
+        "nome": "REJEIÇÃO DIVINA",
+        "acao": null,
+        "texto": "Jeanna de Aharadak recebe +5 em testes de resistência contra magias divinas."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 10,
+      "con": 12,
+      "int": 14,
+      "sab": 17,
+      "car": 16
+    },
+    "pericias": "Conhecimento +9, Cura +10, Enganação +10, Misticismo +9, Religião +10",
+    "equipamento": "Adaga da Tormenta, símbolo sagrado, manto de couro ritualístico (conta como uma armadura alcochoada)",
+    "tesouro": "Padrão mais 4 essências de mana e adaga da Tormenta. Esta é uma adaga magnífica tumular. Sua lâmina é longa e ondulada e seu cabo lembra uma carapaça. A adaga secreta continuamente um muco adesivo pelo cabo, que mantém a arma firme na mão, fornecendo +5 em testes contra a manobra Desarmar",
+    "avisos": [],
+    "fonte": "Blog Jambô - Sussurros Carmesins",
+    "paginaPdf": 5,
+    "nivel": 4
+  }
+]

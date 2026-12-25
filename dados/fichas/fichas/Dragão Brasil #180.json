@@ -1,0 +1,304 @@
+[
+  {
+    "nome": "Elfo Saqueador",
+    "nd": "1/4",
+    "tipo": "Elfo Médio",
+    "pagina": 24,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "visão na penumbra",
+    "defesa": 15,
+    "fort": 0,
+    "ref": 3,
+    "von": 0,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "",
+    "aDistancia": "Arco Curto +6 (1d6+3, x3)",
+    "habilidades": [
+      {
+        "nome": "Arqueiro",
+        "acao": null,
+        "texto": "Experiente O elfo saqueador não sofre a penalidade de –5 em testes de ataque por atacar oponentes envolvidos em combate corpo a corpo."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 16,
+      "con": 11,
+      "int": 11,
+      "sab": 10,
+      "car": 8
+    },
+    "pericias": "Furtividade +5",
+    "equipamento": "Arco curto, armadura de couro",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #180",
+    "paginaPdf": 24,
+    "nivel": 4
+  },
+  {
+    "nome": "Faelyrin",
+    "nd": "2",
+    "tipo": "Elfo Médio",
+    "pagina": 24,
+    "iniciativa": 9,
+    "percepcao": 7,
+    "sentidos": "visão na penumbra",
+    "defesa": 21,
+    "fort": 5,
+    "ref": 13,
+    "von": 4,
+    "defesas": "",
+    "pv": 64,
+    "pvTexto": "64",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Cimitarra x2 +12 (1d6+6, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Esgrima Élfica",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é atingido por um ataque corpo a corpo, Faelyrin pode fazer um teste de ataque com um bônus de +2. Se o resultado for maior que o teste de ataque que o acertou, o ataque é evitado e Faelyrin pode efetuar um ataque corpo a corpo contra seu oponente."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 22,
+      "con": 14,
+      "int": 14,
+      "sab": 14,
+      "car": 10
+    },
+    "pericias": "",
+    "equipamento": "Cimitarra certeira x2, couraça ajustada",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #180",
+    "paginaPdf": 24,
+    "nivel": 4
+  },
+  {
+    "nome": "Ogro das Montanhas Sanguinárias",
+    "nd": "7",
+    "tipo": "Gigante Grande",
+    "pagina": 37,
+    "iniciativa": 4,
+    "percepcao": 3,
+    "sentidos": "visão na penumbra",
+    "defesa": 27,
+    "fort": 20,
+    "ref": 14,
+    "von": 4,
+    "defesas": "imunidade a atordoado, resistência a fogo e frio 5",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "9m (6q), escalar 6m (4q)",
+    "corpoACorpo": "Machado de guerra aumentado +26 (4d6+50, x3).",
+    "aDistancia": "Azagaia aumentada +17 (1d8+30) Burro Demais... O ogro das Sanguinárias sofre –5 em testes de Intuição e Vontade (já contabilizados na ficha). ...Para Morrer! Todo o dano de corte, impacto e perfuração que o ogro das Sanguinárias sofre é reduzido à metade.",
+    "habilidades": [
+      {
+        "nome": "Varrer Sanguinário",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando o ogro das Sanguinárias faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance. Sempre que usa esta habilidade, ele solta um grito de batalha, recebendo 20 PV temporários."
+      }
+    ],
+    "atributos": {
+      "for": 26,
+      "des": 12,
+      "con": 18,
+      "int": 7,
+      "sab": 10,
+      "car": 6
+    },
+    "pericias": "Atletismo +15, Intuição -2",
+    "equipamento": "Azagaia aumentada, gibão de peles, machado de guerra aumentado",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #180",
+    "paginaPdf": 37,
+    "nivel": 4
+  },
+  {
+    "nome": "Tonberry",
+    "nd": "11",
+    "tipo": "Monstro Pequeno",
+    "pagina": 43,
+    "iniciativa": 7,
+    "percepcao": 12,
+    "sentidos": "visão no escuro",
+    "defesa": 39,
+    "fort": 29,
+    "ref": 16,
+    "von": 23,
+    "defesas": "resistência a dano 10, resistência à magia +2",
+    "pv": 560,
+    "pvTexto": "560",
+    "pm": 0,
+    "deslocamento": "3m (2q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aproximação Assustadora",
+        "acao": "Completa",
+        "texto": "Se no início do seu turno não houver um oponente em alcance curto que ele possa atacar, o tonberry executará duas ações de movimento na direção de um oponente. Em cada movimento, há 25% de chance (1 em 1d4) dele tropeçar e cair, perdendo aquele movimento para se levantar. Se o tonberry conseguir se mover pelo menos uma vez, ao final de seu movimento todos os oponentes em alcance médio ficam abalados até o fim da cena (Von CD 25 evita; oponentes em alcance curto sofrem –5 neste teste). Se falhar por 5 ou mais, além de abalado, o oponente fica paralisado por medo por uma rodada."
+      },
+      {
+        "nome": "Balançar Lanterna",
+        "acao": "Padrão",
+        "texto": "O tonberry balança sua lanterna, emitindo uma luz que causa um dos efeitos abaixo em todos os oponentes em alcance curto. • Congelar Paralisado por 1d4 rodadas (Fort CD 30 evita). • Pés de Chumbo Lento até o fim da cena (Ref CD 30 evita). • Silêncio Impossibilitado de usar habilidades que gastem PM por 1d4 rodadas (Von CD 30 evita)."
+      },
+      {
+        "nome": "Desejo Assassino",
+        "acao": "Movimento",
+        "texto": "Se, no início do seu turno, o tonberry estiver em alcance curto de um oponente, poderá se teleportar para uma posição adjacente a este oponente. O tonberry prefere se aproximar de alvos que estejam atordoados ou paralisados."
+      },
+      {
+        "nome": "Desesperança",
+        "acao": "Livre",
+        "texto": "O tonberry cria uma barreira de chamas sombrias em um círculo em alcance curto ao redor de si, prendendo os oponentes dentro dele. As chamas não causam dano físico, mas qualquer um que tente atravessá-las fica atordoado por 1d4 rodadas (Fort CD 30 evita). A barreira se dissipa após 1d4+1 rodadas. O tonberry não pode usar esta habilidade novamente enquanto a barreira estiver ativa e por uma rodada após ela desaparecer."
+      },
+      {
+        "nome": "Entulho",
+        "acao": "Reação",
+        "texto": "Apenas o Rei Tonberry possui este poder. Quando sofre dano de um acerto crítico de um oponente em alcance médio, o rei se enfurece e responde 82 82 82 82 O olhar perdido e as olheiras pegando pegando forte forte, igualzinho nossa , igualzinho nossa equipe na segunda-feira equipe na segunda-feira atirando uma saraivada de itens guardados em seu manto, como pedras, mobília e objetos diversos, que cobre um cone de 9m na direção do atacante. Criaturas na área sofrem 20d8 pontos de dano de perfuração (Ref CD 35 reduz à metade). Entulho não pode ser usado na mesma rodada que Rancor."
+      },
+      {
+        "nome": "Faca do Chef",
+        "acao": "Padrão",
+        "texto": "O tonberry acerta automaticamente um oponente adjacente com sua faca. A criatura sofre 10d10 pontos de dano de trevas (este dano não cura mortos-vivos) e fica sangrando (Fort CD 30 reduz o dano à metade e evita o sangramento). Se falhar no teste de Fortitude 5 ou mais, além do efeito normal, a criatura perde quaisquer PV remanescentes e fica inconsciente."
+      },
+      {
+        "nome": "Rancor",
+        "acao": "Reação",
+        "texto": "Sempre que é atacado por um oponente em alcance médio, o tonberry balança sua lanterna e devolve ao atacante uma série de projéteis sombrios. Os projéteis acertam automaticamente e causam dano de trevas de acordo com o karma acumulado pelo alvo: 1d8 para cada nível do oponente (Ref CD 30 reduz à metade) (Este dano não cura mortos-vivos)."
+      },
+      {
+        "nome": "Mestre e Rei",
+        "acao": null,
+        "texto": "Tonberry mestre e rei usam a mesma ficha do tonberry normal, com as modificações apresentadas a seguir. • Mestre. Defesa 44, 710 PV, dano da Faca do Chef 12d10, +7 na CD para resistir aos seus poderes e +2 em Iniciativa e Percepção. Seu ND aumenta para 14. • Rei. Tamanho Grande, deslocamento 6m (4q), Defesa 51, resistência a magia +4 e 820 PV. Não possui Aproximação Assustadora e Desesperança, que são substituídos por Entulho. Sua Faca do Chef causa 15d10 pontos de dano, as CDs para resistir aos seus poderes aumentam em +12 e sua Iniciativa e Percepção aumenta em +5. Seu ND aumenta para 16."
+      }
+    ],
+    "atributos": {
+      "for": 11,
+      "des": 6,
+      "con": 28,
+      "int": 11,
+      "sab": 16,
+      "car": 8
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Dobro, mais Faca do Chef (adaga precisa ameaçadora sanguinária; a do Rei Tonberry também é aumentada)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #180",
+    "paginaPdf": 43,
+    "nivel": 4
+  },
+  {
+    "nome": "Varu Amaldiçoada",
+    "nd": "7",
+    "tipo": "Humanoide média",
+    "pagina": 46,
+    "iniciativa": 10,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 31,
+    "fort": 20,
+    "ref": 10,
+    "von": 13,
+    "defesas": "",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 44,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Duas espadas curtas +19 (2d6+5 cortante, 17/x2)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Golpe Divino",
+        "acao": "Livre, 4 PM",
+        "texto": "Quando faz um ataque corpo a corpo, Varu pode gastar 2 PM para desferir um golpe destruidor. Ela soma +5 no teste de ataque e +4d8 na rolagem de dano."
+      },
+      {
+        "nome": "Liberar Crânio Fantasma",
+        "acao": "Reação, 4 PM",
+        "texto": "Quando sofre dano, sua aura de fogo gera um crânio fantasma dentro do alcance curto. Varu não pode ter mais de quatro Crânios invocados ao mesmo tempo."
+      },
+      {
+        "nome": "Fogo Fantasma",
+        "acao": null,
+        "texto": "Qualquer alvo que comece seu turno a 1,5m de Varu sofre 2d6 pontos de dano por fogo."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 16,
+      "con": 16,
+      "int": 10,
+      "sab": 10,
+      "car": 20
+    },
+    "pericias": "Atletismo +12, Cavalgar +10, Cura +7, Diplomacia +12, Guerra +7, Luta +12, Conhecimento +12, Misticismo +12",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #180",
+    "paginaPdf": 46,
+    "nivel": 4
+  },
+  {
+    "nome": "Crânio Fantasma",
+    "nd": "3",
+    "tipo": "Morto-vivo minúsculo",
+    "pagina": 46,
+    "iniciativa": 5,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 1,
+    "ref": 15,
+    "von": 2,
+    "defesas": "imune a fogo.",
+    "pv": 100,
+    "pvTexto": "100",
+    "pm": 0,
+    "deslocamento": "12 m voo (8q)",
+    "corpoACorpo": "Mordida Flamejante +14 (2d6+4 fogo, 17/x2)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Explosão",
+        "acao": "reação",
+        "texto": "Quando chega a 0 PVs, o crânio explode numa bola de fogo causando 2d6 pontos de dano por fogo mágico e deixa em chamas em todos dentro do seu alcance curto. Reflexos (CD 17) para metade do dano e negar a condição."
+      },
+      {
+        "nome": "Sopro de Fogo",
+        "acao": "Padrão",
+        "texto": "Um alvo dentro do alcance curto sofre 4d10 pontos de dano por fogo e fica em chamas. Reflexos (CD 17) para metade do dano e negar a condição. Não pode usar de novo antes de usar o ataque de mordida contra um alvo em chamas ou ser alvo de dano por fogo."
+      }
+    ],
+    "atributos": {
+      "for": null,
+      "des": 18,
+      "con": 10,
+      "int": 10,
+      "sab": 12,
+      "car": 8
+    },
+    "pericias": "Acrobacia +7, Luta +7",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #180",
+    "paginaPdf": 46,
+    "nivel": 4
+  }
+]

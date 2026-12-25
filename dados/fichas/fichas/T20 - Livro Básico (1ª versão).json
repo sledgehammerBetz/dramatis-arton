@@ -1,0 +1,444 @@
+[
+  {
+    "nome": "Orc",
+    "nd": "1/3",
+    "tipo": "Orc 2, Médio",
+    "pagina": 274,
+    "iniciativa": 3,
+    "percepcao": 0,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 5,
+    "ref": 1,
+    "von": 0,
+    "defesas": "",
+    "pv": 8,
+    "pvTexto": "8",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de batalha +7 (1d8+5, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Sensibilidade a Luz",
+        "acao": null,
+        "texto": "Quando exposto a luz do sol ou similar, o orc fica ofuscado."
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 11,
+      "con": 14,
+      "int": 8,
+      "sab": 9,
+      "car": 8
+    },
+    "pericias": "Intimidação +4, Sobrevivência +0 (+2 em subterrâneos)",
+    "equipamento": "Couro batido, escudo leve, machado de batalha",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Livro Básico (1ª versão)",
+    "paginaPdf": 280,
+    "nivel": 3
+  },
+  {
+    "nome": "Centauro",
+    "nd": "1",
+    "tipo": "Centauro 5, Grande",
+    "pagina": 276,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 6,
+    "ref": 3,
+    "von": 3,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Tacape +9 (1d12+5, x3) e cascos +9 (1d8+5).",
+    "aDistancia": "Arco longo +5 (1d10+5, x3).",
+    "habilidades": [
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura, o centauro fica abalado."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 12,
+      "con": 14,
+      "int": 6,
+      "sab": 12,
+      "car": 7
+    },
+    "pericias": "Sobrevivência +5",
+    "equipamento": "Arco longo aumentado, flechas x20, gibão de peles, tacape aumentado",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Livro Básico (1ª versão)",
+    "paginaPdf": 282,
+    "nivel": 3
+  },
+  {
+    "nome": "Gnoll",
+    "nd": "1/2",
+    "tipo": "Gnoll 3, Médio",
+    "pagina": 276,
+    "iniciativa": 3,
+    "percepcao": 5,
+    "sentidos": "faro",
+    "defesa": 17,
+    "fort": 4,
+    "ref": 3,
+    "von": 1,
+    "defesas": "",
+    "pv": 15,
+    "pvTexto": "15",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança +6 (1d6+3) e mordida +6 (1d6+3).",
+    "aDistancia": "Arco curto +5 (1d6, x3).",
+    "habilidades": [],
+    "atributos": {
+      "for": 16,
+      "des": 14,
+      "con": 16,
+      "int": 6,
+      "sab": 11,
+      "car": 8
+    },
+    "pericias": "",
+    "equipamento": "Arco curto, couro batido, escudo leve, flechas x20, lança",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Livro Básico (1ª versão)",
+    "paginaPdf": 282,
+    "nivel": 3
+  },
+  {
+    "nome": "Wyvern",
+    "nd": "5",
+    "tipo": "Monstro 9, Grande",
+    "pagina": 279,
+    "iniciativa": 5,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 21,
+    "fort": 14,
+    "ref": 9,
+    "von": 5,
+    "defesas": "imunidade a paralisia",
+    "pv": 144,
+    "pvTexto": "144",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Mordida +17 (2d6+7) e ferrão +17 (1d6+7 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se o wyvern acerta um ataque de mordida, pode fazer a manobra agarrar (bônus +19)."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Uma criatura que sofra dano do ferrão do wyvern deve fazer um teste de Fortitude (CD 22). Se falhar, sofre 1d12 pontos de dano de veneno por rodada durante 1d6 rodadas."
+      }
+    ],
+    "atributos": {
+      "for": 25,
+      "des": 12,
+      "con": 23,
+      "int": 6,
+      "sab": 12,
+      "car": 9
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d4 doses de veneno de wyvern jovem (CD para extrair 19, T$ 350 cada dose)",
+    "avisos": [],
+    "fonte": "T20 - Livro Básico (1ª versão)",
+    "paginaPdf": 285,
+    "nivel": 3
+  },
+  {
+    "nome": "Cavaleiro do Leopardo Negro",
+    "nd": "9",
+    "tipo": "Humano 18, Médio",
+    "pagina": 281,
+    "iniciativa": 16,
+    "percepcao": 15,
+    "sentidos": "",
+    "defesa": 31,
+    "fort": 23,
+    "ref": 12,
+    "von": 17,
+    "defesas": "",
+    "pv": 162,
+    "pvTexto": "162",
+    "pm": 58,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda +25 (3d6+15, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cavaleiro Místico",
+        "acao": null,
+        "texto": "O cavaleiro pode lançar magias arcanas de armadura sem precisar de testes de Misticismo. Além disso, quando usa a ação atacar para fazer um ataque corpo a corpo, pode pagar 1 PM para lançar uma magia com execução padrão como uma ação livre. Ele ainda precisa pagar o custo em PM da magia."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, 4 PM",
+        "texto": "Quando lança uma magia com execução de ação completa ou menor, o cavaleiro muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Concentração de Combate, Toque Chocante; 2º — Dissipar Magia, Relâmpago, Velocidade; 3º — Pele de Pedra. CD 23."
+      }
+    ],
+    "atributos": {
+      "for": 22,
+      "des": 12,
+      "con": 22,
+      "int": 18,
+      "sab": 11,
+      "car": 13
+    },
+    "pericias": "Furtividade +8, Intimidação +17, Misticismo +20",
+    "equipamento": "Armadura completa reforçada, escudo leve reforçado, espada bastarda aumentada de adamante atroz pungente",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Livro Básico (1ª versão)",
+    "paginaPdf": 287,
+    "nivel": 3
+  },
+  {
+    "nome": "Necromante Veterano",
+    "nd": "7",
+    "tipo": "Elfo 16, Médio",
+    "pagina": 284,
+    "iniciativa": 16,
+    "percepcao": 10,
+    "sentidos": "visão na penumbra",
+    "defesa": 12,
+    "fort": 16,
+    "ref": 16,
+    "von": 14,
+    "defesas": "",
+    "pv": 64,
+    "pvTexto": "64",
+    "pm": 70,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Adaga +17 (1d4, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Mestre em Necromancia",
+        "acao": null,
+        "texto": "A CD para resistir às magias de necromancia do necromante aumenta em +2 e o custo para lançá-las diminui em –1 PM (mínimo de 1 PM)."
+      },
+      {
+        "nome": "Guardas Esqueletos",
+        "acao": null,
+        "texto": "O necromante está sempre acompanhado por dois esqueletos de elite (veja na página 283)."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, 4 PM",
+        "texto": "Quando lança uma magia com execução de ação completa ou menor, o necromante veterano muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Amedrontar, Armadura Arcana, Raio do Enfraquecimento, Vitalidade Fantasma; 2º — Conjurar Mortos-vivos, Toque Vampírico; 3º — Ferver Sangue, Servo Morto-Vivo; 4º — Assassino Fantasmagórico. CD 24 (26 para necromancia)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 14,
+      "con": 14,
+      "int": 22,
+      "sab": 10,
+      "car": 9
+    },
+    "pericias": "Conhecimento +21, Intimidação +13, Misticismo +23",
+    "equipamento": "Adaga, essência de mana x2",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Livro Básico (1ª versão)",
+    "paginaPdf": 290,
+    "nivel": 3
+  },
+  {
+    "nome": "Turba de Zumbis",
+    "nd": "2",
+    "tipo": "Morto-vivo (bando) 2, Grande",
+    "pagina": 285,
+    "iniciativa": 0,
+    "percepcao": 0,
+    "sentidos": "visão no escuro",
+    "defesa": 11,
+    "fort": 3,
+    "ref": 0,
+    "von": 0,
+    "defesas": "",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Mordida +16 (2d6+6)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque da turba exceder a Defesa do inimigo por 10 ou mais, ela causa o dobro do dano. Se um ataque da turba errar, ela ainda assim causa metade do dano."
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "A turba de zumbis é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano por efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte a turba pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno)."
+      }
+    ],
+    "atributos": {
+      "for": 17,
+      "des": 12,
+      "con": 15,
+      "int": null,
+      "sab": 10,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Livro Básico (1ª versão)",
+    "paginaPdf": 291,
+    "nivel": 3
+  },
+  {
+    "nome": "Dragão Ancião",
+    "nd": "20",
+    "tipo": "Monstro (dragão) 30, Colossal",
+    "pagina": 297,
+    "iniciativa": 21,
+    "percepcao": 29,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 51,
+    "fort": 34,
+    "ref": 21,
+    "von": 29,
+    "defesas": "imunidade a fogo, resistência a dano 20, resistência a magia +5, vulnerabilidade a frio",
+    "pv": 690,
+    "pvTexto": "690",
+    "pm": 98,
+    "deslocamento": "12m (8q), voo 36m (24q)",
+    "corpoACorpo": "Mordida +42 (6d6+19, 16) e 2 garras +40 (4d6+19, 16).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 29 evita."
+      },
+      {
+        "nome": "Durão",
+        "acao": "Reação, 2 PM",
+        "texto": "Quando sofre dano, o dragão ancião reduz esse dano à metade."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "livre, 4 PM",
+        "texto": "Quando lança uma magia com execução de ação completa ou menor, o dragão muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada."
+      },
+      {
+        "nome": "Magia Inerente",
+        "acao": null,
+        "texto": "1º — Armadura Arcana, Curar Ferimentos, Enfeitiçar; 2º — Dissipar Magia, Velocidade; 3º — Globo de Invulnerabilidade; 4º — Libertação; 5º — Chuva de Meteoros. CD 28."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão, 3 PM",
+        "texto": "Cone médio. Criaturas na área sofrem 20d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz o dano à metade e evita as chamas)."
+      },
+      {
+        "nome": "Habilidades Dracônicas Trespassar",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando o dragão faz um ataque corpo Todos os dragões partilham as seguintes habilidades. Aura Aterradora. A simples visão de um dragão adulto ou mais velho amedronta o mais valente dos aventureiros. Uma criatura que comece seu turno em alcance longo do dragão fica apavorada (se tiver 5 níveis ou menos) ou abalada (se tiver 6 níveis ou mais) até o fim da cena (Vontade CD Car evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por 24 horas. Imunidades. Dragões são imunes a metamorfose, paralisia e sono. Metamorfose (Padrão, 3 PM). Um dragão pode se transformar em outras criaturas, como a magia Metamorfose. Eles costumam usar esta habilidade para se infiltrar em sociedades humanoides, aprender sobre seus costumes ou apenas quando não querem ser reconhecidos. Um dragão morto reverte à sua forma original. Sopro (Padrão, 3 PM). O dragão cospe energia em uma área. A área do sopro, o tipo de energia e o dano dependem do dragão. O dragão não pode usar esta habilidade duas rodadas seguidas. a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode gastar 1 PM para fazer um ataque adicional contra outra criatura dentro do seu alcance."
+      }
+    ],
+    "atributos": {
+      "for": 49,
+      "des": 11,
+      "con": 37,
+      "int": 26,
+      "sab": 27,
+      "car": 24
+    },
+    "pericias": "Enganação +23, Intimidação +23, Intuição +24, Misticismo +24",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Livro Básico (1ª versão)",
+    "paginaPdf": 303,
+    "nivel": 3
+  },
+  {
+    "nome": "Kobolds",
+    "nd": "2",
+    "tipo": "Kobold 5, Médio",
+    "pagina": 298,
+    "iniciativa": 7,
+    "percepcao": 21,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 2,
+    "ref": 5,
+    "von": 2,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Caixa com Pregos",
+        "acao": "Padrão",
+        "texto": "Os kobolds arremessam uma caixa com pregos (ou outra coisa perigosa, como insetos peçonhentos) em uma criatura em alcance curto. A vítima sofre 2d6 pontos de dano de perfuração e fica atordoada por uma rodada (Ref CD 15 reduz o dano à metade e evita a condição atordoado)."
+      },
+      {
+        "nome": "Enxame",
+        "acao": null,
+        "texto": "Um enxame é uma aglomeração de criaturas que agem em conjunto. Em termos de regras, pode entrar no espaço ocupado por um personagem. No fim de seu turno, o enxame causa 2d6 pontos de dano de perfuração a qualquer personagem em seu espaço, automaticamente. Um enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofre apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área."
+      },
+      {
+        "nome": "Unidos Venceremos",
+        "acao": null,
+        "texto": "Periodicamente, novos kobolds se juntam ao enxame. No início de cada rodada, o enxame ganha +10 PV (até um limite máximo de 100 PV). O enxame recebe +1 em rolagens de dano para cada 10 PV que possui."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 17,
+      "con": 10,
+      "int": 8,
+      "sab": 11,
+      "car": 6
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Livro Básico (1ª versão)",
+    "paginaPdf": 304,
+    "nivel": 3
+  }
+]

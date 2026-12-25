@@ -1,0 +1,185 @@
+[
+  {
+    "nome": "Bandoleiro Sátiro",
+    "nd": "1/2",
+    "tipo": "Espírito (sátiro) Médio",
+    "pagina": 76,
+    "iniciativa": 5,
+    "percepcao": 1,
+    "sentidos": "visão na penumbra",
+    "defesa": 13,
+    "fort": 3,
+    "ref": 5,
+    "von": 0,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Chifres +7 (1d6+4).",
+    "aDistancia": "Arco curto +9 (1d6+6).",
+    "habilidades": [
+      {
+        "nome": "Flautista Mágico",
+        "acao": "Padrão",
+        "texto": "O sátiro lança uma das seguintes magias como um bardo, com os efeitos descritos, mas sem gastar PM (CD 13). Ele só pode usar esta habilidade se estiver empunhando sua flauta. • Amedrontar Um animal ou humanoide em alcance curto fica apavorado por 1 rodada e depois abalado (Von reduz para abalado por 1d4 rodadas). • Enfeitiçar Um animal ou humanoide em alcance curto fica enfeitiçado (Von anula). • Hipnotismo Um animal ou humanoide em alcance curto fica fascinado (Von anula e deixa imune por 1 dia). • Sono Um humanoide em alcance curto fica inconsciente e caído ou, se estiver em combate, exausto por 1 rodada e então fatigado (Von reduz para fatigado por 1d4 rodadas em ambos os casos)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 3,
+      "con": 1,
+      "int": 0,
+      "sab": -1,
+      "car": 2
+    },
+    "pericias": "Atletismo +3, Atuação +4",
+    "equipamento": "Arco curto, armadura de couro, flechas x10, instrumento musical (flauta)",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #217",
+    "paginaPdf": 76,
+    "nivel": 2
+  },
+  {
+    "nome": "Grumete-Piranha",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 77,
+    "iniciativa": 5,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 12,
+    "fort": 1,
+    "ref": 4,
+    "von": 3,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas adagas +10 (1d4+4, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dentes Afiados",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando uma criatura adjacente erra um ataque contra o grumete-piranha por 5 ou mais, sofre 1d4+4 pontos de dano de corte."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 2,
+      "con": 2,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Acrobacia +4, Atletismo +5",
+    "equipamento": "Adaga x2",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #217",
+    "paginaPdf": 77,
+    "nivel": 2
+  },
+  {
+    "nome": "Recruta Purista Ginete",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 77,
+    "iniciativa": 3,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 6,
+    "ref": 2,
+    "von": 0,
+    "defesas": "",
+    "pv": 8,
+    "pvTexto": "8",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Alabarda +9 (1d10+7, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cavaleiro Iniciante",
+        "acao": null,
+        "texto": "O purista passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano."
+      },
+      {
+        "nome": "Corcel Roubado",
+        "acao": null,
+        "texto": "O purista cavalga um cavalo de guerra (veja Tormenta20, p. 262). Enquanto ele estiver montado, seu deslocamento se torna 12m e ele recebe uma ação de movimento extra por turno (apenas para se deslocar)."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "O recruta purista ginete recebe +5 em testes de Vontade quando está seguindo ordens de um superior e +2 em rolagens de dano contra humanoides não humanos."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": -1,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Cavalgar +3",
+    "equipamento": "Alabarda, cota de malha, sela",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #217",
+    "paginaPdf": 77,
+    "nivel": 2
+  },
+  {
+    "nome": "Patrulha Purista",
+    "nd": "3",
+    "tipo": "Humanoide (humano) Grande",
+    "pagina": 77,
+    "iniciativa": 3,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 15,
+    "ref": 8,
+    "von": 4,
+    "defesas": "",
+    "pv": 27,
+    "pvTexto": "27",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "[bando] Alabarda +15 (2d10+14, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bando",
+        "acao": null,
+        "texto": "Se um ataque da patrulha purista exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque da patrulha errar, ela ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área. Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno)."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Os puristas recebem +5 em testes de Vontade quando estão seguindo ordens de um superior e +2 em rolagens de dano contra humanoides não humanos."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": -1,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Alabarda x10, cota de malha x10",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #217",
+    "paginaPdf": 77,
+    "nivel": 2
+  }
+]

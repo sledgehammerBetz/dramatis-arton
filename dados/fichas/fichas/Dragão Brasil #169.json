@@ -1,0 +1,354 @@
+[
+  {
+    "nome": "Ladrão de partes",
+    "nd": "5",
+    "tipo": "Construto 10, Minúsculo",
+    "pagina": 35,
+    "iniciativa": 9,
+    "percepcao": 8,
+    "sentidos": "não pode ser flanqueado, visão no escuro.",
+    "defesa": 20,
+    "fort": 7,
+    "ref": 11,
+    "von": 8,
+    "defesas": "",
+    "pv": 80,
+    "pvTexto": "80",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "3 tentáculos +11 (anestesia local ou drenar sangue).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Anestesia Local",
+        "acao": "Padrão",
+        "texto": "O ladrão de partes possui um tentáculo capaz de injetar uma poderosa anestesia. Criaturas atingidas por um ataque corpo a corpo devem passar em um teste de Fortitude (CD 17) ou ficarão paralisadas por 1d4 rodadas."
+      },
+      {
+        "nome": "Cirurgia Invasiva",
+        "acao": "Completa",
+        "texto": "O ladrão de partes pousa em uma criatura paralisada para obter os órgãos que foi programado para extrair. Ele faz um teste de Cura (bônus de +15) oposto a um teste de Fortitude da vítima; se obtiver três sucessos consecutivos, extrai o órgão, potencialmente matando a criatura (a critério do mestre). Se for interrompido, precisa refazer os testes do começo."
+      },
+      {
+        "nome": "Drenar Sangue",
+        "acao": "Padrão",
+        "texto": "Sempre que o ladrão de partes acerta um ataque com seus tentáculos, o alvo sofre 2d6 pontos de dano, e o ladrão recupera metade do dano causado em PV. Uma criatura com menos da metade de seus PV totais também fica fraca."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 22,
+      "con": 14,
+      "int": 14,
+      "sab": 18,
+      "car": 8
+    },
+    "pericias": "Cura +15, Furtividade +20",
+    "equipamento": "",
+    "tesouro": "kit de medicamentos aprimorado",
+    "avisos": [],
+    "fonte": "Dragão Brasil #169",
+    "paginaPdf": 35,
+    "nivel": 4
+  },
+  {
+    "nome": "Portador da Alvorada",
+    "nd": "7",
+    "tipo": "Morto-vivo 10, Grande (alto)",
+    "pagina": 35,
+    "iniciativa": 10,
+    "percepcao": 9,
+    "sentidos": "percepção às cegas 18m.",
+    "defesa": 21,
+    "fort": 14,
+    "ref": 7,
+    "von": 10,
+    "defesas": "resistência a dano 5/frio, imunidade a atordoamento, dano não-letal, encantamento, fogo e paralisia; vulnerabilidade ao frio.",
+    "pv": 158,
+    "pvTexto": "158",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "lança da alvorada +20 (2d8+14), contra mortos-vivos +22 (2d8+16+4d8).",
+    "aDistancia": "lança da alvorada +11 (2d8+14), contra mortos-vivos +13(2d8+16+4d8).",
+    "habilidades": [
+      {
+        "nome": "Uma Luz na Escuridão",
+        "acao": null,
+        "texto": "Se estiver em uma área de penumbra ou escuridão, o portador da alvorada emite luminosidade em uma área de até 18m. Mortos-vivos dentro dessa área (exceto o próprio portador) sofrem 1d8+3 pontos de dano por rodada."
+      },
+      {
+        "nome": "Lança da Alvorada",
+        "acao": null,
+        "texto": "O portador da alvorada parece carregar uma lança feita de ouro, mas de fato ela é apenas uma extensão de sua própria cobertura de ouro derretido. Ela tem os encantamentos Anticriatura (já contabilizado) e Sagrada, mas apenas nas mãos do portador da alvorada; a lança derrete e evapora quando ele é destruído."
+      },
+      {
+        "nome": "Ouro Derretido",
+        "acao": null,
+        "texto": "O portador da alvorada é recoberto por uma espessa camada de ouro derretido. Qualquer criatura que acerte um ataque corpo a corpo contra ele recebe 2d6+5 pontos de dano de fogo, na forma de respingos incandescentes. A cobertura de ouro também oferece proteção (equivalente a uma armadura completa) e imunidade ao fogo, mas também torna a criatura vulnerável ao frio: ele sofre 50% a mais de dano por efeitos e magias de frio. Quando o portador chega a 0 PV e é destruído, o ouro derrete e evapora, na verdade, transportado para Solaris, o mundo de Azgher. Tudo o que resta é um cadáver humanoide tostado e irreconhecível."
+      },
+      {
+        "nome": "Retomar o Ouro",
+        "acao": "Padrão",
+        "texto": "Ao contrário de outros mortos-vivos, o portador da alvorada não sofre dano por energia positiva, mas igualmente não pode recuperar pontos de vida com energia negativa. Ao invés disso, ele pode tocar e absorver moedas e objetos feitos de ouro, curando 1 PV para cada 10 TO no valor do item (ou de suas partes feitas de ouro, a critério do mestre). No caso de objetos que estejam sendo usados ou empunhados por uma criatura, ele deve fazer um teste de manobra desarmar, mas ao invés do item cair, ele é absorvido (bônus +24)."
+      }
+    ],
+    "atributos": {
+      "for": 25,
+      "des": 10,
+      "con": 20,
+      "int": 8,
+      "sab": 10,
+      "car": 16
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #169",
+    "paginaPdf": 35,
+    "nivel": 4
+  },
+  {
+    "nome": "Mercador onírico",
+    "nd": "9",
+    "tipo": "Espírito 14, Grande (alto)",
+    "pagina": 36,
+    "iniciativa": 10,
+    "percepcao": 12,
+    "sentidos": "visão no escuro.",
+    "defesa": 17,
+    "fort": 14,
+    "ref": 14,
+    "von": 18,
+    "defesas": "cura acelerada 5, imunidade a efeitos mentais.",
+    "pv": 98,
+    "pvTexto": "98",
+    "pm": 31,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Conjurador Estelar",
+        "acao": "Padrão",
+        "texto": "O mercador onírico pode usar uma de suas estrelas oníricas como uma ação padrão, independentemente do tempo de execução da magia contida nela. Ele soma seus bônus de Inteligência e Sabedoria em seus PM totais."
+      },
+      {
+        "nome": "Devorar Sonhos",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma criatura inconsciente com Int 6 ou maior, o mercador onírico pode fazer uma ação que demora 1 minuto para devorar um sonho da criatura. Ela tem direito a um teste de Vontade (CD 20); se falhar, perde seus sonhos e não consegue descansar adequadamente pelos próximos 1d6 dias. Isso quer dizer que o Personagem não recupera PV ou PM por descanso. Se o mercador sofrer dano enquanto devora sonhos, deve fazer um teste de Misticismo (CD igual ao dano sofrido); se falhar, perde a concentração."
+      },
+      {
+        "nome": "Estrelas Oníricas",
+        "acao": null,
+        "texto": "Sempre que devorar os sonhos de uma criatura, o mercador onírico recebe 2 estrelas oníricas (veja o box), que passeiam por sua pele como estrelas cadentes. Cada estrela é um item mágico que pode ser usado para lançar magias aleatórias. Um mercador onírico sempre é encontrado com pelo menos 6 estrelas passeando por sua pele, e sempre sabe qual magia está em cada estrela. Antes de começar um encontro, escolha seis magias da lista conforme indicado no box."
+      },
+      {
+        "nome": "Sorrateiro",
+        "acao": null,
+        "texto": "Quando faz um teste de Furtividade, o mercador onírico rola dois dados e usa o melhor resultado. Seu bônus de Inteligência é somado no teste (já contabilizado)."
+      },
+      {
+        "nome": "Viagem Onírica",
+        "acao": "Completa",
+        "texto": "O mercador onírico pode usar a magia “Viagem Planar\" livremente, sem gastar PM ou pagar seu custo material."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": 16,
+      "con": 16,
+      "int": 20,
+      "sab": 20,
+      "car": 8
+    },
+    "pericias": "Conhecimento +14, Furtividade +17, Misticismo +14",
+    "equipamento": "",
+    "tesouro": "Meteoritos (veja a habilidade Meteoritos)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #169",
+    "paginaPdf": 36,
+    "nivel": 4
+  },
+  {
+    "nome": "Pua’Kai",
+    "nd": "12",
+    "tipo": "Monstro 18, Médio",
+    "pagina": 36,
+    "iniciativa": 10,
+    "percepcao": 8,
+    "sentidos": "visão no escuro.",
+    "defesa": 28,
+    "fort": 24,
+    "ref": 11,
+    "von": 8,
+    "defesas": "imunidade a fogo e sufocamento, vulnerabilidade a frio, redução de dano 5/frio e mágico.",
+    "pv": 324,
+    "pvTexto": "324",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "2 garras +23 (2d6+14 e 2d6+14 de fogo), 2 caudas +23 (2d8+14 e 2d6+14 de fogo) e mordida +23 (2d6+14).",
+    "aDistancia": "cuspe de lava +17 (3d8+8 de fogo).",
+    "habilidades": [
+      {
+        "nome": "Barba de Fumaça",
+        "acao": "Completa",
+        "texto": "O Pua'Kai cria uma Meteorito Este pequeno pedaço de pedra ou metal semiderretido é encontrado na cabeceira ou próximo de uma “vítima” de um mercador onírico. Uma criatura pode segurar um meteorito para tentar descobrir qual magia está escondida nele, bastando se concentrar (uma ação padrão). O mestre deve rolar na tabela de poções (Tormenta20, página 327) ou sortear no Baralho de Magias, para determinar qual magia está contida no meteorito (meteoritos contém apenas magias de 1º e 2º círculos). Uma vez que saiba a magia armazenada no meteorito, o personagem pode conjurar a magia contida seguindo as regras de Pergaminhos (Tormenta20, página 327). Após ativado, o meteorito se esfarela e não pode mais ser usado. Um Mercador Onírico pode conjurar a magia contida no meteorito seguindo as mesmas regras dos jogadores. cortina de fumaça, expandindo sua barba, que funciona como a magia Névoa. Ele pode enxergar normalmente dentro da fumaça. Criaturas dentro na área sufocam automaticamente (Tormenta20, página 116), sendo obrigadas a prender a respiração, sofrendo todos os efeitos de estar submerso."
+      },
+      {
+        "nome": "Cuspe de Lava",
+        "acao": "Padrão",
+        "texto": "O Pua'Kai pode cuspir lava para acertar um oponente em alcance curto. Se acertar, causa o dano e mais metade desse dano na rodada seguinte (a menos que a vítima esteja completamente submersa, ou sofra dano por frio antes do dano adicional)."
+      },
+      {
+        "nome": "Imortal",
+        "acao": null,
+        "texto": "O Pua'Kai não pode ser destruído permanentemente. Ele retorna com PV máximos após alguns dias, semanas ou meses, renascendo nas chamas de um dos muitos vulcões de Khubar. A critério do Mestre, podem existir maneiras para garantir sua destruição permanente (como o uso de magias poderosas)."
+      },
+      {
+        "nome": "Tatuagens de Magma",
+        "acao": "Reação",
+        "texto": "Metade do corpo do Pua'Kai é coberta por tatuagens khubarianas feitas de puro magma vulcânico. Quando sofre um ataque corpo a corpo, causa 2d10 pontos de dano de fogo na arma usada no ataque (Tormenta 20, página 225). No caso de armas naturais ou ataques desarmados, o próprio atacante sofre o dano."
+      }
+    ],
+    "atributos": {
+      "for": 26,
+      "des": 13,
+      "con": 24,
+      "int": 6,
+      "sab": 8,
+      "car": 6
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #169",
+    "paginaPdf": 36,
+    "nivel": 4
+  },
+  {
+    "nome": "Mimicasa",
+    "nd": "18",
+    "tipo": "Monstro 23, Colossal",
+    "pagina": 37,
+    "iniciativa": 11,
+    "percepcao": 22,
+    "sentidos": "visão no escuro.",
+    "defesa": 42,
+    "fort": 32,
+    "ref": 11,
+    "von": 16,
+    "defesas": "cura acelera da 20/ácido ou fogo, redução de dano 20/ácido ou fogo.",
+    "pv": 625,
+    "pvTexto": "625",
+    "pm": 0,
+    "deslocamento": "3m (2q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, cada réplica da mimicasa (veja abaixo) causa +8d6 pontos de dano com ataques corpo a corpo contra alvos desprevenidos ou que estejam flanqueando. A mimicasa sempre tenta posicio nar as réplicas de modo a receber bônus por flanquear e causar seu dano adicional por ataque furtivo."
+      },
+      {
+        "nome": "Corpo-Armadilha",
+        "acao": null,
+        "texto": "A mimicasa é oca, e criaturas de tamanho Grande ou menor podem entrar em seu inte rior (um espaço de 9x9m). Ela pode causar 10d8+15 pontos de dano de ácido em qualquer criatura em seu interior, mas apenas uma vez por rodada. Ela também pode escolher se “fechar” como uma reação, efetiva mente aprisionando criaturas em seu interior. É possível escapar causando 100 pontos de dano, formando uma abertura que permite a fuga da criatura que causou o dano, e que se fecha imediatamente — outras criaturas deverão abrir seu próprio caminho. Caso o dano cau sado seja de ácido ou fogo, a ferida fica aberta por uma rodada."
+      },
+      {
+        "nome": "Disfarce Mímico",
+        "acao": null,
+        "texto": "A mimicasa pode se parecer com qualquer tipo de construção de tamanho Colossal, mu dando de forma. Um personagem deve ser bem-sucedido em um teste de Percepção (CD 50) para notar que a mimicasa é uma criatura, e não uma construção. O grupo tem direito a três testes, de Diplomacia, Intuição e Inves tigação, todos com CD 25. Para cada sucesso, a CD do teste de Percepção diminui em 10. Entretanto, duas ou mais falhas fazem a mimicasa ativar seu corpo-armadilha (veja a habilidade acima)."
+      },
+      {
+        "nome": "Elite",
+        "acao": null,
+        "texto": "A mimicasa recebe +50 PV (já contabilizado)."
+      },
+      {
+        "nome": "Estomago para Magia",
+        "acao": null,
+        "texto": "A parte interna da mimicasa absorve magias. Lançar magias dentro da mimicasa é sempre uma condição terrível."
+      },
+      {
+        "nome": "Réplicas",
+        "acao": "Movimento",
+        "texto": "A mimicasa pode criar 1d6+2 réplicas (até um máximo de 14 réplicas simultâneas) de criaturas e objetos extremamente convincentes. Em seu turno, pode usar uma ação de movimento para fazer as réplicas andarem (deslocamento 9m) ou uma ação padrão para fazê-las causar dano a criaturas adjacentes (1d6+13 pontos de dano de corte, impacto ou perfu ração). Usos criativos para réplicas fora de combate ficam a critério do mestre. As réplicas não são criaturas e não oferecem cobertura ou camuflagem. Elas podem ser atacadas, tendo as mesmas estatísticas e resistências da mimicasa; todo dano causado às réplicas é subtraído diretamente dos pontos de vida da mimicasa."
+      }
+    ],
+    "atributos": {
+      "for": 36,
+      "des": 1,
+      "con": 38,
+      "int": 16,
+      "sab": 10,
+      "car": 12
+    },
+    "pericias": "Atletismo +35, Conhecimento +25, Enganação +23, Intuição +22, Ofício (qualquer) +25",
+    "equipamento": "",
+    "tesouro": "Triplo",
+    "avisos": [],
+    "fonte": "Dragão Brasil #169",
+    "paginaPdf": 37,
+    "nivel": 4
+  },
+  {
+    "nome": "Lady Loki",
+    "nd": "15",
+    "tipo": "Espírito 30, Médio",
+    "pagina": 43,
+    "iniciativa": 27,
+    "percepcao": 21,
+    "sentidos": "visão no escuro.",
+    "defesa": 36,
+    "fort": 23,
+    "ref": 27,
+    "von": 27,
+    "defesas": "",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 30,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Corpo-a-corpo",
+        "acao": null,
+        "texto": "duas espadas curtas formidáveis assassinas +33 (1d6+12/19)."
+      },
+      {
+        "nome": "Ataque Furtivo",
+        "acao": "Passivo",
+        "texto": "Uma vez por rodada, Sylvie causa 10d8 pontos de dano adicionais quando atinge um alvo desprevenido com suas espadas curtas. Ela pode gastar 2 PM para rolar de novo quaisquer resultados 1 deste dano."
+      },
+      {
+        "nome": "Encantamento",
+        "acao": null,
+        "texto": "Sylvie lança magias arcanas usando Carisma como atributo de conjuração."
+      },
+      {
+        "nome": "Magias Conhecidas",
+        "acao": null,
+        "texto": "1 – enfeitiçar, hipnotismo, sono; 2- marca da obediência, sussurros insanos; 3 – imobilizar; 4 – alterar memória, marionete."
+      }
+    ],
+    "atributos": {
+      "for": 26,
+      "des": 23,
+      "con": 27,
+      "int": 23,
+      "sab": 22,
+      "car": 30
+    },
+    "pericias": "Acrobacia +27, Diplomacia +31, Enganação +31, Furtividade +27, Intimidação +31",
+    "equipamento": "duas espadas curtas formidáveis assassinas",
+    "tesouro": "dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #169",
+    "paginaPdf": 43,
+    "nivel": 4
+  }
+]

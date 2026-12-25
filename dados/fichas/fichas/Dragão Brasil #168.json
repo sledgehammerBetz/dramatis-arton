@@ -1,0 +1,64 @@
+[
+  {
+    "nome": "Lady Dimitrescu",
+    "nd": "8",
+    "tipo": "Monstro 15, Grande",
+    "pagina": 47,
+    "iniciativa": 11,
+    "percepcao": 8,
+    "sentidos": "visão no escuro.",
+    "defesa": 26,
+    "fort": 19,
+    "ref": 17,
+    "von": 8,
+    "defesas": "",
+    "pv": 225,
+    "pvTexto": "225",
+    "pm": 15,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "CORPO-A-CORPO",
+        "acao": null,
+        "texto": "garra +20 (2d10+14, 18/ x4)"
+      },
+      {
+        "nome": "RETALIAR",
+        "acao": "Reação, 1 PM",
+        "texto": "Quando é alvo de um ataque corpo-a-corpo, Dimitrescu pode reta liar com um ataque de sua garra."
+      },
+      {
+        "nome": "DRENAR SANGUE",
+        "acao": "Padrão",
+        "texto": "Dimitrescu drena sangue de uma criatura viva que esteja agarran do. Isso exige um acerto num ataque desarmado (bônus de +20) e causa 4d6 pontos de dano. Para cada ponto de dano causado, a vampira gigante recupera 1 PV."
+      },
+      {
+        "nome": "NUVEM DE MOSCAS",
+        "acao": "Padrão, 1 PM",
+        "texto": "Dimi trescu lança numa nuvem de moscas carnívoras com seis metros de raio e de altura. Toda a visão é obscurecida dentro da nuvem; criaturas a até 1,5m têm camuflagem e criaturas a partir de 3m têm camuflagem total. Um vento forte ou 20 pontos de dano por fogo dissipam a nuvem de moscas. Criaturas vivas que comecem seus turnos dentro da nuvem 4d4 pontos de dano perfurante enquanto são devoradas vivas pelas moscas."
+      },
+      {
+        "nome": "DRAGÃO VAMPÍRICO",
+        "acao": "Passivo",
+        "texto": "Quando Dimitrescu é reduzida a 0 pontos de vida, ela se transforma em uma grotesca caricatura de dragão. Use as estatísticas do dra gão jovem (T20 página 296), mas substitua seu poder de sopro com a nuvem de moscas. Remova também a imunidade a fogo e a vulnerabilidade a frio. Caso seja derrotada na forma de dragão, Dimitrescu morre."
+      }
+    ],
+    "atributos": {
+      "for": 24,
+      "des": 18,
+      "con": 20,
+      "int": 13,
+      "sab": 13,
+      "car": 19
+    },
+    "pericias": "Luta +20, Nobreza +14",
+    "equipamento": "chapéu estiloso, vestido de época",
+    "tesouro": "dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #168",
+    "paginaPdf": 47,
+    "nivel": 4
+  }
+]

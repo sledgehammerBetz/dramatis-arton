@@ -98,7 +98,7 @@
         "limit": 0
       },
       "treino": 0,
-      "nd": "20"
+      "nd": "S"
     },
     "detalhes": {
       "biography": {
@@ -453,7 +453,7 @@
       "inic": {
         "value": 25,
         "atributo": "des",
-        "outros": 5,
+        "outros": 7,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -583,7 +583,7 @@
       "perc": {
         "value": 15,
         "atributo": "sab",
-        "outros": -5,
+        "outros": 0,
         "treinado": false,
         "st": false,
         "pda": false,

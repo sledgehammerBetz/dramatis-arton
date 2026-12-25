@@ -1,0 +1,106 @@
+[
+  {
+    "nome": "Cativo",
+    "nd": "5",
+    "tipo": "Construto Médio",
+    "pagina": 9,
+    "iniciativa": 9,
+    "percepcao": 7,
+    "sentidos": "faro, percepção às cegas (médio), visão no escuro",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 6,
+    "von": 11,
+    "defesas": "imunidade a ácido, eletricidade, encantamento e trevas, redução de dano 5/mágico",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "0m (0q)",
+    "corpoACorpo": "Dois tentáculos +20 (alcance médio).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Tentáculos",
+        "acao": null,
+        "texto": "Os tentáculos do cativo não causam dano; a criatura os usa apenas para agarrar suas vítimas. Cada tentáculo pode ser rompido se sofrer 5 pontos de dano de corte. Um tentáculo rompido cresce novamente em 3d4 horas."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": -5,
+      "con": 1,
+      "int": -3,
+      "sab": 0,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Torre dos Pesadelos",
+    "paginaPdf": 9,
+    "nivel": 1
+  },
+  {
+    "nome": "Centro Nervoso de Arquean",
+    "nd": "10",
+    "tipo": "Construto Médio",
+    "pagina": 11,
+    "iniciativa": 9,
+    "percepcao": 15,
+    "sentidos": "faro, percepção às cegas (longo), visão no escuro",
+    "defesa": 36,
+    "fort": 16,
+    "ref": 22,
+    "von": 10,
+    "defesas": "imunidade a ácido, efeitos mentais, eletricidade, encantamento, medo e trevas, redução de dano 20/mágico",
+    "pv": 500,
+    "pvTexto": "500",
+    "pm": 0,
+    "deslocamento": "0m (0q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Manifestar Pesadelo",
+        "acao": null,
+        "texto": "O centro nervoso de Arquean pode lançar as magias Adaga Mental e Sonho, bem como qualquer magia de ilusão, como um feiticeiro de 10º nível sem gastar PM (CD 30, limite de PM 10)."
+      },
+      {
+        "nome": "Mente Alienígena",
+        "acao": null,
+        "texto": "Quando uma criatura usa um efeito mental ou de encantamento contra o centro nervoso, ela é atingida por um terrível choque de retorno. A criatura sofre 9d6 pontos de dano psíquico e fica atordoada por 1 rodada e abalada (Von CD 30 reduz à metade e evita as condições)."
+      },
+      {
+        "nome": "Natureza Onírica",
+        "acao": null,
+        "texto": "O centro nervoso tem 25% de chance de ignorar dano, condições e penalidades causadas por fontes não mágicas."
+      },
+      {
+        "nome": "Partilhar Pesadelo",
+        "acao": null,
+        "texto": "O centro nervoso emana uma aura com 30m de raio. Outras criaturas do pesadelo dentro dessa área recebem a habilidade a seguir. e • Pesadelo de Desastre. Uma criatura atingida pela mordida do pesadelo fica confusa (Vontade CD igual à da habilidade Mente Alienígena do pesadelo evita; uma criatura só pode ficar confusa por esta habilidade uma vez por cena)."
+      },
+      {
+        "nome": "Regeneração Biomecânica",
+        "acao": null,
+        "texto": "No início de cada um dos seus turnos, o centro nervoso recupera 40 PV por cada estrutura (veja a Cena 1) não destruída. A regeneração funciona mesmo que ele seja reduzido a 0 PV ou menos."
+      }
+    ],
+    "atributos": {
+      "for": null,
+      "des": null,
+      "con": 4,
+      "int": 3,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Guerra +16, Intimidação +20, Intuição +15",
+    "equipamento": "",
+    "tesouro": "Centelha onírica menor (CD 25 para extrair). Se absorvida, a centelha permite lançar uma magia de ilusão de 1º círculo, escolhida ao receber esta habilidade (atributo-chave Carisma)",
+    "avisos": [],
+    "fonte": "T20 - Torre dos Pesadelos",
+    "paginaPdf": 11,
+    "nivel": 1
+  }
+]

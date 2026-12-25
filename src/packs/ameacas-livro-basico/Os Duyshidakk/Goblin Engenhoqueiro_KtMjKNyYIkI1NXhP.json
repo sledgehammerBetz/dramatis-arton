@@ -1006,7 +1006,7 @@
           "bonus": []
         },
         "climb": {
-          "base": 0,
+          "base": 9,
           "bonus": []
         },
         "fly": {
@@ -1388,7 +1388,7 @@
       "furt": {
         "value": 7,
         "atributo": "des",
-        "outros": 0,
+        "outros": 2,
         "treinado": true,
         "st": false,
         "pda": false,

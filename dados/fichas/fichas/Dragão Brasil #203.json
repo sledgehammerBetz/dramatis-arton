@@ -1,0 +1,184 @@
+[
+  {
+    "nome": "Bando de Boguns",
+    "nd": "2",
+    "tipo": "Construto Médio",
+    "pagina": 80,
+    "iniciativa": 3,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 3,
+    "ref": 12,
+    "von": 6,
+    "defesas": "natureza vegetal",
+    "pv": 13,
+    "pvTexto": "13",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "[Bando] Galho +11 (1d3+2 impacto).",
+    "aDistancia": "Cuspe venenoso +14 (1d4+7 ácido mais veneno, alcance curto).",
+    "habilidades": [
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Veneno urticante (cego e vulnerável por 1 rodada, Fort CD 16 evita)."
+      }
+    ],
+    "atributos": {
+      "for": -3,
+      "des": 2,
+      "con": 0,
+      "int": -4,
+      "sab": 1,
+      "car": -3
+    },
+    "pericias": "Furtividade +8, Sobrevivência +8",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #203",
+    "paginaPdf": 80,
+    "nivel": 2
+  },
+  {
+    "nome": "Mineiro Meio-Orc",
+    "nd": "1/4",
+    "tipo": "Humanoide (meio-orc) Médio",
+    "pagina": 80,
+    "iniciativa": 2,
+    "percepcao": 1,
+    "sentidos": "(+3 em subterrâneo), visão no escuro",
+    "defesa": 10,
+    "fort": 2,
+    "ref": 0,
+    "von": -1,
+    "defesas": "",
+    "pv": 5,
+    "pvTexto": "5",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Arma +7 (1d6+3, x4).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 2,
+      "int": 0,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Ofício (mineiro) +4, Sobrevivência +3 (+5 em subterrâneo)",
+    "equipamento": "Picareta",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #203",
+    "paginaPdf": 80,
+    "nivel": 2
+  },
+  {
+    "nome": "Carruagem de Comando Danificada",
+    "nd": "2",
+    "tipo": "Construto Enorme",
+    "pagina": 80,
+    "iniciativa": 6,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 11,
+    "ref": 7,
+    "von": 2,
+    "defesas": "redução de corte, impacto e perfuração 5",
+    "pv": 99,
+    "pvTexto": "99",
+    "pm": 0,
+    "deslocamento": "15m (10q), sem redução por terreno difícil",
+    "corpoACorpo": "Pancada +10 (2d8+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cúpula de Proteção",
+        "acao": null,
+        "texto": "O piloto da carruagem de comando está protegido por uma cúpula protetora (como o efeito básico da magia Campo de Força). Se o campo for destruído, a carruagem usa sua próxima ação de movimento para refazê-lo."
+      },
+      {
+        "nome": "Evacuação de Emergência",
+        "acao": "Completa",
+        "texto": "Se a carruagem inicia seu turno com 20 PV ou menos, o piloto é alvo da magia Teletransporte com o aprimoramento de santuário, sem custo em PM. Em seguida, a carruagem começa a emitir um alarme agudo e fica imóvel por 2 turnos – no fim do segundo turno, ela explode, causando 3d6 pontos de dano de fogo e 3d6 pontos de dano de perfuração em todas as criaturas em alcance curto (Ref CD 20 reduz à metade). Uma palavra de comando pode impedir a explosão. e Pernas Mecânicas A carruagem recebe +5 em testes para resistir às manobras derrubar e empurrar."
+      },
+      {
+        "nome": "Piloto",
+        "acao": null,
+        "texto": "Uma carruagem é mais eficiente quando controlada por um piloto. Pilotar exige uma ação de movimento do piloto a cada rodada e permite que a carruagem use os valores de Iniciativa, Reflexos e ataque do piloto ou os seus, os que forem maiores. O piloto é considerado uma ameaça adicional para efeitos de ND."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 2,
+      "con": 6,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "Atletismo +14",
+    "equipamento": "",
+    "tesouro": "Gema de força (esta gema tem 1d4 cargas, e a empunhando você pode gastar uma ação padrão e uma carga para produzir um domo semelhante ao efeito básico da magia Campo de Força. Alternativamente, quando lança essa magia, você pode empunhá-la e usar uma carga para reduzir seu custo em –2 PM. Não pode ser fabricado. T$ 100, 1 espaço)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #203",
+    "paginaPdf": 80,
+    "nivel": 2
+  },
+  {
+    "nome": "Corvo",
+    "nd": "8",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 114,
+    "iniciativa": 13,
+    "percepcao": 9,
+    "sentidos": "visão na penumbra",
+    "defesa": 33,
+    "fort": 10,
+    "ref": 15,
+    "von": 20,
+    "defesas": "cura acelerada 20, evasão, imunidade a acertos críticos, redução de dano 5",
+    "pv": 300,
+    "pvTexto": "300",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Ataque desarmado x3 +26 (2d8+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Salvação",
+        "acao": null,
+        "texto": "Quando é reduzido a 0 PV ou menos, o corvo fica inconsciente, mas não morre, e sua cura acelerada continua funcionando normalmente."
+      },
+      {
+        "nome": "Transmitir Dor",
+        "acao": "Padrão",
+        "texto": "Uma vez por cena para cada criatura, o corvo pode tocar uma criatura adjacente que tenha sido responsável por sua morte e sofrimento. A criatura sofre 12d8 pontos de dano psíquico e fica apavorada (Von CD 26 reduz à metade e reduz a duração da condição para uma rodada)."
+      },
+      {
+        "nome": "Vingança Maldita",
+        "acao": null,
+        "texto": "O corvo recebe +1 no multiplicador de crítico e +2d8 em rolagens de dano contra criaturas que tenham sido responsáveis por sua morte e sofrimento."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 5,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Acrobacia +13, Adestramento +10, Atletismo +11, Intimidação +10",
+    "equipamento": "Casaco longo",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #203",
+    "paginaPdf": 114,
+    "nivel": 2
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "nome": "Kalshar, Filho de Kally",
+    "nd": "2",
+    "tipo": "Humanoide (kobold) Pequeno",
+    "pagina": 40,
+    "iniciativa": 5,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 2,
+    "ref": 7,
+    "von": 13,
+    "defesas": "",
+    "pv": 45,
+    "pvTexto": "45",
+    "pm": 16,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança +10 (1d6+5 mais 1d6 de fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura de Medo",
+        "acao": "Movimento",
+        "texto": "Até o fim da cena, criaturas que comecem o turno em alcance curto de Kalshar ficam abaladas (Vontade CD 18 evita). Criaturas que passem no teste ficam imunes a esta habilidade por um dia."
+      },
+      {
+        "nome": "Peste Oportunista",
+        "acao": null,
+        "texto": "Os ataques de Kalshar causam +1d4 pontos de dano contra inimigos que já sofreram dano na rodada."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Kalshar lança magias como um conjurador de 2º nível (CD 18). • Explosão de Chamas (Padrão, 2 PM) Cria um cone de 6m, e as criaturas na área sofrem 2d6 pontos de dano de fogo e ficam em chamas (Reflexos reduz o dano à metade e evita a condição). • Imagem Espelhada (Padrão, 1 PM) Kalshar cria três cópias ilusórias até o fim da cena, que fornecem +6 na Defesa dele. Cada vez que um ataque contra o kobold erra, uma cópia desaparece, reduzindo o bônus em 2. • Vitalidade Fantasma (Padrão, 1 PM) Kalshar recebe 2d10 pontos de vida temporários."
+      },
+      {
+        "nome": "Sensibilidade a Luz",
+        "acao": null,
+        "texto": "Quando exposto à luz do sol ou similar, Kalshar fica ofuscado."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 1,
+      "int": 0,
+      "sab": 2,
+      "car": 3
+    },
+    "pericias": "Intimidação +6, Misticismo +3, Religião +5",
+    "equipamento": "Lança cruel, símbolo sagrado de Kallyadranoch",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #192",
+    "paginaPdf": 40,
+    "nivel": 2
+  },
+  {
+    "nome": "Vendedito",
+    "nd": "12",
+    "tipo": "Morto-vivo Pequeno",
+    "pagina": 41,
+    "iniciativa": 20,
+    "percepcao": 12,
+    "sentidos": "visão no escuro",
+    "defesa": 44,
+    "fort": 12,
+    "ref": 26,
+    "von": 22,
+    "defesas": "evasão, imunidade a luz",
+    "pv": 600,
+    "pvTexto": "600",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Vestígio da vingança x2 +36 (4d12+12 corte mais 5d10 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Investida Errática",
+        "acao": null,
+        "texto": "Quando faz uma investida, o vendedito não precisa percorrer uma linha reta (mas ele não pode passar duas vezes pelo mesmo espaço na mesma investida)."
+      },
+      {
+        "nome": "Salto Poderoso",
+        "acao": "movimento",
+        "texto": "O vendedito salta e termina seu movimento em um espaço dentro do alcance médio. Caso termine esse movimento a 1,5 metro de um inimigo, seus ataques nessa rodada recebem os bônus de uma investida e causam +1d10 pontos de dano de trevas. Recarga (movimento)."
+      },
+      {
+        "nome": "Vestígio da Vingança",
+        "acao": null,
+        "texto": "O vendedito empunha um vestígio da vingança uma arma mágica que concede a ele os benefícios de um encanto (veja a seguir). Além disso, quando ataca com seu vestígio, o vendedito pode atacar alvos em alcance curto e seus ataques ignoram cobertura e redução de dano."
+      },
+      {
+        "nome": "Fraqueza Arcana",
+        "acao": null,
+        "texto": "Quando é alvo de uma magia Dissipar Magia, o vendedito fica debilitado por 1 turno."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 8,
+      "con": 2,
+      "int": -3,
+      "sab": 2,
+      "car": 2
+    },
+    "pericias": "Furtividade +22, Misticismo +12",
+    "equipamento": "",
+    "tesouro": "Vestígio da vingança (Misticismo CD 27 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #192",
+    "paginaPdf": 41,
+    "nivel": 2
+  }
+]

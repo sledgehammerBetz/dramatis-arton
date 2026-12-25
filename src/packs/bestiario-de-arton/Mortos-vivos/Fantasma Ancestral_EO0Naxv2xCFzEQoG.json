@@ -70,7 +70,7 @@
         "climb": 0,
         "fly": 15,
         "swim": 0,
-        "walk": 9,
+        "walk": 0,
         "hover": false,
         "unit": "m"
       },
@@ -106,7 +106,7 @@
       "origem": "",
       "divindade": "",
       "raca": "Morto-vivo",
-      "tipo": "hum",
+      "tipo": "mor",
       "biography": {
         "value": "",
         "public": ""
@@ -1579,7 +1579,7 @@
                 ""
               ],
               [
-                "-5",
+                "+0",
                 ""
               ]
             ],

@@ -1,0 +1,361 @@
+[
+  {
+    "nome": "Golem de Tharun-Kel",
+    "nd": "1",
+    "tipo": "Construto Grande",
+    "pagina": 25,
+    "iniciativa": 3,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 15,
+    "fort": 11,
+    "ref": 5,
+    "von": 0,
+    "defesas": "redução de dano 5, imunidade a eletricidade",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pancada +10 (2d8+4, mais 1d6 eletricidade).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Núcleo Relampejante",
+        "acao": null,
+        "texto": "Se o golem fosse sofrer dano de eletricidade, em vez disso ele cura PV em quantidade igual ao dano que sofreria."
+      },
+      {
+        "nome": "Runa Motora",
+        "acao": null,
+        "texto": "Um personagem pode fazer um ataque contra um ponto nervoso específico de circulação energética do golem com uma penalidade de –5, não causando dano, mas deixando-o paralisado por 1 rodada."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #25 - Campeões e Condenados",
+    "paginaPdf": 25,
+    "nivel": 1
+  },
+  {
+    "nome": "Ceret’th",
+    "nd": "5",
+    "tipo": "Espírito (elemental) Enorme",
+    "pagina": 25,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "percepção às cegas",
+    "defesa": 24,
+    "fort": 17,
+    "ref": 5,
+    "von": 11,
+    "defesas": "imunidade a acertos críticos, atordoamento, caído, cansaço, efeitos de metabolismo, eletricidade e paralisia, vulnerabilidade a ácido",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "0m (0q)",
+    "corpoACorpo": "Lufada lacerante x2 +17 (2d6 corte, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Corpo Tempestuoso",
+        "acao": null,
+        "texto": "O Ceret’th pode atravessar qualquer fresta por onde o ar passaria, pode entrar em espaços ocupados por outras criaturas e só pode ser afetado por armas metálicas e efeitos mágicos."
+      },
+      {
+        "nome": "Relâmpago Selvagem",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, o Ceret’th causa 2d8 pontos de dano de eletricidade em uma criatura em alcance médio (Ref CD 20, CD 22 para criaturas empunhando ou vestindo armaduras ou armas metálicas, reduz à metade)."
+      },
+      {
+        "nome": "Campeões e Condenados Retribuição Raivosa",
+        "acao": "Reação",
+        "texto": "Quando o coração reluzente sofre um ataque, o Ceret’th pode fazer um ataque contra um inimigo dentro de seu alcance natural."
+      },
+      {
+        "nome": "Turbilhão Bravio",
+        "acao": null,
+        "texto": "No início de cada turno do Ceret’th, todas as criaturas Grandes ou menores em alcance médio ficam caídas e são empurradas 1d6 x 1,5m na direção oposta ao elemental (Fort CD 22 evita, criaturas voadoras sofrem –5 nesse teste). Uma criatura empurrada sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arrastada."
+      },
+      {
+        "nome": "Vendaval Vivo",
+        "acao": null,
+        "texto": "O clima em uma esfera de 90m ao redor do- Ceret’th é de ventos fortes e, numa esfera de 30m, é de vendaval. Estes climas não podem ser alterados."
+      },
+      {
+        "nome": "Coração Reluzente",
+        "acao": null,
+        "texto": "Uma criatura adjacente ao Ceret’th pode gastar uma ação de movimento e fazer um teste de Atletismo (CD 20) para aproximar-se de seu núcleo, entrando no espaço da criatura. Se acertar um ataque contra o coração, causa o dobro do dano."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 3,
+      "con": 3,
+      "int": -4,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #25 - Campeões e Condenados",
+    "paginaPdf": 25,
+    "nivel": 1
+  },
+  {
+    "nome": "Proles de Ceret’th",
+    "nd": "4",
+    "tipo": "Espírito (elemental) Grande",
+    "pagina": 26,
+    "iniciativa": 9,
+    "percepcao": 2,
+    "sentidos": "percepção às cegas",
+    "defesa": 18,
+    "fort": 10,
+    "ref": 15,
+    "von": 5,
+    "defesas": "imunidade a acertos críticos, atordoamento, caído, cansaço, efeitos de metabolismo, eletricidade e paralisia, vulnerabilidade a ácido",
+    "pv": 45,
+    "pvTexto": "45",
+    "pm": 0,
+    "deslocamento": "Voo 12m (8q)",
+    "corpoACorpo": "[Bando] Lufada lacerante x2 +16 (2d6 corte, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Corpo Tempestuoso",
+        "acao": null,
+        "texto": "As proles de Ceret’th podem atravessar qualquer fresta por onde o ar passaria, podem entrar em espaços ocupados por outras criaturas e só podem ser afetados por armas metálicas e efeitos mágicos."
+      },
+      {
+        "nome": "Relâmpago Selvagem",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, as proles causam 2d8 pontos de dano de eletricidade em até duas criaturas em alcance curto (Ref CD 18, CD 20 para criaturas empunhando ou vestindo armaduras ou armas metálicas, reduz à metade)."
+      },
+      {
+        "nome": "Núcleos Reluzentes",
+        "acao": null,
+        "texto": "Uma criatura pode realizar um ataque corpo a corpo contra as proles de Ceret’th com uma penalidade de –5 para atingir seus núcleos, causando o dobro do dano."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 5,
+      "con": 1,
+      "int": -5,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #25 - Campeões e Condenados",
+    "paginaPdf": 26,
+    "nivel": 1
+  },
+  {
+    "nome": "Irina Volensk, a Centelha Furiosa",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 26,
+    "iniciativa": 5,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 6,
+    "ref": 7,
+    "von": 7,
+    "defesas": "imunidade a medo",
+    "pv": 47,
+    "pvTexto": "47",
+    "pm": 30,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Irina muda a execução dela para livre."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma maga de 5º nível (CD 18). • Campo de Força (Reação, 4 PM) Quando sofre dano, Irina recebe redução de dano 30 contra este dano. • Explosão de Chamas (Padrão, 1 PM) Criaturas num cone de 6m sofrem 4d6 pontos de dano de fogo (Ref reduz à metade). • Toque Chocante (Padrão, 5 PM) Irina dispara raios que atingem todas as criaturas em uma esfera de 6m ao seu redor, causando 4d8+4 pontos de dano de eletricidade (Fort reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": -2,
+      "des": 2,
+      "con": 1,
+      "int": 6,
+      "sab": 2,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "Baga-de-fogo x5, cetro elemental (fogo), essência de mana x5",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #25 - Campeões e Condenados",
+    "paginaPdf": 26,
+    "nivel": 1
+  },
+  {
+    "nome": "Kaellarem, o Falcão de Lamnor",
+    "nd": "2",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 26,
+    "iniciativa": 9,
+    "percepcao": 6,
+    "sentidos": "visão na penumbra",
+    "defesa": 21,
+    "fort": 4,
+    "ref": 11,
+    "von": 8,
+    "defesas": "imunidade a medo",
+    "pv": 49,
+    "pvTexto": "49",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "",
+    "aDistancia": "Arco longo +12 (1d8+9, x3).",
+    "habilidades": [
+      {
+        "nome": "Disparo Preciso",
+        "acao": null,
+        "texto": "Kaellarem pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade de –5 no teste de ataque."
+      },
+      {
+        "nome": "Evasão",
+        "acao": null,
+        "texto": "Quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, Kaellarem não sofre dano algum se passar. Ele ainda sofre dano normal se falhar no teste. Esta habilidade exige liberdade de movimentos."
+      },
+      {
+        "nome": "Marca da Presa",
+        "acao": "Movimento",
+        "texto": "Kaellarem analisa uma criatura em alcance curto. Até o fim da cena, ele recebe +1d8 em rolagens de dano contra essa criatura."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 6,
+      "con": -1,
+      "int": 1,
+      "sab": 3,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Arco longo pungente, couro batido reforçado, flechas x20, poção de Curar Ferimentos (2d8+2 PV) x2",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #25 - Campeões e Condenados",
+    "paginaPdf": 26,
+    "nivel": 1
+  },
+  {
+    "nome": "Thorgan Punho de Bronze",
+    "nd": "2",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 27,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 28,
+    "fort": 10,
+    "ref": 5,
+    "von": 6,
+    "defesas": "imunidade a medo",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada curta +10 (1d6+5, 19) e escudo pesado +10 (1d8+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Durão",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando sofre dano, Thorgan reduz esse dano à metade."
+      },
+      {
+        "nome": "Pancada Estonteante",
+        "acao": "Livre",
+        "texto": "Uma criatura atingida pelo ataque de escudo pesado de Thorgan fica desprevenida por 1 rodada."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 5,
+      "int": -1,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "Meia armadura reforçada, escudo pesado espinhoso, espada curta cruel, poção de Curar Ferimentos (2d8+2 PV) x2",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #25 - Campeões e Condenados",
+    "paginaPdf": 27,
+    "nivel": 1
+  },
+  {
+    "nome": "Selisse, a Voz de Ferro",
+    "nd": "2",
+    "tipo": "Construto Médio",
+    "pagina": 27,
+    "iniciativa": 2,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 9,
+    "ref": 4,
+    "von": 10,
+    "defesas": "imunidade a medo, RD 5",
+    "pv": 51,
+    "pvTexto": "51",
+    "pm": 25,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Maça +10 (1d10+3, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Prece de Combate",
+        "acao": "Livre, +2 PM",
+        "texto": "Quando lança uma magia divina com tempo de conjuração de uma ação padrão em si mesma, Selisse pode lançá-la como uma ação de movimento."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Arsenal de 5º nível (CD 18). • Curar Ferimentos (Padrão, 5 PM) Uma criatura em alcance curto cura 4d8+4 PV. • Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. • Escudo da Fé (Reação, 3 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +3 na Defesa por 1 turno. • Soco de Arsenal (Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+3 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": -1,
+      "con": 4,
+      "int": 0,
+      "sab": 5,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "Cota de malha reforçada, escudo leve, essência de mana x3, maça aumentada maciça, símbolo sagrado",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #25 - Campeões e Condenados",
+    "paginaPdf": 27,
+    "nivel": 1
+  }
+]

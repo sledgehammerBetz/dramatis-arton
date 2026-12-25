@@ -452,7 +452,7 @@
       "inic": {
         "value": 8,
         "atributo": "des",
-        "outros": 0,
+        "outros": 4,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -582,7 +582,7 @@
       "perc": {
         "value": 14,
         "atributo": "sab",
-        "outros": -6,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -621,7 +621,7 @@
       "refl": {
         "value": 8,
         "atributo": "des",
-        "outros": 0,
+        "outros": 4,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -660,7 +660,7 @@
       "vont": {
         "value": 26,
         "atributo": "sab",
-        "outros": 6,
+        "outros": 12,
         "treinado": true,
         "st": false,
         "pda": false,

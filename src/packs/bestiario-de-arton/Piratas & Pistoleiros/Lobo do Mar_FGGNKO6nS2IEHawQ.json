@@ -14,7 +14,7 @@
       "des": {
         "value": 0,
         "bonus": 0,
-        "base": 3,
+        "base": 7,
         "racial": 0
       },
       "con": {
@@ -66,7 +66,7 @@
         "hover": false
       },
       "defesa": {
-        "base": 51,
+        "base": 47,
         "value": 10,
         "outros": 0,
         "atributo": "des",
@@ -296,7 +296,7 @@
       "acro": {
         "value": 23,
         "atributo": "des",
-        "outros": 6,
+        "outros": 2,
         "treinado": true,
         "st": true,
         "pda": false,
@@ -452,7 +452,7 @@
       "inic": {
         "value": 23,
         "atributo": "des",
-        "outros": 6,
+        "outros": 2,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -582,7 +582,7 @@
       "perc": {
         "value": 16,
         "atributo": "sab",
-        "outros": 2,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -595,7 +595,7 @@
       "pilo": {
         "value": 23,
         "atributo": "des",
-        "outros": 6,
+        "outros": 2,
         "treinado": true,
         "st": false,
         "pda": true,
@@ -608,7 +608,7 @@
       "pont": {
         "value": 0,
         "atributo": "des",
-        "outros": 0,
+        "outros": -4,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -621,7 +621,7 @@
       "refl": {
         "value": 0,
         "atributo": "des",
-        "outros": 19,
+        "outros": 15,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -1022,7 +1022,7 @@
                 ""
               ],
               [
-                "+35",
+                "+37",
                 ""
               ]
             ],

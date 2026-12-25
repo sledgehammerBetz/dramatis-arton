@@ -1,0 +1,205 @@
+[
+  {
+    "nome": "Glop de Óleo",
+    "nd": "1/2",
+    "tipo": "Monstro Pequeno",
+    "pagina": 57,
+    "iniciativa": 0,
+    "percepcao": 0,
+    "sentidos": "percepção às cegas",
+    "defesa": 13,
+    "fort": 3,
+    "ref": 5,
+    "von": -4,
+    "defesas": "imunidade a fogo",
+    "pv": 15,
+    "pvTexto": "15",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pancada +9 (1d6+3, mais 1d6 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "CORPO COMBUSTÍVEL",
+        "acao": "REAÇÃO",
+        "texto": "Quando for alvo de um efeito que cause dano de fogo, mesmo sem sofrer dano, o glop de óleo fica em chamas e, quando acerta um ataque em uma criatura, ela também fica em chamas."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 1,
+      "int": -4,
+      "sab": 1,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #233",
+    "paginaPdf": 57,
+    "nivel": 2
+  },
+  {
+    "nome": "Glop de Óleo",
+    "nd": "1/2",
+    "tipo": "Construto Grande",
+    "pagina": 57,
+    "iniciativa": 0,
+    "percepcao": 0,
+    "sentidos": "percepção às cegas",
+    "defesa": 16,
+    "fort": 11,
+    "ref": 0,
+    "von": 5,
+    "defesas": "redução de dano 5",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "3m (2q)",
+    "corpoACorpo": "Pancada +9 (1d6+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "AGARRAR APRIMORADO",
+        "acao": "LIVRE",
+        "texto": "Pancada (teste +11)."
+      },
+      {
+        "nome": "CONSTRIÇÃO",
+        "acao": "LIVRE",
+        "texto": "No início de cada um de seus turnos, o braço mecânico causa 2d6+4 pontos de dano de impacto em cada criatura que esteja agarrando."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": -2,
+      "con": 4,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #233",
+    "paginaPdf": 57,
+    "nivel": 2
+  },
+  {
+    "nome": "Axel",
+    "nd": "4",
+    "tipo": "Construto Médio",
+    "pagina": 57,
+    "iniciativa": 4,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 15,
+    "ref": 5,
+    "von": 10,
+    "defesas": "imunidade a fogo",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Duas pancadas +14 (2d6+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "COMBATENTE MISERICORDIOSO",
+        "acao": null,
+        "texto": "Todo o dano causado por Axel é não letal."
+      },
+      {
+        "nome": "FONTE ELEMENTAL DO FOGO",
+        "acao": null,
+        "texto": "Quando for alvo de um efeito que cause dano de fogo, mesmo sem sofrer dano, Axel cura PV em quantidade igual à metade ND 1 do dano que sofreria se não fosse imune."
+      },
+      {
+        "nome": "PANCADA ATORDOANTE",
+        "acao": null,
+        "texto": "Uma criatura que sofra dano da pancada de Axel fica atordoada (Fort CD 18 evita). Uma criatura só pode ser atordoada por essa habilidade uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 0,
+      "con": 4,
+      "int": 3,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Conhecimento +7, Misticismo +7, Intuição +5, Ofício (artesão) +7",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #233",
+    "paginaPdf": 57,
+    "nivel": 2
+  },
+  {
+    "nome": "Kharad Mecanizado",
+    "nd": "4",
+    "tipo": "Construto Grande",
+    "pagina": 58,
+    "iniciativa": 2,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 10,
+    "ref": 4,
+    "von": 16,
+    "defesas": "redução de dano 5",
+    "pv": 100,
+    "pvTexto": "100",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pancada +14 (2d8+5, mais 1d6 eletricidade).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "LIBERAR VAPOR",
+        "acao": "MOVIMENTO",
+        "texto": "Kharad mecanizado cria uma nuvem de vapor (uma esfera de 6m de raio), onde criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total. Um vento forte dispersa a nuvem em 4 rodadas e um vendaval a dispersa em 1 rodada."
+      },
+      {
+        "nome": "MARCHA DO PROGRESSO",
+        "acao": "COMPLETA",
+        "texto": "Kharad mecanizado percorre até o dobro do seu deslocamento, golpeando todas as criaturas em seu caminho. Ele faz um único teste de ataque corpo a corpo e compara com a Defesa de cada criatura nos espaços por onde passou."
+      },
+      {
+        "nome": "PULSO ELÉTRICO",
+        "acao": "PADRÃO",
+        "texto": "Todas as criaturas em alcance curto de Kharad Mecanizado sofrem 3d6+3 pontos de dano de eletricidade e ficam ofuscadas por uma rodada (Fort reduz o dano à metade e evita a condição). Criaturas na área que estiverem usando armaduras de metal (ou carregando muito metal, a critério do mestre) sofrem –5 no teste de resistência. Recarga (movimento)."
+      },
+      {
+        "nome": "SENSORES",
+        "acao": null,
+        "texto": "Kharad está permanentemente sob o efeito básico da magia Visão da Verdade."
+      },
+      {
+        "nome": "TREMOR",
+        "acao": "PADRÃO",
+        "texto": "Kharad Mecanizado faz um único teste da manobra derrubar contra todas as criaturas adjacentes a ele. Cada criatura deve fazer um teste oposto de manobra, ou sofrer os efeitos de derrubar."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": -2,
+      "con": 5,
+      "int": 6,
+      "sab": 2,
+      "car": 1
+    },
+    "pericias": "Atletismo +8, Conhecimento +10, Misticismo +10, Ofício (artesão, armeiro, engenhoqueiro) +12, Pilotagem +8",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #233",
+    "paginaPdf": 58,
+    "nivel": 2
+  }
+]

@@ -66,7 +66,7 @@
         "hover": false
       },
       "defesa": {
-        "base": 39,
+        "base": 36,
         "value": 10,
         "outros": 0,
         "atributo": "des",
@@ -322,7 +322,7 @@
       "atle": {
         "value": 12,
         "atributo": "for",
-        "outros": 0,
+        "outros": -1,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -465,7 +465,7 @@
       "inti": {
         "value": 31,
         "atributo": "car",
-        "outros": 5,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -634,7 +634,7 @@
       "reli": {
         "value": 31,
         "atributo": "sab",
-        "outros": 5,
+        "outros": -4,
         "treinado": true,
         "st": true,
         "pda": false,

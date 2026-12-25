@@ -1,0 +1,200 @@
+[
+  {
+    "nome": "Enxame de Armas",
+    "nd": "4",
+    "tipo": "Construto Grande",
+    "pagina": 76,
+    "iniciativa": 6,
+    "percepcao": 4,
+    "sentidos": "percepção às cegas",
+    "defesa": 22,
+    "fort": 15,
+    "ref": 10,
+    "von": 5,
+    "defesas": "redução de dano 5",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "voo 9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ENXAME",
+        "acao": null,
+        "texto": "O enxame de armas é um aglomerado de objetos animados que agem em conjunto. Ele pode entrar no espaço ocupado por um personagem e, no fim de seu turno, causa 1d10 pontos de dano de corte, 1d6 pontos de dano de perfuração e 1d8 pontos de dano de impacto a qualquer personagem em seu espaço, automaticamente. O enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofrem 50% a mais de dano de efeitos de área, como Bola de Fogo. Além disso, sofre apenas metade do dano de ataques com armas. Estar dentro do enxame conta como condição ruim para lançar magias."
+      },
+      {
+        "nome": "APARAR",
+        "acao": "REAÇÃO",
+        "texto": "Uma vez por rodada, quando é alvo de um ataque corpo a corpo, o enxame de arma pode fazer um teste de ataque e subtrair seu resultado do dano causado pelo ataque (teste +16)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 2,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Dobro (apenas armas)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #227",
+    "paginaPdf": 76,
+    "nivel": 2
+  },
+  {
+    "nome": "Tropa de Mortos",
+    "nd": "5",
+    "tipo": "Morto-vivo Grande",
+    "pagina": 77,
+    "iniciativa": 9,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 24,
+    "fort": 6,
+    "ref": 11,
+    "von": 16,
+    "defesas": "redução de corte, frio e perfuração 5",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa x2 +20 (4d8+18, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "BANDO",
+        "acao": null,
+        "texto": "A tropa de mortos é formada por um grupo de esqueletos. Se um ataque da tropa exceder a Defesa do Inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque da tropa errar, ele ainda causa metade do dano. A falange é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área, como Bola de Fogo. Um personagem com poder Trespassar que acerte a tropa pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 3,
+      "con": 0,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "Escudo pesado, espada longa",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #227",
+    "paginaPdf": 77,
+    "nivel": 2
+  },
+  {
+    "nome": "Inumano",
+    "nd": "6",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 77,
+    "iniciativa": 7,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 26,
+    "fort": 17,
+    "ref": 12,
+    "von": 7,
+    "defesas": "imunidade a frio",
+    "pv": 48,
+    "pvTexto": "48",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa x2 +24 (2d8+9, 19, mais 2d12 trevas).",
+    "aDistancia": "Azagaia +24 (2d6+9, mais 2d12 trevas).",
+    "habilidades": [
+      {
+        "nome": "DRENAR ENERGIA",
+        "acao": null,
+        "texto": "Uma criatura viva que sofra dano de trevas do inumano combatente sofre uma penalidade cumulativa de −1 em testes de perícia (Fort CD 22 evita). Se acumular uma penalidade igual ou maior que seu próprio nível, a criatura morre e se transforma em um inumano sob controle do mestre. Esta penalidade pode ser removida de uma criatura viva com descanso ou com efeitos mágicos capazes de remover qualquer condição de metabolismo (cada dia de descanso ou efeito mágico diminui a penalidade em 1)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 1,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +8, Furtividade +4, Guerra +5, Intimidação +6",
+    "equipamento": "Azagaia x3, escudo pesado, espada longa, meia armadura",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #227",
+    "paginaPdf": 77,
+    "nivel": 2
+  },
+  {
+    "nome": "Lynel",
+    "nd": "12",
+    "tipo": "Monstro Enorme",
+    "pagina": 100,
+    "iniciativa": 18,
+    "percepcao": 16,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 43,
+    "fort": 26,
+    "ref": 20,
+    "von": 12,
+    "defesas": "redução de ácido, eletricidade, fogo e frio 10",
+    "pv": 600,
+    "pvTexto": "600",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Armamento Lynel x2 (veja a seguir) +36 e Mordida +36 (4d10+25, 19).",
+    "aDistancia": "Arco de guerra +32 x2 (4d12+25, x3).",
+    "habilidades": [
+      {
+        "nome": "ARMAMENTO LYNEL",
+        "acao": null,
+        "texto": "O Lynel possui uma das armas abaixo: • Espada bastarda e escudo: (5d10+27, 19/x3). Uma vez por rodada, ao acertar um alvo, o Lynel pode fazer uma manobra de combate como ação livre com ele (teste +36). • Alabarda: (5d10+27, x4). Quando acerta um ataque, o alvo é empurrado 3m na direção oposta ao Lynel e fica caído (Fortitude ou Reflexos DT 33 evita). • Machado de guerra: (5d12+27, x4). Uma vez por rodada, ao acertar um ataque, o Lynel pode fazer um único ataque adicional com o machado contra outro alvo no alcance. • Tacape: (6d10+27, x4). Quando acerta um ataque, o alvo fica atordoado (Reflexos DT 33 evita)."
+      },
+      {
+        "nome": "BRADO INDOMÁVEL",
+        "acao": "PADRÃO",
+        "texto": "Se o Lynel ainda não tiver sido alvo da ação agredir, ele emite um rugido ameaçador que deixa todos os oponentes em alcance curto apavorados por 1d4+1 rodadas (Vontade CD 33 muda para abalado). Medo."
+      },
+      {
+        "nome": "COICE OPORTUNO",
+        "acao": "REAÇÃO",
+        "texto": "Uma vez por rodada, quando uma criatura erra um ataque corpo a corpo contra o Lynel por 5 ou mais, ele causa 4d8+25 pontos de dano de impacto na criatura (Reflexos CD 33 evita). Se a criatura estava se beneficiando de flanquear o Lynel, ela é considerada desprevenida contra esse golpe."
+      },
+      {
+        "nome": "INVESTIDA GALOPANTE",
+        "acao": "COMPLETA",
+        "texto": "O Lynel faz uma investida. Ele pode passar pelo espaço ocupado por criaturas menores que ele, pode continuar se movendo depois do ataque e, se acertar, causa +4d10 pontos de dano. Criaturas no caminho percorrido Spoiler: ele bloqueou pelo Lynel sofrem 1d12+10 pontos de dano de impacto e ficam caídas (Reflexos CD 33 evita)."
+      },
+      {
+        "nome": "GARRAS",
+        "acao": null,
+        "texto": "Caso seja desarmado, o Lynel pode continuar atacando com duas garras +36 (4d8+25, 19) e com sua mordida."
+      },
+      {
+        "nome": "SOPRO",
+        "acao": "PADRÃO",
+        "texto": "Todas as criaturas em um cone de 12m sofrem 14d12 pontos de dano de fogo e ficam em chamas (Reflexos CD 33 reduz o dano à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 8,
+      "con": 8,
+      "int": -1,
+      "sab": 5,
+      "car": -2
+    },
+    "pericias": "Atletismo +22, Intimidação +14, Sobrevivência +20",
+    "equipamento": "Arco de guerra (Heróis de Arton, p. 216) e um entre: alabarda atroz maciça, machado de guerra atroz maciço, tacape atroz maciço ou espada bastarda atroz maciça e escudo pesado reforçado",
+    "tesouro": "Metade. ■",
+    "avisos": [],
+    "fonte": "Dragão Brasil #227",
+    "paginaPdf": 100,
+    "nivel": 2
+  }
+]

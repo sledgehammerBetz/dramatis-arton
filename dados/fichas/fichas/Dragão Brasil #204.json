@@ -1,0 +1,121 @@
+[
+  {
+    "nome": "Motor Elemental",
+    "nd": "2",
+    "tipo": "Construto Grande",
+    "pagina": 75,
+    "iniciativa": 1,
+    "percepcao": 1,
+    "sentidos": "percepção às cegas",
+    "defesa": 17,
+    "fort": 13,
+    "ref": 7,
+    "von": 2,
+    "defesas": "",
+    "pv": 49,
+    "pvTexto": "49",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas pancadas +10 (1d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Forma Elemental",
+        "acao": "Livre",
+        "texto": "No início de seu turno, o motor elemental muda de uma das formas elementais abaixo para outra. O construto não pode mudar para uma forma já assumida, até ter mudado para todas as outras. • Forma da Água O motor recebe imunidade a frio e vulnerabilidade a fogo, seus ataques corpo a corpo causam +1d6 de frio e o halo elemental causa dano de frio. • Forma do Ar O motor recebe imunidade a eletricidade e vulnerabilidade a ácido, seus ataques corpo a corpo causam +1d6 de eletricidade e o halo elemental causa dano de eletricidade. • Forma do Fogo O motor recebe imunidade a fogo e vulnerabilidade a frio, seus ataques corpo a corpo causam +1d6 de fogo e o halo elemental causa dano de fogo. • Forma da Luz O motor recebe imunidade a luz e vulnerabilidade a trevas, seus ataques corpo a corpo causam +1d6 de luz e o halo elemental causa dano de luz. • Forma da Terra O motor recebe imunidade a ácido e vulnerabilidade a eletricidade, seus ataques corpo a corpo causam +1d6 de ácido e o halo elemental causa dano de ácido. • Forma das Trevas O motor recebe imunidade a trevas e vulnerabilidade a luz, seus ataques corpo a corpo causam +1d6 de trevas e o halo elemental causa dano de trevas."
+      },
+      {
+        "nome": "Halo Elemental",
+        "acao": null,
+        "texto": "Criaturas que comecem o turno em alcance curto do motor elemental sofrem 1d6 pontos de dano de acordo com a forma elemental (veja acima). Além disso, uma criatura que sofra dano sofre um efeito adicional conforme o tipo de dano. Ácido, vulnerável por 1 rodada; eletricidade, ofuscado por 1 rodada; fogo, fica em chamas; frio, lento por 1 rodada; luz, cego por 1 rodada; trevas, enjoado por 1 rodada (Ref CD 18 reduz o dano à metade e evita a condição)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": -1,
+      "con": 3,
+      "int": null,
+      "sab": 0,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão, mais ferro elemental (CD 17 para extrair, reduz em 1 PM o custo para fabricar um item com o encanto congelante, corrosiva, elétrica, flamejante ou tumular)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #204",
+    "paginaPdf": 75,
+    "nivel": 2
+  },
+  {
+    "nome": "Sun Wukong",
+    "nd": "S",
+    "tipo": "Espírito Médio",
+    "pagina": 95,
+    "iniciativa": 33,
+    "percepcao": 20,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 65,
+    "fort": 22,
+    "ref": 36,
+    "von": 30,
+    "defesas": "imunidade a efeitos de movimento e de metamorfose, redução de dano 30, resistência a magia +6",
+    "pv": 2500,
+    "pvTexto": "2.500",
+    "pm": 128,
+    "deslocamento": "15m (10q), escalada 15m, voo 24m",
+    "corpoACorpo": "Bastão Mágico x2 +60 (12d12+80).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Girar Bastão",
+        "acao": "Padrão",
+        "texto": "Sun Wukong gira seu bastãocobrindo um raio de 90m ao seu redor. Criaturas na área sofrem 12d12+80 pontos de dano de impacto e ficam caídas (Ref CD 51 reduz à metade e evita a condição). Recarga (movimento)."
+      },
+      {
+        "nome": "Golpe Avassalador",
+        "acao": "Livre",
+        "texto": "Quando faz um acerto crítico com seu bastão, Sun Wukong arremessa a vítima 1d6 x 1,5m em uma direção à escolha dele (Fort CD 51 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada."
+      },
+      {
+        "nome": "Matreiro",
+        "acao": null,
+        "texto": "Sun Wukong é imune a manobras de combate e não pode ser flanqueado, a menos que esteja desprevenido. Ele também está sob efeito permanente de Visão da Verdade."
+      },
+      {
+        "nome": "Salto Símio",
+        "acao": "Movimento",
+        "texto": "Sun Wukong salta 60m para um espaço desocupado em qualquer direção."
+      },
+      {
+        "nome": "Setenta e Duas Formas",
+        "acao": "Completa",
+        "texto": "Sun Wukong se transforma em outra criatura, como a magia Metamorfose (mas sem limitação de tamanho). e"
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando Sun Wukong faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um feiticeiro de 20º nível (CD 51, limite de PM 20). Além das magias listadas, ele pode lançar qualquer magia de transmutação ou ilusão. • Bola de Fogo (Padrão, 11 PM) Sun Wukong causa 15d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 11 PM) Quando sofre dano, Sun Wukong recebe redução de dano 70 contra esse dano. • Imagem Espelhada (Padrão, 8 PM) Seis cópias ilusórias de Sun Wukong surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra Sun Wukong, uma das cópias desaparece e o bônus na Defesa diminui em 2, mas a criatura atacante fica ofuscada por 1 rodada. • Primor Atlético (Padrão, 4 PM) Até o fim da cena, o deslocamento de Sun Wukong muda para 24m, ele recebe +10 em Atletismo e quando faz testes de perícias baseadas em Força, Destreza e Constituição (exceto testes de ataque e resistência) rola dois dados e usa o melhor. • Relâmpago (Padrão, 14 PM) Sun Wukong causa 14d8 pontos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) Sun Wukong pode executar uma ação padrão adicional por turno."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 12,
+      "con": 12,
+      "int": 8,
+      "sab": 4,
+      "car": 8
+    },
+    "pericias": "Acrobacia +28, Atletismo +31, Enganação +29, Furtividade +28, Misticismo +24, Sobrevivência +20",
+    "equipamento": "Bastão Mágico, Nuvem Voadora",
+    "tesouro": "Triplo",
+    "avisos": [],
+    "fonte": "Dragão Brasil #204",
+    "paginaPdf": 95,
+    "nivel": 2
+  }
+]

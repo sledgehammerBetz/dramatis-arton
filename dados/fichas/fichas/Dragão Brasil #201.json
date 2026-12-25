@@ -1,0 +1,730 @@
+[
+  {
+    "nome": "Banguela",
+    "nd": "7",
+    "tipo": "Monstro (dragão) Grande",
+    "pagina": 34,
+    "iniciativa": 15,
+    "percepcao": 10,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 31,
+    "fort": 14,
+    "ref": 20,
+    "von": 7,
+    "defesas": "imunidade a dano de luz, redução de dano 10, resistência a magia +3, vulnerabilidade a trevas",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +25 (2d6+14, 19) e duas garras +25 (1d8+14, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Fúria da Noite",
+        "acao": null,
+        "texto": "Enquanto está voando, Banguela rola dois dados e escolhe o melhor ao fazer testes de ataque e testes de resistência."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 24 reduz à metade e evita a condição). Cada vez que rolar o valor máximo em um dado do sopro, role um dado extra e some ao dano total do sopro. Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 7,
+      "con": 6,
+      "int": 0,
+      "sab": 2,
+      "car": 2
+    },
+    "pericias": "Acrobacia +20",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 34,
+    "nivel": 2
+  },
+  {
+    "nome": "Dragão Branco de Olhos Azuis",
+    "nd": "13",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 35,
+    "iniciativa": 13,
+    "percepcao": 13,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 44,
+    "fort": 26,
+    "ref": 13,
+    "von": 20,
+    "defesas": "imunidade a dano de luz, redução de dano 10, resistência a magia +3, vulnerabilidade a trevas",
+    "pv": 650,
+    "pvTexto": "650",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (18q)",
+    "corpoACorpo": "Mordida +37 (4d10+31, 18) e duas garras +37 (3d10+31, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 35 evita."
+      },
+      {
+        "nome": "Azul no Olhar",
+        "acao": null,
+        "texto": "Caso o dragão branco de olhos azuis seja parceiro ou familiar de uma criatura treinada em Jogatina e seja capaz de lançar magias arcanas, essa criatura passa a ter olhos azuis, soma sua Sabedoria nos pontos de mana e recebe +4 em Jogatina e Percepção."
+      },
+      {
+        "nome": "Luz Verdadeira",
+        "acao": "Padrão",
+        "texto": "Uma criatura em alcance médio recupera 8d8+4 pontos de vida e é curada de qualquer condição. Luz. Recarga (usar Raio Explosivo da Destruição)."
+      },
+      {
+        "nome": "Raio Explosivo de Destruição",
+        "acao": "Padrão",
+        "texto": "Criaturas em um cone de 18m sofrem 12d12 pontos de dano de luz e ficam cegas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). Uma criatura só pode ficar cega devido a esse efeito uma vez por cena. Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 0,
+      "con": 8,
+      "int": 4,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "Conhecimento +16, Jogatina +22, Misticismo +22",
+    "equipamento": "",
+    "tesouro": "A Pedra Branca das Lendas (veja a seguir)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 35,
+    "nivel": 2
+  },
+  {
+    "nome": "Dragonite",
+    "nd": "11",
+    "tipo": "Monstro (dragão) Médio",
+    "pagina": 36,
+    "iniciativa": 22,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 41,
+    "fort": 11,
+    "ref": 18,
+    "von": 24,
+    "defesas": "redução de ácido 20, redução de fogo 20, vulnerabilidade a frio",
+    "pv": 550,
+    "pvTexto": "550",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 27m (18q)",
+    "corpoACorpo": "Pancada x2 +34 (4d12+10) e duas asas +34 (4d8+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dança do Dragão",
+        "acao": "Movimento",
+        "texto": "Dragonite recupera 5d12 pontos de vida e, até o final da rodada, rola 2d20 e escolhe o melhor resultado sempre que faz um teste de ataque. Recarga (obter um acerto crítico)."
+      },
+      {
+        "nome": "Hiper Raio",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em uma linha de 15 metros sofrem 12d12 pontos de dano de essência (Ref CD 31 reduz à metade). Recarga (usar Dança do Dragão)."
+      },
+      {
+        "nome": "Multiescama",
+        "acao": null,
+        "texto": "Todo dano causado a dragonite enquanto ele está com todos os seus pontos de vida é reduzido pela metade."
+      },
+      {
+        "nome": "Velocidade Extrema",
+        "acao": null,
+        "texto": "Se Dragonite for o primeiro a agir em combate, ele recebe uma ação padrão adicional. Além disso, durante viagens (Tormenta20, p. 270) seu deslocamento é multiplicado por dez."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 2,
+      "con": 6,
+      "int": 2,
+      "sab": 2,
+      "car": 2
+    },
+    "pericias": "Sobrevivência +10",
+    "equipamento": "",
+    "tesouro": "Padrão e uma peça de couro de dragão (CD 26 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 36,
+    "nivel": 2
+  },
+  {
+    "nome": "Falkor",
+    "nd": "15",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 37,
+    "iniciativa": 12,
+    "percepcao": 22,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 52,
+    "fort": 22,
+    "ref": 15,
+    "von": 28,
+    "defesas": "imunidade a dano de luz, vulnerabilidade a trevas",
+    "pv": 800,
+    "pvTexto": "800",
+    "pm": 99,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +44 (4d12+40, 17) e duas garras +44 (3d12+40, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 40 evita."
+      },
+      {
+        "nome": "Golpe de Sorte",
+        "acao": null,
+        "texto": "Quando obtém um acerto crítico, Falkor recupera 12 PM."
+      },
+      {
+        "nome": "Sopro de Nada",
+        "acao": "Padrão, 10 PM",
+        "texto": "Todas as criaturas em uma linha de 15m curam 16d12 pontos de vida e uma condição à escolha de Falkor. Mortos-vivos sofrem 16d12 pontos de dano de luz (Ref CD 40 reduz à metade). Alternativamente, Falkor pode soprar em si mesmo e curar 16d12 pontos de vida. Recarga (movimento)."
+      },
+      {
+        "nome": "Sorte Ilimitada",
+        "acao": "Reação, 3 PM",
+        "texto": "Falkor pode rolar novamente qualquer dado rolado ou forçar qualquer criatura em alcance longo a rolar novamente um dado rolado. Caso não goste do segundo resultado, Falkor pode usar essa habilidade novamente, até obter um resultado que aceite."
+      }
+    ],
+    "atributos": {
+      "for": 13,
+      "des": 1,
+      "con": 10,
+      "int": 6,
+      "sab": 6,
+      "car": 6
+    },
+    "pericias": "Diplomacia +22, Intimidação +22, Intuição +22, Misticismo +22",
+    "equipamento": "",
+    "tesouro": "Triplo e 4 peças de couro de dragão (CD 30 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 37,
+    "nivel": 2
+  },
+  {
+    "nome": "Haku",
+    "nd": "9",
+    "tipo": "Espírito Grande",
+    "pagina": 38,
+    "iniciativa": 12,
+    "percepcao": 16,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 34,
+    "fort": 15,
+    "ref": 9,
+    "von": 21,
+    "defesas": "imunidade a efeitos de metabolismo, eletricidade e medo, redução de dano 5, resistência à magia +2, vulnerabilidade a ácido",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 36m (24q)",
+    "corpoACorpo": "Mordida +29 (4d10+20, 18) e duas garras +29 (3d10+20, 18)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Metamorfose Celestial",
+        "acao": "Completa",
+        "texto": "Haku pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Entretanto, por enquanto, a única forma que se sente confortável em assumir é a de um menino humano."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 2,
+      "con": 6,
+      "int": 2,
+      "sab": 4,
+      "car": 5
+    },
+    "pericias": "Conhecimento +16, Diplomacia +19, Intuição +19, Misticismo +16, Religião +16",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 38,
+    "nivel": 2
+  },
+  {
+    "nome": "Harle",
+    "nd": "15",
+    "tipo": "Monstro (dragão) Médio",
+    "pagina": 39,
+    "iniciativa": 20,
+    "percepcao": 22,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 52,
+    "fort": 22,
+    "ref": 15,
+    "von": 28,
+    "defesas": "imunidade a dano de trevas, vulnerabilidade a luz",
+    "pv": 800,
+    "pvTexto": "800",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +44 (4d12+40, 17) e duas garras +44 (3d12+40, 17).",
+    "aDistancia": "Carta arremessada x4 +44 (3d10+16 perfuração e 4d6 trevas).",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 40 evita."
+      },
+      {
+        "nome": "Brilho da Lua",
+        "acao": "Padrão",
+        "texto": "Harle escolhe até oito criaturas em alcance médio. Ela e essas criaturas recebem redução de dano 30 até o final da cena. Recarga (completar um descanso)."
+      },
+      {
+        "nome": "Lunarética",
+        "acao": "Completa",
+        "texto": "Harle causa um eclipse localizado. Quaisquer criaturas escolhidas em alcance longo sofrem 28d6 pontos de dano de trevas e ficam debilitadas por 1d4 rodadas. Recarga (completar um descanso)."
+      },
+      {
+        "nome": "Raios da Lua",
+        "acao": "Padrão",
+        "texto": "Harle faz um ataque com carta arremessada contra todos os alvos escolhidos dentro do alcance médio. Esses ataques ignoram camuflagem e cobertura. Recarga (completar um descanso)."
+      },
+      {
+        "nome": "Forma Verdadeira",
+        "acao": null,
+        "texto": "Harle só pode usar seus ataques corpo a corpo, sua Aura Aterradora e seu Sopro em sua forma verdadeira. Como prefere se manter discreta, raramente o faz."
+      }
+    ],
+    "atributos": {
+      "for": 13,
+      "des": 8,
+      "con": 8,
+      "int": 6,
+      "sab": 6,
+      "car": 8
+    },
+    "pericias": "Enganação +26, Intimidação +22, Intuição +22, Misticismo +22",
+    "equipamento": "",
+    "tesouro": "Triplo, 4 peças de couro de dragão (CD 30 para extrair) e Lentes da Lua",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 39,
+    "nivel": 2
+  },
+  {
+    "nome": "Jaguadarte",
+    "nd": "12",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 40,
+    "iniciativa": 15,
+    "percepcao": 15,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 43,
+    "fort": 18,
+    "ref": 24,
+    "von": 11,
+    "defesas": "imunidade a fogo, redução de dano 10, vulnerabilidade a frio",
+    "pv": 543,
+    "pvTexto": "543",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 12m (8q), natação 12m (8q), voo 24m (18q)",
+    "corpoACorpo": "Duas garras +37 (7d8+7, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Olho de Fogo",
+        "acao": "Padrão",
+        "texto": "Uma criatura em alcance médio sofre 24d12 pontos de dano de fogo (Ref CD 35 reduz à metade). Recarga (usar Sorrelfiflar)."
+      },
+      {
+        "nome": "Riso Louco",
+        "acao": "Movimento",
+        "texto": "Todas as criaturas em alcance médio capazes de ouvir o Jaguadarte sofrem 28d4 pontos de dano psíquico e ficam confusas (Von CD 35 anula)."
+      },
+      {
+        "nome": "Sorrelfiflar",
+        "acao": null,
+        "texto": "Se o Jaguadarte acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 10d8+35 pontos de dano. Esse dano extra ignora redução de dano, mas não imunidade."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 1,
+      "con": 5,
+      "int": -2,
+      "sab": -2,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Dobro mais três peças de couro de dragão (CD 27 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 40,
+    "nivel": 2
+  },
+  {
+    "nome": "Lockheed",
+    "nd": "7",
+    "tipo": "Monstro (dragão) Minúsculo",
+    "pagina": 41,
+    "iniciativa": 11,
+    "percepcao": 11,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 31,
+    "fort": 12,
+    "ref": 9,
+    "von": 20,
+    "defesas": "imunidade a fogo, redução de ácido 20, redução de dano 10, vulnerabilidade a frio",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "6m (4q), voo 12m (18q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Inimigo da Ninhada",
+        "acao": null,
+        "texto": "O sopro de Lockheed causa dano dobrado contra bandos e enxames."
+      },
+      {
+        "nome": "Omnilíngue Lockheed",
+        "acao": null,
+        "texto": "é capaz de entender todos os idiomas, mas não é capaz de falar normalmente. Uma vez por cena ele pode dizer uma palavra."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 12m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 25 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 2,
+      "con": 6,
+      "int": 2,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Diplomacia +13, Intuição +11",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 41,
+    "nivel": 2
+  },
+  {
+    "nome": "Shou Lao",
+    "nd": "11",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 43,
+    "iniciativa": 10,
+    "percepcao": 20,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 42,
+    "fort": 24,
+    "ref": 11,
+    "von": 20,
+    "defesas": "imunidade a fogo, redução de dano 10, resistência a magia +3, vulnerabilidade a frio",
+    "pv": 616,
+    "pvTexto": "616",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (18q)",
+    "corpoACorpo": "Mordida +34 (4d10+25, 18) e duas garras +34 (3d10+25, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 32 evita."
+      },
+      {
+        "nome": "Cicatriz de Quan-St’ar",
+        "acao": null,
+        "texto": "Se Shou Lao estiver com metade ou menos de seus pontos de vida, seu corpo começa a arder em chamas e revela a cicatriz pode onde o guerreiro Quan-St’ar arrancou seu coração (uma marca no formato de um dragão). Enquanto a cicatriz estiver visível, um personagem pode tentar usar seu próprio corpo para cobri-la. Se fizer isso por três rodadas consecutivas, o personagem reduz os PV de Shou Lao a zero e o dragão desmaia. Manter a cicatriz coberta exige vencer um teste de agarrar contra Shou Lao (teste +39) a cada rodada. Entretanto, o personagem sofre 6d6 pontos de dano de fogo por rodada em que estiver cobrindo a cicatriz desta forma."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Criaturas em um cone de 18m sofrem 12d12 pontos de dano de fogo e ficam em chamas (Ref CD 32 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 11,
+      "des": 1,
+      "con": 8,
+      "int": 2,
+      "sab": 2,
+      "car": 2
+    },
+    "pericias": "Conhecimento +15, Misticismo +20",
+    "equipamento": "",
+    "tesouro": "O Coração Derretido de Shou Lao",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 43,
+    "nivel": 2
+  },
+  {
+    "nome": "Spyro",
+    "nd": "8",
+    "tipo": "Monstro (dragão) Pequeno",
+    "pagina": 44,
+    "iniciativa": 8,
+    "percepcao": 8,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 31,
+    "fort": 14,
+    "ref": 20,
+    "von": 7,
+    "defesas": "imunidade a fogo, vulnerabilidade a frio",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +26 (2d6+14, 19) e duas garras +26 (1d8+14, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cabeçada",
+        "acao": null,
+        "texto": "Quando faz uma investida, Spyro pode atacar com uma cabeçada no lugar de seu ataque normal. A cabeçada usa as mesmas estatísticas da mordida, mas causa 4d6+14 pontos de dano de impacto em vez do dano normal. Uma criatura atingida fica atordoada por 1d4 rodadas (Fort CD 26 evita; a vítima sofre –5 no teste de Fortitude se a cabeçada foi um acerto crítico)."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 26 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 4,
+      "con": 6,
+      "int": 0,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 44,
+    "nivel": 2
+  },
+  {
+    "nome": "Recruta Legionário",
+    "nd": "1/2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 73,
+    "iniciativa": 2,
+    "percepcao": 1,
+    "sentidos": "faro",
+    "defesa": 15,
+    "fort": 5,
+    "ref": 0,
+    "von": 3,
+    "defesas": "",
+    "pv": 9,
+    "pvTexto": "9",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança +7 (1d6+3) e chifres +7 (1d6+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o recruta fica abalado."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 2,
+      "int": 0,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Couro batido, escudo leve, lança",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 73,
+    "nivel": 2
+  },
+  {
+    "nome": "Decúria de Recrutas",
+    "nd": "2",
+    "tipo": "Humanoide (minotauro) Grande",
+    "pagina": 73,
+    "iniciativa": 2,
+    "percepcao": 1,
+    "sentidos": "faro",
+    "defesa": 22,
+    "fort": 5,
+    "ref": 0,
+    "von": 3,
+    "defesas": "",
+    "pv": 25,
+    "pvTexto": "25",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "[Bando] Lanças +14 (1d6+3) e chifres +14 (1d6+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), a decúria fica abalada."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 2,
+      "int": 0,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Couro batido, escudo leve, lança",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 73,
+    "nivel": 2
+  },
+  {
+    "nome": "Magnus de Tauron",
+    "nd": "4",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 74,
+    "iniciativa": 4,
+    "percepcao": 4,
+    "sentidos": "faro",
+    "defesa": 26,
+    "fort": 16,
+    "ref": 4,
+    "von": 10,
+    "defesas": "",
+    "pv": 130,
+    "pvTexto": "130",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machado de guerra +16 (3d6+6, x3) e chifres +16 (1d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ordens",
+        "acao": "Movimento",
+        "texto": "Magnus grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena."
+      },
+      {
+        "nome": "Tremer a Terra",
+        "acao": "Movimento",
+        "texto": "Todas as criaturas em alcance curto de Magnus ficam caídas (Fort CD 18 evita)."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando Magnus faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": 0,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "Atletismo +12, Guerra +7, Religião +6",
+    "equipamento": "Loriga segmentada reforçada, machado de guerra aumentado cruel, símbolo sagrado de Tauron",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 74,
+    "nivel": 2
+  },
+  {
+    "nome": "Ozai, o Senhor do Fogo",
+    "nd": "20",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 94,
+    "iniciativa": 24,
+    "percepcao": 22,
+    "sentidos": "",
+    "defesa": 59,
+    "fort": 34,
+    "ref": 30,
+    "von": 25,
+    "defesas": "evasão, imunidade a fogo, redução de dano 20/frio, resistência a efeitos mentais e medo +5",
+    "pv": 1400,
+    "pvTexto": "1.400",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 18m (12q)",
+    "corpoACorpo": "Pancada x2 +54 (5d10+40, 17/ x3, mais 8d6 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dobra de Fogo",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Ozai pode usar uma das habilidades a seguir. e • Bola de Fogo Criaturas em uma esfera de 6m em alcance médio sofrem 25d6 pontos de dano de fogo e ficam em chamas (estas chamas causam o dobro do dano normal; Ref 49 reduz à metade e evita a condição). • Explosão de Fogo Criaturas em um cone de 9m sofre 25d6 pontos de dano de fogo e ficam em chamas (estas chamas causam o dobro do dano normal; Ref 49 reduz à metade e evita a condição). • Relâmpago Criaturas em uma linha de 20m sofrem 20d8 pontos de dano de eletricidade (Ref 49 reduz à metade)."
+      },
+      {
+        "nome": "Fogo Solar",
+        "acao": null,
+        "texto": "A dobra de fogo tira seu poder de corpos celestes como cometas e o próprio sol. Durante um eclipse, todo o dano de fogo ou eletricidade dos ataques de Ozai é reduzido à metade. Quando um cometa ou outro corpo incandescente passa próximo ao planeta, no entanto, todo dano de fogo ou eletricidade é aumentado em 50%."
+      },
+      {
+        "nome": "Golpe Relâmpago",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando acerta um ataque corpo a corpo contra um alvo, Ozai pode fazer um segundo ataque contra ele."
+      },
+      {
+        "nome": "Obliterar",
+        "acao": null,
+        "texto": "O dano de fogo de Ozai ignora 10 pontos de redução de, e causa metade do dano mesmo em personagens imunes a fogo."
+      },
+      {
+        "nome": "Presença Aterradora",
+        "acao": null,
+        "texto": "Na primeira rodada de um combate, todos os adversários em alcance curto de Ozai ficam abalados (Von 49 evita)."
+      },
+      {
+        "nome": "Punhos de Adamante",
+        "acao": null,
+        "texto": "Os ataques desarmados de Ozai ignoram 10 pontos de redução de dano."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 5,
+      "con": 6,
+      "int": 5,
+      "sab": 4,
+      "car": 5
+    },
+    "pericias": "Acrobacia +21, Atletismo +22, Diplomacia +21, Guerra +21, Intimidação +21",
+    "equipamento": "",
+    "tesouro": "Triplo",
+    "avisos": [],
+    "fonte": "Dragão Brasil #201",
+    "paginaPdf": 94,
+    "nivel": 2
+  }
+]

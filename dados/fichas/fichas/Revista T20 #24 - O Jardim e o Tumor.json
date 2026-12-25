@@ -1,0 +1,168 @@
+[
+  {
+    "nome": "Emissária Deturpada",
+    "nd": "4",
+    "tipo": "Espírito (fullgori) Médio",
+    "pagina": 27,
+    "iniciativa": 4,
+    "percepcao": 9,
+    "sentidos": "percepção às cegas",
+    "defesa": 21,
+    "fort": 10,
+    "ref": 4,
+    "von": 16,
+    "defesas": "cura acelerada 10, redução de dano 5",
+    "pv": 100,
+    "pvTexto": "100",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Asas Cortantes +14 (2d6+6 corte, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Absorver Energia Positiva",
+        "acao": "Reação",
+        "texto": "Se um inimigo em alcance curto da Emissária for afetado por uma habilidade mágica que recupera PV, a Emissária recupera PV em vez desse inimigo. A criatura que usou a habilidade pode fazer um teste de Vontade (CD 20) para evitar esse efeito."
+      },
+      {
+        "nome": "Asas Cortantes",
+        "acao": null,
+        "texto": "O alcance natural da Emissária Deturpada é de 3m, e a cada ação agredir, ela pode fazer um ataque de asas cortantes contra cada criatura em seu alcance, ou dois ataques contra uma única criatura."
+      },
+      {
+        "nome": "Chuva de Lágrimas",
+        "acao": "Completa",
+        "texto": "Todas as criaturas em alcance curto da Emissária sofrem 3d6 pontos de dano de essência e ficam alquebradas (Ref CD 20 reduz à metade e evita a condição). Recarga (padrão)."
+      },
+      {
+        "nome": "Fullgor pelas Mãos",
+        "acao": "Movimento",
+        "texto": "Uma criatura adjacente à Emissária perde de 1d8+1 PV e não pode recuperar PV por 1 rodada (Von CD 20 evita). A emissária recupera PV igual a metade do valor perdido pela criatura. [Mágica]"
+      },
+      {
+        "nome": "Implorar por Misericórdia",
+        "acao": null,
+        "texto": "Uma vez por rodada, se uma criatura for atingida por um ataque de Asas Cortantes da Emissária e não tiver causado dano à ela, a criatura pode fazer um teste de Diplomacia oposto à Vontade da Emissária. Se vencer, esse ataque não causa dano."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 5,
+      "int": 3,
+      "sab": 5,
+      "car": 6
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #24 - O Jardim e o Tumor",
+    "paginaPdf": 27,
+    "nivel": 1
+  },
+  {
+    "nome": "Zumbis Fullgori",
+    "nd": "1/2",
+    "tipo": "Morto-vivo (fullgori) Médio",
+    "pagina": 28,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 13,
+    "fort": 5,
+    "ref": 3,
+    "von": 0,
+    "defesas": "imunidade à dano de luz, vulnerabilidade a trevas",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Toque fullgori +9 (veja abaixo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cura Agressiva",
+        "acao": null,
+        "texto": "Qualquer PV excedente fornecido pelas habilidades do zumbi fullgori se tornam PV temporários, até um valor máximo igual ao dobro do nível da criatura afetada, que duram até o fim da cena. Se a criatura receber mais PV temporários após esse limite, role 1d4. A criatura recebe a condição indicada (Fort CD 13 evita): 1 - apavorado; 2 - cego; 3 - debilitado; 4 - lento. Se sofrer duas vezes a mesma condição, a criatura explode em energia positiva e morre automaticamente."
+      },
+      {
+        "nome": "Detonação Regenerativa",
+        "acao": "Reação",
+        "texto": "Quando é reduzido a 0 PV (exceto por dano de trevas), o zumbi explode. Criaturas a até 9m dessa explosão recuperam 2d6 pontos de vida por luz. e Mortos do Fullgor Apesar de ser um morto-vivo, o zumbi não é imune a trevas nem recupera PV com dano de trevas, e não sofre dano por efeitos mágicos de cura de luz."
+      },
+      {
+        "nome": "Toque Fullgori",
+        "acao": null,
+        "texto": "Quando o zumbi acerta um ataque de toque fullgori, a criatura atingida recupera 1d6+3 pontos de vida por luz. e"
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": null,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #24 - O Jardim e o Tumor",
+    "paginaPdf": 28,
+    "nivel": 1
+  },
+  {
+    "nome": "Criança do Solo Mudo",
+    "nd": "1/2",
+    "tipo": "Espírito (fullgori) Pequeno",
+    "pagina": 28,
+    "iniciativa": null,
+    "percepcao": null,
+    "sentidos": "",
+    "defesa": 13,
+    "fort": 0,
+    "ref": 5,
+    "von": 3,
+    "defesas": "vulnerabilidade a fogo",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "6m (4q), voo 9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Prantos Desesperantes",
+        "acao": "Livre",
+        "texto": "Todas as criaturas em alcance curto da criança do solo mudo ficam apavoradas por uma rodada e depois abaladas (Von CD 13 reduz para abalado por uma rodada e a criatura fica imune a esta habilidade até o fim da cena)."
+      },
+      {
+        "nome": "Semente do Fullgor",
+        "acao": null,
+        "texto": "Habilidades mágicas de cura usadas em alcance curto da criança do solo mudo causam dano de luz em vez de recuperar PV."
+      },
+      {
+        "nome": "Toque do Solo Mudo",
+        "acao": "Padrão",
+        "texto": "Uma criatura adjacente à criança do solo mudo perde 3d6 pontos de vida e fica fraca (Fort CD 13 evita)."
+      }
+    ],
+    "atributos": {
+      "for": -2,
+      "des": 0,
+      "con": 1,
+      "int": null,
+      "sab": -1,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #24 - O Jardim e o Tumor",
+    "paginaPdf": 28,
+    "nivel": 1
+  }
+]

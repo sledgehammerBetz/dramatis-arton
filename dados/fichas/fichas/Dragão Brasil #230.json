@@ -1,0 +1,505 @@
+[
+  {
+    "nome": "Lanceiro Onírico",
+    "nd": "2",
+    "tipo": "Construto Médio",
+    "pagina": 23,
+    "iniciativa": 4,
+    "percepcao": 3,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 12,
+    "ref": 3,
+    "von": 7,
+    "defesas": "imunidade a ácido, efeitos mentais, eletricidade, encantamento e trevas",
+    "pv": 16,
+    "pvTexto": "16",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Lança +14 (2d6+4) e cauda-lâmina +14 (2d6+4 corte, 18/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ASSALTO ASSUSTADOR",
+        "acao": null,
+        "texto": "Em seu primeiro turno de combate, o lanceiro onírico recebe +2 em testes de ataque e rolagens de dano contra criaturas que não sejam imunes a medo. Medo."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": -2,
+      "sab": 0,
+      "car": -3
+    },
+    "pericias": "Atletismo +6",
+    "equipamento": "Brunea, escudo pesado, lança",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #230",
+    "paginaPdf": 23,
+    "nivel": 2
+  },
+  {
+    "nome": "Ginete Onírico",
+    "nd": "3",
+    "tipo": "Construto Médio",
+    "pagina": 23,
+    "iniciativa": 4,
+    "percepcao": 3,
+    "sentidos": "visão no escuro",
+    "defesa": 21,
+    "fort": 14,
+    "ref": 4,
+    "von": 9,
+    "defesas": "imunidade a ácido, efeitos mentais, eletricidade, encantamento e trevas",
+    "pv": 24,
+    "pvTexto": "24",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança +16 (2d8+4, x3, alcance 3m) e cauda-lâmina +16 (2d6+4 corte, 18/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "GINETE DO PESADELO",
+        "acao": null,
+        "texto": "O ginete onírico passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento."
+      },
+      {
+        "nome": "INVESTIDA APAVORANTE",
+        "acao": null,
+        "texto": "Contra criaturas que não sejam imunes a medo, o ginete causa +2d8 pontos de dano com seus ataques em investida. Medo."
+      },
+      {
+        "nome": "MONTARIA DO PESADELO",
+        "acao": null,
+        "texto": "O ginete cavalga um cavalo onírico, uma montaria especial Grande. Enquanto ele está montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e seus ataques corpo a corpo causam +1d6 pontos de dano."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": -2,
+      "sab": 0,
+      "car": -3
+    },
+    "pericias": "Atletismo +6, Cavalgar +6",
+    "equipamento": "Arco curto, escudo pesado, flechas x20, gibão de peles, lança de cavalaria",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #230",
+    "paginaPdf": 23,
+    "nivel": 2
+  },
+  {
+    "nome": "Sargento Onírico",
+    "nd": "4",
+    "tipo": "Construto Médio",
+    "pagina": 24,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 4,
+    "von": 10,
+    "defesas": "imunidade a ácido, efeitos mentais, eletricidade, encantamento e trevas",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda +16 (2d6+5, 19/x3) e cauda-lâmina +16 (2d6+5 corte, 18/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "FOME DE SONHOS",
+        "acao": null,
+        "texto": "Quando ataca uma criatura, o sargento onírico recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do sargento. e GOLPE AMEDRONTADOR Uma criatura que não seja imune a medo e que sofra dano do sargento onírico fica vulnerável. Medo."
+      },
+      {
+        "nome": "NEGAÇÃO DA MORTE",
+        "acao": "REAÇÃO",
+        "texto": "Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso aquela criatura é reduzida a 1 PV. O sargento pode usar esta habilidade uma vez por cena por mercenário. e"
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 4,
+      "int": -2,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Atletismo +8, Guerra +4, Intimidação +5",
+    "equipamento": "Cota de malha, escudo pesado, espada bastarda maciça",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #230",
+    "paginaPdf": 24,
+    "nivel": 2
+  },
+  {
+    "nome": "Tenente Onírico",
+    "nd": "6",
+    "tipo": "Construto Médio",
+    "pagina": 24,
+    "iniciativa": 6,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 27,
+    "fort": 18,
+    "ref": 6,
+    "von": 12,
+    "defesas": "imunidade a ácido, efeitos mentais, eletricidade, encantamento, medo e trevas, redução de dano 5",
+    "pv": 220,
+    "pvTexto": "220",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda +20 (2d10+10, 19/x3, mais 2d6 trevas) e cauda-lâmina +20 (2d10+10 corte, 18/x3, mais 2d6 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ESTRATÉGIA DO MEDO",
+        "acao": null,
+        "texto": "Quando o tenente onírico ou outro mercenário onírico em alcance médio faz um ataque contra uma criatura que não seja imune a medo, este atacante rola dois dados e usa o melhor resultado. Medo."
+      },
+      {
+        "nome": "FOME DE SONHOS",
+        "acao": null,
+        "texto": "Quando ataca uma criatura, o sargento onírico recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do tenente. e PARTILHAR FOME O tenente emana uma aura com 30 m de raio. Outros mercenários oníricos dentro desta área podem usar a habilidade Fome de Sonhos do tenente. e"
+      },
+      {
+        "nome": "NEGAÇÃO DA MORTE",
+        "acao": "REAÇÃO",
+        "texto": "Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso o mercenário é reduzido a 1 PV. O tenente pode usar esta habilidade uma vez por cena por mercenário. e"
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 4,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Atletismo +9, Guerra +6, Intimidação +8",
+    "equipamento": "Escudo pesado, espada bastarda maciça, meia armadura macabra",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #230",
+    "paginaPdf": 24,
+    "nivel": 2
+  },
+  {
+    "nome": "Nócnam Mur, o Pesadelo Amalgamado",
+    "nd": "18",
+    "tipo": "Construto Grande",
+    "pagina": 25,
+    "iniciativa": 16,
+    "percepcao": 15,
+    "sentidos": "visão no escuro",
+    "defesa": 56,
+    "fort": 32,
+    "ref": 18,
+    "von": 26,
+    "defesas": "fortificação 50%, imunidade a ácido, efeitos mentais, eletricidade, encantamento, medo e trevas, redução de dano 10",
+    "pv": 1080,
+    "pvTexto": "1.080",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda +49 (3d12+20, 19/x3, mais 6d6 trevas) e quatro tentáculos-cauda +49 (3d8+15 corte, 18/x3, mais 6d6 trevas, alcance 6m).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "DESPERTAR TEMOR",
+        "acao": "LIVRE",
+        "texto": "Se Nócnam Mur acertar dois ataques de tentáculo-cauda em uma mesma criatura na mesma rodada, ele implanta um pesadelo na mente dela. Quando sofre este efeito, e no início de cada um dos seus turnos até o fim da cena, a vítima deve fazer um teste de Vontade (CD 47). Se falhar, perde 1d4 PM e, pelo restante da rodada, sempre que fizer um teste, rola dois dados e usa o pior resultado (isso não afeta o teste de Vontade para resistir a esta habilidade). Se passar no teste de Vontade, evita os efeitos nesta rodada e, se passar em dois testes em sequência, o efeito termina. Nócnam Mur pode usar esta habilidade uma vez por turno. e ESTRATÉGIA DO MEDO Quando Nócnam Mur ou outro mercenário onírico em alcance médio faz um ataque contra uma criatura que não seja imune a medo, este atacante rola dois dados e usa o melhor resultado. Medo."
+      },
+      {
+        "nome": "FOME DE SONHOS",
+        "acao": null,
+        "texto": "Quando ataca uma criatura, Nócnam Mur recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do Nócnam Mur. e FORÇA DOS TITÃS Sempre que Nócnam Mur rolar o resultado máximo em um dado de dano de sua espada bastarda, ele rola um dado extra e soma o resultado ao dano causado."
+      },
+      {
+        "nome": "PARTILHAR FOME",
+        "acao": null,
+        "texto": "Nócnam Mur emana uma aura com 30 m de raio. Outros mercenários oníricos dentro dessa área podem usar a habilidade Fome de Sonhos do tenente. e PESADELO AMALGAMADO Nócnam Mur possui todas as habilidades de Natureza do Pesadelo (veja o quadro) de soldados do pesadelo (CD 47)."
+      },
+      {
+        "nome": "NEGAÇÃO DA MORTE",
+        "acao": "REAÇÃO",
+        "texto": "Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso o mercenário é reduzido a 1 PV. Nócnam Mur pode usar esta habilidade uma vez por cena por mercenário. e"
+      },
+      {
+        "nome": "VARRER",
+        "acao": "LIVRE",
+        "texto": "Uma vez por rodada, quando Nócnam Mur faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+      }
+    ],
+    "atributos": {
+      "for": 9,
+      "des": 1,
+      "con": 6,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Atletismo +26, Guerra +19, Intimidação +18",
+    "equipamento": "Escudo pesado reforçado, espada bastarda maciça formidável aumentada, meia armadura macabra fortificada",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #230",
+    "paginaPdf": 25,
+    "nivel": 2
+  },
+  {
+    "nome": "Sacerdote Caído",
+    "nd": "5",
+    "tipo": "Humanoide (bugbear) Médio",
+    "pagina": 40,
+    "iniciativa": 6,
+    "percepcao": 6,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 23,
+    "fort": 11,
+    "ref": 6,
+    "von": 16,
+    "defesas": "resistência a medo +2",
+    "pv": 45,
+    "pvTexto": "45",
+    "pm": 22,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Foice negra x2 +20 (2d8+13, x3, mais 1d12 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ÊXTASE NO MEDO",
+        "acao": null,
+        "texto": "O sacerdote caído sofre metade do dano de criaturas sob algum efeito de medo."
+      },
+      {
+        "nome": "REFESTELAR-SE EM SANGUE",
+        "acao": "REAÇÃO",
+        "texto": "Quando faz um acerto crítico ou reduz uma criatura a 0 PV ou menos, o sacerdote recupera 5 PM."
+      },
+      {
+        "nome": "FOICE NEGRA",
+        "acao": null,
+        "texto": "Enquanto estiver empunhando esta arma, o sacerdote caído pode lançar as magias abaixo como um clérigo de 6º nível (CD 20). Nas mãos de qualquer outra criatura, ela é uma foice comum. • Toque Vampírico (Padrão, 5 PM) O sacerdote caído faz um ataque corpo a corpo. Se acertar, além do seu dano normal, causa 6d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais a metade do dano de trevas causado. • Vitalidade Fantasma (Padrão, 6 PM) Criaturas vivas em uma esfera com 6m de raio centrada no sacerdote sofrem 1d10 pontos de dano de trevas (Fort reduz à metade). O sacerdote recebe PV temporários iguais ao dano total causado."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 2,
+      "int": -1,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "Furtividade +6, Intimidação +7, Religião +4",
+    "equipamento": "Brunea, foice",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #230",
+    "paginaPdf": 40,
+    "nivel": 2
+  },
+  {
+    "nome": "Três Goblins em Um Gorlogg",
+    "nd": "7",
+    "tipo": "Animal Grande",
+    "pagina": 40,
+    "iniciativa": 4,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 30,
+    "fort": 20,
+    "ref": 14,
+    "von": 7,
+    "defesas": "",
+    "pv": 300,
+    "pvTexto": "300",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida x2 +24 (3d8+16, x4).",
+    "aDistancia": "Funda x3 +20 (2d4+10).",
+    "habilidades": [
+      {
+        "nome": "AGARRAR APRIMORADO",
+        "acao": "LIVRE",
+        "texto": "Mordida (Teste +26)."
+      },
+      {
+        "nome": "LANÇAMENTO DE BOMBAS",
+        "acao": "COMPLETA",
+        "texto": "Os goblins lançam bombas em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 12d6 pontos de dano de impacto (Ref CD 22 reduz à metade). Recarga (padrão)."
+      },
+      {
+        "nome": "VAI, VAI, VAI!",
+        "acao": null,
+        "texto": "Os três goblins em um gorlogg podem fazer uma ação de movimento adicional por turno, apenas para se deslocar, se não tiverem usado o ataque de mordida."
+      },
+      {
+        "nome": "OS TRÊS GOBLINS",
+        "acao": null,
+        "texto": "Os goblins sabem evitar serem acertados na garupa do gorlogg, sendo imunes a dano até que o gorlogg seja derrotado, mas ainda podem ser afetados por efeitos mentais. Eles possuem Vontade +5 e, se forem afetados por qualquer condição mental, a criatura inteira (gorlogg mais goblins) fica confusa e imóvel por 1d4 rodadas."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 5,
+      "con": 6,
+      "int": -4,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "Atletismo +13, Cavalgar +13",
+    "equipamento": "",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #230",
+    "paginaPdf": 40,
+    "nivel": 2
+  },
+  {
+    "nome": "Arzak",
+    "nd": "8",
+    "tipo": "Humanoide (hobgoblin) Médio",
+    "pagina": 41,
+    "iniciativa": 13,
+    "percepcao": 10,
+    "sentidos": "visão no escuro",
+    "defesa": 31,
+    "fort": 15,
+    "ref": 21,
+    "von": 8,
+    "defesas": "evasão aprimorada",
+    "pv": 250,
+    "pvTexto": "250",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Kum’shrak* x3 +24 (1d8+10 corte, x3, mais sangrando).",
+    "aDistancia": "Adaga x2 +22 (1d4+8).",
+    "habilidades": [
+      {
+        "nome": "ASSASSINAR",
+        "acao": "MOVIMENTO",
+        "texto": "Arzak analisa uma criatura em alcance curto. Em seu primeiro Ataque Furtivo que causar dano a ela até o fim do seu próximo turno, ele dobra os dados de dano do Ataque Furtivo."
+      },
+      {
+        "nome": "ATAQUE FURTIVO",
+        "acao": null,
+        "texto": "+6d6."
+      },
+      {
+        "nome": "MANOBRAS EVASIVAS",
+        "acao": "REAÇÃO",
+        "texto": "Uma vez por rodada, quando faz um teste de resistência, Arzak substitui este teste por um teste de Cavalgar."
+      },
+      {
+        "nome": "SANGRENTO",
+        "acao": null,
+        "texto": "Enquanto estiver montado, o deslocamento de Arzak se torna 12m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2d6 em seu ataque furtivo (já contabilizado)."
+      },
+      {
+        "nome": "UM COM AS SOMBRAS",
+        "acao": null,
+        "texto": "Arzak nunca fica surpreendido ou flanqueado e não sofre penalidades por se mover com seu deslocamento normal enquanto usa Furtividade."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 5,
+      "con": 5,
+      "int": 2,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #230",
+    "paginaPdf": 41,
+    "nivel": 2
+  },
+  {
+    "nome": "Gaardak",
+    "nd": "8",
+    "tipo": "Humanoide (bugbear) Médio",
+    "pagina": 41,
+    "iniciativa": 12,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 33,
+    "fort": 15,
+    "ref": 20,
+    "von": 10,
+    "defesas": "resistência a medo +2",
+    "pv": 320,
+    "pvTexto": "320",
+    "pm": 0,
+    "deslocamento": "12m (8q), escavação 6m (4q), natação 6m (4q)",
+    "corpoACorpo": "Ataque desarmado x3 +24 (2d8+8).",
+    "aDistancia": "Duas azagaias +26 (3d6+10).",
+    "habilidades": [
+      {
+        "nome": "ARREMESSO DEVASTADOR",
+        "acao": "LIVRE",
+        "texto": "Se acertar uma criatura com o ataque de azagaia, Gaardak pode fazer uma manobra derrubar ou empurrar (teste +28) contra a criatura atingida."
+      },
+      {
+        "nome": "ÊXTASE NO MEDO",
+        "acao": null,
+        "texto": "Gaardak sofre metade do dano de criaturas sob algum efeito de medo."
+      },
+      {
+        "nome": "FLUXO DE MOVIMENTO",
+        "acao": null,
+        "texto": "Gaardak pode intercalar sua ação de movimento com uma ação padrão, podendo mover-se parte de seu deslocamento antes da ação, e o restante após."
+      },
+      {
+        "nome": "LENTO DEMAIS!",
+        "acao": "REAÇÃO",
+        "texto": "Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Gaardak pode fazer um teste de ataque oposto ao resultado deste ataque. Se vencer, ele evita o dano e pode fazer um ataque corpo a corpo contra o atacante."
+      },
+      {
+        "nome": "PODERIO MUSCULAR",
+        "acao": "PADRÃO",
+        "texto": "Gaardak pode modificar seus limites físicos, recebendo deslocamento +9m e +10 em testes de Atletismo. Após o fim da cena, o bugbear fica fraco até o dia seguinte."
+      },
+      {
+        "nome": "PERÍCIAS",
+        "acao": null,
+        "texto": "Acrobacia +13, Atletismo +13, Cavalgar +13, Furtividade +15, Intimidação +10, Ladinagem +13."
+      },
+      {
+        "nome": "EQUIPAMENTO",
+        "acao": null,
+        "texto": "Adaga x6, couro batido ajustado, kum’shrak* eviscerador."
+      },
+      {
+        "nome": "TESOURO",
+        "acao": null,
+        "texto": "Padrão."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 4,
+      "con": 3,
+      "int": -1,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Acrobacia +12, Atletismo +13, Intimidação +13",
+    "equipamento": "Azagaia x10, gibão de peles",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #230",
+    "paginaPdf": 41,
+    "nivel": 2
+  }
+]

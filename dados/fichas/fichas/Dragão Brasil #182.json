@@ -1,0 +1,276 @@
+[
+  {
+    "nome": "Oficial Klaus",
+    "nd": "1",
+    "tipo": "Humano Médio",
+    "pagina": 26,
+    "iniciativa": 5,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 0,
+    "ref": 5,
+    "von": 10,
+    "defesas": "",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda +7 (1d10+3, 19)",
+    "aDistancia": "Besta leve +9 (1d8+7, 19)",
+    "habilidades": [
+      {
+        "nome": "Tiro Desleal",
+        "acao": null,
+        "texto": "Klaus não sofre penalidade em ataques à distância contra alvos envolvidos em combate corpo a corpo com seus aliados. Além disso, uma criatura atingida por um disparo da besta leve de Klaus fica lenta e fraca por uma rodada (Fortitude CD 16 evita) devido a um veneno que ele aplica em suas flechas."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 14,
+      "con": 14,
+      "int": 8,
+      "sab": 9,
+      "car": 14
+    },
+    "pericias": "Enganação +8, Intuição +2",
+    "equipamento": "Besta leve, escudo leve, espada bastarda, meia armadura, virotes envenenados x10",
+    "tesouro": "Dobro, o veneno dos virotes pode ser coletado para ser usado em outras armas com um teste de Ofício (Alquimia) com CD 16, e possui o efeito descrito na habilidade Tiro Desleal",
+    "avisos": [],
+    "fonte": "Dragão Brasil #182",
+    "paginaPdf": 26,
+    "nivel": 4
+  },
+  {
+    "nome": "Cemitério Infinito",
+    "nd": "9",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 28,
+    "iniciativa": 4,
+    "percepcao": 10,
+    "sentidos": "visão no escuro",
+    "defesa": 34,
+    "fort": 21,
+    "ref": 15,
+    "von": 20,
+    "defesas": "cura acelerada 20, imunidade a doenças, fadiga, sangramento, sono, veneno e as condições atordoado e pasmo",
+    "pv": 300,
+    "pvTexto": "300, resistência a dano 30",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 6m (4q)",
+    "corpoACorpo": "Quatro pancadas +27 (3d8+6)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Lanterna da Culpa",
+        "acao": null,
+        "texto": "O cemitério infinito carrega uma lanterna que emite uma luz arroxeada em alcance médio. Nesta área, qualquer cura mágica tem seu efeito reduzido ao mínimo e todos os zumbis infinitos causam dano maximizado. A lanterna tem 90 pontos de vida e pode ser atingida pela manobra quebrar. Caso ela seja destruída, seu efeito termina e o cemitério infinito perde a habilidade Necrochoque."
+      },
+      {
+        "nome": "Murmúrios Acusadores",
+        "acao": null,
+        "texto": "As muitas bocas cadavéricas que compõem o cemitério infinito murmuram constantemente a palavra “Culpado”. Uma criatura capaz de ouvir o cemitério infinito que se aproxime em alcance médio dele fica alquebrada (Vontade CD 28 evita). Uma criatura que passe no teste de Vontade fica imune a esta habilidade por um dia."
+      },
+      {
+        "nome": "Necrochoque",
+        "acao": null,
+        "texto": "Uma criatura atingida por um ataque de pancada do cemitério infinito fica pasma por 1 rodada (Fortitude CD 28 evita). Mortos-vivos são imunes a esse efeito."
+      },
+      {
+        "nome": "Soltar Zumbi",
+        "acao": "Reação",
+        "texto": "Quando o cemitério infinito sofre dano, uma parte de seus cadáveres se solta, formando um zumbi infinito. Cada zumbi infinito tem um total de pontos de vida igual à metade do dano que o gerou ou 15, o que for maior, e possui seu próprio turno, agindo depois do cemitério infinito na mesma contagem de iniciativa."
+      }
+    ],
+    "atributos": {
+      "for": 22,
+      "des": 10,
+      "con": 14,
+      "int": 8,
+      "sab": 14,
+      "car": 7
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Lanterna da culpa. Uma lanterna da culpa é um item esotérico que não pode ser fabricado (mas que pode receber aprimoramentos). Ela reduz o custo da magia Profanar em -1 PM e vale T$ 400",
+    "avisos": [],
+    "fonte": "Dragão Brasil #182",
+    "paginaPdf": 28,
+    "nivel": 4
+  },
+  {
+    "nome": "Zumbi Infinito",
+    "nd": "1",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 29,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 6,
+    "ref": 3,
+    "von": -2,
+    "defesas": "imunidade a doenças, fadiga, sangramento, sono, veneno e as condições atordoado e pasmo.",
+    "pv": null,
+    "pvTexto": "Especial (ver Soltar Zumbi)",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Pancada +12 (2d6+3)",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 15,
+      "des": 10,
+      "con": 14,
+      "int": null,
+      "sab": 10,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #182",
+    "paginaPdf": 29,
+    "nivel": 4
+  },
+  {
+    "nome": "Gorr, o Carniceiro dos Deuses",
+    "nd": "20",
+    "tipo": "Humanoide Médio",
+    "pagina": 48,
+    "iniciativa": 18,
+    "percepcao": 16,
+    "sentidos": "",
+    "defesa": 61,
+    "fort": 28,
+    "ref": 23,
+    "von": 34,
+    "defesas": "+5 em testes de resistência contra magias divinas, cura acelerada 50, imunidade a atordoamento, medo e veneno, resistência a dano 50",
+    "pv": 1000,
+    "pvTexto": "1000",
+    "pm": 75,
+    "deslocamento": "9m (6q), voo 30m (20q)",
+    "corpoACorpo": "Necroespada x4 +54 (9d12+19, 17/x3)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arma Mutante",
+        "acao": "Livre",
+        "texto": "Gorr altera a forma da Necroespada, fazendo com que ela passe a causar dano por corte, impacto ou perfuração."
+      },
+      {
+        "nome": "Carniceiro dos Deuses",
+        "acao": null,
+        "texto": "Gorr causa +4d8 pontos de dano de trevas com seus ataques em deuses e criaturas capazes de lançar magias divinas."
+      },
+      {
+        "nome": "Rajada Sombria",
+        "acao": "Padrão, 10 PM",
+        "texto": "Gorr projeta uma rajada de energia sombria em uma criatura em alcance médio. O alvo sofre 30d12 pontos de dano de trevas e fica indefeso por um turno e atordoado por dois turnos (Reflexos CD 44 reduz o dano à metade e evita as condições)."
+      },
+      {
+        "nome": "Drenar Energia",
+        "acao": "Reação, 2 PM",
+        "texto": "Quando desfere um acerto crítico com a necroespada, Gorr recebe 10d10 pontos de vida temporários e a vítima fica fraca."
+      },
+      {
+        "nome": "Poderes Sombrios",
+        "acao": null,
+        "texto": "Gorr lança magias como um clérigo de 15o nível (CD 44, limite de PM 15)."
+      },
+      {
+        "nome": "Despedaçar",
+        "acao": "Padrão, 15 PM",
+        "texto": "Gorr emite um som alto contra uma criatura ou um objeto mundano Pequeno em alcance curto. Uma criatura sofre 8d8+16 pontos de dano de impacto (ou o dobro, se for um construto) e fica atordoada por uma rodada (Fortitude reduz o dano à metade e evita o atordoamento). Um objeto é destruído (Reflexos anula). Outras Magias 1º — Suporte Ambiental, Visão Mística; 2º — Conjurar Mortos-vivos, Dissipar Magia, Tempestade Divina; 3º — Imobilizar, Manto de Sombras; 4º — Muralha de Ossos."
+      }
+    ],
+    "atributos": {
+      "for": 40,
+      "des": 18,
+      "con": 40,
+      "int": 14,
+      "sab": 14,
+      "car": 10
+    },
+    "pericias": "Intuição +16, Religião +16",
+    "equipamento": "necroespada",
+    "tesouro": "Padrão e necroespada",
+    "avisos": [],
+    "fonte": "Dragão Brasil #182",
+    "paginaPdf": 48,
+    "nivel": 4
+  },
+  {
+    "nome": "Dona Jaci",
+    "nd": "6",
+    "tipo": "Humanoide Médio",
+    "pagina": 52,
+    "iniciativa": 8,
+    "percepcao": 16,
+    "sentidos": "",
+    "defesa": 28,
+    "fort": 18,
+    "ref": 12,
+    "von": 7,
+    "defesas": "",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Folha navalha x2 +20 (2d8+5 cortante, 19/ x3) ou chicote de vinhas +20 (2d8+5, +4 em testes de manobras, alcance 3m).",
+    "aDistancia": "Projétil semente +20 (2d8+5 perfuração, 19/ x3, alcance curto).",
+    "habilidades": [
+      {
+        "nome": "Síntese",
+        "acao": "Movimento",
+        "texto": "Se estiver sob o céu aberto durante o dia, Jaci absorve luz solar. Ela recupera 25 PV e ganha 1d4 marcadores de luz. Ela não pode usar esta habilidade novamente até gastar todos seus marcadores de luz."
+      },
+      {
+        "nome": "Chicote Poderoso",
+        "acao": "Reação",
+        "texto": "Quando atinge uma criatura Média ou menor com seu chicote de vinhas, Jaci pode gastar um marcador de luz para puxá-la para um espaço adjacente (Fortitude CD 22 evita)."
+      },
+      {
+        "nome": "Escudo Espinhoso",
+        "acao": "Reação",
+        "texto": "Quando um ataque corpo a corpo atinge Jaci, ela pode gastar um marcador de luz para causar 3d8 pontos de dano de luz no atacante (Reflexo CD 22 evita)."
+      },
+      {
+        "nome": "Lâmina Solar",
+        "acao": "Livre",
+        "texto": "Jaci gasta um marcador de luz para adicionar +3d8 pontos de dano por luz aos seus ataques com folha navalha até o final do turno."
+      },
+      {
+        "nome": "Raio Solar",
+        "acao": "Padrão",
+        "texto": "Jaci gasta um marcador de luz para disparar um raio de luz numa linha com alcance curto. Todas as criaturas na área sofrem 5d8+3 pontos de dano de luz e ficam ofuscadas por uma rodada (Reflexos CD 22 reduz o dano à metade e evita a condição)."
+      },
+      {
+        "nome": "Semente Ofuscante",
+        "acao": "Reação",
+        "texto": "Quando sofre um ataque de um oponente em alcance curto, Jaci gasta um marcador de luz para causar 4d8 pontos de luz nesta criatura, que fica ofuscada por 1 rodada (Reflexo CD 22 evita)."
+      },
+      {
+        "nome": "Semente Sanguessuga",
+        "acao": "Padrão",
+        "texto": "Jaci arremessa uma semente em uma criatura em alcance curto. Sempre que uma criatura atingida pela semente gastar PM, ela sofre 4d8 pontos de dano de luz e Jaci cura uma quantidade de PV igual a metade deste dano (Fortitude CD 22 reduz o dano à metade). Jaci só pode ter uma semente ativa por vez. Remover a semente exige 1 hora de cirurgia e um sucesso em um teste de Cura (CD 20)."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 20,
+      "con": 24,
+      "int": 12,
+      "sab": 12,
+      "car": 16
+    },
+    "pericias": "Atletismo +10, Intimidação +14, Luta +10, Pontaria +10",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #182",
+    "paginaPdf": 52,
+    "nivel": 4
+  }
+]

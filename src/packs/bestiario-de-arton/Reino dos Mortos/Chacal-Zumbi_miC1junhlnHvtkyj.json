@@ -661,7 +661,7 @@
       "vont": {
         "value": 0,
         "atributo": "sab",
-        "outros": -1,
+        "outros": 1,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -874,7 +874,7 @@
                 ""
               ],
               [
-                "",
+                "+1",
                 "",
                 ""
               ]

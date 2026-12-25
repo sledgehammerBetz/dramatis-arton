@@ -1,0 +1,53 @@
+{
+ "leiame": "Habilidades que o livro descreve num quadro à parte, para todas as criaturas de um grupo. Entram nas fichas citadas; se a ficha já tiver uma habilidade de mesmo nome, o texto do quadro é somado ao dela.",
+ "T20 - Bestiário de Arton": [
+  {
+   "fichas": ["Ankhenaten, a Rainha de Antylia", "Lâmia", "Lâmia Mercadora de Futuros"], "pagina": 104,
+   "magias": [
+    "Aparência Perfeita (Padrão, 3 PM) A lâmia recebe +2 em Carisma e +5 em Diplomacia e Enganação (esse efeito não fornece PV ou PM adicionais). Ao fim de cada cena, ela pode gastar os PM da magia novamente como uma ação livre para mantê-la ativa.",
+    "Disfarce Ilusório (Padrão, 3 PM) Até o fim da cena, a lâmia muda a própria aparência, incluindo equipamento, odores e sensações que transmite. Ela recebe +20 em testes de Enganação para disfarce (Von desacredita).",
+    "Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado pela lâmia até o fim da cena, ou até a lâmia ou um de seus aliados tomar uma ação hostil contra ele.",
+    "Sono (Padrão, 5 PM) Uma criatura em alcance curto fica inconsciente ou, se estiver envolvida em combate ou outra situação perigosa, fica exausta por 1d4+1 rodadas (nos dois casos, Von reduz para fatigado por 1d4 rodadas).",
+    "Sussurros Insanos (Padrão, 6 PM) Uma criatura em alcance curto fica confusa (Von evita)."
+   ]
+  },
+  {
+   "fichas": ["Legionário Condenado", "Decúria Condenada", "Centurião Condenado", "Saedius Caecilianus, Legado da XIII"], "pagina": 106,
+   "habilidades": [
+    { "nome": "Azagaia Impura", "acao": null, "texto": "Uma criatura que sofra dano de trevas de uma azagaia do membro da Legião não pode recuperar pontos de vida por 1d4 rodadas." },
+    { "nome": "Pela XIII", "acao": "Livre", "texto": "O membro da Legião pode executar uma ação padrão adicional em seu primeiro turno de combate." },
+    { "nome": "Lembrança Vergonhosa", "acao": null, "texto": "Se estiver em alcance curto de uma área de Tormenta, de criaturas da Tormenta ou de devotos de Aharadak, o membro da Legião fica abalado." }
+   ]
+  },
+  {
+   "fichas": ["Barcaça de Mercadores Rancorosos", "Veleiro de Piratas Condenados", "O Profano"], "pagina": 124,
+   "habilidades": [
+    { "nome": "Abordagem Apavorante", "acao": "Livre", "texto": "Na primeira vez em cada cena em que o navio fantasma usa Tripulação Fantasmagórica, cada criatura capaz de ver os capangas fica abalada (Vontade evita). Se falhar no teste por 5 ou mais, a criatura fica apavorada e, se falhar por 10 ou mais, também envelhece 2d4 anos. Medo." },
+    { "nome": "Atropelamento Etéreo", "acao": "Completa", "texto": "O navio fantasma percorre até o dobro de seu deslocamento. Ele pode passar pelo espaço ocupado de outras embarcações e de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Uma criatura só pode ficar pasma por esta habilidade uma vez por cena. Recarga (movimento)." },
+    { "nome": "Drenar Vida", "acao": null, "texto": "Uma criatura que sofra dano de trevas do navio fantasma (mas não de sua tripulação fantasmagórica) tem seus PV máximos reduzidos em 10 por 1 dia, cumulativamente (Fortitude evita). Se chegarem a 0 desta forma, ela fica inconsciente até que eles sejam restabelecidos." },
+    { "nome": "Memento", "acao": null, "texto": "Embora sua tripulação possa sofrer dano, o navio fantasma em si é imune a dano e perda de vida. Se toda a sua tripulação fantasmagórica for derrotada, ele desaparece e ressurge 1d4 dias depois. Para derrotá-lo permanentemente, é necessário concluir o assunto que o mantém preso a este mundo." },
+    { "nome": "Nau Etérea", "acao": null, "texto": "O navio fantasma só pode se deslocar pela superfície da água, mas não é afetado por condições climáticas ou por terreno aquático difícil." },
+    { "nome": "Tripulação Fantasmagórica", "acao": "Livre", "texto": "Uma vez por rodada, se estiver adjacente a uma embarcação, o navio fantasma invoca essa quantidade de capangas em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada do navio, podem gastar uma ação padrão para causar o dano listado e usam as estatísticas do navio para testes opostos e de resistência." }
+   ]
+  },
+  {
+   "fichas": ["Pesadelo Polivalente", "Mestre do Pesadelo", "Judara, Soberana do Pesadelo", "Zangão do Pesadelo", "Coletor do Pesadelo", "Ceifador do Pesadelo"], "pagina": 145,
+   "habilidades": [
+    { "nome": "Natureza do Pesadelo", "acao": null, "texto": "Escolha entre as opções a seguir ou role 1d4. A CD é igual à da habilidade Mente Alienígena.", "itens": [
+      "1) Desastre. Uma criatura atingida pela mordida do pesadelo fica confusa (Vontade evita; só pode ficar confusa por esta habilidade uma vez por cena).",
+      "2) Fracasso. Uma criatura atingida pela mordida do pesadelo perde 1d6 PM e fica esmorecida (Vontade evita).",
+      "3) Perseguição. Uma criatura atingida pela mordida do pesadelo deve fazer um teste de Vontade. Se falhar, até o fim da cena considera seus aliados como inimigos para efeitos de como suas habilidades interagem com eles.",
+      "4) Morte. Uma criatura atingida pela mordida do pesadelo não pode recuperar pontos de vida por 1 rodada."
+    ] }
+   ]
+  },
+  {
+   "fichas": ["Vulto Voador", "Vulto Andarilho", "Vulto Rastejante"], "pagina": 169,
+   "defesas": "imunidade a frio, redução de dano 15/adamante mágico, resistência a magia +2",
+   "habilidades": [
+    { "nome": "Aura Degradante", "acao": null, "magica": true, "texto": "O vulto noturno emana uma aura de 9m de raio equivalente à magia Profanar (e que se acumula com ela): nessa área, dano de trevas é maximizado e mortos-vivos recebem +2 na Defesa e em testes (já contabilizado para o vulto). Em uma área sob efeito da magia Consagrar, tanto a magia quanto a aura são suprimidas." },
+    { "nome": "Aversão ao Sol", "acao": null, "texto": "Enquanto exposto à luz do sol (mas não a magias ou efeitos que a simulem), o vulto noturno fica ofuscado e vulnerável." }
+   ]
+  }
+ ]
+}

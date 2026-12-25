@@ -1,0 +1,587 @@
+[
+  {
+    "nome": "Duendes da Fortaleza do Baú",
+    "nd": "1/2",
+    "tipo": "Espírito (bando) 1, Pequeno",
+    "pagina": 36,
+    "iniciativa": 2,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 3,
+    "ref": 2,
+    "von": 2,
+    "defesas": "",
+    "pv": 25,
+    "pvTexto": "25",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Martelo de guerra +12 (2d4, x3). Ataque em Bando. Se um ataque dos duendes exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque dos duendes errar, ele ainda assim causa metade do dano. Forma Coletiva. Os duendes são imunes a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofrem 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte os duendes pode fazer um ataque adicional",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 11,
+      "des": 10,
+      "con": 12,
+      "int": 9,
+      "sab": 10,
+      "car": 15
+    },
+    "pericias": "Furtividade +2, Intimidação +4",
+    "equipamento": "Martelo de guerra, couro batido, escudo leve",
+    "tesouro": "Poção das Fadas Edrinn Faraelin | Nd 1 Dona da Poeira do Caminho, a elfa Edrinn Faraelin já viu muita coisa terrível na vida e hoje quer distância da guerra. Ela adora a Vila, e é onde pretende ficar até o fim dos seus dias, dando uma vida sossegada e longe de conflitos ao filho. Isso, claro, se Jeremias Prux permitir",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 36,
+    "nivel": 4
+  },
+  {
+    "nome": "Edrinn Faraelin",
+    "nd": "1",
+    "tipo": "Elfa 8, Médio",
+    "pagina": 36,
+    "iniciativa": 5,
+    "percepcao": 11,
+    "sentidos": "",
+    "defesa": 11,
+    "fort": 5,
+    "ref": 9,
+    "von": 5,
+    "defesas": "",
+    "pv": 24,
+    "pvTexto": "24",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Espada de madeira +9 (1d6+1)",
+    "aDistancia": "Arco curto +9 (1d6, x3)",
+    "habilidades": [
+      {
+        "nome": "Cerveja nos Olhos",
+        "acao": null,
+        "texto": "Uma vez por cena, Edrinn Faraelin pode gastar uma ação de movimento para atirar cerveja nos olhos de uma criatura em alcance curto. A criatura deve fazer um teste de Reflexos (CD 15). Se falhar, fica atordoada por uma rodada."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 13,
+      "con": 12,
+      "int": 12,
+      "sab": 13,
+      "car": 13
+    },
+    "pericias": "Intuição +9, Ofício (taverneiro) +9",
+    "equipamento": "Arco curto, caneco de cerveja, espada de madeira, flechas x20",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 36,
+    "nivel": 4
+  },
+  {
+    "nome": "Edrinn Rahel",
+    "nd": "1/2",
+    "tipo": "Meio-Elfo 1, Médio",
+    "pagina": 36,
+    "iniciativa": 0,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 12,
+    "fort": 1,
+    "ref": 2,
+    "von": 1,
+    "defesas": "",
+    "pv": 3,
+    "pvTexto": "3",
+    "pm": 3,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +4 (1d4-1, 19)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Explosão de Chamas; CD 12"
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 14,
+      "con": 13,
+      "int": 15,
+      "sab": 9,
+      "car": 10
+    },
+    "pericias": "Misticismo +4",
+    "equipamento": "Adaga, chave da Torre do Mago",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 36,
+    "nivel": 4
+  },
+  {
+    "nome": "Eron do Martelo",
+    "nd": "1",
+    "tipo": "Humano 7, Médio",
+    "pagina": 36,
+    "iniciativa": 3,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 13,
+    "fort": 9,
+    "ref": 4,
+    "von": 8,
+    "defesas": "",
+    "pv": 28,
+    "pvTexto": "28",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Martelo de guerra +9 (1d10+9, x3)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Martelo e Bigorna",
+        "acao": null,
+        "texto": "Quando usa a manobra quebrar ou ataca um objeto, Eron do martelo recebe +2 no teste de ataque e na rolagem de dano."
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 13,
+      "con": 15,
+      "int": 12,
+      "sab": 13,
+      "car": 12
+    },
+    "pericias": "Intimidação +8, Ofício (armeiro) +8",
+    "equipamento": "Avental de couro (conta como armadura de couro), kit de ferreiro, martelo de guerra de adamante",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 36,
+    "nivel": 4
+  },
+  {
+    "nome": "Hellaron Danificado (Primeira forma)",
+    "nd": "1",
+    "tipo": "Construto 3, Médio",
+    "pagina": 36,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 6,
+    "ref": 1,
+    "von": 4,
+    "defesas": "imunidade a eletricidade, resistência à magia +2",
+    "pv": 24,
+    "pvTexto": "24",
+    "pm": 6,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Pancada +8 (1d8+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Carga Elétrica",
+        "acao": "Reação, 1 PM",
+        "texto": "Quando sofre dano, o Hellaron danificado libera uma carga elétrica que afeta todas as criaturas em alcance curto, causando 1d6+3 pontos de dano de eletricidade. Uma criatura que sofra dano tem direito a um teste de Fortitude (CD 14) para reduzi-lo à metade."
+      },
+      {
+        "nome": "Mudança de Forma",
+        "acao": "Reação",
+        "texto": "Quando chega a 0 PVs, o Hellaron danificado assume a sua segunda forma, recuperando todos os PVs e PMs."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 10,
+      "con": 16,
+      "int": 16,
+      "sab": 12,
+      "car": 8
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 36,
+    "nivel": 4
+  },
+  {
+    "nome": "Hellaron Danificado (segunda forma)",
+    "nd": "1",
+    "tipo": "Construto 3, Médio",
+    "pagina": 37,
+    "iniciativa": 7,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 6,
+    "ref": 7,
+    "von": 1,
+    "defesas": "imunidade a eletricidade, resistência à magia +2",
+    "pv": 24,
+    "pvTexto": "24",
+    "pm": 5,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada curta +8 (1d6+5, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Raio",
+        "acao": "Padrão, 1 PM",
+        "texto": "O hellaron danificado dispara um raio em uma criatura em alcance médio. A criatura sofre 3d6+3 pontos de dano de eletricidade (Ref CD 14 reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 18,
+      "con": 16,
+      "int": 14,
+      "sab": 10,
+      "car": 8
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 37,
+    "nivel": 4
+  },
+  {
+    "nome": "Jeremias Prux",
+    "nd": "1",
+    "tipo": "Humano 8, Médio",
+    "pagina": 37,
+    "iniciativa": 5,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 5,
+    "ref": 5,
+    "von": 9,
+    "defesas": "",
+    "pv": 24,
+    "pvTexto": "24",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +10 (1d8+1, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Desprezo",
+        "acao": null,
+        "texto": "Jeremias Prux recebe +2 em Defesa e em testes de perícia contra criaturas inteligentes com Carisma menor que o dele."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 13,
+      "con": 12,
+      "int": 12,
+      "sab": 12,
+      "car": 18
+    },
+    "pericias": "Diplomacia +12, Intimidação +12, Intuição +9, Nobreza +9",
+    "equipamento": "Espada longa certeira e precisa, traje de cortesão",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 37,
+    "nivel": 4
+  },
+  {
+    "nome": "Lavih",
+    "nd": "1",
+    "tipo": "Humana 4, Médio",
+    "pagina": 37,
+    "iniciativa": 3,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 5,
+    "ref": 5,
+    "von": 9,
+    "defesas": "",
+    "pv": 12,
+    "pvTexto": "12",
+    "pm": 7,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Bordão +4 (1d6+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Autoridade Eclesiástica",
+        "acao": null,
+        "texto": "Lavih recebe +5 em Diplomacia e Intimidação com devotos do Panteão."
+      },
+      {
+        "nome": "Paróquia",
+        "acao": null,
+        "texto": "Enquanto estiver em seu templo, Lavih recebe +2 em Defesa e testes de resistência e a CD para resistir às suas magias aumenta em +2 (já contabilizado)."
+      },
+      {
+        "nome": "Maldição Prisão",
+        "acao": null,
+        "texto": "Lavih está presa à vila do Mago. Caso saia de lá, começa a perder 1d6 pontos de vida por dia. Nenhum tipo de cura normal ou mágica consegue reverter essa perda. Lavih só se recupera se voltar à vila."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Abençoar alimentos, Consagrar, Curar Ferimentos, Santuário; 2º — Augúrio. CD 17."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": 12,
+      "con": 13,
+      "int": 15,
+      "sab": 17,
+      "car": 16
+    },
+    "pericias": "Conhecimento +6, Cura +7, Diplomacia +7, Misticismo +6, Religião +7",
+    "equipamento": "Bordão, símbolo sagrado do Panteão, túnica eclesiástica (conta como armadura acolchoada)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 37,
+    "nivel": 4
+  },
+  {
+    "nome": "Letho, o esqueleto",
+    "nd": "1",
+    "tipo": "Morto-Vivo 4, Médio",
+    "pagina": 37,
+    "iniciativa": 8,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 18,
+    "fort": 6,
+    "ref": 8,
+    "von": 4,
+    "defesas": "resistência a corte, frio e perfuração 5",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 4,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Bengala espada +8 (1d6+4, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Rolamento Defensivo",
+        "acao": "Reação, 2 PM",
+        "texto": "Quando sofre dano, Letho reduz esse dano à metade e fica caído."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 18,
+      "con": 12,
+      "int": 10,
+      "sab": 14,
+      "car": 12
+    },
+    "pericias": "Acrobacia +5, Atletismo +7",
+    "equipamento": "Gibão de peles, bengala espada (conta como espada curta)",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 37,
+    "nivel": 4
+  },
+  {
+    "nome": "Pixies do Reino do Armário",
+    "nd": "1/2",
+    "tipo": "Espírito (bando) 1, Pequeno",
+    "pagina": 37,
+    "iniciativa": 2,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 1,
+    "ref": 5,
+    "von": 2,
+    "defesas": "",
+    "pv": 15,
+    "pvTexto": "15",
+    "pm": 0,
+    "deslocamento": "6m (4q), voo 12m (8q)",
+    "corpoACorpo": "Florete +14 (1d6+4, 18).",
+    "aDistancia": "Arco curto +14 (1d6, x3).",
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque dos pixies exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque dos pixies errar, ele ainda assim causa metade do dano."
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "Os pixies são imunes a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte os pixies pode fazer um ataque adicional"
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 15,
+      "con": 9,
+      "int": 10,
+      "sab": 11,
+      "car": 16
+    },
+    "pericias": "Diplomacia +4, Furtividade +6",
+    "equipamento": "Florete, arco curto, armadura de couro, aljava com 20 flechas",
+    "tesouro": "Poção das Fadas",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 37,
+    "nivel": 4
+  },
+  {
+    "nome": "Kadan",
+    "nd": "1/2",
+    "tipo": "Kobold 2, Médio",
+    "pagina": 37,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 5,
+    "ref": 4,
+    "von": 1,
+    "defesas": "",
+    "pv": 24,
+    "pvTexto": "24",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Amassador de carne +7 (1d10+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Óleo Quente",
+        "acao": "Movimento",
+        "texto": "Kadan arremessa óleo quente em uma criatura em alcance curto. A vítima sofre 1d6 pontos de dano de fogo e fica em chamas (Ref CD 13 reduz o dano à metade e evita a condição em chamas)."
+      },
+      {
+        "nome": "Coagir",
+        "acao": null,
+        "texto": "Kadan usa Força no lugar de Carisma em testes de Intimidação (já contabilizado)."
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 12,
+      "con": 14,
+      "int": 8,
+      "sab": 11,
+      "car": 8
+    },
+    "pericias": "Intimidação +7, Ofício (culinária) +2",
+    "equipamento": "Amassador de carne (conta como um tacape), avental de cheff (conta como uma arrmadura de couro batido)",
+    "tesouro": "Poção das Fadas",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 37,
+    "nivel": 4
+  },
+  {
+    "nome": "Kobolds Cozinheiros",
+    "nd": "1/2",
+    "tipo": "Kobold 1, Médio",
+    "pagina": 38,
+    "iniciativa": 2,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 2,
+    "ref": 4,
+    "von": 0,
+    "defesas": "",
+    "pv": 10,
+    "pvTexto": "10",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Utensílios de Cozinha",
+        "acao": "Padrão",
+        "texto": "Os kobolds cozinheiros arremessam variados utensílios de cozinha em uma criatura em alcance curto. A vítima sofre 2d4 pontos de dano de corte (Ref CD 12 reduz o dano à metade)."
+      },
+      {
+        "nome": "Seletiva da Cozinha",
+        "acao": null,
+        "texto": "Os kobolds cozinheiros são uma aglomeração de criaturas que agem em conjunto. Em termos de regras, podem entrar no espaço ocupado por um personagem. No fim de seu turno, os kobolds cozinheiros causam 2d4 pontos de dano de corte a qualquer personagem em seu espaço, automaticamente. Os kobolds cozinheiros são imunes a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofrem apenas metade do dano de ataques com armas. Porém, sofrem 50% a mais de dano por efeitos de área."
+      },
+      {
+        "nome": "Inscrições Abertas",
+        "acao": null,
+        "texto": "Periodicamente, novos kobolds se juntam aos kobolds cozinheiros. No início de cada rodada, os kobolds cozinheiros ganham +10 PV (até um limite máximo de 50 PV). Os kobolds cozinheiros recebem +1 em rolagens de dano para cada 10 PV que possui."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 15,
+      "con": 10,
+      "int": 8,
+      "sab": 11,
+      "car": 6
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 38,
+    "nivel": 4
+  },
+  {
+    "nome": "King Kong",
+    "nd": "16",
+    "tipo": "Monstro 50 Colossal",
+    "pagina": 46,
+    "iniciativa": 27,
+    "percepcao": 27,
+    "sentidos": "",
+    "defesa": 40,
+    "fort": 38,
+    "ref": 27,
+    "von": 24,
+    "defesas": "",
+    "pv": 1000,
+    "pvTexto": "1000",
+    "pm": 50,
+    "deslocamento": "18m (12q), escalada 12m",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Corpo-a-corpo",
+        "acao": null,
+        "texto": "2 pancadas +51 (6d6+20, x3)"
+      },
+      {
+        "nome": "Rei da Selva",
+        "acao": "Padrão, 5 PM",
+        "texto": "Kong bate no peito com as mãos e urra. Todas as criaturas Grandes ou menores que puderem vê-lo e ouvi-lo devem fazer um teste de Vontade (CD 35). Em caso de falha, ficam apavoradas."
+      }
+    ],
+    "atributos": {
+      "for": 50,
+      "des": 14,
+      "con": 30,
+      "int": 6,
+      "sab": 14,
+      "car": 12
+    },
+    "pericias": "Acrobacia +33, Atletismo +51, Sobrevivência +33. Mutantes & Malfeitores NP 12 Habilidades: For 16, Vig 16, Agi 4, Des 4, Lut 8, Int -2, Pro 2, Pre 1. Vantagens: Ambiente Favorito (selva), Agarrar Aprimorado, Assustar, Ataque Dominó, . Perícias: Acrobacia +8 (4), Atletismo +25 (9), Especialidade (sobrevivência) +10 (12), Furtividade +8 (20), Intimidação +10 (1). Poderes: Crescimento 17 (Inato, Permanente), Sentidos (faro aguçado, audição acurada) 3, Velocidade 2. Ataque: Iniciativa +4, desarmado +8 corpo-a-corpo, dano 16, arremesso +8 à distância, dano pela arma. Defesa: Esquiva +8, Fortitude +16, Aparar +8, Resistência +16, Vontade +8. Total: Habilidades 34 + Vantagens 4 +",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #164",
+    "paginaPdf": 46,
+    "nivel": 4
+  }
+]

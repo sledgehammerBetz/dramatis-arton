@@ -1,0 +1,111 @@
+[
+  {
+    "nome": "Farrapos de Hongari",
+    "nd": "17",
+    "tipo": "Espírito 20, Grande",
+    "pagina": 27,
+    "iniciativa": 18,
+    "percepcao": 22,
+    "sentidos": "visão no escuro",
+    "defesa": 32,
+    "fort": 12,
+    "ref": 7,
+    "von": 20,
+    "defesas": "",
+    "pv": 180,
+    "pvTexto": "180",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "2 garras de cera +13, 1d8+4, 1d6 de fogo. Aparição. O farrapo está constantemente sob efeito da magia forma etérea. Ele não pode usar suas habilidades enquanto estiver etéreo, exceto Ilusão Festiva.",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dividir Agonia",
+        "acao": "reação",
+        "texto": "O Farrapo sempre aparece com 1d6+2 almas acorrentadas em seu corpo e, sempre que sofre dano, pode dividir metade desse dano com PARABÉNS, GUI! PARABÉNS, GUI! 8d8 de dano mental. Um alvo que morra por conta do dano dessa habilidade tem 20% de chance de ter sua alma acorrentada pelo Farrapo, tornando sua ressurreição impossível."
+      },
+      {
+        "nome": "Incitar Intriga",
+        "acao": "padrão",
+        "texto": "O farrapo tenta ludibriar a mente das criaturas em alcance médio, incitando umas contra as outras ao revelar seus segredos mais terríveis e obscuros. Os alvos que falharem num teste de Vontade (CD 25) se tornam hostis contra seus aliados, passando a atacá-los como inimigos. Um alvo afetado pode fazer um novo teste no final de seu turno; se passar, fica livre do efeito e recebe um bônus cumulativo de +5 no próximo teste contra essa habilidade."
+      },
+      {
+        "nome": "Prisão de Cera",
+        "acao": "padrão",
+        "texto": "A cera dos dedos do farrapo pode se estender para prender todos os alvos em alcance médio, funcionando como a magia Amarras Etéreas (CD 30)."
+      },
+      {
+        "nome": "Fim da Festa",
+        "acao": "padrão",
+        "texto": "Quando todas as almas forem destruídas, o farrapo lançará uma maldição mortal sobre o alvo que causou mais dano no encontro. Se falhar em um teste de Vontade (CD 30), o alvo morrerá na meia-noite do dia do seu próximo aniversário. O farrapo tenta fugir assim que conseguir amaldiçoar um alvo. Essa maldição só pode ser dissipada se o Farrapo que a lançou for destruído."
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 12,
+      "con": 20,
+      "int": 22,
+      "sab": 18,
+      "car": 16
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #173",
+    "paginaPdf": 27,
+    "nivel": 4
+  },
+  {
+    "nome": "Verme da Areia",
+    "nd": "15",
+    "tipo": "Monstro Colossal",
+    "pagina": 51,
+    "iniciativa": 15,
+    "percepcao": 17,
+    "sentidos": "percepção às cegas",
+    "defesa": 35,
+    "fort": 36,
+    "ref": 15,
+    "von": 17,
+    "defesas": "",
+    "pv": 525,
+    "pvTexto": "525",
+    "pm": 0,
+    "deslocamento": "15m, escavar 30m (20q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Corpo-a-corpo",
+        "acao": null,
+        "texto": "mordida +36 (10d6+15)."
+      },
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando o verme da areia acerta um ataque de mordida, pode usar a manobra agarrar (bônus +36)."
+      },
+      {
+        "nome": "Engolir",
+        "acao": "Padrão",
+        "texto": "Se o verme da areia começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 5d6+15 pontos de dano no início de cada turno do verme da areia. Uma criatura engolida pode escapar causando 30 pontos de dano ao estômago do verme da areia (Defesa 10). Isso faz com que a criatura seja regurgitada e fique caída na frente do verme da areia."
+      }
+    ],
+    "atributos": {
+      "for": 40,
+      "des": 10,
+      "con": 40,
+      "int": 2,
+      "sab": 14,
+      "car": 2
+    },
+    "pericias": "Intimidação +10",
+    "equipamento": "",
+    "tesouro": "nenhum THIAGO ROSA C H E F E D E F A S E",
+    "avisos": [],
+    "fonte": "Dragão Brasil #173",
+    "paginaPdf": 51,
+    "nivel": 4
+  }
+]

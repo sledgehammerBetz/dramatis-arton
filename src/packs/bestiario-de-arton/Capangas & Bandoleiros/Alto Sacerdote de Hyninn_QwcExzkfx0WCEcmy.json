@@ -120,7 +120,7 @@
       "ataquesad": ""
     },
     "tracos": {
-      "tamanho": "peq",
+      "tamanho": "med",
       "resistencias": {
         "perda": {
           "value": 0,
@@ -428,7 +428,7 @@
       "furt": {
         "value": 13,
         "atributo": "des",
-        "outros": 0,
+        "outros": 2,
         "treinado": true,
         "st": true,
         "pda": false,
@@ -880,7 +880,7 @@
                 ""
               ],
               [
-                "+17",
+                "+20",
                 "",
                 ""
               ]

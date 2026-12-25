@@ -82,7 +82,7 @@
         "tags": []
       },
       "defesa": {
-        "base": 31,
+        "base": 28,
         "value": 10,
         "outros": 0,
         "atributo": "des",
@@ -416,7 +416,7 @@
       "enga": {
         "value": 5,
         "atributo": "car",
-        "outros": -2,
+        "outros": -4,
         "treinado": true,
         "st": false,
         "pda": false,

@@ -1,0 +1,294 @@
+[
+  {
+    "nome": "Centopeia-zumbi",
+    "nd": "—",
+    "tipo": "Morto-vivo 13, Enorme",
+    "pagina": 42,
+    "iniciativa": 9,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 26,
+    "fort": 19,
+    "ref": 13,
+    "von": 11,
+    "defesas": "",
+    "pv": 16,
+    "pvTexto": "16;",
+    "pm": 0,
+    "deslocamento": "15m (10q), escavar 6m (4q);",
+    "corpoACorpo": "Mordida +24 (2d8+12)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29)."
+      }
+    ],
+    "atributos": {
+      "for": 35,
+      "des": 17,
+      "con": 29,
+      "int": null,
+      "sab": 12,
+      "car": 10
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #160",
+    "paginaPdf": 45,
+    "nivel": 4
+  },
+  {
+    "nome": "Centopeia-carniçal",
+    "nd": "—",
+    "tipo": "Morto-vivo 13, Enorme",
+    "pagina": 42,
+    "iniciativa": 9,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 26,
+    "fort": 19,
+    "ref": 13,
+    "von": 11,
+    "defesas": "",
+    "pv": 169,
+    "pvTexto": "169",
+    "pm": 0,
+    "deslocamento": "15m (10q), escavar 6m (4q)",
+    "corpoACorpo": "Mordida +24 (2d8+12);",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29)."
+      },
+      {
+        "nome": "Febre do Carniçal",
+        "acao": null,
+        "texto": ": transmissão por ferimento (mordida); Fort (CD 16). Uma criatura que falhar no segundo teste tem febre alta, vômito e tremores, ficando indefesa por um dia. No final do segundo dia, deve fazer um terceiro teste; se falhar, a criatura morrerá e, se for um humanoide, irá se erguer como um carniçal na próxima meia-noite."
+      },
+      {
+        "nome": "Paralisia",
+        "acao": null,
+        "texto": ": uma criatura atingida pela mordida do carniçal deve ser bem-sucedida num teste de Fortitude (CD 16) ou ficará paralisada por 1d4+1 rodadas."
+      }
+    ],
+    "atributos": {
+      "for": 35,
+      "des": 17,
+      "con": 29,
+      "int": 2,
+      "sab": 12,
+      "car": 10
+    },
+    "pericias": "Atletismo +18, Furtividade +10 Opção 3: Elvira usa o aprimoramento para criar uma “sombra”. Ela precisa de um ônix maior e mais valioso (T$500), e gasta uma ação completa e 9 PM para macular o espírito da centopéia, criando um tipo de espírito de trevas conhecido como Sombra. Aqui também se aplicam os mesmos ajustes e mudanças da Opção 1, mas com algumas diferenças, sendo a princi pal dela o fato de uma Sombra ser uma criatura incorpórea! Incorpóreo: criaturas incorpóreas não tem corpo físico, e por isso só podem ser afetadas por armas mágicas, magias ou outras criaturas incorpóreas. Elas podem atravessar objetos sólidos, mas não manipulá-los, pois não têm valor de Força, usando seu modificador de Destreza para calcular seu bônus de ataque. Deslocamento: substitui seus deslocamentos naturais por Voo 18m (12q). Ataques naturais: Uma criatura erguida como uma sombra também perde todos os seus ataques e armas naturais, sendo substituídos por um Toque Sombrio (veja a ficha da Sombra mais adiante), e sua perícia Luta passa a ser baseada em Destreza. Habilidades: a criatura recebe as habilidades Espreitar na Escuridão e Vulnerabilidade à Luz. Também perde qualquer habilidade que dependa de Força ou ataques corpo a corpo, como Agarrar Aprimorado. A ficha da centopeia-sombra fica então: Centopeia-sombra Morto-vivo 13, Enorme",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #160",
+    "paginaPdf": 45,
+    "nivel": 4
+  },
+  {
+    "nome": "Centopeia-sombra",
+    "nd": "—",
+    "tipo": "Morto-vivo 13, Enorme",
+    "pagina": 43,
+    "iniciativa": 9,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 26,
+    "fort": 19,
+    "ref": 13,
+    "von": 11,
+    "defesas": "incorpóreo",
+    "pv": 169,
+    "pvTexto": "169",
+    "pm": 0,
+    "deslocamento": "Voo 18m (12q)",
+    "corpoACorpo": "Toque Sombrio +13 (1d10 de trevas + 1d10 de frio), uma criatura viva atingida deve fazer um teste de Vontade (CD 17), se falhar perde 1d4 PM.",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Espreitar na Escuridão",
+        "acao": null,
+        "texto": "a sombra fica invisível (como a magia Invisibilidade) em locais de penumbra ou escuridão, recebendo +20 de bônus em testes de Furtividade e camuflagem total."
+      },
+      {
+        "nome": "Vulnerabilidade à Luz",
+        "acao": null,
+        "texto": "uma sombra exposta à luz de uma tocha ou mais forte perde a característica de incorpóreo."
+      }
+    ],
+    "atributos": {
+      "for": null,
+      "des": 17,
+      "con": 29,
+      "int": 2,
+      "sab": 12,
+      "car": 10
+    },
+    "pericias": "Furtividade +9 Opção 4: Elvira usa o aprimoramento para criar uma “múmia”. Ela precisa de ferramentas de embalsamar (no valor de T$ 1.000), e gasta uma ação completa e 13 PM para embalsamar o corpo da centopéia-dragão, criando um CAVERNA DO SABER tipo poderoso de zumbi inteligente. Atributos: a criatura mantém seu valor original de Inteligência e sua habilidade fala, caso tenha. Habilidades: recebe 1PM por nível e as habilidades Afastar Infiéis e Poder Ancestral — assim, ela mantém uma de suas habilidades de quando estava viva, à escolha do criador (mas sujeito à aprovação do mestre). No caso, vamos escolher a Aura de Calor. A ficha da nossa centopéia-múmia ficaria a seguinte: Centopeia-múmia Morto-vivo 13, Enorme",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #160",
+    "paginaPdf": 46,
+    "nivel": 4
+  },
+  {
+    "nome": "Centopeia-múmia",
+    "nd": "—",
+    "tipo": "Morto-vivo 13, Enorme",
+    "pagina": 43,
+    "iniciativa": 9,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 26,
+    "fort": 19,
+    "ref": 13,
+    "von": 11,
+    "defesas": "",
+    "pv": 169,
+    "pvTexto": "169",
+    "pm": 0,
+    "deslocamento": "15m (10q), escavar 6m (4q)",
+    "corpoACorpo": "Mordida +24 (2d8+12)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29)."
+      },
+      {
+        "nome": "Aura de Calor",
+        "acao": null,
+        "texto": "Quando enfurecida, esta criatura emana um calor intenso. No início de cada turno da centopeia-dragão, todas as criaturas em alcance curto sofrem 4d6+9 pontos de dano de fogo."
+      }
+    ],
+    "atributos": {
+      "for": 35,
+      "des": 17,
+      "con": 29,
+      "int": 2,
+      "sab": 12,
+      "car": 10
+    },
+    "pericias": "Atletismo +18, Furtividade +10 Amigos do além Aqui estão algumas fichas de mortos-vivos citados na magia que não estão listados nas ameaças do Livro Básico",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #160",
+    "paginaPdf": 46,
+    "nivel": 4
+  },
+  {
+    "nome": "Sombra",
+    "nd": "4",
+    "tipo": "Morto-vivo 9, Médio",
+    "pagina": 44,
+    "iniciativa": 15,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 6,
+    "ref": 11,
+    "von": 9,
+    "defesas": "incorpóreo",
+    "pv": 54,
+    "pvTexto": "54",
+    "pm": 0,
+    "deslocamento": "Voo 12m (6q)",
+    "corpoACorpo": "Toque Sombrio +15 (1d10 de trevas + 1d10 de frio). Uma criatura viva atingida deve fazer um teste de Vontade (CD 15). Se falhar, perde 1d4 PM.",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Espreitar na Escuridão",
+        "acao": null,
+        "texto": "A sombra fica invisível (como a magia Invisibilidade) em locais de penumbra ou escuridão, recebendo +20 de bônus em testes de Furtividade e camuflagem total."
+      },
+      {
+        "nome": "Vulnerabilidade à Luz",
+        "acao": null,
+        "texto": "Uma sombra exposta à luz de uma tocha ou mais forte perde a característica de incorpóreo."
+      }
+    ],
+    "atributos": {
+      "for": null,
+      "des": 18,
+      "con": 14,
+      "int": 9,
+      "sab": 12,
+      "car": 13
+    },
+    "pericias": "Furtividade +15 Múmia Múmias são cadáveres especialmente embalsamados, preparados para resistir à passagem dos séculos e garantir à alma uma viagem tranquila ao reino dos mortos. Em Arton, esta prática é especialmente comum entre certos povos do Deserto da Perdição, parte de ritos de sepultamento de muitas tribos que veneram o Deus Sol, considerada até mesmo uma honraria. São soldados e clérigos valorosos de eras passadas, sepultados ao lado de seus comandantes, que habitam tumbas enormes ou grandes complexos de templos, mantendo uma vigília eterna como guardiãs e protetoras dos corpos, tesouros e segredos de reis, nobres, sacerdotes e tudo aquilo enterrado com eles — de animais de estimação a itens mágicos poderosos. Não são poucos os cadáveres de pretensos saqueadores espalhados em um lugar protegido por uma múmia. Múmias parecem cadáveres secos e enrugados, enrolados com ataduras e adornados com enfeites de ouro com centenas de anos. No entanto, ao contrário do que CAVERNA DO SABER sua aparência sugere, as múmias são inteligentes e lutam com precisão e sagacidade que só um guerreiro centenário teria, atacando invasores sem piedade; dificilmente tentam se comunicar com os inimigos e nunca fogem nem desistem de uma luta, defendendo seu local sagrado até a morte — da múmia ou de seus adversários. A maioria das múmias é sepultada com seu equipamento, e são oponentes formidáveis por sua pura determinação e devoção àquele que protegem",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #160",
+    "paginaPdf": 47,
+    "nivel": 4
+  },
+  {
+    "nome": "Guerreiro Mumificado",
+    "nd": "5",
+    "tipo": "Morto-vivo 11, Médio",
+    "pagina": 45,
+    "iniciativa": 12,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 14,
+    "ref": 9,
+    "von": 12,
+    "defesas": "",
+    "pv": 88,
+    "pvTexto": "88",
+    "pm": 11,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cimitarra Precisa +14 (1d6+6, 17)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Afastar Infiéis",
+        "acao": null,
+        "texto": "uma criatura que veja uma múmia deve fazer um teste de Vontade (CD 17). Se falhar, fica abalada por um minuto. Se for bem-sucedida, fica imune a esta habilidade por um dia."
+      },
+      {
+        "nome": "Lâmina do Sol",
+        "acao": "Padrão, 1 PM",
+        "texto": "canalizando o poder do sol, a múmia faz sua arma aquecer e brilhar, desferindo um ataque corpo a corpo que causa 2d6 de dano de fogo adicional."
+      },
+      {
+        "nome": "Poder Ancestral",
+        "acao": null,
+        "texto": "A múmia mantém algum poder (de classe ou geral) de sua vida anterior. Nesse caso, foi escolhido Estilo de Uma arma (já contabilizado)."
+      },
+      {
+        "nome": "Toque Árido",
+        "acao": "Padrão, 1 PM",
+        "texto": "a múmia toca o alvo, lançando uma maldição do deserto. Se falhar num teste de Fortitude (CD 17) o alvo sofre 3d8+3 pontos de dano de fogo, e fica fatigado. Passar no teste evita a condição e reduz o dano pela metade."
+      }
+    ],
+    "atributos": {
+      "for": 22,
+      "des": 16,
+      "con": 18,
+      "int": 10,
+      "sab": 15,
+      "car": 14
+    },
+    "pericias": "",
+    "equipamento": "Cimitarra Precisa, couraça ajustada",
+    "tesouro": "Padrão FELIPE DELLA CORTE 45 45 por Davide Di Benedetto Arte por Henrique DLD O Tribunal Flutuante Era um navio de três velas e uma única função: levar a lei à fronteira",
+    "avisos": [],
+    "fonte": "Dragão Brasil #160",
+    "paginaPdf": 48,
+    "nivel": 4
+  }
+]

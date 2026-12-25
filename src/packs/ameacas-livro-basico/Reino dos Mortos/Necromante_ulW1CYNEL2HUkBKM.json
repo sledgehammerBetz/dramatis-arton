@@ -1532,25 +1532,25 @@
       "for": {
         "value": 0,
         "bonus": 0,
-        "base": 3,
+        "base": 0,
         "racial": 0
       },
       "des": {
         "value": 0,
         "bonus": 0,
-        "base": 3,
+        "base": 2,
         "racial": 0
       },
       "con": {
         "value": 0,
         "bonus": 0,
-        "base": 0,
+        "base": 1,
         "racial": 0
       },
       "int": {
         "value": 0,
         "bonus": 0,
-        "base": 0,
+        "base": 5,
         "racial": 0
       },
       "sab": {
@@ -1606,7 +1606,7 @@
         "tags": []
       },
       "defesa": {
-        "base": 20,
+        "base": 21,
         "value": 0,
         "outros": 0,
         "atributo": "des",
@@ -1901,7 +1901,7 @@
       "conh": {
         "value": 14,
         "atributo": "int",
-        "outros": 7,
+        "outros": 2,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -1953,7 +1953,7 @@
       "fort": {
         "value": 7,
         "atributo": "con",
-        "outros": 4,
+        "outros": 3,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -1992,7 +1992,7 @@
       "inic": {
         "value": 9,
         "atributo": "des",
-        "outros": 3,
+        "outros": 4,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -2070,7 +2070,7 @@
       "luta": {
         "value": 0,
         "atributo": "for",
-        "outros": 12,
+        "outros": 15,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -2083,7 +2083,7 @@
       "mist": {
         "value": 16,
         "atributo": "int",
-        "outros": 9,
+        "outros": 4,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -2148,7 +2148,7 @@
       "pont": {
         "value": 0,
         "atributo": "des",
-        "outros": 0,
+        "outros": 1,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -2161,7 +2161,7 @@
       "refl": {
         "value": 14,
         "atributo": "des",
-        "outros": 8,
+        "outros": 9,
         "treinado": false,
         "st": false,
         "pda": false,

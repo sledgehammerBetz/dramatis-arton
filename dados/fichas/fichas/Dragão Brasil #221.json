@@ -1,0 +1,59 @@
+[
+  {
+    "nome": "Predador Caçador",
+    "nd": "9",
+    "tipo": "Monstro Médio",
+    "pagina": 80,
+    "iniciativa": 14,
+    "percepcao": 16,
+    "sentidos": "percepção às cegas",
+    "defesa": 34,
+    "fort": 21,
+    "ref": 15,
+    "von": 8,
+    "defesas": "evasão aprimorada, redução de dano 10",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Lança +27 (2d10+15) e garra-retrátil x2 +27 (2d8+15, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Espreitador Astuto",
+        "acao": null,
+        "texto": "O predador pode executar uma ação padrão adicional em seu primeiro turno de combate. Além disso, quando se move 6m ou mais, ele recebe +1d12 nas rolagens de dano de ataques corpo a corpo e à distância em alcance curto até o início do seu próximo turno."
+      },
+      {
+        "nome": "Invisibilidade Tecnológica",
+        "acao": "Movimento",
+        "texto": "O predador fica invisível. Ele recebe camuflagem total e +10 em Furtividade (já contabilizado), e criaturas que não possam percebê-lo ficam desprevenidas. Se ele sofrer dano, fica visível, perdendo os benefícios acima até gastar uma ação, e se for molhado só pode ativar essa habilidade novamente na próxima cena."
+      },
+      {
+        "nome": "Marca da Presa",
+        "acao": "Movimento",
+        "texto": "O predador analisa uma criatura em alcance curto. Até o fim da cena, recebe +1d12 em rolagens de dano contra essa criatura."
+      },
+      {
+        "nome": "Sequência de Autodestruição",
+        "acao": "Completa",
+        "texto": "Percebendo que será derrotado (com 50 PV ou menos), o predador ativa seu bracelete para destruir todas as evidências de sua passagem. O bracelete começa a brilhar e zunir durante cinco turnos. Ao fim do quinto turno ele explode, matando o predador, destruindo todos os seus itens, e causando o efeito da magia Desintegrar (CD 28) em todas as criaturas e objetos em um raio de 30m. O bracelete pode ser desativado com uma ação completa e um teste de Ladinagem (CD 28)."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 6,
+      "con": 5,
+      "int": 2,
+      "sab": 3,
+      "car": -2
+    },
+    "pericias": "Acrobacia +14, Atletismo +14, Furtividade +24, Intimidação +11, Sobrevivência +16",
+    "equipamento": "Bio-Máscara, garra retrátil, lança atroz discreta",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #221",
+    "paginaPdf": 80,
+    "nivel": 2
+  }
+]

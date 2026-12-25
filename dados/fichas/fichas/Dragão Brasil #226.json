@@ -1,0 +1,327 @@
+[
+  {
+    "nome": "Espectro do Pesadelo",
+    "nd": "5",
+    "tipo": "Espírito Grande",
+    "pagina": 74,
+    "iniciativa": 7,
+    "percepcao": 8,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 24,
+    "fort": 17,
+    "ref": 11,
+    "von": 5,
+    "defesas": "imunidade a efeitos de medo, mentais e trevas, redução de dano 5/luz, vulnerabilidade a luz",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Cascos x2 +17 (2d6+5, mais 2d8 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "DEVORAR SONHOS",
+        "acao": "COMPLETA",
+        "texto": "O espectro do pesadelo devora os sonhos de todas as criaturas em alcance curto. As vítimas perdem 1d4+1 PM (Von CD 20 reduz a perda à metade); para cada PM que as vítimas perderem dessa forma, o espectro recebe 5 PV temporários cumulativos. Se uma das criaturas afetadas estiver dormindo, a perda de PM é dobrada. Recarga (completa)."
+      },
+      {
+        "nome": "RELINCHO ATERRADOR",
+        "acao": "PADRÃO",
+        "texto": "Todas as criaturas em alcance curto ficam apavoradas por 1d4+1 rodadas e então abaladas (Von CD 20 muda para abalados por 1d4+1 rodadas a criatura fica imune a essa habilidade até o fim da cena)."
+      },
+      {
+        "nome": "SEMI-INCORPÓREO",
+        "acao": null,
+        "texto": "O espectro do pesadelo tem 25% de chance de ignorar ataques e efeitos (incluindo de área) contra ele. Efeitos de luz ou mágicos ignoram essa habilidade."
+      },
+      {
+        "nome": "TERROR ENCARNADO",
+        "acao": null,
+        "texto": "O espectro recebe +2 em testes de ataque e +1d8 de dano de trevas contra criaturas abaladas."
+      },
+      {
+        "nome": "VULNERABILIDADE À LUZ DO DIA",
+        "acao": null,
+        "texto": "Um espectro exposto a luz solar natural fica debilitado."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 3,
+      "con": 4,
+      "int": -2,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #226",
+    "paginaPdf": 74,
+    "nivel": 2
+  },
+  {
+    "nome": "Belkor",
+    "nd": "14",
+    "tipo": "Monstro (lefou) Médio",
+    "pagina": 83,
+    "iniciativa": 13,
+    "percepcao": 16,
+    "sentidos": "visão no escuro",
+    "defesa": 45,
+    "fort": 14,
+    "ref": 22,
+    "von": 28,
+    "defesas": "resistência a magia +2",
+    "pv": 480,
+    "pvTexto": "480",
+    "pm": 105,
+    "deslocamento": "9m (6q), voo 12m (8q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ABOMINAR A REALIDADE",
+        "acao": null,
+        "texto": "Belkor está sempre no limiar da realidade. Ele ignora terreno difícil e efeitos que o tenham como alvo possuem 50% de chance de falha."
+      },
+      {
+        "nome": "ARCANO DE BATALHA",
+        "acao": null,
+        "texto": "Belkor soma sua Inteligência nas rolagens de dano quando lança magias ou usa seu Raio Arcano (já contabilizado)."
+      },
+      {
+        "nome": "LÍNGUA DOS TOLOS",
+        "acao": null,
+        "texto": "Belkor usa Enganação no lugar de Diplomacia para barganha e recebe +5 nesses testes. Se um personagem barganhar com Belkor e perder, Belkor muda o preço a seu favor, como se ele estivesse barganhando (veja Tormenta20, p. 118). O personagem irá acreditar que está fazendo um ótimo negócio, a menos que passe em um teste de Vontade (CD 25)."
+      },
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "Como um bruxo de 14º nível (CD 40). Seu foco é seu cajado arcano. • Desintegrar (Padrão, 14 PM) Uma criatura ou objeto em alcance médio sofre 12d12+7 pontos de dano de essência (Fort reduz para 3d12). Se reduzido a 0 PV, o alvo vira pó. • Dissipar Magia (Padrão, 3 PM) Belkor escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Seta Infalível de Talude (Padrão, 12 PM)"
+      },
+      {
+        "nome": "Belkor",
+        "acao": null,
+        "texto": "projeta 10 lanças de energia distribuídas em até 10 criaturas em alcance médio. Cada lança causa 1d8+1 pontos de dano de essência (uma delas recebe +7 na rolagem de dano). • Sussurros Insanos (Padrão, 10 PM) Até 3 criaturas em alcance curto ficam confusas (Von anula). • Velocidade (Padrão, 3 PM) Até o fim da cena, Belkor pode executar uma ação de movimento adicional por turno, que não pode ser usada para lançar magias."
+      },
+      {
+        "nome": "RAIO ARCANO",
+        "acao": "PADRÃO, 1 PM",
+        "texto": "Uma criatura em alcance médio sofre 4d12+7 pontos de dano de trevas e não pode recuperar PV por 1 rodada (Ref CD 40 reduz à metade e evita a restrição de cura). e TUDO QUE VOCÊ PRECISA Belkor tem qualquer item mundano superior de até T$ 3.000 em seu estoque. Entretanto, para cada item, role 1d6 para determinar sua condição. 1-2: o item é falso e não funciona. 3-4: o item está defeituoso e precisa ser consertado. 5-6: o item funciona normalmente. O comprador precisa passar em um teste de Percepção ou de um Ofício apropriado (CD 25) para notar qualquer problema no item."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": 5,
+      "int": 7,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "Conhecimento +20, Enganação +19 (+24 para barganha), Intimidação +19, Misticismo +28, Nobreza +20",
+    "equipamento": "Anel da energia, cajado arcano de matéria vermelha, 1d4 armas de matéria vermelha com uma melhoria aleatória e um encanto aleatório",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #226",
+    "paginaPdf": 83,
+    "nivel": 2
+  },
+  {
+    "nome": "Dama Escarlate",
+    "nd": "17",
+    "tipo": "Monstro (lefou) Média",
+    "pagina": 84,
+    "iniciativa": 17,
+    "percepcao": 19,
+    "sentidos": "visão no escuro",
+    "defesa": 50,
+    "fort": 17,
+    "ref": 24,
+    "von": 30,
+    "defesas": "resistência a magia +5",
+    "pv": 460,
+    "pvTexto": "460",
+    "pm": 143,
+    "deslocamento": "9m (6q), voo 12m (8q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ATAQUE",
+        "acao": null,
+        "texto": "Garra x4 +47 (2d12+30, 17/x3)."
+      },
+      {
+        "nome": "CANÇÃO ABERRANTE",
+        "acao": "MOVIMENTO",
+        "texto": "A voz da Dama Escarlate começa a rasgar a realidade e invadir a mente de qualquer não lefeu. Enquanto ela continuar entoando sua canção aberrante, uma vez por rodada pode lançar uma de suas magias como uma ação livre e sem gastar PM, e todos os não lefeu em alcance médio perdem 1d4 PM por rodada. É possível impedi-la de recitar as palavras de sua canção agarrando-a e então vencendo outro teste de manobra para cobrir a boca dela (ou então com um efeito como a magia Silêncio)."
+      },
+      {
+        "nome": "GARRAS PENETRANTES",
+        "acao": null,
+        "texto": "As garras da Dama Escarlate ignoram 10 pontos de redução de dano do alvo."
+      },
+      {
+        "nome": "HERDEIRA DA ESTRATÉGIA",
+        "acao": null,
+        "texto": "Quando faz um ataque, a Dama Escarlate joga dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "Como uma conjuradora arcana de 17º nível (CD 45, limite de PM 25). • Ferver Sangue (Padrão, 15 PM, sustentada) A Dama Escarlate faz o sangue de uma criatura em alcance curto entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 9d8 pontos de dano de fogo e fica enjoado por 1 rodada (Fort reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Ref reduz à metade). Não afeta criaturas sem sangue, como construtos ou mortos-vivos. • Momento de Tormenta (Completa, 15 PM, sustentada) Uma nuvem rubra surge em um cubo de 30m acima da Dama Escarlate. Uma vez por turno, ela pode gastar uma ação de movimento para fazer a nuvem manifestar um dos seguintes fenômenos: Chuva ácida. Criaturas na área sofrem 10d4 pontos de dano de ácido. Neblina venenosa. Criaturas na área perdem 6d12 pontos de vida (Fort evita). Raios escarlates. Até 6 inimigos aleatórios na área sofrem 10d8 pontos de dano de eletricidade (Ref reduz à metade). Pesadelos reais. Criaturas na área sofrem 8d6 pontos de dano psíquico e perdem 1d4 PM (Von reduz à metade e evita a perda de PM). • Raio Polar (Padrão, 25 PM) Uma criatura em alcance médio sofre 20d8 pontos de dano de frio e fica presa em um bloco de gelo (paralisada; Fort reduz à metade e evita a condição). É possível quebrar o gelo para libertar a criatura presa: o bloco tem 20 PV, RD 10 e é vulnerável a fogo. Uma criatura presa pode gastar uma ação completa para fazer um teste de Atletismo; cada vez que passar no teste causa 10 pontos de dano ao bloco, ignorando a RD. • Toque Chocante (Padrão, 25 PM) A Dama Escarlate faz um ataque com uma de suas garras. Se acertar, além do dano normal, causa 24d8+24 pontos de dano de eletricidade. • Toque Vampírico (Padrão, 24 PM) A Dama Escarlate faz um ataque com uma de suas garras. Se acertar, além do dano normal, causa 26d6+24 pontos de dano de trevas e recupera metade desse dano de trevas em pontos de vida."
+      },
+      {
+        "nome": "MENTE ABERRANTE",
+        "acao": "REAÇÃO",
+        "texto": "Quando faz um teste de Vontade para resistir a um efeito, a Dama Escarlate causa 15d6 pontos de dano psíquico na criatura que gerou o efeito."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 3,
+      "int": 5,
+      "sab": 5,
+      "car": 7
+    },
+    "pericias": "Acrobacia +17, Atletismo +16, Conhecimento +19, Diplomacia +21, Furtividade +17, Intuição +19, Investigação +19, Misticismo +19, Nobreza +19, Sobrevivência +19",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #226",
+    "paginaPdf": 84,
+    "nivel": 2
+  },
+  {
+    "nome": "Dom Lefou IX",
+    "nd": "16",
+    "tipo": "Monstro (lefou) Médio",
+    "pagina": 85,
+    "iniciativa": 20,
+    "percepcao": 21,
+    "sentidos": "percepção às cegas",
+    "defesa": 55,
+    "fort": 30,
+    "ref": 26,
+    "von": 16,
+    "defesas": "redução de dano 15, resistência a magia +5",
+    "pv": 850,
+    "pvTexto": "850",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ATAQUE",
+        "acao": null,
+        "texto": "Katana x4 +46 (3d10+30 mais 2d10 matéria vermelha, 18, sangramento)."
+      },
+      {
+        "nome": "ARMAMENTO RUBRO",
+        "acao": null,
+        "texto": "As armas de Dom Lefou são mágicas e de matéria vermelha. Criaturas atingidas pelas katanas ficam sangrando."
+      },
+      {
+        "nome": "DILACERAR",
+        "acao": null,
+        "texto": "Para cada dois ataques de katana que Dom Lefou acertar em uma mesma criatura no mesmo turno, ele causa mais 6d8+18 pontos de dano."
+      },
+      {
+        "nome": "EMBOSCAR",
+        "acao": "LIVRE",
+        "texto": "Dom Lefou executa uma ação padrão adicional em seu turno. Ele só pode usar esta habilidade na primeira rodada de um combate."
+      },
+      {
+        "nome": "FINTA APRIMORADA",
+        "acao": null,
+        "texto": "Dom Lefou pode fintar como uma ação de movimento."
+      },
+      {
+        "nome": "LENTO DEMAIS!",
+        "acao": "REAÇÃO",
+        "texto": "Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Dom Lefou pode fazer um teste de ataque oposto ao resultado desse ataque. Se vencer, ele evita o dano e pode fazer um ataque corpo a corpo contra o atacante."
+      },
+      {
+        "nome": "MARCA DA PRESA",
+        "acao": "LIVRE",
+        "texto": "Uma vez por rodada, Dom Lefou analisa uma criatura em alcance longo. Até o fim da cena, ele recebe +4 em testes de perícia, +4 na margem de ameaça e +2d8 em rolagens de dano contra essa criatura (o bônus em dano é dobrado contra criaturas desprevenidas)."
+      },
+      {
+        "nome": "NÃO TÃO RÁPIDO!",
+        "acao": "REAÇÃO",
+        "texto": "Uma vez por rodada, quando uma criatura no alcance natural de Dom Lefou fica desprevenida ou se move voluntariamente para fora desse alcance, ele faz um ataque corpo a corpo contra ela."
+      },
+      {
+        "nome": "VARRER",
+        "acao": "LIVRE",
+        "texto": "Uma vez por rodada, quando Dom Lefou faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": 4,
+      "con": 11,
+      "int": -2,
+      "sab": 2,
+      "car": -4
+    },
+    "pericias": "Atletismo +28, Furtividade +25, Intimidação +20",
+    "equipamento": "Katana de mitral ameaçadora x4",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #226",
+    "paginaPdf": 85,
+    "nivel": 2
+  },
+  {
+    "nome": "Tyrant",
+    "nd": "10",
+    "tipo": "Construto Grande",
+    "pagina": 90,
+    "iniciativa": 9,
+    "percepcao": 10,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 36,
+    "fort": 22,
+    "ref": 10,
+    "von": 16,
+    "defesas": "cura acelerada 5, imunidade a metamorfose e trevas, redução de dano 10",
+    "pv": 400,
+    "pvTexto": "400",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas pancadas +29 (4d10+20).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Imunidade a Magia",
+        "acao": null,
+        "texto": "Tyrant é imune a efeitos mágicos, com as seguintes exceções. Magias de fogo e frio deixam ele lento por 1d6 rodadas. Efeitos mágicos de eletricidade removem a condição lento e curam PV em quantidade igual à metade do dano que causariam."
+      },
+      {
+        "nome": "Super Tyrant",
+        "acao": null,
+        "texto": "Se estiver com a metade de seus PV, tyrant rompe seus limitadores. Ele recebe uma ação padrão extra, +1d10 em testes e rolagens de dano e, quando causa dano, deixa a vítima sangrando. Além disso, seu deslocamento muda para 18m (12q). Nesse estado, seu coração fica exposto; tentar atingi-lo é mais difícil (Defesa 41), mas se acertar, o ataque causa dano como se fosse um acerto crítico. Tentar atingi-lo com magia também é mais difícil (tyrant recebe +5 no teste de resistência), mas dano em área, como de uma bomba, causa +50% de dano no tyrant, por também atingir o coração exposto."
+      }
+    ],
+    "atributos": {
+      "for": 9,
+      "des": -1,
+      "con": 8,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "Atletismo +22, Enganação +6",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #226",
+    "paginaPdf": 90,
+    "nivel": 2
+  }
+]

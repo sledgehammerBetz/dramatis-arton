@@ -1,0 +1,221 @@
+[
+  {
+    "nome": "Soldado Minotauro",
+    "nd": "1/3",
+    "tipo": "Minotauro Médio",
+    "pagina": 59,
+    "iniciativa": 2,
+    "percepcao": 3,
+    "sentidos": "faro",
+    "defesa": 16,
+    "fort": 5,
+    "ref": 2,
+    "von": 0,
+    "defesas": "",
+    "pv": 8,
+    "pvTexto": "8",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada curta +6 (1d6+3, 19) e chifres +6 (1d6+3)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o soldado minotauro fica abalado."
+      }
+    ],
+    "atributos": {
+      "for": 17,
+      "des": 12,
+      "con": 14,
+      "int": 9,
+      "sab": 8,
+      "car": 9
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #178",
+    "paginaPdf": 62,
+    "nivel": 4
+  },
+  {
+    "nome": "Tropa de Soldados Minotauros",
+    "nd": "2",
+    "tipo": "Minotauro Grande",
+    "pagina": 59,
+    "iniciativa": 2,
+    "percepcao": 3,
+    "sentidos": "faro",
+    "defesa": 16,
+    "fort": 5,
+    "ref": 2,
+    "von": 0,
+    "defesas": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": ". Espada curta +16 (2d6+6, 19) e chifres +16 (2d6+6)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque da tropa exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque errar, ainda causa metade do dano."
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "A tropa é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofrem 50% a mais de dano de efeitos em área, como Bola de Fogo. Um personagem com o poder Trespassar que acerte a tropa pode fazer um ataque adicional contra ela."
+      },
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiverem adjacentes a uma queda de 3m ou mais de altura (como um buraco ou penhasco), ficam abalados."
+      }
+    ],
+    "atributos": {
+      "for": 17,
+      "des": 12,
+      "con": 14,
+      "int": 9,
+      "sab": 8,
+      "car": 9
+    },
+    "pericias": "Atletismo +5",
+    "equipamento": "Couro batido, escudo leve, espada curta",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #178",
+    "paginaPdf": 62,
+    "nivel": 4
+  },
+  {
+    "nome": "Arqueiro Élfico",
+    "nd": "1/4",
+    "tipo": "Elfo Médio",
+    "pagina": 59,
+    "iniciativa": 3,
+    "percepcao": 5,
+    "sentidos": "visão na penumbra",
+    "defesa": 15,
+    "fort": 2,
+    "ref": 5,
+    "von": 1,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "12m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "Arco longo +5 (1d8+1, x3, alcance médio) 59 59",
+    "habilidades": [],
+    "atributos": {
+      "for": 12,
+      "des": 15,
+      "con": 12,
+      "int": 12,
+      "sab": 10,
+      "car": 9
+    },
+    "pericias": "Acrobacia +5",
+    "equipamento": "Arco longo, couro batido, flechas x30",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #178",
+    "paginaPdf": 62,
+    "nivel": 4
+  },
+  {
+    "nome": "Centurião Favonius",
+    "nd": "1",
+    "tipo": "Minotauro Médio",
+    "pagina": 60,
+    "iniciativa": 4,
+    "percepcao": 7,
+    "sentidos": "faro",
+    "defesa": 20,
+    "fort": 9,
+    "ref": 4,
+    "von": 2,
+    "defesas": "",
+    "pv": 28,
+    "pvTexto": "28",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada curta +13 (1d6+4, 19) e chifres +11 (1d6+4)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), centurião Favonius fica abalado."
+      },
+      {
+        "nome": "Ordens",
+        "acao": "movimento",
+        "texto": "Favonius pode gritar ordens para seus aliados em alcance médio. Estes recebem +1 em testes de perícia até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 19,
+      "des": 12,
+      "con": 14,
+      "int": 9,
+      "sab": 8,
+      "car": 13
+    },
+    "pericias": "",
+    "equipamento": "Couraça banhada a ouro reforçada, escudo pesado, espada curta pungente, insígnia de família",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #178",
+    "paginaPdf": 63,
+    "nivel": 4
+  },
+  {
+    "nome": "Garland",
+    "nd": "15",
+    "tipo": "Humano médio",
+    "pagina": 87,
+    "iniciativa": 23,
+    "percepcao": 24,
+    "sentidos": "",
+    "defesa": 46,
+    "fort": 31,
+    "ref": 20,
+    "von": 25,
+    "defesas": "redução de dano 20, resistência à magia +5",
+    "pv": 780,
+    "pvTexto": "780",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Corpo-a-corpo",
+        "acao": null,
+        "texto": "Arma Híbrida +39 x2 (veja poder abaixo) Alma do Caos. Garland possui a energia do caos, que se concentra conforme seu foco no combate aumenta. Após acertar um ataque corpo-a-corpo, ele recebe um bônus de +5 em defesa e jogadas de ataque nas rodadas seguintes, e seus ataques passam a causar dano de trevas. Se for um acerto crítico, a margem de ameaça dos ataques seguintes também aumenta em 1. Os bônus não são cumulativos, e se dissipam se Garland passar uma rodada inteira sem realizar uma ação ofensiva. Arma Híbrida. Garland usa uma arma única, chamada Rebelião, capaz de mudar seus encaixes para adquirir as estatísticas de itens diferentes. Ele muda a forma da arma com uma ação livre, e utiliza um poder diferente com cada uma. Em um acerto crítico, multiplica os bônus de dano junto com os dados. As formas que ela possui são: • Corrente de Espinhos. Ataque +39 (7d12+18, 19, x3). Alcance de 4,5m (3q) e bônus de +2 em testes de manobra para derrubar ou desarmar oponentes. Diferente da corrente de espinhos comum, esta não é uma arma dupla. Quando acerta um ataque, Garland pode puxar o oponente até um quadrado adjacente e deixá-lo agarrado por uma rodada (Ref 40 evita). • Lança Montada. Ataque +39 (7d12+23, x4). Quando faz uma investida, Garland causa +2d8 de dano. • Machado de Guerra. Ataque +39 (12d6+23, x4). Bônus de +2 em testes de manobra para quebrar e, se reduzir os PV de uma arma a 0 ou menos, pode realizar um ataque com os mesmos modificadores contra o seu usuário. • Montante. Ataque +39 (12d6+23, 19, x3). A forma padrão, carregada por Garland nas costas. Quando reduz os PV de um inimigo a zero, ele pode realizar um ataque com os mesmos modificadores contra outra criatura no alcance. • Par de Espadas. Espada bastarda +39 (9d6+18, 19, x3), espada curta +39 (6d10+18, 19, x3). Garland realiza dois ataques, um com cada arma, sem penalidades. Armadura do Caos. Garland tem 50% de chance de ignorar o dano extra de acertos críticos e ataques furtivos, e na primeira rodada de combate deixa todos os inimigos em alcance curto abalados (Vontade CD 40 evita). Catástrofe Caótica (Completa). Se estiver com Alma do Caos ativa e 130 PV ou menos, Garland pode usar uma ação completa para se mover até o dobro do deslocamento e realizar uma grande sequência de ataques, trocando a forma da Arma Híbrida entre os golpes. Ele pode realizar um ataque com cada forma da arma (além dos ataques extras permitidos por algumas delas), divididos entre todos os inimigos adjacentes. Após usar este poder, a Alma do Caos se dissipa, mas pode voltar a ser ativada na rodada seguinte. Combo Híbrido (Padrão). Garland pode fazer dois ataques com a Arma Híbrida por rodada (além de quaisquer ataques extras permitidos pelas formas escolhidas), trocando obrigatoriamente a sua forma entre eles. Quadra Elemental (Movimento). Garland pode imbuir a sua arma com uma das seguintes qualidades: congelante, corrosiva, elétrica ou flamejante. Ele pode ativar o efeito extra da qualidade escolhida sem custo, mas isso faz com que o poder se dissipe em seguida. Se não utilizar o efeito extra, o poder se dissipa em três rodadas. Os Quatro Demônios (Padrão). Garland possui o poder dos quatro demônios elementais, e pode invocá-los para lançar as magias. Cada demônio pode ser invocado uma vez por combate. Se estiver no Templo do Caos e Garland não tiver feito uma invocação no seu turno, um dos demônios será invocado com uma reação após a iniciativa mais baixa da rodada agir. Todas as magias têm alcance médio. Se estiver na área de efeito de uma invocação, o próprio Garland é protegido pelo demônio e automaticamente bem sucedido em quaisquer testes de resistência necessários. • Kraken. Erupção glacial. 6d6 pontos de dano de corte e 6d6 pontos de dano de frio e derruba criaturas em um quadrado de 6m de lado. Ref CD 40 evita o dano de corte e a queda. A área de conjuração passa a ser terreno difícil, mas, protegido pelo Kraken, Garland não é afetado por esse efeito. • Lich. Terremoto. Durante uma rodada, criaturas sobre o solo não podem se mover, atacar ou lançar magias. Outros efeitos dependem do terreno (ver em Tormenta20, p. 201). Ref CD 40 para evitar os efeitos extras. • Marilith. Bola de fogo. 12d6 pontos de dano de fogo em uma área de 6m ao redor do ponto de impacto. Ref CD 40 reduz à metade. • Tiamat. Relâmpago. 12d6 pontos de dano de eletricidade em criaturas escolhidas dentro do alcance curto. Ref CD 40 reduz à metade."
+      }
+    ],
+    "atributos": {
+      "for": 28,
+      "des": 15,
+      "con": 26,
+      "int": 14,
+      "sab": 16,
+      "car": 16
+    },
+    "pericias": "Guerra +23, Intimidação +24. Equipamento: Armadura do Caos (armadura completa reforçada selada abascanto assustadora fortificada invulnerável de adamante), amuleto da robustez, cinto da força do gigante, Rebelião (veja quadro)",
+    "equipamento": "",
+    "tesouro": "padrão (apenas no Templo do Caos), mais equipamentos",
+    "avisos": [],
+    "fonte": "Dragão Brasil #178",
+    "paginaPdf": 90,
+    "nivel": 4
+  }
+]

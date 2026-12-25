@@ -1,0 +1,359 @@
+[
+  {
+    "nome": "Capanga",
+    "nd": "7",
+    "tipo": "Humanoide Médio",
+    "pagina": 40,
+    "iniciativa": 13,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 32,
+    "fort": 14,
+    "ref": 19,
+    "von": 8,
+    "defesas": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Duas adagas x2 +27 (2d6+15 mais veneno, 19).",
+    "aDistancia": "Besta de repetição x2 +27 (2d8+15 mais veneno, 19).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+4d6."
+      },
+      {
+        "nome": "Capuz das Profundezas",
+        "acao": "Livre",
+        "texto": "Uma vez por cena, o capanga da Sangue Sombrio fica invisível por uma rodada."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha comum (perde 1d12 PV)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 4,
+      "con": 1,
+      "int": 1,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Acrobacia +13, Furtividade +13, Ladinagem +13",
+    "equipamento": "Espada curta certeira, besta de repetição certeira, peçonha comum x6",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Uma Visita a Vectora",
+    "paginaPdf": 40,
+    "nivel": 1
+  },
+  {
+    "nome": "Vigilante",
+    "nd": "7",
+    "tipo": "Humanoide Médio",
+    "pagina": 39,
+    "iniciativa": 12,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 30,
+    "fort": 14,
+    "ref": 17,
+    "von": 11,
+    "defesas": "resistência a encantos +2",
+    "pv": 50,
+    "pvTexto": "50",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa x2 +27 (2d8+25, 19).",
+    "aDistancia": "Balestra alquímica +27 (2d12+25, mais 6d6 de ácido, mais lento pela cena [Fort CD 24 reduz a 1 rodada], 19).",
+    "habilidades": [
+      {
+        "nome": "Ataque Coordenado",
+        "acao": "Padrão",
+        "texto": "Dois ou mais guardas podem atacar em conjunto. Use as mesmas estatísticas do ataque escolhido (corpo a corpo ou à distância), com um bônus de +4 no teste de ataque e de +1d8+10 na rolagem de dano para cada guarda além do primeiro."
+      },
+      {
+        "nome": "Ginete de Baleote",
+        "acao": null,
+        "texto": "Alguns vigilantes possuem um baleote, um parceiro montaria Grande (veja Ameaças de Arton, p. 210). Enquanto estiver montado, ele recebe deslocamento de voo 12m e pode usar uma ação de movimento para causar 2d6 pontos de dano de eletricidade em uma linha de 9m."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 3,
+      "con": 2,
+      "int": 1,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Atletismo +12, Cavalgar +12, Intuição +10",
+    "equipamento": "Espada longa certeira de adamante, balestra certeira com injeção alquímica, cota de malha de mitral",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Uma Visita a Vectora",
+    "paginaPdf": 39,
+    "nivel": 1
+  },
+  {
+    "nome": "Comissário Vigílico",
+    "nd": "11",
+    "tipo": "Humanoide Médio",
+    "pagina": 39,
+    "iniciativa": 14,
+    "percepcao": 16,
+    "sentidos": "",
+    "defesa": 42,
+    "fort": 15,
+    "ref": 20,
+    "von": 25,
+    "defesas": "resistência a magia +2",
+    "pv": 250,
+    "pvTexto": "250",
+    "pm": 81,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +35 (2d10+30, mais 10d8+20 de eletricidade, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Conjurador Encouraçado",
+        "acao": null,
+        "texto": "O comissário vigílico pode lançar magias arcanas cavalgando e/ou de armadura sem precisar de testes de Misticismo."
+      },
+      {
+        "nome": "Visão do Oficial",
+        "acao": null,
+        "texto": "O oficial está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis e soma sua Inteligência aos seus testes de Intuição e Percepção (já contabilizado)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 11º nível (CD 37). • Amarras Etéreas (Padrão, 5 PM) Quatro laços de energia surgem e se enroscam em uma criatura em alcance médio, deixando-a agarrada (Ref evita). A vítima pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos pelos quais superou a CD. Os laços podem ser atacados: cada um tem Def 10, 10 PV, RD 5 e imunidade a dano mágico. Se todos forem destruídos, a magia é dissipada. O oficial pode gastar +2 PM para afetar +1 alvo (até um total de 11 PM para 4 alvos). • Arma Mágica (Padrão, 10 PM) Uma arma empunhada em alcance de toque se torna mágica até o fim da cena. Ela fornece +3 em testes de ataque e rolagens de dano e causa +2d6 pontos de dano de fogo. Se estiver empunhando a arma, o oficial usa sua Inteligência no lugar da Força nos testes de ataque (ataque total +40). • Dissipar Magia (Padrão, 3 PM) Escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o teste são dissipadas. Se lançada contra um item mágico, transforma-o em um item mundano por 1d6 rodadas (Von anula). • Seta Infalível Daquele Professor Mequetrefe (Padrão, 7 PM) Projeta cinco lanças de energia distribuídas em até cinco criaturas em alcance médio. Cada lança causa 1d8+1 pontos de dano de essência (uma delas recebe +4 na rolagem de dano)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 2,
+      "int": 4,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Atletismo +13, Intuição +16, Misticismo +15",
+    "equipamento": "Espada longa certeira e precisa de adamante, cota de malha de mitral",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Uma Visita a Vectora",
+    "paginaPdf": 39,
+    "nivel": 1
+  },
+  {
+    "nome": "Aster Arelor, a Lâmina Celeste",
+    "nd": "15",
+    "tipo": "Espírito (suraggel) Médio",
+    "pagina": 40,
+    "iniciativa": 22,
+    "percepcao": 23,
+    "sentidos": "Visão no Escuro",
+    "defesa": 55,
+    "fort": 17,
+    "ref": 22,
+    "von": 27,
+    "defesas": "resistência a encantamentos +2",
+    "pv": 700,
+    "pvTexto": "700",
+    "pm": 81,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Espada longa x3 +45 (4d10+30, 17, mais 2d8 de eletricidade).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura de Disciplina",
+        "acao": null,
+        "texto": "Aster emana uma aura de disciplina com 9m de raio. Criaturas que comecem seu turno dentro da aura sofrem –5 em Enganação, Furtividade e Ladinagem. Além disso, aliados de Aster dentro da aura recebem +5 em testes de ataque e de Vontade."
+      },
+      {
+        "nome": "Golpe da Ascensão",
+        "acao": "Completa",
+        "texto": "Aster voa ao redor de uma criatura Grande ou menor, que deve fazer um teste de Fortitude (CD 45). Se o alvo falhar, a lufada de vento gerada pelo bater das asas de Aster o ergue alguns metros acima do solo, deixando-o desprevenido. Nesse momento, Aster golpeia, fazendo seus ataques corpo a corpo com um bônus de +2 na margem de ameaça, +1 no multiplicador de crítico e ignorando 20 pontos de redução de dano. Por fim, a criatura despenca no chão, sofrendo 4d6 pontos de dano de impacto e ficando caída. Se a criatura passar no teste de resistência, Aster ainda pode fazer seus ataques, mas sem nenhum dos bônus fornecidos por esta habilidade. Recarga (movimento)."
+      },
+      {
+        "nome": "Graça Aérea",
+        "acao": null,
+        "texto": "Se tiver gasto uma ação de movimento para se deslocar voando, Aster recebe +5 na Defesa e evasão aprimorada."
+      },
+      {
+        "nome": "Olhar Dourado",
+        "acao": "Movimento",
+        "texto": "Uma criatura em alcance médio sofre 6d12+6 pontos de dano de luz e fica cega por 1d4+1 rodadas (Fort CD 45 reduz para ofuscado por 1 rodada). Como alternativa, esta habilidade gera o efeito básico de Dissipar Magia, exceto que só dissipa efeitos de encantamento, ilusão ou trevas e que Aster faz um teste de Intuição contra a CD da magia, em vez de Misticismo."
+      },
+      {
+        "nome": "Visão do Oficial",
+        "acao": null,
+        "texto": "Aster está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis e soma sua Inteligência aos seus testes de Intuição e Percepção (já contabilizado)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 7,
+      "con": 5,
+      "int": 3,
+      "sab": 5,
+      "car": 5
+    },
+    "pericias": "Acrobacia +22, Intuição +23, Misticismo +18, Nobreza +18",
+    "equipamento": "Couraça defensora e protetora, espada longa certeira, formidável e precisa de mitral",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Uma Visita a Vectora",
+    "paginaPdf": 40,
+    "nivel": 1
+  },
+  {
+    "nome": "Executor",
+    "nd": "10",
+    "tipo": "Humanoide Médio",
+    "pagina": 40,
+    "iniciativa": 18,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 37,
+    "fort": 16,
+    "ref": 20,
+    "von": 12,
+    "defesas": "",
+    "pv": 66,
+    "pvTexto": "66",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Espada gadanho x2 +35 (2d8+20 mais veneno, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo Letal",
+        "acao": null,
+        "texto": "+6d8. O executor da Sangue Sombrio pode fazer até dois ataques furtivos por rodada. Além disso, sempre que rola um 7 ou 8 em um dado de dano da habilidade, rola um dado extra."
+      },
+      {
+        "nome": "Uma visita a Vectora Capuz das Profundezas",
+        "acao": "Livre",
+        "texto": "Uma vez por cena, o executor da Sangue Sombrio fica invisível por uma rodada."
+      },
+      {
+        "nome": "Frasco de Sombras Drenantes",
+        "acao": "Padrão",
+        "texto": "Uma vez por cena, o executor pode sacar e atirar um frasco de vidro em um ponto qualquer em alcance curto. O frasco se quebra, liberando tentáculos de sombra. Quando o executor usa esta habilidade, e novamente na rodada seguinte, criaturas a até 3m desse ponto perdem 4d8+4 PV e ficam debilitadas (Fort CD 30 reduz a condição para fraco). Esta habilidade não afeta membros da Sangue Sombrio."
+      },
+      {
+        "nome": "Truque das Profundezas",
+        "acao": null,
+        "texto": "O executor pode sacar ou guardar itens como uma ação livre. Uma vez por cena, se ele sacar sua espada-gadanho e usá-la para atacar no mesmo turno, o oponente fica desprevenido contra esse ataque."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 1d12 PV por rodada durante 3 rodadas, Fort CD 32 reduz para perde 1d12 PV)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 4,
+      "con": 1,
+      "int": 1,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Acrobacia +15, Furtividade +15, Intimidação +13",
+    "equipamento": "Espada-gadanho certeira e precisa, peçonha concentrada x3",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Uma Visita a Vectora",
+    "paginaPdf": 40,
+    "nivel": 1
+  },
+  {
+    "nome": "Zordoelaram",
+    "nd": "18",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 41,
+    "iniciativa": 26,
+    "percepcao": 32,
+    "sentidos": "Visão no Escuro",
+    "defesa": 55,
+    "fort": 19,
+    "ref": 27,
+    "von": 32,
+    "defesas": "cura acelerada 20, redução de dano 20/luz, resistência a encantamentos +5",
+    "pv": 660,
+    "pvTexto": "660",
+    "pm": 0,
+    "deslocamento": "18m (12q), escalar 18m (12q)",
+    "corpoACorpo": "Espada longa x3 +49 (4d10+32, 16/x3, mais 4d10 de trevas) e garra +45 (4d6+30, mais 4d10 de treva",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dominação Vampírica",
+        "acao": "Padrão",
+        "texto": "Zordoelaram sussurra palavras de controle para um humanoide em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha do vampiro (Von CD 49 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. e"
+      },
+      {
+        "nome": "Drenar Sangue",
+        "acao": "Padrão",
+        "texto": "Zordoelaram drena sangue de uma criatura viva que esteja agarrando; ele causa 6d10 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta pelo vampiro desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Zordoelaram ou ficará sob o controle dele até que ele a liberte ou seja destruído."
+      },
+      {
+        "nome": "Forma de Morcego",
+        "acao": "Padrão",
+        "texto": "Zordoelaram se transforma em um morcego. Ele se torna Minúsculo (+5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de voo 12m. Seu equipamento é absorvido (retornando quando ele volta ao normal) e suas outras estatísticas não são alteradas. A transformação dura quanto tempo ele desejar, mas termina caso faça um ataque, use uma habilidade mágica ou sofra dano. e"
+      },
+      {
+        "nome": "Manipular as Sombras",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é alvo de um efeito hostil, Zordoelaram pode redirecionar este efeito a qualquer outra criatura em alcance curto — inclusive à própria criatura que fez o efeito. A criatura tem direito a um teste de Reflexos (CD 49) para evitar esta habilidade."
+      },
+      {
+        "nome": "Orgulho",
+        "acao": "Reação",
+        "texto": "Uma vez por cena, quando faz um teste de perícia, Zordoelaram soma o dobro de seu Carisma (+14) nesse teste."
+      },
+      {
+        "nome": "Presença Majestosa",
+        "acao": "Reação",
+        "texto": "Quando uma criatura ataca Zordoelaram, deve passar em um teste de Vontade (CD 49) ou não conseguirá machucá-lo e perderá a ação. Uma criatura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena."
+      },
+      {
+        "nome": "Sensibilidade ao Sol",
+        "acao": null,
+        "texto": "Quando exposto a luz solar direta, Zordoelaram fica ofuscado e perde 6d10 PV por rodada."
+      },
+      {
+        "nome": "Sombras Sedentas",
+        "acao": "Padrão",
+        "texto": "Zordoelaram conjura tentáculos com presas em uma área com 6m de raio em alcance médio. Todas as criaturas na área perdem 10d10+10 PV (Fort CD 49 reduz à metade) e 6d8+6 PM (Von CD 49 reduz à metade). Recarga (usar Drenar Sangue). e Velocidade Ancestral Uma vez por rodada, Zordoelaram pode usar Dominação Vampírica, Drenar Sangue ou Sombras Sedentas como uma ação livre."
+      },
+      {
+        "nome": "Visão da Verdade",
+        "acao": null,
+        "texto": "Zordoelaram está permanentemente sob o efeito da magia Visão da Verdade, com os modificadores de +10 em Percepção e Intuição."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 6,
+      "con": 4,
+      "int": 7,
+      "sab": 5,
+      "car": 7
+    },
+    "pericias": "Diplomacia +24, Enganação +27, Furtividade +26, Intuição +32, Misticismo +24, Nobreza +24",
+    "equipamento": "Armadura completa cravejada de gemas, delicada e selada de mitral, espada longa formidável, precisa, pungente e veloz de mitral",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Uma Visita a Vectora",
+    "paginaPdf": 41,
+    "nivel": 1
+  }
+]

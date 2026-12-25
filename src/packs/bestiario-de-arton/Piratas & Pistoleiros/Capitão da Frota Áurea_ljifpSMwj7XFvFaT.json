@@ -660,7 +660,7 @@
       "vont": {
         "value": 0,
         "atributo": "sab",
-        "outros": 8,
+        "outros": 10,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -1036,7 +1036,7 @@
             "type": "dano",
             "parts": [
               [
-                "2d6+19",
+                "2d6+12",
                 "perfuracao"
               ],
               [

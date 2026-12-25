@@ -313,7 +313,7 @@
           "bonus": []
         },
         "walk": {
-          "base": 9,
+          "base": 0,
           "bonus": []
         },
         "unit": "m",
@@ -363,7 +363,7 @@
         "public": ""
       },
       "raca": "Morto-vivo",
-      "tipo": "hum",
+      "tipo": "mor",
       "divindade": "",
       "equipamento": "",
       "resistencias": "incorpóreo",

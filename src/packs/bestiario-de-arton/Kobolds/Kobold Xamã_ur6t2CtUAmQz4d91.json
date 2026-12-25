@@ -426,7 +426,7 @@
       "furt": {
         "value": 9,
         "atributo": "des",
-        "outros": 4,
+        "outros": 2,
         "treinado": true,
         "st": true,
         "pda": false,
@@ -907,7 +907,7 @@
           }
         ],
         "criticoM": 20,
-        "criticoX": 2,
+        "criticoX": 4,
         "alcance": "",
         "tipoUso": "sim",
         "propriedades": {

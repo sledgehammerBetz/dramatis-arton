@@ -1,0 +1,339 @@
+[
+  {
+    "nome": "Soldado Vampírico",
+    "nd": "6",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 64,
+    "iniciativa": 9,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 26,
+    "fort": 12,
+    "ref": 17,
+    "von": 7,
+    "defesas": "cura acelerada 10, redução de dano 5/ luz",
+    "pv": 50,
+    "pvTexto": "50",
+    "pm": 0,
+    "deslocamento": "15m (10q), escalar 15m (10q)",
+    "corpoACorpo": "Espada longa x2 +22 (1d10+10, 19 mais 1d10 trevas) e garra +22 (1d8+10 mais 1d10 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Garra (teste +24)."
+      },
+      {
+        "nome": "Drenar Sangue",
+        "acao": "Padrão",
+        "texto": "O soldado vampírico drena sangue de uma criatura viva que esteja agarrando; ele causa 6d6 pontos de dano de perfuração e recupera a mesma quantidade de PV."
+      },
+      {
+        "nome": "Sensibilidade ao Sol",
+        "acao": null,
+        "texto": "Quando exposto à luz solar direta, o soldado vampírico fica ofuscado e perde 6d6 PV por rodada."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 4,
+      "con": 2,
+      "int": -3,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "Espada longa, meia armadura",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #220",
+    "paginaPdf": 64,
+    "nivel": 2
+  },
+  {
+    "nome": "Mercenários Inexperientes",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Grande",
+    "pagina": 63,
+    "iniciativa": 1,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 18,
+    "fort": 12,
+    "ref": 7,
+    "von": 3,
+    "defesas": "",
+    "pv": 14,
+    "pvTexto": "14",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança x2 +14 (2d6+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bando",
+        "acao": null,
+        "texto": "Se um dos mercenários inexperientes exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnera bilidade a dano de área. Um personagem com o poder Trespassar que acerte os mercenários pode usá-lo para fazer um ataque adicional contra eles (mas apenas uma vez por turno)."
+      },
+      {
+        "nome": "Finta Coletiva",
+        "acao": "Padrão",
+        "texto": "Os mercenários inexperientes fazem um único teste para fintar (Tormenta20, p. 119) contra todas as criaturas em alcance curto (teste +10). As que falharem ficam desprevenidas contra o próximo ataque dos mercenários até o fim do próximo turno deles."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 2,
+      "int": -1,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Enganação +5",
+    "equipamento": "Armadura acolchoada x10, lanças x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #220",
+    "paginaPdf": 63,
+    "nivel": 2
+  },
+  {
+    "nome": "Tácitus, Líder Mercenário",
+    "nd": "2",
+    "tipo": "Morto-vivo (osteon) Médio",
+    "pagina": 63,
+    "iniciativa": 3,
+    "percepcao": 3,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 13,
+    "ref": 7,
+    "von": 2,
+    "defesas": "redução de corte, frio e perfuração 5, resistência a magia arcana e medo +5",
+    "pv": 65,
+    "pvTexto": "65",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada curta +12 (1d6+6, 19) e chifres +12 (1d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "“De Pé, Preguiçoso!”",
+        "acao": "Movimento",
+        "texto": "Tácitus reanima um aliado vivo com 0 ou menos PV em alcance curto. O aliado acorda estável e com 2d6 PV. Uma criatura só pode ser reanimada por esta habilidade uma vez por cena."
+      },
+      {
+        "nome": "Inescrupuloso",
+        "acao": null,
+        "texto": "Tácitus recebe +2 em testes de ataque e +1d6 em rolagens de dano contra criaturas flanqueadas, sob efeito de alguma condição ou que sigam algum código de conduta (como o Código de Honra ou Código do Herói)."
+      },
+      {
+        "nome": "Monte de Ossos",
+        "acao": null,
+        "texto": "Quando sofre um acerto crítico, Tácitus se desfaz em uma pilha de ossos. Ele fica caído e vulnerável, falha automatica mente em testes de Reflexos e precisa gastar uma ação de movimento para se remontar e encerrar estes efeitos."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Atletismo +7, Intimidação +4, Intuição +3 (+5 contra conjuradores arcanos)",
+    "equipamento": "Escudo leve, espada curta, loriga segmentada",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #220",
+    "paginaPdf": 63,
+    "nivel": 2
+  },
+  {
+    "nome": "Lobisomem Aldeão",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 64,
+    "iniciativa": 5,
+    "percepcao": 5,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 19,
+    "fort": 13,
+    "ref": 7,
+    "von": 2,
+    "defesas": "cura acelerada 20/prata",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Duas garras +12 (2d6+6) e mordida +12 (1d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Derrubar",
+        "acao": "livre",
+        "texto": "Se o lobisomem acerta um ataque de mordida, pode fazer a manobra derrubar (teste +12)."
+      },
+      {
+        "nome": "Líder da Matilha",
+        "acao": null,
+        "texto": "A categoria de atitude inicial de cães e lobos com o lobisomem bárbaro é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118)."
+      },
+      {
+        "nome": "Maldição da Licantropia",
+        "acao": null,
+        "texto": "Um humanoide atingido pela mordida do lobisomem sofre a maldição licantropia (Fort CD 16 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": -1,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #220",
+    "paginaPdf": 64,
+    "nivel": 2
+  },
+  {
+    "nome": "Condessa Sirissa Tarvela",
+    "nd": "11",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 71,
+    "iniciativa": 16,
+    "percepcao": 13,
+    "sentidos": "visão no escuro",
+    "defesa": 42,
+    "fort": 12,
+    "ref": 26,
+    "von": 20,
+    "defesas": "cura acelerada 10, evasão aprimorada, redução de dano 10/luz",
+    "pv": 400,
+    "pvTexto": "400",
+    "pm": 0,
+    "deslocamento": "18m (12q), escalar 18m (12q)",
+    "corpoACorpo": "Adaga x2 +44 (2d4+40, 17, mais 2d10 trevas) e garra +44 (2d6+40, mais 2d10 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aparência Apaixonante",
+        "acao": null,
+        "texto": "A primeira vez que cada criatura inteligente (Int –3 ou maior) atacar Sirissa em uma cena, ela deve fazer um teste de Vontade (CD 36). Se falhar, perderá sua ação e ficará enfeitiçada."
+      },
+      {
+        "nome": "Dominação Vampírica",
+        "acao": "Padrão",
+        "texto": "Sirissa sussurra palavras de controle para um humanoide em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha de Sirissa (Von CD 36 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. e"
+      },
+      {
+        "nome": "Drenar Sangue",
+        "acao": "Padrão",
+        "texto": "Sirissa drena sangue de uma criatura viva que esteja agarrando; ela causa 8d6 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta por Sirissa desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra a vampira ou ficará sob o controle dela até que ela a liberte ou seja destruída. ND 16"
+      },
+      {
+        "nome": "Na Palma da Mão",
+        "acao": null,
+        "texto": "Criaturas que fiquem enfeitiçadas ou fascinadas por alguma habilidade de Sirissa tem todas suas ações controladas pela vampira pela duração da condição. No início de cada turno da vítima, ela pode fazer um teste de Vontade (CD 36) para recuperar o controle de suas ações. A vítima ainda tem consciência de tudo que acontece à sua volta. e"
+      },
+      {
+        "nome": "Orgulho",
+        "acao": "Reação",
+        "texto": "Uma vez por cena, quando faz um teste de perícia, Sirissa soma o dobro de seu Carisma (+18) nesse teste."
+      },
+      {
+        "nome": "Presença Majestosa",
+        "acao": "Reação",
+        "texto": "Quando uma criatura ataca Sirissa, deve passar em um teste de Vontade (CD 36) ou não conseguirá machucá-la e perderá a ação. Uma criatura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena."
+      },
+      {
+        "nome": "Proteja-me!",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando sofre um ataque, Sirissa escolhe um aliado ou criatura controlada em alcance curto para se tornar o alvo desse ataque."
+      },
+      {
+        "nome": "Sensibilidade ao Sol",
+        "acao": null,
+        "texto": "Quando exposta a luz solar direta, Sirissa fica ofuscada e perde 6d6 PV por rodada."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 6,
+      "con": 4,
+      "int": 4,
+      "sab": 3,
+      "car": 9
+    },
+    "pericias": "Diplomacia +21, Enganação +19, Furtividade +27, Nobreza +15",
+    "equipamento": "Adaga precisa de mitral, traje da corte aprimorado banhado a ouro e cravejado de gemas",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #220",
+    "paginaPdf": 71,
+    "nivel": 2
+  },
+  {
+    "nome": "Wandinha",
+    "nd": "8",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 79,
+    "iniciativa": 13,
+    "percepcao": 15,
+    "sentidos": "visão no escuro",
+    "defesa": 31,
+    "fort": 8,
+    "ref": 15,
+    "von": 21,
+    "defesas": "",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Florete x2 +24 (2d10+24, 18/x3)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Olhar Incômodo",
+        "acao": "Padrão",
+        "texto": "Wandinha encara uma criatura em alcance curto que fica apavorada por 1d4 rodadas (Vontade CD 18 muda para abalada por 1d4 rodadas)."
+      },
+      {
+        "nome": "Mãozinha",
+        "acao": "Movimento",
+        "texto": "Wandinha invoca Mãozinha em um espaço desocupado adjacente. Ele pode realizar uma ação simples por turno, como apertar botões, entregar itens ou desarmar armadilhas (com +13 em testes de perícias e 6m de deslocamento). Mãozinha age a partir da próxima rodada, em sua iniciativa. Se for alvo de uma ação hostil, Mãozinha foge e desaparece, podendo ser invocado novamente."
+      },
+      {
+        "nome": "Presença Sombria",
+        "acao": null,
+        "texto": "Uma criatura que comece seu turno a até 3m de Wandinha sofre –2 em testes de Vontade. Wandinha pode escolher quais criaturas são afetadas por esta habilidade."
+      },
+      {
+        "nome": "Presciência Tenebrosa",
+        "acao": "Completa",
+        "texto": "uma vez por cena, Wandinha pode se concentrar em um local onde houve morte recente (até 1 semana), e escuta os ecos espirituais do falecido. O mestre deve revelar uma informação útil que o morto sabia em vida relacionada com sua morte, como um nome, uma causa de morte, ou a localização de um objeto ou ameaça. Criaturas vivas que estejam a até 9m de Wandinha devem passar em um teste de Vontade (CD 28) ou sofrem –2 em testes de perícia até o fim da cena, atormentadas pelas vozes que também escutam."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 2,
+      "int": 5,
+      "sab": 4,
+      "car": 1
+    },
+    "pericias": "Conhecimento +20, Investigação +20, Intuição +13, Misticismo +20",
+    "equipamento": "Grimório de Couro Escuro, Medalhão com símbolo de Tenebra",
+    "tesouro": "Nenhum. ■ Não é CGI. Mãozinha é interpretado por um ator inteiro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #220",
+    "paginaPdf": 79,
+    "nivel": 2
+  }
+]

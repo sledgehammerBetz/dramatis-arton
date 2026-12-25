@@ -1,0 +1,4441 @@
+[
+  {
+    "nome": "Corvo de Krauser",
+    "nd": "13",
+    "tipo": "Construto Colossal",
+    "pagina": 206,
+    "iniciativa": 14,
+    "percepcao": 12,
+    "sentidos": "",
+    "defesa": 44,
+    "fort": 26,
+    "ref": 20,
+    "von": 13,
+    "defesas": "cura acelerada 10, redução de dano 5, resistência a magia +2",
+    "pv": 600,
+    "pvTexto": "600",
+    "pm": 0,
+    "deslocamento": "voo 15m (10q)",
+    "corpoACorpo": "Pancada +37 (6d6+10).",
+    "aDistancia": "Dois canhões +37 (4d8+10 impacto, 19/x3, alcance longo).",
+    "habilidades": [
+      {
+        "nome": "Brilhantismo Bélico",
+        "acao": null,
+        "texto": "Quando faz um ataque, o Corvo de Krauser rola dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "Goblins Consertadores",
+        "acao": null,
+        "texto": "Goblins engenhoqueiros rastejam por dentro da aeronave, o que fornece ao Corvo cura acelerada 10. Por estarem dentro da estrutura, eles são imunes a dano, mas ainda podem ser afetados por efeitos mentais. Eles têm Vontade +2 (mas recebem a resistência a magia da aeronave) e, se forem afetados por qualquer condição, a cura acelerada deixa de funcionar."
+      },
+      {
+        "nome": "Saraivada",
+        "acao": "Completa",
+        "texto": "O Corvo dispara todos os seus canhões. Todas as criaturas em alcance médio sofrem 10d12 pontos de dano de impacto (Ref CD 35 reduz à metade). Recarga (padrão)."
+      },
+      {
+        "nome": "Tiro Livre",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, o Corvo faz dois ataques de canhão."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 4,
+      "con": 10,
+      "int": null,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão, mais 1d4 engrenagens (CD 29 para extrair, cada engrenagem vale T$ 1.000 para fabricar engenhocas)",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 210,
+    "nivel": 1
+  },
+  {
+    "nome": "Grupo de Assalto de Elite",
+    "nd": "7",
+    "tipo": "Humanoide (humano purista) Grande",
+    "pagina": 165,
+    "iniciativa": 9,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 28,
+    "fort": 17,
+    "ref": 12,
+    "von": 7,
+    "defesas": "",
+    "pv": 325,
+    "pvTexto": "325",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "[Bando] Espada bastarda +22 (2d12+20, 19).",
+    "aDistancia": "[Bando] Besta pesada +22 (2d12+20, 19).",
+    "habilidades": [
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      },
+      {
+        "nome": "Táticas de Elite",
+        "acao": null,
+        "texto": "Quando usa a ação agredir, o grupo de assalto de elite pode fazer um ataque corpo a corpo e um ataque à distância. Além disso, ele recarrega suas bestas com uma ação de movimento ao invés de padrão."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 3,
+      "int": 1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Besta pesada, escudo leve, espada bastarda, meia armadura, virotes x10 (1d6 de cada)",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 169,
+    "nivel": 1
+  },
+  {
+    "nome": "Klunc",
+    "nd": "7",
+    "tipo": "Humanoide (humano) Grande",
+    "pagina": 71,
+    "iniciativa": 9,
+    "percepcao": 9,
+    "sentidos": "",
+    "defesa": 32,
+    "fort": 20,
+    "ref": 8,
+    "von": 10,
+    "defesas": "redução de dano 5",
+    "pv": 250,
+    "pvTexto": "250",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Presuntador I x2 +27 (3d6+20, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Klunc Mais Klunc",
+        "acao": "Movimento",
+        "texto": "Klunc se torna Enorme até o fim da cena (essa mudança afeta seu equipamento). Ele recebe Força +5 e seu ataque se torna +32 (4d6+25, x3)."
+      },
+      {
+        "nome": "Klunc não Morre",
+        "acao": "Reação",
+        "texto": "Uma vez por cena, Klunc pode ignorar um dano recém sofrido."
+      },
+      {
+        "nome": "Klunc Quebra",
+        "acao": null,
+        "texto": "Klunc recebe +5 em testes de ataque para quebrar e causa +2d8 pontos de dano em objetos."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 0,
+      "con": 5,
+      "int": -3,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +15, Intimidação +12",
+    "equipamento": "Couraça reforçada, Presuntador I (machado de guerra aumentado magnífico; este não é o famoso Presuntador que Klunc receberia por seus feitos heroicos no futuro, mas ele não tem muitas ideias para dar nomes aos seus machados)",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 75,
+    "nivel": 1
+  },
+  {
+    "nome": "Defeituoso Menor",
+    "nd": "1/4",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 31,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 13,
+    "fort": 1,
+    "ref": 3,
+    "von": -1,
+    "defesas": "",
+    "pv": 5,
+    "pvTexto": "5",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Duas garras +7 (1d4+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Mordiscar",
+        "acao": null,
+        "texto": "Ao acertar seus dois ataques de garra, o defeituoso menor aplica uma mordida sobre a parte ferida, causando +1d6 pontos de dano."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 1,
+      "int": 0,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Furtividade +5",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 35,
+    "nivel": 1
+  },
+  {
+    "nome": "Lady Alyssa",
+    "nd": "3",
+    "tipo": "Humanoide (elfa) Média",
+    "pagina": 41,
+    "iniciativa": 9,
+    "percepcao": 9,
+    "sentidos": "visão na penumbra",
+    "defesa": 23,
+    "fort": 7,
+    "ref": 15,
+    "von": 5,
+    "defesas": "imunidade a encantamento",
+    "pv": 95,
+    "pvTexto": "95",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Arco élfico x2 +14 (1d6+4).",
+    "aDistancia": "Arco élfico x2 +14 (1d8+6, x3).",
+    "habilidades": [
+      {
+        "nome": "Acrobata Felina",
+        "acao": null,
+        "texto": "Alyssa pode escolher 10 em testes de Acrobacia e Atletismo e não sofre redução em seu deslocamento quando usa essas perícias para se mover."
+      },
+      {
+        "nome": "Disparo Preciso",
+        "acao": null,
+        "texto": "Alyssa não sofre penalidades em ataques à distância contra alvos engajados em combate corpo a corpo."
+      },
+      {
+        "nome": "Perseguidora Implacável",
+        "acao": null,
+        "texto": "Sempre que usa uma ação completa para seguir uma presa em uma perseguição, Alyssa pode fazer um único ataque no final de seu deslocamento, desde que o alvo esteja no alcance de sua arma."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 4,
+      "con": 1,
+      "int": 1,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Acrobacia +9, Atletismo +7, Cavalgar +7, Enganação +4, Furtividade +7, Guerra +4, Intimidação +4, Sobrevivência +4",
+    "equipamento": "Adaga, arco élfico de madeira Tollon (veja abaixo), colar de teletransporte, couraça sob medida, flechas x20",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 45,
+    "nivel": 1
+  },
+  {
+    "nome": "Lady Alyssa",
+    "nd": "5",
+    "tipo": "Humanoide (elfa) Médio",
+    "pagina": 89,
+    "iniciativa": 11,
+    "percepcao": 10,
+    "sentidos": "visão na penumbra",
+    "defesa": 26,
+    "fort": 9,
+    "ref": 17,
+    "von": 7,
+    "defesas": "imunidade a encantamento",
+    "pv": 170,
+    "pvTexto": "170",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Arco élfico x2 +19 (1d6+5).",
+    "aDistancia": "Arco élfico x2 +19 (1d8+12, x3).",
+    "habilidades": [
+      {
+        "nome": "Acrobata Felina",
+        "acao": null,
+        "texto": "Alyssa pode escolher 10 em testes de Atletismo e Acrobacia, além de manter seu deslocamento normal quando usa essas perícias para se mover."
+      },
+      {
+        "nome": "Disparo Preciso",
+        "acao": null,
+        "texto": "Alyssa não sofre penalidades em ataques à distância contra alvos engajados em combate corpo a corpo."
+      },
+      {
+        "nome": "Perseguidora Implacável",
+        "acao": null,
+        "texto": "Sempre que usa uma ação completa para seguir uma presa em uma perseguição, Alyssa pode fazer um único ataque no final de seu deslocamento, desde que o alvo esteja no alcance de sua arma."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 5,
+      "con": 1,
+      "int": 1,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Acrobacia +11, Atletismo +9, Cavalgar +9, Enganação +5, Furtividade +9, Guerra +5, Intimidação +5, Sobrevivência +5",
+    "equipamento": "Adaga, arco élfico de madeira Tollon (veja quadro na Aventura 2), colar de teletransporte, couraça sob medida, flechas x20",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 93,
+    "nivel": 1
+  },
+  {
+    "nome": "Lady Alyssa",
+    "nd": "6",
+    "tipo": "Humanoide (elfa) Média",
+    "pagina": 116,
+    "iniciativa": 12,
+    "percepcao": 12,
+    "sentidos": "visão na penumbra",
+    "defesa": 29,
+    "fort": 10,
+    "ref": 18,
+    "von": 8,
+    "defesas": "imunidade a encantamento",
+    "pv": 210,
+    "pvTexto": "210",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Adaga x2 +22 (1d4+10, 19).",
+    "aDistancia": "Mosquete +22 (2d8+12, 19/x3, mais 3d6 perfuração).",
+    "habilidades": [
+      {
+        "nome": "Acrobata Felina",
+        "acao": null,
+        "texto": "Alyssa pode escolher 10 em testes de Atletismo e Acrobacia, além de manter seu deslocamento normal quando usa essas perícias para se mover."
+      },
+      {
+        "nome": "Atiradora Nata",
+        "acao": null,
+        "texto": "Alyssa não sofre penalidades em ataques à distância contra alvos engajados em combate corpo a corpo e pode recarregar armas de fogo com uma ação de movimento."
+      },
+      {
+        "nome": "Perseguidora Implacável",
+        "acao": null,
+        "texto": "Sempre que usa uma ação completa para seguir uma presa em uma perseguição, Alyssa pode fazer um único ataque no final de seu deslocamento, desde que o alvo esteja no alcance de sua arma."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 5,
+      "con": 1,
+      "int": 1,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Acrobacia +12, Atletismo +10, Cavalgar +10, Enganação +6, Furtividade +10, Guerra +6, Intimidação +6, Sobrevivência +6",
+    "equipamento": "Adaga, arco élfico de madeira Tollon (veja quadro na Aventura 2), balas x20, colar de teletransporte, couraça sob medida, flechas x20, mosquete",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 120,
+    "nivel": 1
+  },
+  {
+    "nome": "Bossk/Vassk",
+    "nd": "2",
+    "tipo": "Humanoide (orc) Médio",
+    "pagina": 68,
+    "iniciativa": 5,
+    "percepcao": 2,
+    "sentidos": "(+4 em subterrâneo), sensibilidade a luz, visão no escuro",
+    "defesa": 18,
+    "fort": 13,
+    "ref": 7,
+    "von": 2,
+    "defesas": "",
+    "pv": 75,
+    "pvTexto": "75",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de guerra +10 (1d12+4, x3) e mordida +10 (1d6+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Duas Mentes",
+        "acao": null,
+        "texto": "Bossk/Vassk faz uma ação padrão adicional em cada um de seus turnos. Além disso, quando faz um teste de Vontade, rola dois dados e escolhe o melhor."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 4,
+      "int": -1,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "Atletismo +9",
+    "equipamento": "Armadura de couro, machado de guerra",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 72,
+    "nivel": 1
+  },
+  {
+    "nome": "Jadão",
+    "nd": "3",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 68,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 14,
+    "ref": 9,
+    "von": 5,
+    "defesas": "redução de dano 5",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda +14 (1d12+15, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Peito Nu",
+        "acao": null,
+        "texto": "Jadão ignora o primeiro efeito nocivo contra ele em cada cena, seja um ataque, magia ou outra habilidade."
+      },
+      {
+        "nome": "Aventura 4 Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando Jadão faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 4,
+      "int": 0,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "Espada bastarda aumentada certeira",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 72,
+    "nivel": 1
+  },
+  {
+    "nome": "Katrina",
+    "nd": "2",
+    "tipo": "Humanoide (humana) Médio",
+    "pagina": 69,
+    "iniciativa": 7,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 18,
+    "fort": 7,
+    "ref": 14,
+    "von": 1,
+    "defesas": "evasão",
+    "pv": 46,
+    "pvTexto": "46",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Pistola-florete +12 (1d8+4, 19).",
+    "aDistancia": "Pistola-florete +10 (2d6+6, 19/x3).",
+    "habilidades": [
+      {
+        "nome": "Audácia",
+        "acao": null,
+        "texto": "Uma vez por rodada, Katrina soma seu Carisma em um teste de perícia (exceto em ataque)."
+      },
+      {
+        "nome": "Carta de Corso",
+        "acao": null,
+        "texto": "Katrina recebeu a ajuda de nobres corruptos para obter autorização para portar armas de fogo."
+      },
+      {
+        "nome": "Cobrir de Pólvora",
+        "acao": "Movimento",
+        "texto": "Katrina joga um punhado de pólvora em um alvo em alcance curto. Até o fim da cena, o próximo ataque contra esse alvo causa +1d6 pontos de dano de fogo e o deixa em chamas."
+      },
+      {
+        "nome": "Estampido Ensurdecedor",
+        "acao": null,
+        "texto": "Quando Katrina dispara com sua pistola-florete (à distância ou em corpo a corpo), todas as criaturas adjacentes a ela ficam abaladas e surdas (Fort CD 18 reduz a duração para 1 rodada)."
+      },
+      {
+        "nome": "Pistola-Florete",
+        "acao": null,
+        "texto": "Quando ataca em corpo a corpo com sua pistola-florete, Katrina pode disparar sua bala para causar +2d6 pontos de dano de perfuração."
+      },
+      {
+        "nome": "Pistoleira Veloz",
+        "acao": null,
+        "texto": "Katrina não sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo e pode recarregar sua pistola -florete como uma ação de movimento."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 4,
+      "con": 2,
+      "int": 2,
+      "sab": -1,
+      "car": 3
+    },
+    "pericias": "Acrobacia +7, Atletismo +3, Enganação +9, Intimidação +6, Nobreza +7",
+    "equipamento": "Balas x20, capa esvoaçante, pistola-florete",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 73,
+    "nivel": 1
+  },
+  {
+    "nome": "Makhs Venn",
+    "nd": "5",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 70,
+    "iniciativa": 7,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 25,
+    "fort": 11,
+    "ref": 15,
+    "von": 10,
+    "defesas": "evasão",
+    "pv": 210,
+    "pvTexto": "210",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Ataque desarmado x3 +15 (2d8+12).",
+    "aDistancia": "Adaga x3 +13 (1d4+12, 19).",
+    "habilidades": [
+      {
+        "nome": "Ataque de Chi",
+        "acao": null,
+        "texto": "Os ataques desarmados de Venn ignoram 10 pontos de redução de dano dos alvos."
+      },
+      {
+        "nome": "Pilão Gigantotáurico",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, se agar rar uma criatura, Venn pode tentar derrubá-la (teste +16). Se for derrubada, a criatura sofre 4d8+12 pontos de dano de impacto e fica caída."
+      },
+      {
+        "nome": "Técnica de Rua",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, se passar em um teste de manobra de combate contra uma criatura, Venn pode fazer um ataque desarmado contra ela."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 4,
+      "con": 3,
+      "int": 1,
+      "sab": 3,
+      "car": 4
+    },
+    "pericias": "Acrobacia +13, Atletismo +13, Atuação +8, Cura +8, Enganação +8, Ofício (alquimista) +5",
+    "equipamento": "Adaga x3",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 74,
+    "nivel": 1
+  },
+  {
+    "nome": "Sir Walthon Bronze",
+    "nd": "5",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 70,
+    "iniciativa": 5,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 32,
+    "fort": 15,
+    "ref": 6,
+    "von": 14,
+    "defesas": "redução de dano 5",
+    "pv": 135,
+    "pvTexto": "135",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa +16 (2d8+12, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cavaleiro Veterano",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Sir Walthon Bronze pode fazer um teste de Cavalgar oposto ao ataque. Se vencer, ele evita o dano e pode fazer um ataque corpo a corpo contra o atacante."
+      },
+      {
+        "nome": "Corcel de Guerra",
+        "acao": null,
+        "texto": "Sir Walthon tem um corcel de guerra. Enquanto estiver montado, seu deslocamento muda para 12m e ele recebe e +1d8 em rolagens de dano corpo a corpo."
+      },
+      {
+        "nome": "Investida Montada",
+        "acao": null,
+        "texto": "Quando faz uma investida montada, Sir Walthon causa +4d8 pontos de dano e pode continuar se movendo após o ataque, até o limite de seu deslocamento."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 4,
+      "int": 1,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Atletismo +13, Cavalgar +17, Diplomacia +8",
+    "equipamento": "Armadura completa, cavalo de guerra, escudo pesado reforçado, espada longa pungente, poção de Curar Ferimentos (5d8+5)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 74,
+    "nivel": 1
+  },
+  {
+    "nome": "Shinobi do “Clã da Lótus”",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 86,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 13,
+    "fort": 1,
+    "ref": 3,
+    "von": -1,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada curta +10 (1d6+3).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 1,
+      "int": 0,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Furtividade +5",
+    "equipamento": "Espada curta",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 90,
+    "nivel": 1
+  },
+  {
+    "nome": "Lutador do “Clã da Lótus”",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 86,
+    "iniciativa": 6,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 11,
+    "ref": 7,
+    "von": 4,
+    "defesas": "evasão",
+    "pv": 22,
+    "pvTexto": "22",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Ataque desarmado x2 +12 (1d6+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aproveitador",
+        "acao": "Reação",
+        "texto": "Quando executa uma manobra de combate com sucesso, o lutador do “Clã da Lótus” faz um ataque desarmado contra o alvo dessa manobra."
+      },
+      {
+        "nome": "Artista Marcial",
+        "acao": null,
+        "texto": "O lutador recebe +5 em testes de manobra de combate."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 0,
+      "con": 4,
+      "int": 2,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Atletismo +10",
+    "equipamento": "Couro batido",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 90,
+    "nivel": 1
+  },
+  {
+    "nome": "Mestre Marcial do “Clã da Lótus”",
+    "nd": "5",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 86,
+    "iniciativa": 12,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 25,
+    "fort": 17,
+    "ref": 7,
+    "von": 13,
+    "defesas": "evasão",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Ataque desarmado x2 +18 (1d10+10, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aproveitador",
+        "acao": "Reação",
+        "texto": "Quando executa uma manobra de combate com sucesso, o mestre marcial do \"Clã da Lótus\" faz um ataque desarmado contra o alvo dessa manobra."
+      },
+      {
+        "nome": "Artista Marcial",
+        "acao": null,
+        "texto": "O mestre marcial recebe +5 em testes de manobra de combate."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 3,
+      "int": 1,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Atletismo +10, Nobreza +5, Religião +5",
+    "equipamento": "Nenhum",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 90,
+    "nivel": 1
+  },
+  {
+    "nome": "Izumo, o Impiedoso",
+    "nd": "6",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 86,
+    "iniciativa": 10,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 27,
+    "fort": 8,
+    "ref": 16,
+    "von": 10,
+    "defesas": "evasão",
+    "pv": 220,
+    "pvTexto": "220",
+    "pm": 58,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas katanas +19 (2d10+19, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Reflexo",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, Izumo pode fazer um ataque corpo a corpo contra um alvo em seu alcance natural que esteja desprevenido ou que se mova voluntariamente para fora desse alcance."
+      },
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+2d6."
+      },
+      {
+        "nome": "Shinobi Imprevisível",
+        "acao": null,
+        "texto": "Uma vez por rodada, quando faz um ataque, Izumo rola dois dados e usar o melhor resultado."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um bruxo de 8º nível (CD 24). Seu foco arcano é sua katana. • Primor Atlético (Movimento, 2 PM) Izumo salta e pousa em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, ele recebe os benefícios e penalidades de uma investida e causa um dado extra de dano do mesmo tipo com este ataque. • Resistência a Energia (Padrão, 6 PM) Até o fim da cena, criaturas escolhidas em alcance curto recebem redução de dano 10 contra ácido, eletricidade, fogo, frio, luz ou trevas, à escolha de Izumo. • Soco de Arsenal (Padrão, 4 PM) O alcance natural de Izumo aumenta para 4,5m até o fim da cena. • Velocidade (Padrão, 3 PM, sustentada) Izumo pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 6,
+      "con": 2,
+      "int": 4,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 90,
+    "nivel": 1
+  },
+  {
+    "nome": "Makhs/Tarkhs Venn",
+    "nd": "6",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 87,
+    "iniciativa": 10,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 27,
+    "fort": 11,
+    "ref": 16,
+    "von": 10,
+    "defesas": "evasão",
+    "pv": 222,
+    "pvTexto": "222",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Ataque desarmado x3 +19 (2d8+19).",
+    "aDistancia": "Adaga x3 +17 (1d4+17, 19, mais veneno).",
+    "habilidades": [
+      {
+        "nome": "Ataque de Chi",
+        "acao": null,
+        "texto": "Os ataques desarmados de Venn ignoram 10 pontos de redução de dano dos alvos."
+      },
+      {
+        "nome": "Pilão Gigantotáurico",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, se agarrar uma criatura, Venn pode tentar derrubá-la (teste +24). Se for derrubada, a criatura sofre 4d8+12 pontos de dano de impacto."
+      },
+      {
+        "nome": "Técnica de Rua",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, se passar em um teste de manobra de combate contra uma criatura, Venn pode fazer um ataque desarmado contra ela."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Lágrima do Carrasco (veja p. 80)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 4,
+      "con": 3,
+      "int": 1,
+      "sab": 3,
+      "car": 4
+    },
+    "pericias": "Acrobacia +14, Atletismo +14, Atuação +9, Cura +9, Enganação +9, Ofício (alquimista) +6",
+    "equipamento": "Adaga x3",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 91,
+    "nivel": 1
+  },
+  {
+    "nome": "Capanga Blasanov",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 87,
+    "iniciativa": 4,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 8,
+    "ref": 6,
+    "von": 2,
+    "defesas": "",
+    "pv": 12,
+    "pvTexto": "12",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Tacape +11 (1d10+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ímpeto Agressor",
+        "acao": null,
+        "texto": "O capanga Blasanov recebe +1d10 na rolagem de dano de seu primeiro ataque na cena."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 1,
+      "int": 0,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Furtividade +7, Sobrevivência +2",
+    "equipamento": "Tacape",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 91,
+    "nivel": 1
+  },
+  {
+    "nome": "Caçador Blasanov",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 87,
+    "iniciativa": 7,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 6,
+    "ref": 12,
+    "von": 4,
+    "defesas": "",
+    "pv": 65,
+    "pvTexto": "65",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas cimitarras +12 (1d6+5, 18).",
+    "aDistancia": "Besta pesada +12 (1d12+4, 19) ou rede +12 (agarrar).",
+    "habilidades": [
+      {
+        "nome": "Marca da Presa",
+        "acao": "Movimento",
+        "texto": "O caçador Blasanov analisa uma criatura em alcance curto. Até o final da cena, recebe +1d8 em rolagens de dano contra essa criatura."
+      },
+      {
+        "nome": "Disparo Preciso",
+        "acao": null,
+        "texto": "O caçador sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo, e pode recarregar suas armas de ataque à distância como uma ação livre."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 3,
+      "int": 2,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "Furtividade +8, Ladinagem +8, Sobrevivência +7",
+    "equipamento": "Besta pesada, cimitarra x2, rede, virotes x20",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 91,
+    "nivel": 1
+  },
+  {
+    "nome": "Clérigo de Hynnin",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 87,
+    "iniciativa": 6,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 5,
+    "ref": 7,
+    "von": 12,
+    "defesas": "imunidade a efeitos mentais",
+    "pv": 49,
+    "pvTexto": "49",
+    "pm": 28,
+    "deslocamento": "9m (6q), escalada 9m (6q)",
+    "corpoACorpo": "Adaga x2 +10 (1d4+5, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bênção do Gatuno",
+        "acao": "Livre",
+        "texto": "Uma vez por cena, o sacerdote de Hyninn lança uma magia como uma ação livre, pagando seu custo normal."
+      },
+      {
+        "nome": "Forma de Macaco",
+        "acao": "Completa, 2 PM",
+        "texto": "O sacerdote se transforma em um macaco. Ele adquire tamanho Minúsculo (+5 em Furtividade e –5 em testes de manobra). Seu equipamento desaparece (e ele perde seus benefícios) até voltar ao normal, mas suas outras estatísticas não são alteradas. A transformação dura indefinidamente, mas termina caso ele faça um ataque, lance uma magia ou sofra dano. e"
+      },
+      {
+        "nome": "Malandragem Divina",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando faz um teste de perícia, o sacerdote usa Enganação no lugar da perícia original."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Hyninn de 2º nível (CD 18). • Arma Espiritual (Padrão, 2 PM) Até o fim da cena, o sacerdote recebe +1 na Defesa e, uma vez por rodada, quando sofre um ataque corpo a corpo, pode usar uma reação para causar 2d6 pontos de dano de corte no atacante. • Curar Ferimentos (Padrão, 2 PM) Uma criatura adjacente cura 3d8+3 PV."
+      },
+      {
+        "nome": "Confusão na Grande Valkaria",
+        "acao": null,
+        "texto": "• Despedaçar (Padrão, 1 PM) Um alvo em alcance curto sofre 1d8+2 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 3,
+      "con": 1,
+      "int": 0,
+      "sab": 3,
+      "car": 2
+    },
+    "pericias": "Enganação +7, Ladinagem +10, Religião +6",
+    "equipamento": "Adaga, gazua, símbolo sagrado de Hyninn",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 91,
+    "nivel": 1
+  },
+  {
+    "nome": "Nargom Mandíbula",
+    "nd": "7",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 102,
+    "iniciativa": 17,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 31,
+    "fort": 8,
+    "ref": 19,
+    "von": 14,
+    "defesas": "evasão, esquiva sobrenatural",
+    "pv": 125,
+    "pvTexto": "125",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Florete x2 +24 (1d6+12, 18).",
+    "aDistancia": "Duas pistolas +24 (2d6+12, 19/x3).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+2d6."
+      },
+      {
+        "nome": "Audácia",
+        "acao": "Reação",
+        "texto": "Uma vez por cena, quando faz um teste de perícia, Nargom soma seu Carisma nesse teste."
+      },
+      {
+        "nome": "Finta Aprimorada",
+        "acao": null,
+        "texto": "Nargom pode fintar como uma ação de movimento."
+      },
+      {
+        "nome": "Língua Veloz",
+        "acao": null,
+        "texto": "Nargom sofre uma penalidade de apenas –5 para mentiras muito implausíveis, em vez de –10."
+      },
+      {
+        "nome": "Mestre da Escapada",
+        "acao": "Reação",
+        "texto": "Nargom ignora o efeito nocivo de um ataque ou habilidade. Recarga (fintar um inimigo)."
+      },
+      {
+        "nome": "Pistoleiro Experiente",
+        "acao": null,
+        "texto": "Nargom pode recarregar suas duas armas de fogo como uma ação de movimento e, quando ataca com uma arma de fogo, não sofre a penalidade padrão de –5 em testes de ataque contra oponentes envolvidos em combate corpo a corpo."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 6,
+      "con": 3,
+      "int": 3,
+      "sab": 2,
+      "car": 6
+    },
+    "pericias": "Acrobacia +15, Atletismo +9, Diplomacia +15, Enganação +20, Furtividade +13, Investigação +12, Ofício (marinheiro) +10, Pilotagem +13",
+    "equipamento": "Capa esvoaçante aprimorada, florete atroz preciso, pistolas x2",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 106,
+    "nivel": 1
+  },
+  {
+    "nome": "Salgueiro Chorão",
+    "nd": "8",
+    "tipo": "Monstro (ente) Enorme",
+    "pagina": 102,
+    "iniciativa": 7,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 34,
+    "fort": 21,
+    "ref": 8,
+    "von": 15,
+    "defesas": "fortificação 25%, imunidade a sangramento, natureza vegetal, redução de dano 10/corte, vulnerabilidade a fogo",
+    "pv": 310,
+    "pvTexto": "310",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas pancadas +26 (4d8+16).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Atropelamento",
+        "acao": "Completa",
+        "texto": "O ente percorre até o dobro do seu deslocamento. Ele pode passar pelo espaço ocupado de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atropeladas desta forma sofrem 2d8+8 pontos de dano de impacto e ficam caídas (Ref CD 26 reduz à metade e evita a condição). Recarga (movimento)."
+      },
+      {
+        "nome": "Salgueiro Ancestral",
+        "acao": null,
+        "texto": "Quando acerta um ataque de pancada, o ente pode usar a manobra agarrar (teste +31) como uma ação livre. Uma criatura agarrada dessa forma é erguida 4,5m e cai dessa altura caso se solte (sofrendo 3d6 pontos de dano de impacto). Se não se soltar após 1 rodada, pode ser arremessado pelo Salgueiro, como uma ação livre, sofrendo o dobro do dano de queda."
+      }
+    ],
+    "atributos": {
+      "for": 9,
+      "des": -1,
+      "con": 5,
+      "int": 1,
+      "sab": 3,
+      "car": 1
+    },
+    "pericias": "Furtividade +2 (+12 em florestas), Intuição +11, Sobrevivência +16",
+    "equipamento": "",
+    "tesouro": "Padrão mais lasca de ente (CD 23 para extrair, vale T$ 70 para fabricar um dedo de ente)",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 106,
+    "nivel": 1
+  },
+  {
+    "nome": "Gigante Bicéfalo",
+    "nd": "10",
+    "tipo": "Humanoide (gigante) Enorme",
+    "pagina": 103,
+    "iniciativa": 9,
+    "percepcao": 8,
+    "sentidos": "(+10 em subterrâneo), sensibilidade à luz, visão no escuro",
+    "defesa": 34,
+    "fort": 22,
+    "ref": 15,
+    "von": 9,
+    "defesas": "",
+    "pv": 372,
+    "pvTexto": "372",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Tacape x2 +29 (1d12+18) e mordida +27 (1d6+18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Duas Mentes",
+        "acao": null,
+        "texto": "O gigante faz uma ação padrão adicional por rodada. Além disso, quando faz um teste de Vontade, rola dois dados e escolhe o melhor resultado."
+      },
+      {
+        "nome": "Duas Frentes",
+        "acao": null,
+        "texto": "Para o combate dos personagens ao lado de Lothar, a atenção do gigante bicéfalo estará dividida. Nesse caso, para os personagens, o gigante terá apenas 186 pontos de vida, Defesa 24, não poderá usufruir da habilidade Duas Mentes e só realiza um ataque de tacape."
+      }
+    ],
+    "atributos": {
+      "for": 9,
+      "des": 2,
+      "con": 4,
+      "int": -2,
+      "sab": 0,
+      "car": -3
+    },
+    "pericias": "Atletismo +20, Intimidação +8",
+    "equipamento": "Tacape macabro x2",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 107,
+    "nivel": 1
+  },
+  {
+    "nome": "Bando de Defeituosos Menores",
+    "nd": "4",
+    "tipo": "Humanoide (variado) Enorme",
+    "pagina": 116,
+    "iniciativa": 6,
+    "percepcao": 3,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 23,
+    "fort": 10,
+    "ref": 15,
+    "von": 5,
+    "defesas": "",
+    "pv": 150,
+    "pvTexto": "150",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "[Bando] Garras x2 +17 (2d4+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dilacerar",
+        "acao": null,
+        "texto": "Ao acertar seus dois ataques de garra, o bando de defeituosos menores aplica uma mordida sobre a parte ferida, causando +1d6 pontos de dano."
+      },
+      {
+        "nome": "Bando",
+        "acao": null,
+        "texto": "Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área. Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 1,
+      "int": 0,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Furtividade +2",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 120,
+    "nivel": 1
+  },
+  {
+    "nome": "Sir Thuranald",
+    "nd": "6",
+    "tipo": "Morto-vivo Grande",
+    "pagina": 117,
+    "iniciativa": 7,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 28,
+    "fort": 19,
+    "ref": 5,
+    "von": 13,
+    "defesas": "redução de corte, frio e perfuração 5",
+    "pv": 250,
+    "pvTexto": "250",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda +22 (2d6+20, 19) e pancada +22 (1d6+20).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Assustar",
+        "acao": "Movimento",
+        "texto": "Sir Thuranald manifesta sua raiva e angústia. Cada criatura em alcance curto capaz de vê-lo fica abalada (Von CD 22 evita). Se falhar no teste de Vontade por 5 ou mais, a criatura fica apavorada por 1 rodada e depois abalada e, se falhar por 10 ou mais, também envelhece 2d4 anos. Medo."
+      },
+      {
+        "nome": "Bloqueio Espectral",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando sofre dano de um ataque, Sir Thuranald recebe redução 20 contra esse dano."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 0,
+      "con": 4,
+      "int": -4,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Espada longa",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 121,
+    "nivel": 1
+  },
+  {
+    "nome": "Coronel Reggar Wortric",
+    "nd": "10",
+    "tipo": "Humanoide (humano) Grande",
+    "pagina": 118,
+    "iniciativa": 14,
+    "percepcao": 10,
+    "sentidos": "visão no escuro",
+    "defesa": 27,
+    "fort": 17,
+    "ref": 13,
+    "von": 15,
+    "defesas": "imunidade a doenças, efeitos mentais, frio, medo, surpreendido e veneno, maior que a morte, não pode ser flanqueado, redução de corte, impacto e perfuração 10, vulnerabilidade à fogo",
+    "pv": 330,
+    "pvTexto": "330",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Doutrinadora +27 (4d8+10, x3, mais 1d6 frio) e ataque desarmado +27 (2d8+10 letal, mais 1d6 frio).",
+    "aDistancia": "Doutrinadora +27 (4d8+10, x3).",
+    "habilidades": [
+      {
+        "nome": "Até o Fim!",
+        "acao": null,
+        "texto": "Quando o Coronel Reggar Wortric é reduzido a 100 PV ou menos, entra em um frenesi de combate. Ele recebe +5 em testes de ataque e rolagens de dano e seu deslocamento muda para 18m (12q). Entretanto, perde suas reduções de dano."
+      },
+      {
+        "nome": "Eles não São Humanos!",
+        "acao": null,
+        "texto": "Wortric recebe +5 em testes de ataque e rolagens de dano contra não humanos."
+      },
+      {
+        "nome": "Mestre Tático",
+        "acao": "Reação",
+        "texto": "Quando acerta um ataque corpo a corpo com sua espada em uma criatura de tamanho igual ou menor que o seu, Wortric a empurra até 12m para qualquer direção em linha reta. A criatura sofre 2d6 pontos de dano de impacto e, se houver outra criatura no trajeto, o movimento é interrompido e ambas ficam caídas."
+      },
+      {
+        "nome": "Pata do Leopardo",
+        "acao": "Reação",
+        "texto": "Quando acerta um ataque desarmado, Wortric ignora quaisquer reduções de dano do alvo."
+      },
+      {
+        "nome": "Soldado Universal",
+        "acao": "Reação",
+        "texto": "Uma vez o rodada, quando é alvo de um ataque ou habilidade, Wortric faz um ataque contra a criatura que o realizou, mas perde suas reduções de dano por 1 rodada."
+      },
+      {
+        "nome": "Braço das Uivantes",
+        "acao": null,
+        "texto": "Caso seja convencido a remover sua prótese (veja o quadro “As Armas de Reggar Wortric”), Wortric perde sofre –2 em testes de ataque e em rolagens de dano, –5 na Defesa, perde suas reduções de dano, não causa dano de frio e deixa de ser imune a ele. Além disso, faz apenas um ataque por turno."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 7,
+      "con": 7,
+      "int": 3,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Acrobacia +14, Atletismo +17, Guerra +15, Intimidação +12, Ofício (pintor) +10",
+    "equipamento": "Braço das Uivantes, cinto do campeão, Doutrinadora (veja o quadro ao lado)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 122,
+    "nivel": 1
+  },
+  {
+    "nome": "Sahuagin Capitão",
+    "nd": "5",
+    "tipo": "Humanoide (sahuagin) Médio",
+    "pagina": 139,
+    "iniciativa": 9,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 11,
+    "ref": 16,
+    "von": 5,
+    "defesas": "sensibilidade a luz",
+    "pv": 152,
+    "pvTexto": "152",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 15m (10q)",
+    "corpoACorpo": "Espada longa +18 (1d10+12, 19) e mordida +18 (2d4+8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Afinidade com Tubarões",
+        "acao": null,
+        "texto": "O sahuagin pode se comunicar telepaticamente com tubarões em alcance médio."
+      },
+      {
+        "nome": "Corpo Salino",
+        "acao": null,
+        "texto": "Se for totalmente submerso em água doce, o sahuagin fica fatigado (Fort CD 15 evita)."
+      },
+      {
+        "nome": "Forma de Tubarão",
+        "acao": "Completa",
+        "texto": "O sahuagin adquire uma forma híbrida de tubarão. Ele se torna Grande, recebe faro e +3 em Força e na Defesa, e seus ataques se tornam espada longa +21 (1d10+15) e mordida +18 (2d4+11). Nessa forma, ele sempre ataca o oponente atualmente com a maior quantidade de dano sofrido."
+      },
+      {
+        "nome": "Frenesi",
+        "acao": "Livre",
+        "texto": "Quando acerta um ataque de mordida, o sahuagin entra em frenesi até o fim da cena. Neste estado, ele recebe +2 em testes de ataque e rolagens de dano."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 2,
+      "int": 0,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Adestramento +4, Atletismo +8",
+    "equipamento": "Espada longa",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 143,
+    "nivel": 1
+  },
+  {
+    "nome": "Capitão Espinha",
+    "nd": "10",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 139,
+    "iniciativa": 20,
+    "percepcao": 12,
+    "sentidos": "",
+    "defesa": 36,
+    "fort": 14,
+    "ref": 20,
+    "von": 11,
+    "defesas": "evasão aprimorada, imunidade a medo, redução de dano 5",
+    "pv": 410,
+    "pvTexto": "410",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Florete x2 +27 (3d6+22, 18, mais veneno).",
+    "aDistancia": "Duas pistolas +30 (3d8+12, 15/x3).",
+    "habilidades": [
+      {
+        "nome": "À Queima-Roupa",
+        "acao": null,
+        "texto": "Sempre que faz um ataque de pistola contra um oponente adjacente, Espinha recebe um bônus de +5 em seu teste de ataque e +2 na margem de ameaça. Se errar, o ataque ainda causa metade do dano."
+      },
+      {
+        "nome": "Contragolpe Audaz",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é atingido por um ataque corpo a corpo, Espinha pode fazer um ataque com seu florete contra o agressor. Se atingir o inimigo, além de causar dano, o dano sofrido por Espinha é reduzido em um valor igual ao resultado do teste de ataque dele."
+      },
+      {
+        "nome": "Interlúdio Balançar o Navio",
+        "acao": "Completa",
+        "texto": "Espinha sacode seu navio violentamente. Cada inimigo na embarcação sofre 2d6 pontos de dano de impacto e fica caído (Ref CD 28 evita)."
+      },
+      {
+        "nome": "Disparo Preciso",
+        "acao": null,
+        "texto": "Espinha pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem a penalidade padrão de –5 no teste de ataque."
+      },
+      {
+        "nome": "Injeção Alquímica",
+        "acao": null,
+        "texto": "Cada pistola de Espinha possui uma dose de veneno, que é disparada no primeiro tiro a cada combate."
+      },
+      {
+        "nome": "Saque Rápido",
+        "acao": null,
+        "texto": "Espinha pode sacar ou guardar itens como uma ação livre e recarregar suas duas pistolas como uma ação de movimento."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Perde 3d12 pontos de vida por rodada, durante três rodadas (Fort CD 28 reduz para uma rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 8,
+      "con": 3,
+      "int": 1,
+      "sab": 0,
+      "car": 6
+    },
+    "pericias": "Acrobacia +19, Atletismo +13, Intimidação +15, Pilotagem +18",
+    "equipamento": "Balas x20, casaco de capitão pirata, florete, pistola atroz e precisa x2",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 143,
+    "nivel": 1
+  },
+  {
+    "nome": "Typhonn, Sacerdote Sahuagin",
+    "nd": "10",
+    "tipo": "Humanoide (sahuagin) Médio",
+    "pagina": 140,
+    "iniciativa": 11,
+    "percepcao": 14,
+    "sentidos": "visão no escuro",
+    "defesa": 32,
+    "fort": 9,
+    "ref": 16,
+    "von": 22,
+    "defesas": "sensibilidade a luz",
+    "pv": 252,
+    "pvTexto": "252",
+    "pm": 65,
+    "deslocamento": "9m (6q), natação 15m (10q)",
+    "corpoACorpo": "Cajado +29 (2d8+10) e mordida +25 (2d6+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Afinidade com Tubarões",
+        "acao": null,
+        "texto": "Typhonn pode se comunicar telepaticamente com tubarões em alcance médio."
+      },
+      {
+        "nome": "Corpo Salino",
+        "acao": null,
+        "texto": "Se for totalmente submerso em água doce, Typhonn fica fatigado (Fort CD 15 evita)."
+      },
+      {
+        "nome": "Forma de Tubarão",
+        "acao": "Completa",
+        "texto": "Typhonn adquire uma forma híbrida de tubarão. Ele se torna Grande, recebe faro e +4 em Força e na Defesa, e seus ataques se tornam cajado de coral +33 (2d8+14) e mordida +29 (2d6+9). Mesmo nessa forma Typhonn consegue se controlar para escolher os alvos de suas ações e conjurar magias."
+      },
+      {
+        "nome": "Investida Tempestade",
+        "acao": null,
+        "texto": "Quando fizer uma investida, Typhonn pode gastar 2PM para cobrir seu corpo com eletricidade. Se fizer isso, seu ataque causa +2d8 pontos de dano de eletricidade. Além disso, criaturas adjacentes ao caminho que ele percorrer na investida sofrem 2d8 pontos de dano de eletricidade e ficam ofuscadas por 1 rodada (Ref CD 26 reduz à metade e evita a condição)."
+      },
+      {
+        "nome": "Moreia Amiga",
+        "acao": "Padrão",
+        "texto": "Uma vez por cena, se estiver em um território aquático, Typhonn pode invocar uma moreia gigante para protegê-lo em combate. A criatura surge em um espaço aquático desocupado em alcance curto e age a partir da próxima rodada de Typhonn. Ela tem deslocamento de natação 18m (12q), ataque de mordida +20 (3d8+8, 19, perfuração), For 6, Des 4, Defesa 20 e 80 PV e falha automaticamente em qualquer teste oposto ou de resistência. Ela foge automaticamente quando é reduzida a 0 PV ou menos."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Benthos de 10º nível (CD 28). • Arma Espiritual (Padrão, 9 PM) Até o fim da cena, Typhonn recebe +2 na Defesa e, duas vezes por rodada, quando sofre um ataque corpo a corpo, pode usar uma reação para causar 2d6 pontos de dano de perfuração no atacante. • Despedaçar (Padrão, 5 PM) Um alvo em alcance curto sofre 3d8+6 pontos de dano de impacto, ou o dobro sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno. • Oração (Padrão, 3 PM, sustentada) Typhonn e seus aliados em alcance curto recebem +2 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto sofrem –2 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 2,
+      "int": 1,
+      "sab": 5,
+      "car": 1
+    },
+    "pericias": "Adestramento +10, Atletismo +13, Misticismo +10, Religião +14",
+    "equipamento": "Cajado",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 144,
+    "nivel": 1
+  },
+  {
+    "nome": "Goblin de Sombreiro Líder",
+    "nd": "6",
+    "tipo": "Humanoide (goblin) Pequeno",
+    "pagina": 141,
+    "iniciativa": 12,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 28,
+    "fort": 13,
+    "ref": 18,
+    "von": 7,
+    "defesas": "evasão, imunidade a fascinado e ofuscado, resistência a condições de sentidos +2",
+    "pv": 190,
+    "pvTexto": "190",
+    "pm": 0,
+    "deslocamento": "9m (6q), escalada 9m (6q)",
+    "corpoACorpo": "Duas adagas +20 (2d4+8, 19).",
+    "aDistancia": "Bacamarte +20 (4d6+8, 19/x3). O líder goblin de sombreiro faz um teste de ataque e compara o resultado com a Defesa de cada criatura em um cone de 6m. Quando ataca, ele é empurrado 3m na direção oposta ao disparo.",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+3d6."
+      },
+      {
+        "nome": "Poncho",
+        "acao": "Reação",
+        "texto": "O poncho esvoaçante do líder faz mais do que protegê-lo do clima. Uma vez por cena, o líder pode usá-lo para evitar um ataque recém-sofrido."
+      },
+      {
+        "nome": "Sombreiro",
+        "acao": null,
+        "texto": "Quando o líder ataca pela primeira vez em um combate, sua vítima é considerada desprevenida contra este ataque."
+      },
+      {
+        "nome": "Valentão",
+        "acao": null,
+        "texto": "O líder recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, enredados, flanqueados ou indefesos."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 5,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Enganação +7, Furtividade +13",
+    "equipamento": "Adaga x2, balas x20, bacamarte",
+    "tesouro": "Metade mais sombreiro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 145,
+    "nivel": 1
+  },
+  {
+    "nome": "Ingram Brassbones",
+    "nd": "13",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 141,
+    "iniciativa": 17,
+    "percepcao": 12,
+    "sentidos": "(+14 em subterrâneo), visão no escuro",
+    "defesa": 41,
+    "fort": 20,
+    "ref": 26,
+    "von": 13,
+    "defesas": "evasão, redução de dano 5",
+    "pv": 420,
+    "pvTexto": "420",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Adaga x2 +35 (1d4+8, 18).",
+    "aDistancia": "Mosquete x2 +35 (3d8+22, 18/x3, alcance longo) ou pistola x2 +35 (2d8+22, 17/x3, alcance médio).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+2d6. Quando Ingram ataca com uma arma de fogo, seu ataque furtivo tem o alcance dessa arma."
+      },
+      {
+        "nome": "Disparo Preciso",
+        "acao": null,
+        "texto": "Ingram pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem a penalidade padrão de –5 no teste de ataque."
+      },
+      {
+        "nome": "Mestre de Armeria",
+        "acao": null,
+        "texto": "Ingram pode fabricar armas superiores com até 4 melhorias, e pode criar e fabricar armas de fogo exclusivas (veja Heróis de Arton)."
+      },
+      {
+        "nome": "Precisão Brutal",
+        "acao": null,
+        "texto": "Uma criatura atingida por um acerto crítico ou ataque furtivo de arma de fogo de Ingram fica vulnerável e sangrando (Fort CD 32 evita)."
+      },
+      {
+        "nome": "Saque Rápido",
+        "acao": null,
+        "texto": "Ingram pode sacar ou guardar itens como uma ação livre e recarregar armas de fogo como uma ação de movimento (ou livre, se a arma tiver sido fabricada por ele)."
+      },
+      {
+        "nome": "Um Tiro, Uma Morte",
+        "acao": "Movimento",
+        "texto": "Até o fim do turno, Ingram recebe +2 em testes de ataque e na margem de ameaça com ataques de arma de fogo e cada dado de dano desses ataques aumenta em um passo."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 5,
+      "con": 5,
+      "int": 4,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Acrobacia +15, Atletismo +11, Furtividade +15, Intimidação +10, Ladinagem +17, Ofício (alquimista) +16, Ofício (armeiro) +21, Ofício (artesão) +16",
+    "equipamento": "Adaga atroz precisa pungente, balas x20, gazua aprimorada, mosquete preciso de adamante com mira telescópica, pistola cruel precisa de mitral, três instrumentos de Ofício (alquimista, armeiro e artesão) aprimorados",
+    "tesouro": "Padrão. *A ficha de Ingram Brassbones, no auge de suas forças, está no Guia de NPCs",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 145,
+    "nivel": 1
+  },
+  {
+    "nome": "Cão Teravith",
+    "nd": "2",
+    "tipo": "Animal Grande",
+    "pagina": 164,
+    "iniciativa": 4,
+    "percepcao": 7,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 18,
+    "fort": 10,
+    "ref": 6,
+    "von": 4,
+    "defesas": "",
+    "pv": 77,
+    "pvTexto": "77",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +15 (1d12+11).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Se o cão teravith acerta um ataque de mordida, pode fazer a manobra derrubar (teste +17)."
+      },
+      {
+        "nome": "Latido Atordoante",
+        "acao": "Movimento",
+        "texto": "O cão usa seu poderoso latido para atordoar suas presas. Inimigos do cão em um raio de 9m ficam atordoados por 1 rodada (Von CD 17 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 1,
+      "con": 6,
+      "int": -4,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "Sobrevivência +8",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 168,
+    "nivel": 1
+  },
+  {
+    "nome": "Krozzyn, Caçador Monstruoso",
+    "nd": "5",
+    "tipo": "Humanoide (monstro purista) Médio",
+    "pagina": 165,
+    "iniciativa": 9,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 13,
+    "ref": 15,
+    "von": 7,
+    "defesas": "imunidade a medo, redução de dano 5",
+    "pv": 180,
+    "pvTexto": "180",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Desarmado +18 (2d4+12) e garra +18 (2d8+12, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Inimigo de Todos",
+        "acao": "Movimento",
+        "texto": "Krozzyn analisa uma criatura humanoide não humana em alcance curto. Até o fim da cena, ou até usar esta habilidade em outra criatura, ele recebe +4 em testes de perícia e +1d12 nas rolagens de dano contra essa criatura, e seus ataques contra ela recebem +1 na margem de ameaça."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 3,
+      "con": 4,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Acrobacia +9, Atletismo +11, Enganação +13, Furtividade +9, Intimidação +9, Sobrevivência +7",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 169,
+    "nivel": 1
+  },
+  {
+    "nome": "Companhia Blindada de Elite",
+    "nd": "9",
+    "tipo": "Humanoide (humano purista) Grande",
+    "pagina": 167,
+    "iniciativa": 9,
+    "percepcao": 9,
+    "sentidos": "",
+    "defesa": 36,
+    "fort": 17,
+    "ref": 8,
+    "von": 16,
+    "defesas": "redução de dano 5/ mágico",
+    "pv": 375,
+    "pvTexto": "375",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "[Bando] Martelo de guerra x2 +27 (2d8+12, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Empurrão",
+        "acao": "Movimento",
+        "texto": "A companhia blindada de elite usa a manobra empurrar (teste +32) contra um alvo adjacente, mas não pode se mover junto com ele e sofre –5 na Defesa até o início de seu próximo turno."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      },
+      {
+        "nome": "Prontidão",
+        "acao": "Reação",
+        "texto": "Sempre que um inimigo entra ou sai por conta própria do alcance pessoal da companhia, ela pode fazer um ataque adicional contra essa criatura. Se acertar, além de causar dano, deixa o alvo imóvel até o início de seu próximo turno."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 4,
+      "int": 1,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Armadura completa, escudo pesado, martelo de guerra (1d6 de cada), poção de Curar Ferimentos (2d8+2) x2d6",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 171,
+    "nivel": 1
+  },
+  {
+    "nome": "Leon Jäger",
+    "nd": "10",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 167,
+    "iniciativa": 18,
+    "percepcao": 16,
+    "sentidos": "",
+    "defesa": 36,
+    "fort": 22,
+    "ref": 11,
+    "von": 17,
+    "defesas": "imunidade a medo",
+    "pv": 410,
+    "pvTexto": "410",
+    "pm": 68,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda x2 +29 (3d8+15, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      },
+      {
+        "nome": "Vendaval da Pureza",
+        "acao": "Completa, 10 PM",
+        "texto": "Leon Jäger faz um ataque giratório com sua espada, atingindo todos em um raio de 3m. Ele faz uma única rolagem de ataque e compara com a Defesa de cada criatura na área. Criaturas atingidas sofrem 6d8+20 pontos de dano de corte mais 3d8 pontos de dano de trevas e não podem recuperar PV por uma rodada."
+      },
+      {
+        "nome": "Capitão da Ordem Magibélica",
+        "acao": null,
+        "texto": "Leon Jäger lança magias como um arcanista de 10º nível (CD 29). Ele pode lançar magias arcanas de armadura sem precisar de testes de Misticismo. • Concentração de Combate (Padrão, 3 PM) Até o final da cena, sempre que faz um ataque, Leon Jäger rola dois dados e usa o melhor resultado. • Crânio Voador (Padrão, 9PM) Um crânio de energia negativa causa 7d8+7 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Velocidade (Padrão, 3 PM, sustentada) Leon Jäger pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 3,
+      "con": 4,
+      "int": 5,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Atletismo +15, Guerra +16, Intimidação +18, Misticismo +20",
+    "equipamento": "Armadura completa reforçada, espada bastarda pungente de adamante",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 171,
+    "nivel": 1
+  },
+  {
+    "nome": "Grupo de Assalto Purista",
+    "nd": "4",
+    "tipo": "Humanoide (humano purista) Grande",
+    "pagina": 183,
+    "iniciativa": 5,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 26,
+    "fort": 14,
+    "ref": 8,
+    "von": 5,
+    "defesas": "",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "[Bando] Espada bastarda +19 (1d10+9, 19).",
+    "aDistancia": "[Bando] Besta pesada +17 (1d12+4, 19).",
+    "habilidades": [
+      {
+        "nome": "Coesão",
+        "acao": null,
+        "texto": "Enquanto tiver mais da metade de seus PV, o grupo de assalto recebe +5 em testes de resistência."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": 0,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Besta pesada, escudo pesado, espada bastarda, meia armadura, virotes x10 (2d4 de cada)",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 187,
+    "nivel": 1
+  },
+  {
+    "nome": "Lorde Wynborn",
+    "nd": "5",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 184,
+    "iniciativa": 7,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 25,
+    "fort": 10,
+    "ref": 7,
+    "von": 16,
+    "defesas": "",
+    "pv": 135,
+    "pvTexto": "135",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa x2 +15 (1d8+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Chamar Reforços",
+        "acao": "Padrão",
+        "texto": "Lorde Wynborn invoca 1d4 guardas palacianos que surgem em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada do Lorde. Recarga: 1d4 rodadas."
+      },
+      {
+        "nome": "Gritar Ordens",
+        "acao": "Padrão",
+        "texto": "Os aliados em alcance médio do Lorde recebem +2 em testes de perícia até o fim da rodada."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 3,
+      "con": 3,
+      "int": 2,
+      "sab": 0,
+      "car": 3
+    },
+    "pericias": "Conhecimento +7, Diplomacia +9, Intimidação +9, Intuição +7, Nobreza +8",
+    "equipamento": "Cota de malha, escudo pesado, espada longa certeira",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 188,
+    "nivel": 1
+  },
+  {
+    "nome": "Ginete Purista",
+    "nd": "6",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 184,
+    "iniciativa": 10,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 26,
+    "fort": 17,
+    "ref": 12,
+    "von": 7,
+    "defesas": "",
+    "pv": 64,
+    "pvTexto": "64",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Lança montada +22 (1d8+16, x3), ou espada bastarda +22 (1d10+16).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Carga de Cavalaria",
+        "acao": "Completa",
+        "texto": "Quando realiza uma investida montada, o ginete purista causa +3d8 pontos de dano(ou +4d8, se estiver atacando com a lança montada). Além disso, ele pode continuar se movendo após o ataque, até o limite de seu deslocamento."
+      },
+      {
+        "nome": "Esquiva Montada",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando estiver montado e for alvo de um ataque corpo a corpo, o ginete Braço Metálico Ivan Zogarov, na verdade, não possui o braço esquerdo. Seu braço foi substituído por um item mágico, uma recompensa oferecida por Klinsmann após Zogarov assassinar o líder de um antigo grupo de heróis do Reinado. Caso os heróis matem Zogarov, a prótese se desprende do corpo e pode ser levada como espólio. O braço metálico pode substituir o braço esquerdo de um personagem (assim como o braço de gelo eterno do Coronel Reggar Wortric) com uma cirurgia: um teste de Cura, ou Ofício (artesão) para um recipiente golem, contra CD 30. O braço concede ao usuário redução de dano 5, +2 em testes de ataque e rolagens de dano corpo a corpo e aumenta seu dano desarmado em um passo. Devido ao seu peso o braço conta como um item vestido e que ocupa 2 espaços."
+      },
+      {
+        "nome": "Sinergia Braçal Aventura 13a Fincado no Solo",
+        "acao": "Movimento",
+        "texto": "O ginete firma sua base no chão, Como talvez você tenha percebido, um mesmo personagem pode usar tanto o braço de gelo eterno do Coronel Reggar Wortric (direito), quanto o braço metálico de Ivan Zogarov (esquerdo). Ao serem enxertados no mesmo personagem, a magia contida nos dois potencializa as capacidades dos itens, aumentando o bônus em Força concedido pelo braço de gelo eterno para +4 e o aumento no dano desarmado para dois passos (em vez de um). purista pode fazer um teste de Cavalgar e reduzir o resultado desse teste do dano sofrido. tornando-se um baluarte defensivo. Até o final da cena, ou até ele se mover, o ginete recebe +5 na Defesa, RD 5 e 10 pontos de vida temporários. Ele só pode usar esta habilidade se estiver desmontado e sobre o solo."
+      },
+      {
+        "nome": "Ginete Puro",
+        "acao": null,
+        "texto": "O ginete possui um cavalo de guerra, um parceiro montaria Grande. Enquanto estiver montado, seu deslocamento muda para 12m (8q) e ele recebe +1d8 em rolagens de dano corpo a corpo."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 3,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 3
+    },
+    "pericias": "Adestramento +8, Atletismo +9, Cavalgar +11, Guerra +5",
+    "equipamento": "Espada bastarda, lança montada, meia armadura, sela aprimorada",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 188,
+    "nivel": 1
+  },
+  {
+    "nome": "Sargento-Mor Ivan Zogarov",
+    "nd": "10",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 185,
+    "iniciativa": 17,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 35,
+    "fort": 15,
+    "ref": 21,
+    "von": 9,
+    "defesas": "imunidade a atordoamento, redução de dano 10",
+    "pv": 370,
+    "pvTexto": "370",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda +30 (2d10+30, 18) e soco de ferro +30 (2d12+25, x4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Soco de ferro (teste +30)."
+      },
+      {
+        "nome": "Investida de Ferro",
+        "acao": "Completa",
+        "texto": "O Sargento-mor Ivan Zogarov faz uma investida e ataca com sua espada bastarda e seu soco de ferro. Os dois ataques recebem o bônus de +2 da investida, e podem ser feitos contra quaisquer alvos em alcance."
+      },
+      {
+        "nome": "Estripar",
+        "acao": null,
+        "texto": "Zogarov pode fazer ataques com a espada bastarda contra inimigos agarrados como se fosse uma arma leve, e causa +4d6 pontos de dano com esta arma contra criaturas agarradas."
+      },
+      {
+        "nome": "Frenesi de Sangue",
+        "acao": null,
+        "texto": "Quando reduz os PV de um inimigo a 0 ou menos, Zogarov recebe um bônus cumulativo de +2 em testes de ataque e de resistência, em rolagens de dano e na margem de ameaça de seus ataques, até o fim da cena."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      },
+      {
+        "nome": "Uivo Psicopata",
+        "acao": null,
+        "texto": "Quando reduz os PV de um inimigo a 0 ou menos, Zogarov uiva de prazer. Ele recupera 40 PV e todos os inimigos a até 18m que possam ouvi-lo ficam atordoados por 1 rodada (Von CD 28 evita e a criatura não pode mais ser e afetada por esta habilidade por um dia)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 6,
+      "con": 3,
+      "int": 4,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Atletismo +13, Intimidação +16",
+    "equipamento": "Armadura completa, braço metálico, espada bastarda pungente precisa de adamante",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 189,
+    "nivel": 1
+  },
+  {
+    "nome": "Sargento-Mor Ivan Zogarov",
+    "nd": "11",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 281,
+    "iniciativa": 21,
+    "percepcao": 14,
+    "sentidos": "",
+    "defesa": 41,
+    "fort": 18,
+    "ref": 24,
+    "von": 11,
+    "defesas": "imunidade a atordoamento, redução de dano 10",
+    "pv": 510,
+    "pvTexto": "510",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda x2 +35 (2d10+35, 18) e soco de ferro +35 (2d12+30, x4)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Soco de ferro (teste +36)."
+      },
+      {
+        "nome": "Investida de Ferro",
+        "acao": "Completa",
+        "texto": "Ivan Zogarov faz uma investida e faz seus dois ataques de espada bastarda e seu ataque de soco de ferro. Os três ataques recebem o bônus de +2 da investida e podem ser feitos contra qualquer alvo no alcance."
+      },
+      {
+        "nome": "Estripar",
+        "acao": null,
+        "texto": "Zogarov pode fazer ataques com a espada bastarda contra inimigos agarrados como se fosse uma arma leve, e causa +4d6 pontos de dano com esta arma contra criaturas agarradas."
+      },
+      {
+        "nome": "Frenesi de Sangue",
+        "acao": null,
+        "texto": "Quando reduz os PV de um inimigo a 0 ou menos, Zogarov recebe um bônus cumulativo de +2 em testes de ataque e de resistência, em rolagens de dano e na margem de ameaça de seus ataques, até o fim da cena."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      },
+      {
+        "nome": "Uivo Psicopata",
+        "acao": null,
+        "texto": "Quando reduz os PV de um inimigo a 0 ou menos, Zogarov uiva de prazer. Ele recupera 40 PV e todos os inimigos a até 18m que possam ouvi-lo ficam atordoados por 1 rodada (Von CD 31 evita e a criatura não pode mais ser e afetada por esta habilidade por um dia)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 7,
+      "con": 3,
+      "int": 4,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Atletismo +13, Intimidação +15",
+    "equipamento": "Armadura completa de adamante, braço metálico (veja p. 164), espada bastarda pungente precisa de adamante",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 285,
+    "nivel": 1
+  },
+  {
+    "nome": "Harghan Trozik",
+    "nd": "11",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 185,
+    "iniciativa": 16,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 32,
+    "fort": 22,
+    "ref": 10,
+    "von": 16,
+    "defesas": "imunidade a medo, redução de dano 10",
+    "pv": 380,
+    "pvTexto": "380",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda x2 +34 (2d12+30, 18) e ataque desarmado +34 (2d6+30).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Ataque desarmado (teste +34)."
+      },
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+6d6."
+      },
+      {
+        "nome": "Submissão Impiedosa",
+        "acao": null,
+        "texto": "Harghan pode atacar inimigos agarrados com sua espada bastarda como se ela fosse uma arma leve. Criaturas feridas dessa forma ficam sangrando."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando Harghan faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+      },
+      {
+        "nome": "Voz de Comando",
+        "acao": "Movimento",
+        "texto": "Harghan grita ordens que afetam todas as criaturas em um raio de 9m. Seus aliados recebem +2 em testes de perícia e rolagens de dano até o fim da cena e seus inimigos ficam pasmos por 1 rodada (Von CD 31 evita; uma criatura só pode ficar pasma por esta habilidade uma vez por dia)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 7,
+      "con": 4,
+      "int": 4,
+      "sab": 1,
+      "car": 3
+    },
+    "pericias": "Acrobacia +16, Atletismo +13, Cavalgar +16, Enganação +12, Guerra +15, Intimidação +14, Nobreza +13",
+    "equipamento": "Couraça reforçada, espada bastarda precisa pungente",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 189,
+    "nivel": 1
+  },
+  {
+    "nome": "Diligência Dracônica",
+    "nd": "12",
+    "tipo": "Construto Colossal",
+    "pagina": 204,
+    "iniciativa": 8,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 41,
+    "fort": 26,
+    "ref": 12,
+    "von": 20,
+    "defesas": "imunidade a trevas, redução de dano 10",
+    "pv": 540,
+    "pvTexto": "540",
+    "pm": 0,
+    "deslocamento": "voo 15m (10q)",
+    "corpoACorpo": "Mordida +36 (4d10+25, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Uma criatura que comece seu turno em alcance longo da Diligência Dracônica fica abalada (Von CD 33 evita e a criatura não pode mais ser abalada por esta habilidade até o fim da cena)."
+      },
+      {
+        "nome": "Canhões",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, a Diligência dispara seus canhões em uma criatura em alcance longo. O alvo sofre 8d12 pontos de dano de impacto (Ref CD 33 reduz à metade) e criaturas adjacentes a ele sofrem metade desse dano (Ref CD 33 evita)."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Completa",
+        "texto": "Todas as criaturas em um cone de 24m sofrem 6d12 pontos de dano de trevas e ficam enjoadas por 1d4 rodadas (Ref CD 33 reduz à metade e evita a condição). Recarga (padrão)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 0,
+      "con": 10,
+      "int": null,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão, mais 1d4 engrenagens (CD 28 para extrair, cada engrenagem vale T$ 1.000 para fabricar engenhocas)",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 208,
+    "nivel": 1
+  },
+  {
+    "nome": "Equidna Helicoide",
+    "nd": "12",
+    "tipo": "Construto Colossal",
+    "pagina": 205,
+    "iniciativa": 8,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 41,
+    "fort": 28,
+    "ref": 22,
+    "von": 14,
+    "defesas": "imunidade a eletricidade, redução de dano 10",
+    "pv": 540,
+    "pvTexto": "540",
+    "pm": 0,
+    "deslocamento": "voo 12m (8q)",
+    "corpoACorpo": "Hélices +36 (10d6+30 corte, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Canhões Elétricos",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, a Equidna Helicoide dispara dois relâmpagos. Cada um atinge uma linha de 90m diferente; criaturas nessas áreas sofrem 8d6 pontos de dano de eletricidade (Ref CD 33 reduz à metade)."
+      },
+      {
+        "nome": "Hélices Hipnóticas",
+        "acao": null,
+        "texto": "Uma vez por rodada, quando a Equidna acerta um ataque corpo a corpo, todas as criaturas capazes de vê-la ficam fascinadas (Von CD 33 evita)."
+      },
+      {
+        "nome": "Turbilhão de Hélices",
+        "acao": null,
+        "texto": "O ataque de hélices da Equidna atinge todas as criaturas ao seu redor. Ela faz um teste de ataque e compara o resultado com a Defesa de cada criatura adjacente. Ela faz uma rolagem de dano e aplica-a em cada criatura atingida."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 0,
+      "con": 10,
+      "int": null,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão, mais 1d4 engrenagens (CD 28 para extrair; cada engrenagem conta como T$ 1.000 em matéria-prima para fabricar engenhocas)",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 209,
+    "nivel": 1
+  },
+  {
+    "nome": "Rark Cascos Sangrentos",
+    "nd": "16",
+    "tipo": "Humanoide (centauro) Grande",
+    "pagina": 206,
+    "iniciativa": 16,
+    "percepcao": 22,
+    "sentidos": "",
+    "defesa": 56,
+    "fort": 24,
+    "ref": 16,
+    "von": 30,
+    "defesas": "fortificação 50%, imunidade a medo, redução de dano 15",
+    "pv": 825,
+    "pvTexto": "825",
+    "pm": 88,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Ódio +46 (4d12+40, x4, mais 1d8 de trevas), Violência +46 (4d12+40, x4, mais 1d8 de trevas) e cascos +46 (4d8+40).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Assustar",
+        "acao": "Movimento, 2 PM",
+        "texto": "Rark Cascos Sangrentos gera uma onda de medo que deixa todos os inimigos em alcance curto abalados Vontade (CD 42 evita)."
+      },
+      {
+        "nome": "Ira Coletiva",
+        "acao": "Padrão, 10 PM, sustentada",
+        "texto": "Rark causa um frenesi em aliados em alcance curto. Essas criaturas recebem +5 em testes de ataque e rolagens de dano corpo a corpo e redução de dano 10, mas não podem fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade ou lançar magias)."
+      },
+      {
+        "nome": "Voz dos Monstros",
+        "acao": null,
+        "texto": "Rark está sempre sob efeito da magia Voz Divina, apenas para falar com monstros."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Megalokk de 15º nível (CD 42). • Amedrontar (Padrão, 10 PM) Criaturas à escolha de Rark em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas). Um personagem que já esteja abalado fica apavorado. • Pele de Pedra (Padrão, 6 PM) Rark recebe redução de dano 5 até o fim da cena. • Perdição (Padrão, 7 PM) Criaturas escolhidas em alcance curto sofrem –4 em testes de ataque e rolagens de dano até o fim da cena."
+      },
+      {
+        "nome": "Aventura 13b Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m • Poeira da Podridão (Padrão, 14 PM) Criaturas em uma nuvem de 6m de raio em alcance médio começam a definhar e apodrecer. Quando a magia é lançada, e no início de seus turnos até o fim da cena, criaturas na área sofrem 6d8+24 pontos de dano de trevas e não podem recuperar PV por uma rodada (Fort reduz à metade e evita a restrição de cura). • Terremoto (Padrão, 10 PM) Fendas se abrem no chão em uma esfera de 30m em alcance longo. Cada criatura na área precisa rolar um dado; em um resultado ímpar, uma fenda se abre sob ela e ela precisa fazer um teste de Reflexos; se falhar, cai na fenda. A criatura pode escapar gastando uma ação completa e passando em um teste de Atletismo. No início do próximo turno de Rark as fendas se fecham, matando todos que estejam dentro delas. ou mais de altura, o centauro fica abalado."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 2,
+      "con": 6,
+      "int": 2,
+      "sab": 8,
+      "car": 3
+    },
+    "pericias": "Adestramento +17, Atletismo +20, Intimidação +27, Religião +22",
+    "equipamento": "Muralha, Ódio, símbolo sagrado de Megalokk, Violência",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 210,
+    "nivel": 1
+  },
+  {
+    "nome": "Sacerdote Finntroll Renegado",
+    "nd": "8",
+    "tipo": "Monstro (finntroll) Médio",
+    "pagina": 207,
+    "iniciativa": 10,
+    "percepcao": 10,
+    "sentidos": "visão no escuro",
+    "defesa": 31,
+    "fort": 15,
+    "ref": 10,
+    "von": 21,
+    "defesas": "",
+    "pv": 218,
+    "pvTexto": "218",
+    "pm": 59,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Açoite finntroll +18 (1d8+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Urro Divino",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando faz um ataque ou lança uma magia, o sacerdote finntroll renegado soma sua Constituição à rolagem de dano desse ataque ou magia."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Megalokk de 10º nível (CD 24, limite de PM 10). • Curar Ferimentos (Padrão, 9 PM) Uma criatura adjacente cura 10d8+10 PV ou criaturas escolhidas em alcance curto curam 5d8+5. • Comando (Padrão, 4 PM) No início do seu próximo turno, duas criaturas em alcance curto largam os itens que estão segurando e não podem pegá-los novamente até o início de seu turno seguinte (Von evita). • Enxame de Pestes (Completa, 8 PM, sustentada) Dois enxames de ratos surgem em alcance médio e ocupam um quadrado de 1,5m cada. No fim de cada um dos turnos do sacerdote, cada enxame causa 2d12 pontos de dano de corte a qualquer criatura em seu espaço (Fort reduz à metade). O sacerdote pode gastar uma ação de movimento para mover cada enxame 12m. • Miasma Mefítico (Padrão, 10 PM) Uma nuvem de 6m de raio se forma em alcance médio. Criaturas na área sofrem 7d6 pontos de dano de trevas e ficam enjoadas por 1 rodada (Fort reduz o dano à metade e evita a condição). • Pele de Pedra (Padrão, 6 PM) O renegado recebe redução de dano 5 até o fim da cena. • Perdição (Padrão, 5 PM) Criaturas escolhidas em alcance curto sofrem –3 em testes de ataque e rolagens de dano até o fim da cena. • Profanar (Padrão, 1 PM) Uma esfera de 9m em alcance longo se enche com energia negativa por 1 dia. Dentro dela, todo dano de trevas é maximizado."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 5,
+      "int": 2,
+      "sab": 5,
+      "car": 1
+    },
+    "pericias": "Intimidação +12, Religião +14",
+    "equipamento": "Açoite finntroll, símbolo sagrado de Megalokk, terra de cemitério",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 211,
+    "nivel": 1
+  },
+  {
+    "nome": "Coronel Henrik Zuraw",
+    "nd": "10",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 207,
+    "iniciativa": 13,
+    "percepcao": 9,
+    "sentidos": "",
+    "defesa": 34,
+    "fort": 22,
+    "ref": 10,
+    "von": 16,
+    "defesas": "redução de dano 10",
+    "pv": 440,
+    "pvTexto": "440",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Lança montada +29 (5d8+25, x3) e espada bastarda +29 (4d8+25, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Carga Dupla",
+        "acao": "Completa",
+        "texto": "O Coronel Henrik Zuraw faz uma investida e ataca com sua lança montada e sua espada bastarda. Os dois ataques recebem o bônus da investida e podem ser feitos contra quaisquer inimigos em alcance."
+      },
+      {
+        "nome": "Comandar",
+        "acao": "Padrão",
+        "texto": "Os aliados em alcance médio do coronel recebem +4 em testes de ataque e rolagens de dano até o fim da rodada."
+      },
+      {
+        "nome": "Lanceiro",
+        "acao": null,
+        "texto": "O coronel recebe +1d8 em rolagens de dano com lanças (já contabilizado) e pode usar armas alongadas para atacar inimigos adjacentes."
+      },
+      {
+        "nome": "Investida Poderosa",
+        "acao": null,
+        "texto": "Cada ataque em investida do coronel causa +4d8 pontos de dano."
+      },
+      {
+        "nome": "Montaria Pura",
+        "acao": null,
+        "texto": "O coronel possui um cavalo de guerra, um parceiro montaria Grande. Enquanto estiver montado, seu deslocamento muda para 12m (8q), recebe +1d8 em rolagens de dano corpo a corpo e uma ação de movimento extra (apenas para se deslocar)."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 4,
+      "con": 4,
+      "int": 3,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Cavalgar +18, Guerra +17, Nobreza +12",
+    "equipamento": "Armadura completa, escudo pesado reforçado, espada bastarda aumentada de adamante, lança montada aumentada de adamante",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 211,
+    "nivel": 1
+  },
+  {
+    "nome": "Arquemis-a",
+    "nd": "15",
+    "tipo": "Construto Colossal",
+    "pagina": 221,
+    "iniciativa": 8,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 49,
+    "fort": 31,
+    "ref": 19,
+    "von": 20,
+    "defesas": "cura acelerada 30, imunidade a atordoamento e movimento, redução de dano 15, resistência a magia +5",
+    "pv": 815,
+    "pvTexto": "815",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Duas espadas colossais +44 (5d12+30, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Blindagem Arcana",
+        "acao": null,
+        "texto": "O ARQUEMIS-A começa o combate envolto em um escudo arcano com 200 PV. Todo o dano mágico sofrido pelo colosso é aplicado primeiramente a este escudo."
+      },
+      {
+        "nome": "Prisioneiros Consertadores",
+        "acao": null,
+        "texto": "Goblins e anões escravizados perambulam por dentro dos dutos do ARQUEMIS-A fazendo reparos, sendo a fonte da cura acelerada do construto. Por estarem dentro da máquina, são imunes a dano, mas ainda podem ser afetados por efeitos mentais. Eles possuem Vontade +6 (e recebem a resistência a magia do colosso) e, se forem afetados por qualquer condição, a cura acelerada deixa de funcionar. O mesmo acontece se o grupo libertar estes prisioneiros na cena 9."
+      },
+      {
+        "nome": "Irrefreável",
+        "acao": "Movimento",
+        "texto": "O ARQUEMIS-A sempre percorre seu deslocamento padrão, passando por qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada dessa forma sofre 4d8 pontos de dano de impacto (Ref CD 40 reduz à metade)."
+      },
+      {
+        "nome": "Pisão",
+        "acao": "Movimento",
+        "texto": "O ARQUEMIS-A ergue uma de suas pernas e pisa em cima de uma criatura Grande ou menor, causando 8d8 pontos de dano de impacto (Ref CD 40 reduz à metade). Uma criatura que seja reduzida a 0 ou menos PV por esta habilidade deve fazer um teste de Fortitude (CD 40); se falhar, a criatura morre esmagada automaticamente."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando o ARQUEMIS-A faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": -1,
+      "con": 10,
+      "int": null,
+      "sab": -5,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d10 destroços (CD 34 para extrair, cada destroço vale $ 1.000 para fabricar engenhocas)",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 225,
+    "nivel": 1
+  },
+  {
+    "nome": "Khand Bierhoff III, Arquimago da Ordem Magibélica",
+    "nd": "13",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 221,
+    "iniciativa": 13,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 42,
+    "fort": 13,
+    "ref": 26,
+    "von": 20,
+    "defesas": "resistência a magia +5",
+    "pv": 420,
+    "pvTexto": "420",
+    "pm": 99,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Adaga +31 (1d4+2, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Conjurador Magibélico",
+        "acao": null,
+        "texto": "Khand Bierhoff III pode lançar magias vestindo armaduras pesadas sem precisar de testes de Misticismo. Além disso, sempre que faz um teste de Misticismo, ele rola dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Khand muda a execução dela para livre."
+      },
+      {
+        "nome": "Magias Devastadoras",
+        "acao": null,
+        "texto": "As magias de Khand Bierhoff III que causam dano têm cada um de seus dados de dano aumentados em um passo (já contabilizado) e ignoram até 10 pontos de redução de dano."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 13º nível (CD 37). • Açoite Flamejante (Movimento, 7 PM, sustentada) Um açoite de fogo surge na mão de Khand. Ele pode gastar uma ação padrão para açoitar uma criatura em alcance curto, que sofre 6d8 pontos de dano de fogo e fica em chamas e enredada enquanto estiver em chamas (Ref reduz à metade e evita as condições). • Campo de Força (Reação, 7 PM) Quando sofre dano, o Khand recebe RD 50 contra esse dano. • Desintegrar (Padrão, 10 PM) Khand dispara um raio fino e esverdeado que causa 10d12 pontos de dano de essência. Se o alvo passar em um teste de Fortitude, em vez disso sofre 2d12 pontos de dano. Independentemente do resultado do teste de resistência, se os PV do alvo forem reduzidos a 0 ou menos, ele será completamente desintegrado, restando apenas pó. • Muralha Elemental (Padrão, 9 PM) Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos do arcano. Atravessar a muralha causa 12d8 pontos de dano de fogo. • Relâmpago (Padrão, 9 PM) Khand lança um relâmpago em cada criatura escolhida em alcance médio, causando 10d8 pontos de dano de eletricidade (Ref reduz à metade). • Sopro das Uivantes (Padrão, 9 PM) Criaturas em um cone de 9m sofrem 10d8 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Velocidade (Padrão, 3 PM, sustentada) Khand pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 3,
+      "int": 8,
+      "sab": 3,
+      "car": 0
+    },
+    "pericias": "Conhecimento +18, Guerra +18, Misticismo +20",
+    "equipamento": "Adaga, armadura completa reforçada, tomo de guerra",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 225,
+    "nivel": 1
+  },
+  {
+    "nome": "Cavaleiro de Serpe",
+    "nd": "6",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 222,
+    "iniciativa": 12,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 26,
+    "fort": 11,
+    "ref": 18,
+    "von": 5,
+    "defesas": "evasão",
+    "pv": 190,
+    "pvTexto": "190",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Lança montada +20 (1d10+14, x3, mais veneno).",
+    "aDistancia": "Besta pesada +20 (1d12+14).",
+    "habilidades": [
+      {
+        "nome": "Ás Voador",
+        "acao": null,
+        "texto": "Se o cavaleiro de serpe tiver percorrido pelo menos 6m voando, ele recebe +5 na Defesa e em testes de ataque até o início de sua próxima rodada."
+      },
+      {
+        "nome": "Carga de Aérea",
+        "acao": "Completa",
+        "texto": "Quando faz uma investida montada, o cavaleiro causa +4d8 pontos de dano e, se fizer um acerto crítico, deixa o alvo fica caído. Além disso, ele pode continuar se movendo após o ataque, até o limite de seu deslocamento."
+      },
+      {
+        "nome": "Esquiva Montada",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando estiver montado e for alvo de um ataque corpo a corpo, o cavaleiro pode fazer um teste de Cavalgar e reduzir o resultado desse teste do dano sofrido."
+      },
+      {
+        "nome": "Ginete Alado",
+        "acao": null,
+        "texto": "O cavaleiro possui um serpe (veja Tormenta20, p. 293) como parceiro montaria Grande. Enquanto estiver montado, seu deslocamento muda para voo 12m (8q) e recebe +1d8 em rolagens de dano corpo a corpo."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fortitude CD 20 reduz a duração para uma rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 5,
+      "con": 4,
+      "int": 0,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Acrobacia +10, Adestramento +8, Atletismo +12, Cavalgar +15, Guerra +6",
+    "equipamento": "Armadura completa, besta pesada, lança montada, sela aprimorada",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 226,
+    "nivel": 1
+  },
+  {
+    "nome": "Soldado Purista de Elite",
+    "nd": "4",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 222,
+    "iniciativa": 6,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 16,
+    "ref": 11,
+    "von": 7,
+    "defesas": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda +16 (1d12+15, 19).",
+    "aDistancia": "Besta pesada +22 (1d12+10, 19).",
+    "habilidades": [
+      {
+        "nome": "Lutar em Formação",
+        "acao": null,
+        "texto": "Se o soldado de elite estiver adjacente a um aliado que também possua este poder, recebe +2 em testes de ataque e Defesa."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 2,
+      "con": 5,
+      "int": 1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Besta pesada, escudo pesado, espada bastarda aumentada, meia armadura reforçada, virotes x10",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 226,
+    "nivel": 1
+  },
+  {
+    "nome": "Turba Linchadora",
+    "nd": "10",
+    "tipo": "Humanoide (humano) Enorme",
+    "pagina": 243,
+    "iniciativa": 9,
+    "percepcao": 11,
+    "sentidos": "",
+    "defesa": 30,
+    "fort": 15,
+    "ref": 10,
+    "von": 20,
+    "defesas": "",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "[Bando] Bordão x2 +33 (6d6+10 mais 1d6 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Queimem Todos",
+        "acao": null,
+        "texto": "Uma criatura que sofra dano de fogo da turba linchadora fica em chamas."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 1,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Adestramento +9, Ofício (fazendeiro) +9",
+    "equipamento": "Bordão",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 247,
+    "nivel": 1
+  },
+  {
+    "nome": "Ahik Gravardes",
+    "nd": "12",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 243,
+    "iniciativa": 14,
+    "percepcao": 14,
+    "sentidos": "visão no escuro",
+    "defesa": 41,
+    "fort": 17,
+    "ref": 20,
+    "von": 27,
+    "defesas": "imunidade a adivinhação e necromancia, redução de dano 5",
+    "pv": 370,
+    "pvTexto": "370",
+    "pm": 80,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Florete x2 +34 (2d6+20, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cavaleiro Conjurador",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando faz a ação agredir, Ahik Gravardes lança uma magia com tempo de conjuração de uma ação padrão ou menor."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 15º nível (CD 35, limite de PM 15). Ahik pode lançar magias arcanas de armadura pesada sem precisar de testes de Misticismo. • Campo de Força (Reação, 4 PM) Quando sofre dano, Ahik recebe RD 30 contra esse dano. • Concentração de Combate (Padrão, 3 PM) Até o fim da cena, Ahik rola dois dados e usa o melhor resultado em testes de ataque. • Muralha Elemental (Padrão, 9 PM) Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos do arcano. Atravessar a muralha causa 12d8 pontos de dano de fogo. • Sopro das Uivantes (Padrão, 9 PM) Criaturas em um cone de 9m sofrem 10d6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Toque Chocante (Padrão, 11 PM) Ahik faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 10d8+10 pontos de dano de eletricidade."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 4,
+      "con": 3,
+      "int": 4,
+      "sab": 1,
+      "car": 3
+    },
+    "pericias": "Conhecimento +14, Furtividade +14, Misticismo +14",
+    "equipamento": "Anel do escudo mental, florete preciso, meia armadura, símbolo sagrado de Wynna",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 247,
+    "nivel": 1
+  },
+  {
+    "nome": "Assassino Espinha",
+    "nd": "12",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 243,
+    "iniciativa": 21,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 46,
+    "fort": 18,
+    "ref": 26,
+    "von": 14,
+    "defesas": "evasão aprimorada, imunidade a medo",
+    "pv": 390,
+    "pvTexto": "390",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Florete x2 +33 (4d6+35, 17, mais veneno).",
+    "aDistancia": "Duas pistolas +37 (4d8+25, 15/x3).",
+    "habilidades": [
+      {
+        "nome": "À Queima-Roupa",
+        "acao": null,
+        "texto": "Quando faz um ataque de pistola contra um oponente adjacente, Espinha recebe um bônus de +5 em seu teste de ataque e +2 na margem de ameaça. Se errar, o ataque ainda causa metade do dano."
+      },
+      {
+        "nome": "Balançar o Navio",
+        "acao": "Completa",
+        "texto": "Espinha faz um teste de Pilotagem oposto ao teste de Acrobacia de seus inimigos a bordo de seu navio. Se Espinha vencer, os inimigos sofrem 4d6 pontos de dano de impacto e ficam caídos."
+      },
+      {
+        "nome": "Contragolpe Audaz",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é atingido por um ataque, Espinha pode fazer um ataque com seu florete contra o agressor. Se atingir o inimigo, além de causar dano, o dano sofrido por Espinha é reduzido em um valor igual ao resultado do teste de ataque dele."
+      },
+      {
+        "nome": "Disparo Preciso",
+        "acao": null,
+        "texto": "Espinha pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem a penalidade padrão de –5 no teste de ataque."
+      },
+      {
+        "nome": "Injeção Alquímica",
+        "acao": null,
+        "texto": "Cada pistola de Espinha possui uma carga de veneno, que é disparada no primeiro tiro de cada pistola em cada combate."
+      },
+      {
+        "nome": "Saque Rápido",
+        "acao": null,
+        "texto": "Espinha pode sacar ou guardar itens como uma ação livre e recarregar suas duas pistolas como uma ação de movimento."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Perde 4d12 pontos de vida por rodada, durante três rodadas (Fort CD 31 reduz para uma rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 8,
+      "con": 3,
+      "int": 1,
+      "sab": 0,
+      "car": 6
+    },
+    "pericias": "Acrobacia +20, Atletismo +14, Enganação + 18, Intimidação +18, Pilotagem +22",
+    "equipamento": "Balas x20, casaco de capitão pirata, florete de mitral, pistola atroz, certeira e precisa x2",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 247,
+    "nivel": 1
+  },
+  {
+    "nome": "Gárgula Abascanta",
+    "nd": "12",
+    "tipo": "Construto Médio",
+    "pagina": 244,
+    "iniciativa": 13,
+    "percepcao": 17,
+    "sentidos": "visão no escuro",
+    "defesa": 44,
+    "fort": 26,
+    "ref": 20,
+    "von": 12,
+    "defesas": "evasão, imunidade a ilusão e petrificado, redução de dano 5, resistência a magia +2",
+    "pv": 580,
+    "pvTexto": "580",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 18m (12q)",
+    "corpoACorpo": "Duas garras +36 (4d6+26).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+5d6."
+      },
+      {
+        "nome": "Imobilidade",
+        "acao": null,
+        "texto": "Uma gárgula pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura e não uma estátua."
+      },
+      {
+        "nome": "Mil Olhos",
+        "acao": null,
+        "texto": "A gárgula abascanta não pode ser flanqueada, é capaz de ver criaturas sob invisibilidade mágica e passa automaticamente em testes de Misticismo para detectar e identificar magias."
+      },
+      {
+        "nome": "Olhar Abascanto",
+        "acao": "Movimento",
+        "texto": "A gárgula lança Dissipar Magia. Para cada PM no custo das magias que dissipar dessa forma, ela ganha 5 PV temporários. Recarga (movimento). e"
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 3,
+      "con": 4,
+      "int": -2,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "Misticismo +18",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 248,
+    "nivel": 1
+  },
+  {
+    "nome": "Arqueira da Mantícora",
+    "nd": "8",
+    "tipo": "Monstro (medusa) Médio",
+    "pagina": 244,
+    "iniciativa": 11,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 32,
+    "fort": 15,
+    "ref": 20,
+    "von": 9,
+    "defesas": "evasão, resistência a medo e veneno +5",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "Arco longo x2 +27 (2d8+18, x3, mais veneno).",
+    "habilidades": [
+      {
+        "nome": "Inescrupulosa",
+        "acao": null,
+        "texto": "A arqueira da Mantícora recebe +2 em testes de ataque e +2d6 em rolagens de dano contra criaturas flanqueadas, sob efeito de alguma condição ou que sigam algum código de conduta."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 26 reduz a duração para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 2,
+      "int": -1,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Acrobacia +11, Intimidação +8",
+    "equipamento": "Arco longo, carapaça, flechas x20",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 248,
+    "nivel": 1
+  },
+  {
+    "nome": "Mercenário da Mantícora",
+    "nd": "8",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 244,
+    "iniciativa": 10,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 32,
+    "fort": 15,
+    "ref": 20,
+    "von": 9,
+    "defesas": "resistência a medo e veneno +5",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa x2 +27 (2d8+22, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Inescrupuloso",
+        "acao": null,
+        "texto": "O mercenário da Mantícora recebe +2 em testes de ataque e +2d6 em rolagens de dano contra criaturas flanqueadas, sob efeito de alguma condição ou que sigam algum código de conduta."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 2,
+      "int": -1,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 248,
+    "nivel": 1
+  },
+  {
+    "nome": "Mantícora de Estimação",
+    "nd": "12",
+    "tipo": "Monstro Enorme",
+    "pagina": 245,
+    "iniciativa": 13,
+    "percepcao": 15,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 41,
+    "fort": 25,
+    "ref": 13,
+    "von": 20,
+    "defesas": "",
+    "pv": 585,
+    "pvTexto": "585",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Mordida +36 (3d10+25) e duas garras +36 (2d8+25).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bote",
+        "acao": "Completa",
+        "texto": "A mantícora de estimação faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo."
+      },
+      {
+        "nome": "Crueldade",
+        "acao": null,
+        "texto": "Se acertar seus dois ataques de garra no mesmo turno, a mantícora pode fazer outros dois ataques com garras, com uma penalidade de –5 em cada ataque adicional."
+      },
+      {
+        "nome": "Espinhos",
+        "acao": "Movimento",
+        "texto": "A mantícora dispara 2d4 espinhos de sua cauda. Cada espinho atinge uma criatura em alcance médio, causando 2d8+8 pontos de dano de perfuração (Ref CD 35 reduz à metade). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 2,
+      "con": 5,
+      "int": -3,
+      "sab": 3,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão mais espinhos (CD 27 para extrair, valem T$ 200 para fabricar flechas superiores)",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 249,
+    "nivel": 1
+  },
+  {
+    "nome": "Agente do Graath Veterano",
+    "nd": "9",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 245,
+    "iniciativa": 10,
+    "percepcao": 9,
+    "sentidos": "",
+    "defesa": 32,
+    "fort": 10,
+    "ref": 15,
+    "von": 20,
+    "defesas": "imunidade a medo, redução de trevas 5, resistência a magia +2",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 59,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +30 (3d6+22, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Inescrupuloso",
+        "acao": null,
+        "texto": "O agente do Graath veterano recebe +2 em testes de ataque e +4d6 em rolagens de dano contra criaturas flanqueadas, sob efeito de alguma condição ou que sigam algum código de conduta (como Código de Honra ou Código do Herói)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 8º nível (CD 26, limite de PM 13). • Adaga Mental (Padrão, 13 PM) Uma criatura em alcance curto sofre 8d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Relâmpago (Padrão, 13 PM) O agente causa 16d6 pontos de dano de eletricidade em todas as criaturas em uma linha de 30m (Ref reduz à metade). • Seta Infalível de Talude (Padrão, 7 PM) O agente projeta 5 lanças de energia distribuídas em até 5 criaturas em alcance médio. Cada lança causa 1d8+1 pontos de dano de essência."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 3,
+      "int": 5,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Intimidação +13, Intuição +13, Misticismo +15",
+    "equipamento": "Espada longa",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 249,
+    "nivel": 1
+  },
+  {
+    "nome": "Assassino do Graath",
+    "nd": "12",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 245,
+    "iniciativa": 19,
+    "percepcao": 12,
+    "sentidos": "",
+    "defesa": 41,
+    "fort": 19,
+    "ref": 25,
+    "von": 13,
+    "defesas": "evasão, imunidade a medo, redução de trevas 10, resistência a veneno e magia +5",
+    "pv": 550,
+    "pvTexto": "550",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas cimitarras +34 (2d10+20, 15/x3, mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+6d6."
+      },
+      {
+        "nome": "Cortar Mana",
+        "acao": null,
+        "texto": "Quando causa dano em corpo a corpo em uma criatura, o assassino do Graath também faz a vítima perder 1 PM. Para cada 1 PM que fizer uma criatura perder dessa forma, o assassino recebe um bônus cumulativo de +1 em testes de ataque e rolagens de dano até o fim da cena. Caso a criatura atingida possa lançar magias, a perda de PM e o bônus recebido pelo assassino são dobrados."
+      },
+      {
+        "nome": "Retalhar",
+        "acao": "Reação",
+        "texto": "Se acertar os dois ataques de cimitarra em uma mesma criatura na mesma rodada, o assassino pode fazer um ataque adicional de cimitarra contra essa criatura."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha potente (perde 2d12 pontos de vida por rodada durante 3 rodadas, Fort CD 33 reduz a duração para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 7,
+      "con": 2,
+      "int": 2,
+      "sab": 2,
+      "car": 3
+    },
+    "pericias": "Atletismo +16, Enganação +15, Furtividade +19, Intimidação +15, Ladinagem +19",
+    "equipamento": "Cimitarra precisa x2, gazua, veneno de peçonha potente",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 249,
+    "nivel": 1
+  },
+  {
+    "nome": "Sargento-mór Sazin Kozar",
+    "nd": "11",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 261,
+    "iniciativa": 13,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 41,
+    "fort": 24,
+    "ref": 18,
+    "von": 11,
+    "defesas": "redução de dano 10",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda x3 +34 (4d12+18, x2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Berrar Ordens",
+        "acao": "Movimento",
+        "texto": "Sargento-mór Sazin Kozar dá ordens a todos os puristas de ND inferior em um raio de 9m. Eles recebem +2 em testes de ataque rolagens de dano até o fim da rodada."
+      },
+      {
+        "nome": "Espadachim Puro",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é atingido por um ataque corpo a corpo, Sazin pode fazer um teste de ataque com sua espada bastarda e reduzir o resultado desse teste do dano sofrido pelo ataque."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 4,
+      "con": 4,
+      "int": 3,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Atletismo +15, Guerra +14, Intimidação +12",
+    "equipamento": "Armadura completa, escudo pesado, espada bastarda pungente e formidável",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 265,
+    "nivel": 1
+  },
+  {
+    "nome": "Escolta de Guardas de Elite",
+    "nd": "12",
+    "tipo": "Humanoide (humano) Grande",
+    "pagina": 261,
+    "iniciativa": 13,
+    "percepcao": 15,
+    "sentidos": "",
+    "defesa": 41,
+    "fort": 26,
+    "ref": 12,
+    "von": 20,
+    "defesas": "imunidade a desprevenido e surpreendido, redução de dano 10",
+    "pv": 160,
+    "pvTexto": "160",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "[Bando] Espada bastarda x2 +38 (4d12+40, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Antecipar Perigo",
+        "acao": null,
+        "texto": "Aliados adjacentes à escolta de guardas de elite recebem imunidade a desprevenido e surpreendido."
+      },
+      {
+        "nome": "Golpe Punitivo",
+        "acao": null,
+        "texto": "A escolta recebe +5 na margem de ameaça contra criaturas que tenham atacado ela ou seu protegido desde seu último turno."
+      },
+      {
+        "nome": "Protegido",
+        "acao": null,
+        "texto": "A criatura que a escolta estiver defendendo no momento é seu protegido. Enquanto estiver adjacente à escolta, o protegido usa os melhores valores de Defesa e testes de resistência entre os seus e os da escolta."
+      },
+      {
+        "nome": "Retaliar",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando a escolta ou seu protegido sofre um ataque corpo a corpo, a escolta ataca a criatura que desferiu este ataque."
+      },
+      {
+        "nome": "Zelosos",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, se um aliado adjacente for alvo de um ataque, a escolta pode se tornar o alvo do ataque, que é resolvido normalmente."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 3,
+      "con": 6,
+      "int": 1,
+      "sab": 3,
+      "car": 0
+    },
+    "pericias": "Atletismo +16, Intuição +15",
+    "equipamento": "Espada bastarda, armadura completa (1d6 de cada)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 265,
+    "nivel": 1
+  },
+  {
+    "nome": "Thuvalinn Letra Fria",
+    "nd": "13",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 261,
+    "iniciativa": 13,
+    "percepcao": 17,
+    "sentidos": "visão no escuro",
+    "defesa": 42,
+    "fort": 20,
+    "ref": 13,
+    "von": 26,
+    "defesas": "imunidade a medo, redução de dano 10",
+    "pv": 470,
+    "pvTexto": "470",
+    "pm": 72,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa x3 +35 (6d10+30).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Thuvalinn Letra Fria muda a execução dela para livre."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Khalmyr de 15º nível (CD 37, limite de PM 15). • Arma Espiritual (Padrão, 14 PM) Até o fim da cena, duas vezes por rodada, quando sofre um ataque corpo a corpo, Thuvalinn pode usar uma reação para causar 6d6 pontos de dano de impacto no atacante. • Curar Ferimentos (Padrão, 10 PM) Uma criatura adjacente cura 11d8+11 PV. • Perdição (Padrão, 7 PM) Criaturas escolhidas em alcance curto recebem –4 em testes de ataque e rolagens de dano até o fim da cena. • Raio Solar (Padrão, 15 PM) Criaturas em uma linha de 30m sofrem 10d8 pontos de dano de luz (ou 10d12, se forem mortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz à metade e evita a condição)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 7,
+      "int": 2,
+      "sab": 7,
+      "car": 1
+    },
+    "pericias": "Conhecimento +12, Intimidação +11, Misticismo +12, Religião +19",
+    "equipamento": "Espada longa, meia armadura, símbolo sagrado de Khalmyr",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 265,
+    "nivel": 1
+  },
+  {
+    "nome": "General Supremo Hermann Von Krauser",
+    "nd": "19",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 277,
+    "iniciativa": 25,
+    "percepcao": 21,
+    "sentidos": "",
+    "defesa": 61,
+    "fort": 27,
+    "ref": 20,
+    "von": 35,
+    "defesas": "resistência a magia +5",
+    "pv": 650,
+    "pvTexto": "650",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda x3 +55 (4d10+40, 17/x3).",
+    "aDistancia": "Pistola-tambor x2 +55 (4d8+40, 15/x3, mais 4d8 contra humanoides não humanos).",
+    "habilidades": [
+      {
+        "nome": "Gerador de Campo de Força",
+        "acao": null,
+        "texto": "Hermann Von Krauser possui um engenho mecanomágico que o protege constantemente. No início de cada rodada, esse engenho gera um campo de força que absorve os 150 primeiros pontos de dano sofridos por Von Krauser na rodada."
+      },
+      {
+        "nome": "Ordem Inquestionável",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Von Krauser profere uma ordem da lista a seguir a uma criatura inteligente em alcance médio. Se o alvo falhar no teste de resistência (Von CD 50), deve obedecer à ordem em seu próximo turno da melhor maneira possível. • Ataque: o alvo ataca outra criatura à escolha de Von Krauser, usando suas melhores habilidades para isso. • Fuja: o alvo gasta seu turno se afastando de Von Krauser (usando todas as suas ações). • Submeta-se: o alvo solta quaisquer itens que esteja empunhando e fica pasmo. • Venha: o alvo gasta o turno se aproximando de Von Krauser (usando todas as ações dele para isso)."
+      },
+      {
+        "nome": "Plano de Contingência",
+        "acao": "Reação",
+        "texto": "Se Von Krauser for afetado por um efeito mental, de movimento, de metamorfose ou de morte instantânea, ele anula esse efeito. Efeitos de morte instantânea incluem aqueles que reduzem seus PV a 0 ou menos instantaneamente (como Assassino Fantasmagórico), que aprisionam ou destroem seu corpo ou alma (como Buraco Negro e Roubar a Alma) e similares. O mestre tem a palavra final se um efeito é ou não de morte instantânea. Recarga (padrão)."
+      },
+      {
+        "nome": "Táticas Supremas",
+        "acao": "Movimento",
+        "texto": "Von Krauser grita ordens para seus aliados em alcance médio. Eles recebem +5 em testes de perícia, +1d8+5 em rolagens de dano e +2 na Defesa até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 6,
+      "con": 7,
+      "int": 6,
+      "sab": 6,
+      "car": 6
+    },
+    "pericias": "Conhecimento +21, Diplomacia +21, Enganação +21, Guerra +31 (+36 com o mapa bélico), Intimidação +21, Intuição +21, Nobreza +21, Pilotagem +15",
+    "equipamento": "Anel da liberdade, armadura completa sob medida abascanta, espada bastarda de adamante maciça magnífica veloz, mapa bélico, pistola-tambor de mitral precisa anti-humanoides caçadora magnífica",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 281,
+    "nivel": 1
+  },
+  {
+    "nome": "Coronel Dietrich Kranz",
+    "nd": "10",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 281,
+    "iniciativa": 11,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 36,
+    "fort": 10,
+    "ref": 16,
+    "von": 22,
+    "defesas": "imunidade a medo, redução de dano 10",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda x2 +29 (2d12+20, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "A melhor defesa…",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é atingido por ataque, Kranz faz um teste ataque e reduz o valor desse teste do dano sofrido. …é não ser atingido! (Reação) Sempre que é atingido por um ataque, Kranz pode se mover 1,5m para longe do inimigo."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      },
+      {
+        "nome": "Ordenar",
+        "acao": "Movimento",
+        "texto": "Kranz dá ordens aos seus comandados. Todos os aliados dele em alcance curto recebem +3 em testes de ataque e rolagens de dano em seu próximo ataque."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 2,
+      "int": 4,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Conhecimento +13, Diplomacia +13, Enganação +13, Guerra +16, Intuição +11, Nobreza +13",
+    "equipamento": "Armadura completa reforçada e selada, espada bastarda pungente e atroz",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 285,
+    "nivel": 1
+  },
+  {
+    "nome": "Lorde General Vikras Klinsmann",
+    "nd": "14",
+    "tipo": "Humanoide (humano purista) Médio",
+    "pagina": 281,
+    "iniciativa": 14,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 44,
+    "fort": 14,
+    "ref": 22,
+    "von": 28,
+    "defesas": "redução de dano 10",
+    "pv": 455,
+    "pvTexto": "455",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda x2 +35 (2d12+25, 19)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Humilhar e Ofender",
+        "acao": "Movimento",
+        "texto": "Klinsmann insulta um inimigo em alcance curto que possa ver. A criatura sofre 10d8 pontos de dano psíquico e fica frustrada (Von CD 40 reduz à metade e evita a condição). A condição é cumulativa (uma criatura frustrada fica esmorecida)."
+      },
+      {
+        "nome": "NÃO! NÃO! NÃO!",
+        "acao": "Reação",
+        "texto": "Klinsmann dá um chilique. Quando um aliado de Klinsmann em alcance curto falha em um teste, Klinsmann faz esse aliado rolar o teste novamente. O aliado usa o resultado novo, mesmo se for pior. Recarga (acertar um ataque em um inimigo)."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Veja página 164."
+      },
+      {
+        "nome": "Olhar de Desprezo",
+        "acao": "Reação",
+        "texto": "Uma vez por turno, quando um inimigo tenta usar uma ação hostil contra Klinsmann, ele faz um teste de Intimidação oposto à Vontade do agressor. Se Klinsmann vencer o teste oposto, o inimigo perde a ação."
+      },
+      {
+        "nome": "Ordens do General",
+        "acao": "Completa",
+        "texto": "Klinsmann dá ordens aos seus comandados. Todos os aliados de Klinsmann em alcance curto recebem um bônus de +8 em testes de ataque e rolagens de dano até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 3,
+      "int": 5,
+      "sab": 1,
+      "car": 8
+    },
+    "pericias": "Cavalgar +14, Conhecimento +16, Diplomacia +19, Enganação +21, Guerra +22, Intimidação +24, Intuição +12, Nobreza +16",
+    "equipamento": "Armadura completa de adamante, espada bastarda de adamante",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 285,
+    "nivel": 1
+  },
+  {
+    "nome": "Amrynn Arquinavegante",
+    "nd": "17",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 301,
+    "iniciativa": 19,
+    "percepcao": 18,
+    "sentidos": "visão na penumbra",
+    "defesa": 50,
+    "fort": 17,
+    "ref": 24,
+    "von": 30,
+    "defesas": "imunidade a atordoamento, efeitos mentais e encantamento",
+    "pv": 550,
+    "pvTexto": "550",
+    "pm": 144,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Adaga +40 (1d4+2, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arcanismo Ancestral",
+        "acao": "Livre",
+        "texto": "Amrynn lança uma magia, pagando seu custo normal. Ele só pode usar esta habilidade uma vez por rodada."
+      },
+      {
+        "nome": "Atemporal",
+        "acao": null,
+        "texto": "Quando faz um teste de Misticismo ou de resistência contra magias, Amrynn pode rolar dois dados e usar o melhor resultado."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 17º nível (CD 48, limite de PM 25). • Campo de Força (Reação, 10 PM) Quando sofre dano, Amrynn recebe RD 70 contra esse dano. • Crânio Voador de Vladislav (Padrão, 19 PM) Quatro crânios de energia negativa causam, cada um, 8d8+8 pontos de dano de trevas em quatro criaturas em alcance médio e deixam os alvos e todas as criaturas a 3m deles abaladas (Fort reduz à metade e evita a condição). • Erupção Glacial (Padrão, 18 PM) Estacas de gelo irrompem em um quadrado de 6m de lado em alcance médio. Criaturas na área sofrem 12d6+4 pontos de dano de frio e 12d6+4 pontos de dano de corte e ficam caídas (Ref evita o dano de corte e a condição). • Flecha Ácida (Padrão, 16 PM) Amrynn dispara um projétil em uma criatura ou objeto em alcance médio. O alvo sofre 9d6+8 pontos de dano de ácido e fica coberto por muco corrosivo que causa 7d6 pontos de dano de ácido no início de cada um dos seus dois próximos turnos. Além disso, se o alvo estiver usando armadura ou escudo, o muco corroi o item, reduzindo seu bônus na Defesa em 2 pontos permanentemente (Ref reduz à metade e evita o muco). • Lança Ígnea de Aleph (Padrão, 15 PM) Amrynn dispara um projétil de magma contra um alvo em alcance médio, que sofre 7d6+4 pontos de dano de fogo e 7d6+4 pontos de dano de perfuração e fica em chamas. As chamas causam 5d6 pontos de dano por rodada, em vez do dano normal (Ref reduz à metade e evita a condição). • Mão Poderosa (Padrão, 18 PM) Cria uma mão flutuante Grande que se posiciona entre Amrynn e um oponente à sua escolha, fornecendo cobertura (+5 na Defesa) contra esse oponente) Com uma ação de movimento, Amrynn pode comandar a mão para que lhe proteja de outro oponente ou para que realizar uma ação entre agarrar (teste +42), esmagar um oponente agarrado (6d6+30 pontos de dano de impacto) ou empurrar (teste +42). • Relâmpago (Padrão, 20 PM) Amrynn lança um relâmpago em cada criatura escolhida em alcance médio, causando 20d6+8 pontos de dano de eletricidade (Ref reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 5,
+      "con": 2,
+      "int": 8,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Conhecimento +23, Diplomacia +17, Enganação +17, Intuição +15, Misticismo +32, Nobreza +21",
+    "equipamento": "Adaga",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 305,
+    "nivel": 1
+  },
+  {
+    "nome": "Maryx Corta-Sangue",
+    "nd": "17",
+    "tipo": "Humanoide (hobgoblin) Média",
+    "pagina": 302,
+    "iniciativa": 24,
+    "percepcao": 18,
+    "sentidos": "visão no escuro",
+    "defesa": 54,
+    "fort": 24,
+    "ref": 30,
+    "von": 17,
+    "defesas": "evasão, resistência a medo +5",
+    "pv": 660,
+    "pvTexto": "660",
+    "pm": 0,
+    "deslocamento": "9m (6q), ignora terreno difícil natural",
+    "corpoACorpo": "Kum’shrak x2 +47 (4d8+28, 19/x3, mais veneno) e foice x2 +47 (4d6+28, x4).",
+    "aDistancia": "Adaga x2 +44 (2d4+15).",
+    "habilidades": [
+      {
+        "nome": "Camuflagem da Caçadora",
+        "acao": null,
+        "texto": "Quando Maryx está sob camuflagem, seus inimigos aplicam a chance de erro por camuflagem a qualquer efeito contra ela (não apenas ataques). Isso protege apenas Maryx, não outros alvos ou criaturas na área do efeito."
+      },
+      {
+        "nome": "Eclipse",
+        "acao": null,
+        "texto": "Durante os eventos da ascensão do Ayrrak, Maryx cavalgava Eclipse, um warg montaria especial. Enquanto Maryx está montada, seu deslocamento se torna 12m, ela recebe uma ação de movimento extra por turno (apenas para se deslocar), +2d6 em rolagens de dano corpo a corpo e, uma vez por rodada, quando acerta um ataque corpo a corpo, pode fazer a manobra derrubar como uma ação livre (teste +49). Eclipse carrega os equipamentos de Maryx entranhados em seu pelo, fazendo com que ela nunca fique sem munição."
+      },
+      {
+        "nome": "Emboscar",
+        "acao": "Livre",
+        "texto": "Maryx executa uma ação padrão adicional em seu turno. Ela só pode usar esta habilidade na primeira rodada de um combate."
+      },
+      {
+        "nome": "Granadeira Veterana",
+        "acao": null,
+        "texto": "Maryx pode arremessar bombas e outros preparados alquímicos em alcance médio e pode arremessar dois desses itens com a mesma ação padrão."
+      },
+      {
+        "nome": "Marca da Presa",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Maryx analisa uma criatura em alcance longo. Até o fim da cena, ela recebe +5 em testes de perícia, +5 na margem de ameaça e +2d10 em rolagens de dano contra essa criatura (o bônus em dano é dobrado contra criaturas desprevenidas, e os bônus totais são dobrados contra elfos e humanos)."
+      },
+      {
+        "nome": "Predadora Alfa",
+        "acao": "Movimento",
+        "texto": "Maryx faz um teste de Furtividade oposto à Percepção de uma criatura em alcance curto. Se passar, “surge” adjacente ao alvo e é considerada invisível contra ele até o início de seu próximo turno."
+      },
+      {
+        "nome": "Saque Rápido",
+        "acao": null,
+        "texto": "Maryx pode sacar e guardar itens como uma ação livre."
+      },
+      {
+        "nome": "Terror de Lamnor",
+        "acao": null,
+        "texto": "Maryx pode se mover com seu deslocamento normal enquanto usa Furtividade sem sofrer penalidades no teste de perícia e pode se esconder mesmo sem cobertura ou camuflagem, sumindo em plena vista."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Perde 1d6 pontos de vida."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 8,
+      "con": 7,
+      "int": 1,
+      "sab": 4,
+      "car": 1
+    },
+    "pericias": "Adestramento +15, Atletismo +21, Furtividade +24, Intimidação +15, Sobrevivência +20",
+    "equipamento": "Adaga x6, bomba x2, bomba de fumaça x2, couro batido reforçado sob medida, foice maciça, kum’shrak equilibrado peçonhento preciso. A CD para resistir às bombas de Maryx é 44",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 306,
+    "nivel": 1
+  },
+  {
+    "nome": "Optix",
+    "nd": "17",
+    "tipo": "Monstro (fantasma de aço) Médio",
+    "pagina": 313,
+    "iniciativa": 20,
+    "percepcao": 15,
+    "sentidos": "visão no escuro",
+    "defesa": 54,
+    "fort": 23,
+    "ref": 31,
+    "von": 17,
+    "defesas": "imunidade a atordoamento, cansaço, encantamento, metabolismo, paralisia e veneno, redução de dano 20/adamante, redução de fogo, frio e impacto 10, vulnerabilidade a ácido",
+    "pv": 1000,
+    "pvTexto": "1.000",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada da Galáxia x4 +47 (6d12+30, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Contragolpe Montado",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando Optix é alvo de um ataque corpo a corpo, seu selako do vazio tenta abocanhar o atacante (teste +30, dano 4d12+10 corte, crítico 18). Se o selako acertar o ataque, o alvo fica sangrando."
+      },
+      {
+        "nome": "Detonação Final",
+        "acao": "Completa",
+        "texto": "Se for reduzido a 0 PV ou menos e estiver armado com sua Espada da Galáxia, Optix enterra a lâmina em seu próprio ventre para evitar ser capturado. Isso gera uma explosão que consome o Fantasma de Aço e sua espada, causando o efeito da magia Desintegrar (CD 44) em todas as criaturas e objetos em um raio de 90m."
+      },
+      {
+        "nome": "Ginete de Selako do Vazio",
+        "acao": null,
+        "texto": "Optix possui um selako do vazio, um parceiro montaria Enorme. Enquanto estiver montado, seu deslocamento muda para natação 18m (que pode ser usado no éter divino) e, uma vez por rodada, ele recebe +2d12 em uma rolagem de dano corpo a corpo e deixa o alvo sangrando (Fort CD 44 evita a condição)."
+      },
+      {
+        "nome": "Invisibilidade Natural",
+        "acao": "Movimento",
+        "texto": "Optix se torna invisível. Nessa condição, recebe camuflagem total e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Ele pode se manter invisível indefinidamente e não perde sua invisibilidade se fizer alguma ação hostil contra uma criatura. Entretanto, sempre que sofre dano, deve fazer um teste de Vontade (CD igual ao dano sofrido). Se falhar, se torna visível. Recarga (movimento)."
+      },
+      {
+        "nome": "Raio de Luz",
+        "acao": "Movimento",
+        "texto": "Optix dispara luz concentrada em uma esfera de 3m de raio em alcance médio. Criaturas nessa área sofrem 6d6+30 pontos de dano de fogo e ficam em chamas (Ref CD 44 reduz à metade e evita as chamas)."
+      },
+      {
+        "nome": "Resiliência",
+        "acao": null,
+        "texto": "Optix não fica inconsciente quando é reduzido a 0 PV ou menos e só morre quando é reduzido a –500 PV."
+      },
+      {
+        "nome": "Sentidos Especiais",
+        "acao": null,
+        "texto": "Optix pode enxergar em escuridão total, mesmo mágica, pode ver criaturas e objetos invisíveis e não pode ser flanqueado. Entretanto, ele não percebe sons e odores, falhando automaticamente em testes de Percepção para ouvir e perceber cheiros."
+      },
+      {
+        "nome": "Vulnerabilidade a Água",
+        "acao": null,
+        "texto": "Se for exposto a água, Optix sofre os mesmos efeitos de ser exposto a uma quantidade equivalente de ácido."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 4,
+      "con": 7,
+      "int": 3,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Atletismo +24, Cavalgar +20, Furtividade +20",
+    "equipamento": "Espada da Galáxia",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 317,
+    "nivel": 1
+  },
+  {
+    "nome": "Krazag",
+    "nd": "19",
+    "tipo": "Monstro Enorme",
+    "pagina": 325,
+    "iniciativa": 15,
+    "percepcao": 18,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 55,
+    "fort": 32,
+    "ref": 19,
+    "von": 26,
+    "defesas": "redução de dano 10",
+    "pv": 1150,
+    "pvTexto": "1.150",
+    "pm": 0,
+    "deslocamento": "6m (4q), escalada 6m (4q)",
+    "corpoACorpo": "Alabarda +52 (4d8+30, 19/x3), duas pinças +50 (4d10+30, x3) e ferrão +50 (4d12+30/x3 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dilacerar",
+        "acao": null,
+        "texto": "Se Krazag acerta os dois ataques de pinça em uma mesma criatura na mesma rodada, causa mais 6d10+30 pontos de dano."
+      },
+      {
+        "nome": "A Mim!",
+        "acao": "Movimento",
+        "texto": "Krazag invoca 1d4+1 homens-escorpiões (veja “Guarda Pessoal”) que surgem em espaços desocupados em alcance médio. Eles agem a partir da próxima rodada de Krazag. Recarga (fazer um acerto crítico)."
+      },
+      {
+        "nome": "Guarda Pessoal",
+        "acao": null,
+        "texto": "Krazag está sempre acompanhado por seis homens-escorpiões, que começam o combate em espaços livres em alcance curto dele. Os homens-escorpiões agem na mesma rodada de Krazag, têm deslocamento 12m (normal e escalada) e podem gastar uma ação padrão para causar 2d8+15 pontos de dano de perfuração em uma criatura adjacente. Eles são Grandes, têm For 7, Des 2, Defesa 40, 1 PV e evasão e usam os valores de Krazag com –5 para qualquer teste oposto ou de resistência."
+      },
+      {
+        "nome": "Proteja-me!",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é atingido por um ataque, Krazag escolhe um de seus vários escravos para sofrer todos os efeitos deste ataque em seu lugar. Um personagem que esteja ciente dessa habilidade pode aceitar uma penalidade de –5 em seu teste de ataque para impedir Krazag de usar essa habilidade contra esse ataque."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Fica debilitado e perde 4d12 pontos de vida por rodada durante 3 rodadas (Fort CD 52 reduz para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 0,
+      "con": 7,
+      "int": 3,
+      "sab": 1,
+      "car": 3
+    },
+    "pericias": "Intimidação +20, Jogatina +18",
+    "equipamento": "Alabarda precisa, pungente, dilacerante, aumentada",
+    "tesouro": "Triplo",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 329,
+    "nivel": 1
+  },
+  {
+    "nome": "Povo-Escorpião",
+    "nd": "7",
+    "tipo": "Monstro Grande",
+    "pagina": 325,
+    "iniciativa": 9,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 30,
+    "fort": 19,
+    "ref": 14,
+    "von": 8,
+    "defesas": "fortificação 50%, imunidade a veneno",
+    "pv": 58,
+    "pvTexto": "58",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 12m (8q)",
+    "corpoACorpo": "Alabarda +25 (2d6+10, x3), pinças +25 (2d6+10) e ferrão +25 (1d10+10 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": null,
+        "texto": "Pinças (teste +27)."
+      },
+      {
+        "nome": "Pressionar",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, o povo-escorpião causa 4d6+10 pontos de dano de corte na criatura que estiver agarrando com suas pinças. Sempre que rolar o resultado máximo em um desses dados de dano, o povo-escorpião um dado extra, repetindo o processo a cada resultado máximo."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 2d12 pontos de vida por rodada durante 3 rodadas, Fort CD 24 reduz a duração para uma rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 3,
+      "int": 0,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "Atletismo +12",
+    "equipamento": "Alabarda aumentada",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 329,
+    "nivel": 1
+  },
+  {
+    "nome": "Oook-gak",
+    "nd": "17",
+    "tipo": "Monstro Grande",
+    "pagina": 326,
+    "iniciativa": 22,
+    "percepcao": 19,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 54,
+    "fort": 28,
+    "ref": 28,
+    "von": 15,
+    "defesas": "evasão, imunidade a frio, redução de dano 10",
+    "pv": 1010,
+    "pvTexto": "1.010",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 9m (6q)",
+    "corpoACorpo": "Pancada x4 +50 (4d12+30, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se Oook-Gak acerta um ataque de pancada, pode fazer a manobra agarrar (teste +56)."
+      },
+      {
+        "nome": "Chuva de Punhos",
+        "acao": null,
+        "texto": "Se Oook-gak acerta os quatro ataques de pancada em um mesmo alvo na mesma rodada, causa mais 8d12+30 pontos de dano."
+      },
+      {
+        "nome": "Golpe Versátil",
+        "acao": null,
+        "texto": "Oook-gak recebe +4 em testes de manobras de combate."
+      },
+      {
+        "nome": "Olhar Congelante",
+        "acao": "Movimento",
+        "texto": "Oook-gak dispara um raio de frio de seus olhos. Uma criatura em alcance médio sofre 10d8+10 pontos de dano de frio e fica lenta (Fort CD 44 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 6,
+      "con": 6,
+      "int": 1,
+      "sab": 3,
+      "car": 0
+    },
+    "pericias": "Acrobacia+22, Atletismo +28, Sobrevivência +19",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 330,
+    "nivel": 1
+  },
+  {
+    "nome": "Mizra",
+    "nd": "17",
+    "tipo": "Monstro (finntroll) Médio",
+    "pagina": 326,
+    "iniciativa": 22,
+    "percepcao": 22,
+    "sentidos": "visão no escuro",
+    "defesa": 51,
+    "fort": 24,
+    "ref": 17,
+    "von": 30,
+    "defesas": "imunidade a magia de adivinhação e encantamento, resistência a magia +2",
+    "pv": 750,
+    "pvTexto": "750",
+    "pm": 91,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Maça x2 +45 (4d8+20, mais 4d6 ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arrogância Divina",
+        "acao": null,
+        "texto": "Mizra se considera a representação suprema da obra dos deuses. Criaturas que falhem em testes de resistência contra suas magias ficam frustradas."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Mizra muda a execução dela para livre."
+      },
+      {
+        "nome": "Revoada Rapinante",
+        "acao": "Movimento",
+        "texto": "Uma vez por cena, Mizra invoca uma revoada de harpias que surge em um espaço desocupado em alcance médio. A revoada age no início da próxima rodada de Mizra, têm deslocamento de voo 18m, pode ocupar o espaço ocupado por outras criaturas e pode gastar uma ação padrão para causar 4d12+10 pontos de dano de corte em todas as criaturas em seu espaço. Criaturas que sofram dano da revoada são consideradas em condição terrível para lançar magias por 1 rodada. A revoada é Grande, têm For 2, Des 4, 90 PV, Defesa 32, evasão e usa os valores de Mizra com –5 para qualquer teste oposto ou de resistência."
+      },
+      {
+        "nome": "Voz dos Monstros",
+        "acao": null,
+        "texto": "Mizra pode falar com todos os monstros inteligentes e não inteligentes. e Magias Como uma clériga de Megalokk de 18º nível (CD 46, limite de PM 18). • Curar Ferimentos (Padrão, 17 PM) Uma criatura adjacente cura 18d8+18 PV. • Físico Divino (Padrão, 10 PM) Uma criatura tocada recebe +4 em Força. • Fúria do Panteão (Padrão, 15 PM) Cria uma nuvem de tempestade que ocupa um cubo de 90m. Os ventos tornam ataques à distância impossíveis e fazem a área contar como condição terrível para lançar magia. Além disso, inimigos na área têm a visibilidade reduzida (como na magia Névoa). Uma vez por rodada, Mizra pode gastar uma ação de movimento para gerar uma nevasca (inimigos sofrem 10d6 pontos de dano de frio; Fort CD 46 reduz à metade; área se torna terreno difícil); raios (até 6 inimigos sofrem 10d8 pontos de dano de eletricidade; Ref CD 46 reduz à metade) ou siroco (inimigos sofrem 10d6 pontos de dano, metade corte, metade fogo, e ficam sangrando; Fort CD 46 reduz o dano à metade e evita a condição). • Pele de Pedra (Padrão, 10 PM) Uma criatura adjacente é transformada em uma estátua de pedra sem consciência por 1d4 rodadas (Fort evita). • Perdição (Padrão, 9 PM) Criaturas escolhidas em alcance curto sofrem –5 em testes de ataque e rolagens de dano."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 3,
+      "con": 3,
+      "int": 3,
+      "sab": 5,
+      "car": 3
+    },
+    "pericias": "Conhecimento +19, Intimidação +19, Misticismo +19, Religião +21",
+    "equipamento": "Maça atroz formidável, manto pesado, símbolo sagrado de Megalokk",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 330,
+    "nivel": 1
+  },
+  {
+    "nome": "Vurix",
+    "nd": "18",
+    "tipo": "Humanoide (povo-lagarto) Enorme",
+    "pagina": 327,
+    "iniciativa": 11,
+    "percepcao": 18,
+    "sentidos": "visão no escuro",
+    "defesa": 49,
+    "fort": 30,
+    "ref": 24,
+    "von": 17,
+    "defesas": "evasão, imunidade a atordoamento e efeitos mentais, vulnerabilidade a frio",
+    "pv": 1010,
+    "pvTexto": "1.010",
+    "pm": 67,
+    "deslocamento": "9m (6q), natação 9m (6q)",
+    "corpoACorpo": "Lança montada x2 +51 (2d12+30) e mordida +49 (2d8+30, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Escamas Protetoras",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando sofre dano, Vurix reduz esse dano à metade."
+      },
+      {
+        "nome": "Investida do Pântano",
+        "acao": "Completa",
+        "texto": "Vurix faz uma investida com sua lança montada. Seu deslocamento durante essa investida ignora terreno difícil natural e, se acertar o ataque, ele causa +4d12 pontos de dano."
+      },
+      {
+        "nome": "Hidra de Combate",
+        "acao": null,
+        "texto": "No início de cada turno de Vurix, as cabeças de sua montaria hidra mordem e cospem ácido em um raio de 30m. Todos os inimigos de Vurix nessa área sofrem 6d6+6 pontos de dano de corte e 6d6+6 pontos de dano de ácido (Ref CD 47 reduz à metade)."
+      },
+      {
+        "nome": "Invocar a Tribo",
+        "acao": "Movimento",
+        "texto": "Vurix invoca 2d6+1 guerreiros-lagarto em espaços desocupados em alcance médio. Eles agem a partir da próxima rodada de Vurix, têm deslocamento 9m (normal e de natação) e podem gastar uma ação padrão para causar 2d12+6 pontos de dano de corte em uma criatura adjacente. Os guerreiros-lagarto têm For 3, Des 1, Defesa 34, 1 PV e evasão e usam os valores de Vurix com –5 para qualquer teste oposto ou de resistência. Vurix pode invocar um total de 30 guerreiros-lagarto por cena."
+      },
+      {
+        "nome": "Quitina Razza Magias",
+        "acao": null,
+        "texto": "Como uma druida de 16º nível (CD 44, limite de PM Cobiçada por inventores, arcanistas e caçadores de monstros — que a consideram um grande troféu — esta resistente quitina segmentada e espinhosa, que varia do vermelho ao cobre, raramente é encontrada à venda; a única forma de obter este material é abater um razza’kham. Arma (exige uma peça). Sempre que rolar o resultado máximo em um dado do dano básico da arma, role um dado extra, repetindo o processo a cada resultado máximo. Armadura e Escudo. Armadura leve e escudo (exigem uma peça): concede +2 em Percepção e seu bônus na Defesa aumenta em 1. Armadura pesada (exigem três peças): concede +5 em Percepção e seu bônus na Defesa aumenta em 2. Esotérico (exige uma peça). Sempre que rolar o resultado máximo em um dado do dano básico da magia (sem contar aprimoramentos e outros efeitos), role um dado extra, repetindo o processo a cada resultado máximo. 16). Vurix pode lançar uma de suas magias por rodada como uma ação livre. • Campo de Força (Reação, 4 PM) Quando sofre dano, Vurix recebe redução de dano 30 contra este dano. • Curar Ferimentos (Padrão, 9 PM) Uma criatura em alcance curto cura 10d8+10 pontos de vida. • Dissipar Magia (Padrão, 3 PM) O dragão escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Relâmpago (Padrão, 9 PM) Vurix lança um relâmpago em cada criatura escolhida em alcance médio, causando 10d6 pontos de dano de eletricidade (Ref reduz à metade)."
+      },
+      {
+        "nome": "Crix, a Druida",
+        "acao": null,
+        "texto": "Vurix é acompanhado por Crix, uma druida de Allihanna. Se ela estiver inconsciente ou de outra forma incapacitada, Vurix perde a habilidade Magias e as perícias indicadas a seguir. É possível derrotar Crix com ataques diretos contra ela. A druida possui as mesmas estatísticas de Vurix, mas tem 300 PV e resistência a magia +2."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 3,
+      "con": 5,
+      "int": 0,
+      "sab": 3,
+      "car": 1
+    },
+    "pericias": "Atletismo +20, Guerra +15, Intimidação +20, Misticismo* +15, Religião* +18, Sobrevivência +18. *Apenas se Crix estiver consciente",
+    "equipamento": "Lança montada atroz formidável, símbolo sagrado de Allihanna",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 331,
+    "nivel": 1
+  },
+  {
+    "nome": "Falange de Kazymir",
+    "nd": "12",
+    "tipo": "Morto-vivo (bando) Grande",
+    "pagina": 336,
+    "iniciativa": 14,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 36,
+    "fort": 13,
+    "ref": 20,
+    "von": 25,
+    "defesas": "redução de corte, frio e perfuração 5, redução de dano 5",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "[Bando] Espada bastarda x2 +38 (4d10+40, 19, mais 4d8 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Formação Diamante",
+        "acao": null,
+        "texto": "Quando usa a ação agredir, a Falange de Kazymir faz um ataque adicional de espada bastarda contra cada criatura que a estiver flanqueando e que ela não tenha atacado neste turno."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 4,
+      "con": 2,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "Armadura completa, escudo pesado, espada bastarda (1d8 cada)",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 340,
+    "nivel": 1
+  },
+  {
+    "nome": "Horda Zumbi",
+    "nd": "18",
+    "tipo": "Morto-vivo Colossal",
+    "pagina": 336,
+    "iniciativa": 15,
+    "percepcao": 15,
+    "sentidos": "visão no escuro",
+    "defesa": 55,
+    "fort": 31,
+    "ref": 26,
+    "von": 19,
+    "defesas": "",
+    "pv": 500,
+    "pvTexto": "500",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "[Bando] Duas mordidas +52 (8d12+30).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bocas Oportunistas",
+        "acao": "Reação",
+        "texto": "Sempre que uma criatura dentro do alcance natural da horda zumbi erra um ataque contra ela, a horda faz um ataque de mordida contra essa criatura."
+      },
+      {
+        "nome": "Aventura 19b Muitas Mordidas",
+        "acao": "Completa",
+        "texto": "A horda faz dois ataques de mordida contra cada inimigo ao seu redor. Para cada ataque, ela faz um único teste contra a Defesa de cada inimigo em seu alcance natural e faz uma única rolagem de dano que é aplicada a cada inimigo atingido."
+      },
+      {
+        "nome": "Fraqueza Zumbi",
+        "acao": null,
+        "texto": "A horda sofre o dobro de dano de acertos críticos ou de ataques feitos contra seus cérebros (Defesa 65)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": -1,
+      "con": 3,
+      "int": null,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 340,
+    "nivel": 1
+  },
+  {
+    "nome": "Shivamp",
+    "nd": "19",
+    "tipo": "Morto-vivo (vampira) Média",
+    "pagina": 337,
+    "iniciativa": 22,
+    "percepcao": 22,
+    "sentidos": "",
+    "defesa": 50,
+    "fort": 29,
+    "ref": 26,
+    "von": 29,
+    "defesas": "cura acelerada 50, imunidade a encantamento, RD 20/luz, resistência a magia +5",
+    "pv": 850,
+    "pvTexto": "850",
+    "pm": 0,
+    "deslocamento": "9m (6q), escalar 9m (6q)",
+    "corpoACorpo": "Lâmina de sangue x2 +57 (4d12+45, 18/x3, mais 2d8 trevas) e mordida +55 (4d8+40) ou duas garras +55 (4d6+40, 19) e mordida +55 (4d8+40).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dominação Vampírica",
+        "acao": "Padrão",
+        "texto": "Shivara sussurra palavras de controle para um humanoide em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, à escolha de Shivara (Von CD 48 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena."
+      },
+      {
+        "nome": "Drenar Sangue",
+        "acao": "Movimento",
+        "texto": "Shivara drena sangue de uma criatura viva que esteja agarrando; ela causa 10d8 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta por Shivara desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Shivara ou ficará sob o controle dela até que ela a liberte ou seja destruída."
+      },
+      {
+        "nome": "Forma de Loba",
+        "acao": "Padrão",
+        "texto": "Shivara se transforma em uma loba. Ela recebe +5 em testes de manobra e seu deslocamento muda para 15m (10q). Seu equipamento é absorvido e suas outras estatísticas não são alteradas. A transformação dura quanto tempo ela desejar."
+      },
+      {
+        "nome": "Orgulho",
+        "acao": "Reação",
+        "texto": "Uma vez por cena, quando faz um teste de perícia, Shivara soma o dobro de seu Carisma (+18) nesse teste."
+      },
+      {
+        "nome": "Presença Aristocrática",
+        "acao": "Reação",
+        "texto": "Quando uma criatura com um valor de Inteligência tenta machucar Shivara, essa criatura deve fazer um teste de Vontade (CD 48). Se falhar, não conseguirá machucá-la e perderá a ação. Shivara só pode usar esta habilidade uma vez por criatura na mesma cena."
+      },
+      {
+        "nome": "Soberana Sombria",
+        "acao": "Movimento",
+        "texto": "A voz de Shivara inspira aliados e apavora inimigos. Quando usa esta habilidade, ela escolhe uma das opções a seguir. Esta habilidade só pode afetar uma mesma criatura uma vez por dia. • Assombro. Todos os inimigos em alcance médio fazem um teste de Vontade (CD 48). Aqueles que falharem ficam abalados. Aqueles que falharem por 5 ou mais ficam paralisados por 1d4 rodadas e então abalados. • Devoção. Até o fim da cena, todos os aliados em alcance médio recebem +5 em testes de perícia e 2d6 pontos de mana temporários."
+      },
+      {
+        "nome": "Sensibilidade ao Sol",
+        "acao": null,
+        "texto": "Quando exposta a luz solar direta, Shivara fica ofuscada e perde 6d6 PV por rodada."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 5,
+      "con": 5,
+      "int": 4,
+      "sab": 5,
+      "car": 9
+    },
+    "pericias": "Atletismo +22, Cavalgar +20, Diplomacia +29, Guerra +19, Intimidação +29, Intuição +20, Nobreza +24",
+    "equipamento": "Lâmina de sangue (espada bastarda pungente maciça, drenante, sanguinária e tumular de mitral)",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 341,
+    "nivel": 1
+  },
+  {
+    "nome": "Avatar de Nimb",
+    "nd": "20",
+    "tipo": "Espírito Médio",
+    "pagina": 354,
+    "iniciativa": 28,
+    "percepcao": 28,
+    "sentidos": "",
+    "defesa": 60,
+    "fort": 21,
+    "ref": 27,
+    "von": 33,
+    "defesas": "imunidade a efeitos mentais e de adivinhação, encantamento e metamorfose, maior que a morte (p. 118), redução de dano 20",
+    "pv": 1111,
+    "pvTexto": "1111",
+    "pm": 0,
+    "deslocamento": "voo 12m Aura Caótica Derradeira O avatar emana uma aura de caos capaz de distorcer seus inimigos. No início do turno do avatar, criaturas a sua escolha em alcance médio perdem 8d6",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "pontos de vida",
+        "acao": null,
+        "texto": ". Sempre que o avatar rola o valor máximo em algum dado, o dano aumenta em +1d6."
+      },
+      {
+        "nome": "Centelha Divina",
+        "acao": null,
+        "texto": "O avatar pode lançar qualquer magia divina como um clérigo de 20º nível sem gastar PM (CD 49, limite de PM 20). Sempre que uma criatura rola 1 em um teste de resistência contra uma magia do avatar, ela fica confusa."
+      },
+      {
+        "nome": "“Eu movo as peças!”",
+        "acao": null,
+        "texto": "No começo de seu turno, o avatar rola 1d6 e move cada criatura a sua escolha em alcance médio um número de quadrados igual ao resultado da rolagem em uma direção à sua escolha."
+      },
+      {
+        "nome": "Mimsicais Dados Frumiosos",
+        "acao": "Padrão",
+        "texto": "O avatar faz alguma coisa que gera um efeito inesperado. Role 1d6 e use o efeito correspondente entre os descritos a seguir. 1) Role mais duas vezes. 2) Um apito de trem ressoa freneticamente. Inimigos em alcance médio sofrem 10d12 pontos de dano de impacto e ficam surdos (Fort CD 49 reduz a metade e evita a condição). 3) O avatar pega a linha de pensamento de alguém e desfere um golpe com ela. Inimigos em uma linha de 15m sofrem 12d10 pontos de dano psíquico e ficam confusos (Von CD 49 reduz a metade e evita a condição). 4) Um animal fofinho se materializa em pleno ar e abraça o avatar, que recupera 100 PV e cura uma condição. 5) Um dragão de duas cabeças sai de uma das mangas do avatar e sopra tibares em um cone em de 18m. Cada criatura na área sofre 10d12 pontos de dano de fogo e 10d12 pontos de dano de impacto e recebe uma quantidade de tibares igual ao dano causado (Ref CD 49 reduz o dano e a quantidade de tibares à metade). 6) Todos os efeitos de 2 a 5 ocorrem ao mesmo tempo."
+      },
+      {
+        "nome": "Ódio ao Previsível",
+        "acao": null,
+        "texto": "Sempre que uma criatura em alcance médio executa a mesma ação de sua rodada anterior, sofre 5d20 pontos de dano mental e não pode mais executar aquela ação até o fim da cena (Von CD 49 reduz a metade e evita a restrição de ações)."
+      },
+      {
+        "nome": "Ou Não",
+        "acao": "Reação",
+        "texto": "Todos os eventos da última rodada são desfeitos (como se nunca tivessem ocorrido) e a cena retorna para o início do turno anterior do avatar. O avatar pode usar esta habilidade uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 10,
+      "con": 8,
+      "int": 1,
+      "sab": 3,
+      "car": 12
+    },
+    "pericias": "Jogatina +38, mais 1d12 perícias em +12 cada. Conselho Finntroll Um grupo formado por alguns dos arcanos mais perigosos de Arton, além de seu séquito de servos e guardas. Enfrentá-los em seu território não é apenas desafiador — é um trabalho para lendas! Conselho Finntroll",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 358,
+    "nivel": 1
+  },
+  {
+    "nome": "Conselho Finntroll",
+    "nd": "20",
+    "tipo": "Monstro (finntroll) Grande",
+    "pagina": 354,
+    "iniciativa": 21,
+    "percepcao": 22,
+    "sentidos": "visão no escuro",
+    "defesa": 50,
+    "fort": 24,
+    "ref": 24,
+    "von": 34,
+    "defesas": "imunidade a veneno, maior que a morte (p. 118), redução de dano 30",
+    "pv": 1200,
+    "pvTexto": "1200",
+    "pm": 160,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "[Bando] Açoite finntroll +45 (2d8+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Conjurar Trolloides",
+        "acao": "Padrão, 5 PM",
+        "texto": "O Conselho invoca 2d6+1 trolloides em espaços desocupados em alcance curto. Os trolloides têm deslocamento 9m, For 7, Des 2, Defesa 30, 1 PV, são imunes a dano, exceto de ácido ou fogo, e veneno, e falham automaticamente em qualquer teste de resistência ou oposto. Eles não agem sem receber uma ordem. A partir de seu próximo turno, o Conselho pode gastar uma ação de movimento para dar um dos seguintes comandos a qualquer número de trolloides. Recarga (todos os trolloides serem destruídos). • Andar. Cada trolloide se move até 9m (6q). • Canalizar. A próxima magia que o Conselho lança tem como ponto de origem um trolloide a sua escolha, que é destruído após a magia ser lançada. • Esmagar. Cada trolloide causa 6d12 pontos de dano de impacto a uma criatura adjacente (Ref CD 45 reduz à metade). • Proteger. Cada trolloide adjacente ao Conselho fornece +2 nos testes de resistência e de manobras de combate dele neste turno."
+      },
+      {
+        "nome": "Fluxo de Mana",
+        "acao": null,
+        "texto": "O Conselho Finntroll pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um)."
+      },
+      {
+        "nome": "Senhores do Subterrâneo",
+        "acao": null,
+        "texto": "No fim do turno de cada personagem, o Conselho pode usar uma das habilidades abaixo como uma reação. • Esporos das Profundezas. Criaturas em alcance médio perdem 4d12 PV e ficam fracas (Fort CD 51 reduz à metade e evita a condição; este é um efeito de veneno)."
+      },
+      {
+        "nome": "Aventura 20 Servidão Arcana",
+        "acao": null,
+        "texto": "Quando o Conselho lança uma magia, todas as • Fonte Curativa. O Conselho cura 50 PV. • Linhas de Mana. A CD das magias do Conselho aumenta em +2 até o fim de seu próximo turno. • Mutação Biomante. Um trolloide em alcance curto fica ainda maior e mais forte, com os músculos inchados de forma não natural. Ele pode rolar novamente qualquer resultado 1 ou 2 de suas rolagens de dano. • Onda Gélida. Criaturas escolhidas em alcance médio sofrem 6d8 pontos de dano de frio (Fort CD 51 reduz à metade). criaturas em alcance médio sofrem dano de essência igual ao dobro dos pontos de mana gastos na magia (Fort CD 51 reduz à metade). Para cada criatura que falhar neste teste, o Conselho recupera 3 PM (limitado ao custo da magia)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 20º nível (CD 51, limite de PM 30). • Controlar a Gravidade (Padrão, 10 PM, sustentada) O Conselho controla os efeitos da gravidade em um cubo de 12m em alcance médio (veja Tormenta20, p. 186). • Dissipar Magia (Padrão, 3 PM) O Conselho escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Marionete (Padrão, 10 PM, sustentada) O Conselho controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, anula a magia. • Raio do Enfraquecimento (Padrão, 8 PM) Criaturas escolhidas em alcance curto ficam exaustas (Fort muda para fatigado). • Toque da Morte (Padrão, 25 PM) Criaturas escolhidas em alcance curto sofrem 10d8+20 pontos de dano de trevas. Um alvo com menos da metade de seus PV em vez disso deve fazer um teste de Fortitude. Se passar sofre o dano normal; se falhar, seus PV são reduzidos a –10."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 3,
+      "con": 3,
+      "int": 10,
+      "sab": 4,
+      "car": 5
+    },
+    "pericias": "Conhecimento +26, Intimidação +21, Misticismo +26",
+    "equipamento": "",
+    "tesouro": "Triplo",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 358,
+    "nivel": 1
+  },
+  {
+    "nome": "Hermann Von Krauser",
+    "nd": "20",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 355,
+    "iniciativa": 26,
+    "percepcao": 22,
+    "sentidos": "",
+    "defesa": 65,
+    "fort": 28,
+    "ref": 21,
+    "von": 36,
+    "defesas": "resistência a magia +5",
+    "pv": 750,
+    "pvTexto": "750",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda x3 +59 (4d10+45, 17/x3).",
+    "aDistancia": "Pistola-tambor x3 +59 (4d8+45, 15/x3, mais 4d8 contra humanoides não humanos).",
+    "habilidades": [
+      {
+        "nome": "Gerador de Campo de Força",
+        "acao": null,
+        "texto": "Hermann Von Krauser possui um engenho mecanomágico que o protege constantemente. No início de cada rodada, esse engenho gera um campo de força que absorve os 150 primeiros pontos de dano sofridos por Von Krauser na rodada."
+      },
+      {
+        "nome": "Ordem Inquestionável",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Von Krauser profere uma ordem da lista a seguir a uma criatura inteligente em alcance médio. Se o alvo falhar no teste de resistência (Von CD 49), deve obedecer à ordem em seu próximo turno da melhor maneira possível. • Ataque. O alvo ataca outra criatura à escolha de Von Krauser, usando suas melhores habilidades para isso. • Fuja. O alvo gasta seu turno se afastando de Von Krauser (usando todas as suas ações). • Submeta-se. O alvo solta quaisquer itens que esteja empunhando e fica pasmo. • Venha. O alvo gasta o turno se aproximando de Von Krauser (usando todas as ações dele para isso)."
+      },
+      {
+        "nome": "Plano de Contingência",
+        "acao": "Reação",
+        "texto": "Se Von Krauser for afetado por um efeito mental, de movimento, de metamorfose ou de morte instantânea, ele anula esse efeito. Recarga (padrão)."
+      },
+      {
+        "nome": "Técnicas Supremas",
+        "acao": "Movimento",
+        "texto": "Von Krauser usa uma técnica de luta desenvolvida por ele mesmo. • Agressiva. Von Krauser faz um ataque corpo a corpo ou à distância. • Defensiva. Von Krauser recebe camuflagem total contra um ataque realizado até o início de seu próximo turno."
+      },
+      {
+        "nome": "Táticas Supremas",
+        "acao": "Movimento",
+        "texto": "Von Krauser grita ordens para seus aliados em alcance médio. Eles recebem +5 em testes de perícia, +1d8+5 em rolagens de dano e +2 na Defesa até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 6,
+      "con": 7,
+      "int": 6,
+      "sab": 6,
+      "car": 6
+    },
+    "pericias": "Conhecimento +22, Diplomacia +22, Enganação +22, Guerra +32, Intimidação +22, Intuição +22, Nobreza +22, Pilotagem +16",
+    "equipamento": "Anel da liberdade, armadura completa sob medida abascanta, espada bastarda de adamante maciça magnífica veloz, pistola-tambor de mitral precisa anti-humanoides caçadora magnífica (veja a p. 277)",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 359,
+    "nivel": 1
+  },
+  {
+    "nome": "Hermann Von Krauser com Shorder",
+    "nd": "20",
+    "tipo": "Humanoide (humano) Grande",
+    "pagina": 355,
+    "iniciativa": 26,
+    "percepcao": 22,
+    "sentidos": "percepção às cegas (longo)",
+    "defesa": 65,
+    "fort": 28,
+    "ref": 21,
+    "von": 36,
+    "defesas": "redução de dano 30, resistência a magia +5",
+    "pv": 750,
+    "pvTexto": "750",
+    "pm": 0,
+    "deslocamento": "9m (6q), ignora terreno difícil",
+    "corpoACorpo": "Maças embutidas x3 +63 (4d12+50).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Atropelamento",
+        "acao": "Completa",
+        "texto": "Von Krauser percorre até 18m (9q). Ele pode passar pelo espaço ocupado de quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atropeladas desta forma sofrem 2d12+50 pontos de dano de impacto e ficam caídas (Ref CD 51 reduz à metade e evita a condição)."
+      },
+      {
+        "nome": "Feixe de Energia",
+        "acao": "Movimento",
+        "texto": "Von Krauser dispara um raio em uma criatura em alcance longo. O alvo sofre 10d12 pontos de dano de essência (Ref CD 51 reduz à metade)."
+      },
+      {
+        "nome": "Maças Embutidas",
+        "acao": null,
+        "texto": "Os dois braços de Shorder terminam em maças que não podem ser desarmadas nem destruídas, e atingem alvos incorpóreos como se fossem corpóreos."
+      },
+      {
+        "nome": "Magnetismo",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Von Krauser pode puxar uma criatura em alcance médio até 9m em sua direção (Fort CD 51 evita)."
+      },
+      {
+        "nome": "Sobrecarga",
+        "acao": "Livre",
+        "texto": "Von Krauser faz uma ação padrão adicional em seu turno. Recarga (fazer um acerto crítico)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 6,
+      "con": 7,
+      "int": 6,
+      "sab": 6,
+      "car": 6
+    },
+    "pericias": "permanecem as mesmas",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - Guerra Artoniana",
+    "paginaPdf": 359,
+    "nivel": 1
+  }
+]

@@ -8,7 +8,7 @@
       "for": {
         "value": 0,
         "bonus": 0,
-        "base": -1,
+        "base": 1,
         "racial": 0
       },
       "des": {
@@ -309,7 +309,7 @@
       "ades": {
         "value": 12,
         "atributo": "car",
-        "outros": 2,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": true,
@@ -530,7 +530,7 @@
       "luta": {
         "value": 0,
         "atributo": "for",
-        "outros": 21,
+        "outros": 19,
         "treinado": false,
         "st": false,
         "pda": false,

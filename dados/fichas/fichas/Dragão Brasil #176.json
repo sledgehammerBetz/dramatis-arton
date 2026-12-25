@@ -1,0 +1,127 @@
+[
+  {
+    "nome": "Quadro Animado",
+    "nd": "1/4",
+    "tipo": "Construto Pequeno",
+    "pagina": 30,
+    "iniciativa": 0,
+    "percepcao": 0,
+    "sentidos": ".",
+    "defesa": 10,
+    "fort": 3,
+    "ref": -1,
+    "von": -4,
+    "defesas": ".",
+    "pv": 8,
+    "pvTexto": "8.",
+    "pm": 0,
+    "deslocamento": "3m (2q), escalada 3m (2q).",
+    "corpoACorpo": "Pancada +5 (1d4+1).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "livre",
+        "texto": "Se o quadro animado acerta um ataque de pancada, pode fazer a manobra agarrar (bônus +6)."
+      },
+      {
+        "nome": "Imobilidade",
+        "acao": null,
+        "texto": "Um quadro animado pode permanecer completamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção CD 35 para perceber que é uma criatura e não um quadro."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 6,
+      "con": 10,
+      "int": null,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Dobro em dinheiro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #176",
+    "paginaPdf": 30,
+    "nivel": 4
+  },
+  {
+    "nome": "Sargento Sasha Heighel",
+    "nd": "1",
+    "tipo": "Humana Média",
+    "pagina": 30,
+    "iniciativa": 6,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 29,
+    "fort": 7,
+    "ref": 4,
+    "von": 4,
+    "defesas": "",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 10,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Veja Armas Conjuradas abaixo. 56 56",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Armas Conjuradas",
+        "acao": "livre, 2 PM",
+        "texto": "Sasha invoca uma das armas abaixo, diretamente em suas mãos. A arma invocada dura pela cena ou até ser largada. • Orgulho (espada bastarda formidável) Ataque +11, dano 1d12+6, 19. • Preconceito (mangual veloz) Ataque +9, dano 1d8+4. Quando usar a ação atacar com esta arma, Sasha pode gastar 2 PM para realizar um ataque adicional com ela."
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 12,
+      "con": 14,
+      "int": 18,
+      "sab": 12,
+      "car": 8
+    },
+    "pericias": "",
+    "equipamento": "Couraça reforçada, máscara elegante, trajes da corte",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #176",
+    "paginaPdf": 30,
+    "nivel": 4
+  },
+  {
+    "nome": "Gaspard Galuff",
+    "nd": "1",
+    "tipo": "Humano Médio",
+    "pagina": 30,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 17,
+    "fort": 4,
+    "ref": 7,
+    "von": 4,
+    "defesas": "",
+    "pv": 24,
+    "pvTexto": "24",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": ". Florete +9 (1d6+5, 18). Desprezo. Gaspard recebe +2 na Defesa e em testes de perícia contra criaturas inteligentes com Carisma menor que o dele.",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 10,
+      "des": 14,
+      "con": 13,
+      "int": 12,
+      "sab": 12,
+      "car": 20
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #176",
+    "paginaPdf": 30,
+    "nivel": 4
+  }
+]

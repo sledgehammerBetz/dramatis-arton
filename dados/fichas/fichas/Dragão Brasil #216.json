@@ -1,0 +1,54 @@
+[
+  {
+    "nome": "Groko de Kallyadranoch",
+    "nd": "3",
+    "tipo": "Monstro (kobold) Pequeno",
+    "pagina": 81,
+    "iniciativa": 5,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 3,
+    "ref": 9,
+    "von": 15,
+    "defesas": "resistência a magia +1",
+    "pv": 69,
+    "pvTexto": "69",
+    "pm": 15,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança +12 (1d8+3) e mordida +12 (1d4+3).",
+    "aDistancia": "Funda +12 (1d6+3).",
+    "habilidades": [
+      {
+        "nome": "AURA DE MEDO",
+        "acao": "LIVRE, 2 PM",
+        "texto": "Groko gera uma aura de medo de 9m de raio e duração cena. Todos os inimigos que entram na aura ficam abalados até o fim da cena (Von CD 19 evita) e a criatura não pode mais ser abalada por esta habilidade por um dia. e PESTE OPORTUNISTA Os ataques de Groko causam +1d4 pontos de dano contra inimigos que já sofreram dano na rodada."
+      },
+      {
+        "nome": "SÍMBOLO SAGRADO ENERGIZADO",
+        "acao": "MOVIMENTO, 1 PM",
+        "texto": "Groko energiza seu símbolo sagrado. Até o fim da cena, ele emite uma luz avermelhada que ilumina como uma tocha e, enquanto estiver sendo empunhado pelo Groko, reduz o custo de magias divinas em –1 PM. e MAGIAS Como um clérigo de Kallyadranoch de 3º nível (CD 19). • Curar Ferimentos (Padrão, 3 PM) Uma criatura adjacente cura 4d8+4 PV. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa até seu próximo turno. • Perdição (Padrão, 1 PM) Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena."
+      },
+      {
+        "nome": "SENSIBILIDADE A LUZ",
+        "acao": null,
+        "texto": "Quando exposto à luz do sol ou similar, Groko fica ofuscado."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 1,
+      "int": -1,
+      "sab": 3,
+      "car": -1
+    },
+    "pericias": "Cura +6, Furtividade +9, Misticismo +2, Religião +6",
+    "equipamento": "Andrajos, bálsamo restaurador, funda, gadanho, pedras x20, símbolo sagrado de Kallyadranoch",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #216",
+    "paginaPdf": 81,
+    "nivel": 2
+  }
+]

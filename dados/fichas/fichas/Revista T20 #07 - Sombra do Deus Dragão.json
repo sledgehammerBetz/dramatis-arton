@@ -1,0 +1,163 @@
+[
+  {
+    "nome": "Cultista",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 20,
+    "iniciativa": 4,
+    "percepcao": 2,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 13,
+    "fort": 3,
+    "ref": 0,
+    "von": 5,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga cruel x2 +9 (1d4+3, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Sopro de Dragão",
+        "acao": "Padrão",
+        "texto": "Criaturas em um cone de 6m sofrem 2d10 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 13 reduz à metade e evita a condição). Recarga (outro cultista ser reduzido a 0 PV)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 1,
+      "int": 0,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "Adaga cruel, armadura de couro",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Kallyagrai do Veneno Inferior",
+    "nd": "1",
+    "tipo": "Espírito Médio",
+    "pagina": 24,
+    "iniciativa": 7,
+    "percepcao": 1,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 17,
+    "fort": 5,
+    "ref": 11,
+    "von": 0,
+    "defesas": "imunidade a veneno",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 6m (4q), natação 6m (4q)",
+    "corpoACorpo": "Garras x2 +9 (1d8) e cauda +9 (2d8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Venenosa",
+        "acao": null,
+        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai do veneno inferior perdem 1d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição)."
+      },
+      {
+        "nome": "Cuspe pegajoso",
+        "acao": "Padrão",
+        "texto": "Uma criatura em alcance curto fica enredada por 1d4 rodadas (Ref CD 14 evita)."
+      },
+      {
+        "nome": "Explosão de Esporos",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em alcance curto do kallyagrai perdem 2d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição). Recarga (usar uma ação completa para devorar o coração de um humanoide)."
+      },
+      {
+        "nome": "Fim Tóxico",
+        "acao": null,
+        "texto": "Quando um kallyagrai é reduzido a 0 PV, seu corpo explode em uma nuvem venenosa. Criaturas em um raio de 9m perdem 2d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 5,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Furtividade +9",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
+    "paginaPdf": 24,
+    "nivel": 1
+  },
+  {
+    "nome": "Uriel D’ohr Vousharr",
+    "nd": "6",
+    "tipo": "Monstro (kallyanach) Médio",
+    "pagina": 25,
+    "iniciativa": 7,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 12,
+    "ref": 6,
+    "von": 18,
+    "defesas": "imunidade a veneno, redução de trevas 10",
+    "pv": 250,
+    "pvTexto": "250",
+    "pm": 42,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Lança do guerreiro dragão +20 (2d6+6 mais 2d6 trevas).",
+    "aDistancia": "Lança do guerreiro dragão +20 (2d6+6 mais 2d6 trevas).",
+    "habilidades": [
+      {
+        "nome": "Contramágica Superior",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando vê uma magia ser lançada, Uriel faz uma con Sombra do Deus Dragão tramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "Dracomancia",
+        "acao": null,
+        "texto": "Quando lança uma magia ou usa Raio Arcano, Uriel recebe redução de dano 5 e resistência a magia +5 até o início de seu próximo turno."
+      },
+      {
+        "nome": "Lanceiro Místico",
+        "acao": null,
+        "texto": "Quando usa a ação agredir para atacar em corpo a corpo com a lança do guerreiro dragão, Uriel pode usar seu Raio Arcano, ou lançar uma magia com tempo de conjuração de uma ação padrão ou menor, como parte dessa ação . Além disso, ele soma seu Carisma nas rolagens de dano quando lança magias ou usa seu Raio Arcano (já contabilizado)."
+      },
+      {
+        "nome": "Presença Aterradora",
+        "acao": "Padrão, 1 PM",
+        "texto": "Uriel faz um teste de Intimidação oposto à Vontade de criaturas em alcance curto. Aquelas que falharem no teste ficam abaladas até o fim da cena; se falharem por 10 ou mais também ficam apavoradas por 1 rodada."
+      },
+      {
+        "nome": "Raio Arcano",
+        "acao": "Padrão, 1 PM",
+        "texto": "Uma criatura em alcance médio sofre 2d12+6 pontos de dano de trevas e não pode curar PV por uma rodada (Ref CD 24 reduz à metade e evita a restrição de cura). e Magias Como um feiticeiro de 6º nível (CD 25). • Armadura Arcana (Padrão, 3 PM) Uriel recebe +5 na Defesa por um dia. • Crânio Voador de Vladislav (Padrão, 3 PM) Um crânio de energia negativa causa 4d8+6 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Campo de Força (Reação, 4 PM) Quando sofre dano, Uriel recebe redução de dano 30 contra este dano. • Dissipar Magia (Padrão, 3 PM) Uriel escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Toque Vampírico (Padrão, 5 PM) Uriel faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 6d6+8 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 4,
+      "int": 2,
+      "sab": 1,
+      "car": 6
+    },
+    "pericias": "Atletismo +9, Intimidação +11, Misticismo +9",
+    "equipamento": "Lança do guerreiro dragão",
+    "tesouro": "Triplo",
+    "avisos": [],
+    "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
+    "paginaPdf": 25,
+    "nivel": 1
+  }
+]

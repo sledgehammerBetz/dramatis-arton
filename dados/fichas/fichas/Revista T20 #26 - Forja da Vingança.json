@@ -1,0 +1,329 @@
+[
+  {
+    "nome": "Asmithar Martelo-Mudo",
+    "nd": "9",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 19,
+    "iniciativa": 9,
+    "percepcao": 12,
+    "sentidos": "",
+    "defesa": 32,
+    "fort": 15,
+    "ref": 9,
+    "von": 21,
+    "defesas": "imunidade a medo, redução de dano 5",
+    "pv": 230,
+    "pvTexto": "230",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "/À Distância Armamento sagrado x2 +25 (2d12+20, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Armamento Sagrado",
+        "acao": null,
+        "texto": "Asmithar porta uma arma mágica a ser oferecida ao seu oponente. Escolha um tipo de arma e um encanto adequado, ou determine-os aleatoriamente usando as tabelas de tesouros (veja Tormenta20, Capítulo 8). Independente do tipo de arma, nas mãos de Asmithar ela possui as estatísticas indicadas em seu ataque, modificadas por seu encanto. Se o encanto escolhido tiver um custo em PM, ele pode usá-lo sem gastar PM."
+      },
+      {
+        "nome": "Desprezo pelo Ordinário",
+        "acao": null,
+        "texto": "Asmithar sofre apenas metade do dano de armas mundanas sem melhorias."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 3,
+      "int": 3,
+      "sab": 4,
+      "car": 1
+    },
+    "pericias": "Guerra +13, Misticismo +13, Ofício (armeiro) +14, Religião +14",
+    "equipamento": "Armamento sagrado, instrumentos de Ofício (armeiro) aprimorados, meia-armadura",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #26 - Forja da Vingança",
+    "paginaPdf": 19,
+    "nivel": 1
+  },
+  {
+    "nome": "Xellmaras",
+    "nd": "6",
+    "tipo": "Espírito (fullgori) Médio",
+    "pagina": 20,
+    "iniciativa": 11,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 25,
+    "fort": 6,
+    "ref": 17,
+    "von": 13,
+    "defesas": "evasão, imunidade a ácido e veneno, redução de dano 10",
+    "pv": 168,
+    "pvTexto": "168",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas cimitarras +17 (2d6+13, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+3d6."
+      },
+      {
+        "nome": "Correntes Deturpadas",
+        "acao": "Padrão",
+        "texto": "Xellmaras projeta suas correntes contra uma criatura em alcance curto. A vítima sofre 3d6+26 pontos de dano, metade corte e metade luz, e é acometida por uma dor profunda que causa uma penalidade de –5 em testes e perícia até o fim da cena (Fort CD 24 reduz à metade e evita a dor e a penalidade). Um efeito capaz de remover uma condição de fadiga remove a dor e a penalidade."
+      },
+      {
+        "nome": "Especialista Abissal",
+        "acao": null,
+        "texto": "Quando faz um teste de uma perícia baseada em Destreza, Xellmaras rola dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "Sadismo",
+        "acao": null,
+        "texto": "Xellmaras recebe +5 em testes de ataque e rolagens de dano contra criaturas que estejam sangrando."
+      },
+      {
+        "nome": "Talho Atroz",
+        "acao": null,
+        "texto": "Uma criatura atingida por um ataque de cimitarra de Xellmaras fica sangrando (Fort CD 24 evita)."
+      },
+      {
+        "nome": "Chave que se Fecha",
+        "acao": null,
+        "texto": "Um personagem adjacente a Xellmaras pode fazer um teste de abrir fechadura (Ladinagem CD 24). Se passar, Xellmaras fica abalada e vulnerável por uma rodada."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 6,
+      "con": 3,
+      "int": 2,
+      "sab": -2,
+      "car": 2
+    },
+    "pericias": "Acrobacia +13, Enganação +9, Furtividade +13, Ladinagem +13, Intimidação +9",
+    "equipamento": "Cimitarra x2, gazua aprimorada",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Revista T20 #26 - Forja da Vingança",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Gangue de Hyninn Deturpada",
+    "nd": "4",
+    "tipo": "Humanoide (fullgori) Grande",
+    "pagina": 20,
+    "iniciativa": 8,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 22,
+    "fort": 4,
+    "ref": 16,
+    "von": 10,
+    "defesas": "imunidade a efeitos de movimento",
+    "pv": 99,
+    "pvTexto": "99",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "[Bando] Adaga +15 (2d4+10, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "No Alma Dói Mais",
+        "acao": null,
+        "texto": "Quando faz um acerto crítico com suas adagas, a gangue de Hyninn, em vez de causar dano adicional, rouba um item do alvo (escolhido aleatoriamente). Para este propósito, todas as moedas carregadas contam como um item, assim como o conjunto de estilhas cristalinas. Mesmo que o devoto seja derrotado, há 75% de chance que o item tenha desaparecido para sempre. e"
+      },
+      {
+        "nome": "Truque de Luzes",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é atacada, a gangue engana o atacante com uma distração, como um reflexo dourado, mudando o alvo do ataque para uma outra criatura dentro do alcance do atacante (Von CD 20 evita). A gangue só pode usar esta habilidade uma vez por cena contra cada atacante."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 3,
+      "con": 0,
+      "int": 1,
+      "sab": -2,
+      "car": 2
+    },
+    "pericias": "Enganação +8, Furtividade +9, Ladinagem +9",
+    "equipamento": "Adaga x8, gazua x8",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #26 - Forja da Vingança",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Sacerdote de Hyninn Deturpado",
+    "nd": "4",
+    "tipo": "Humanoide (fullgori) Médio",
+    "pagina": 21,
+    "iniciativa": 7,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 5,
+    "ref": 10,
+    "von": 15,
+    "defesas": "imunidade a efeitos mentais",
+    "pv": 98,
+    "pvTexto": "98",
+    "pm": 28,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga x2 +14 (2d4+5, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bênção do Gatuno",
+        "acao": "Livre",
+        "texto": "Uma vez por cena, o sacerdote de Hyninn lança uma magia como uma ação livre, pagando seu custo normal."
+      },
+      {
+        "nome": "Forma de Macaco Pamgra",
+        "acao": "Completa, 4 PM",
+        "texto": "O sacerdote se transforma em um pamgra fullgori feito de cristal dourado. O tipo dele muda para espírito (fullgori), ele adquire imunidade a ácido, redução de dano 10/impacto e vulnerabilidade a eletricidade, 80 PV temporários, +2 na Defesa, e seus ataques corpo a corpo mudam para pancada x2 +16 (2d8+5, 19, mais sangramento). Seu equipamento desaparece (e ele perde seus benefícios) até voltar ao normal, e não pode lançar magias nesta forma. A transformação dura indefinidamente, mas pode ser revertida com uma ação de movimento. e"
+      },
+      {
+        "nome": "Malandragem Divina",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando faz um teste de perícia, o sacerdote usa Enganação em vez da perícia original."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Hyninn de 4º nível (CD 20). • Arma Espiritual (Padrão, 4 PM) Até o fim da cena, o sacerdote recebe +2 na Defesa e, uma vez por rodada, quando sofre um ataque corpo a corpo, pode usar uma reação para causar 2d6 pontos de dano de perfuração no atacante. • Curar Ferimentos (Padrão, 4 PM) Uma criatura adjacente cura 5d8+5 PV. • Despedaçar (Padrão, 3 PM) Um alvo em alcance curto sofre 2d8+4 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 3,
+      "con": 1,
+      "int": 0,
+      "sab": 3,
+      "car": 2
+    },
+    "pericias": "Enganação +8, Ladinagem +11, Religião +7",
+    "equipamento": "Adaga, gazua, símbolo sagrado de Hyninn",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #26 - Forja da Vingança",
+    "paginaPdf": 21,
+    "nivel": 1
+  },
+  {
+    "nome": "Tigre-de-Hyninn Deturpado",
+    "nd": "6",
+    "tipo": "Monstro (fullgori) Grande",
+    "pagina": 21,
+    "iniciativa": 10,
+    "percepcao": 7,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 28,
+    "fort": 8,
+    "ref": 20,
+    "von": 5,
+    "defesas": "imunidade a confuso, resistência a devotos +5",
+    "pv": 205,
+    "pvTexto": "205",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Duas garras +20 (1d8+2), três mordidas +20 (1d6+2) e cinco tentáculos +20 (1d6+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Borrão Dourado",
+        "acao": null,
+        "texto": "O tigre-de-Hyninn tem 50% de chance de ignorar ataques e efeitos (incluindo de área) contra ele. Esta habilidade permanece ativa mesmo que ele morra."
+      },
+      {
+        "nome": "Reflexo Planar",
+        "acao": "Movimento",
+        "texto": "Até o próximo turno do tigre, a chance de falha de seu Borrão aumenta para 75%. e"
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 4,
+      "con": 2,
+      "int": -1,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Furtividade +16",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #26 - Forja da Vingança",
+    "paginaPdf": 21,
+    "nivel": 1
+  },
+  {
+    "nome": "Aço Selvagem",
+    "nd": "6",
+    "tipo": "Espírito (fullgori) Grande",
+    "pagina": 21,
+    "iniciativa": 7,
+    "percepcao": 6,
+    "sentidos": "percepção às cegas",
+    "defesa": 27,
+    "fort": 18,
+    "ref": 12,
+    "von": 6,
+    "defesas": "imunidade a eletricidade, fogo e efeitos de medo, redução de dano 10, vulnerabilidade a frio",
+    "pv": 250,
+    "pvTexto": "250",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pancada +20 (2d6+5, mais 2d6+5 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Pancada (teste +25)."
+      },
+      {
+        "nome": "Ecos do Fullgor",
+        "acao": null,
+        "texto": "Criaturas que iniciem seus turnos em alcance curto do aço selvagem ficam apavoradas e surdas (Fort CD 22 muda para abalado por uma rodada). Se passar, a criatura fica imune a esta habilidade por um dia. e"
+      },
+      {
+        "nome": "Engolir",
+        "acao": "Padrão",
+        "texto": "Se o aço selvagem começar seu turno agarrando uma criatura Média ou menor, pode fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 1d6+5 pontos de dano de impacto, mais 2d8 pontos de dano de fogo, no início de cada turno do aço selvagem. Uma criatura engolida pode escapar causando 20 pontos de dano ao aço selvagem (Defesa 10). Isso faz com que a criatura seja regurgitada e fique caída na frente do monstro."
+      },
+      {
+        "nome": "Corpo de Metal Fundido",
+        "acao": null,
+        "texto": "Criaturas e objetos que iniciem seus turnos em alcance curto do aço selvagem, ou que façam um ataque corpo a corpo contra ele, sofrem 4d6+10 pontos de dano de fogo (Ref CD 22 evita)."
+      },
+      {
+        "nome": "Resfriamento Forçado",
+        "acao": null,
+        "texto": "Quando sofre 25 pontos de dano de frio ou mais de um único efeito, o aço selvagem resfria, desativando Corpo de Metal Fundido por 2 rodadas."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 4,
+      "int": -4,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #26 - Forja da Vingança",
+    "paginaPdf": 21,
+    "nivel": 1
+  }
+]

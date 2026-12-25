@@ -1,0 +1,2804 @@
+[
+  {
+    "nome": "Guarda de Yuvalin",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 11,
+    "iniciativa": 3,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 17,
+    "fort": 5,
+    "ref": 3,
+    "von": 0,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Maça +9 (1d8+4).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Atletismo +4",
+    "equipamento": "Apito, cota de malha, escudo leve, maça",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 12,
+    "nivel": 1
+  },
+  {
+    "nome": "Sargento da Guarda",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 11,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 20,
+    "fort": 13,
+    "ref": 7,
+    "von": 2,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +12 (1d8+11, 19).",
+    "aDistancia": "Besta leve +10 (1d8+8, 19).",
+    "habilidades": [
+      {
+        "nome": "Autoridade Local",
+        "acao": null,
+        "texto": "Em Yuvalin, o Sargento fornece +2 em testes de perícia e rolagens de dano para aliados em alcance curto."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 2,
+      "int": 0,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Atletismo +6, Investigação +5",
+    "equipamento": "Apito, besta leve, escudo pesado, espada longa certeira, meia armadura, virotes x10",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 12,
+    "nivel": 1
+  },
+  {
+    "nome": "Estátua Animada",
+    "nd": "2",
+    "tipo": "Construto Médio",
+    "pagina": 26,
+    "iniciativa": 2,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 13,
+    "ref": 2,
+    "von": 7,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Pancada +12 (2d6+11).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Golpe Atordoante",
+        "acao": null,
+        "texto": "Uma criatura que sofra dano da pancada da estátua animada fica atordoada (Fort CD 16 evita). Uma criatura só pode ser atordoada por essa habilidade uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": -1,
+      "con": 4,
+      "int": null,
+      "sab": 0,
+      "car": -4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 27,
+    "nivel": 1
+  },
+  {
+    "nome": "Zelin alexevich",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 26,
+    "iniciativa": 10,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 11,
+    "ref": 8,
+    "von": 5,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda +13 (1d10+6, 19) e espada curta +12 (1d6+4, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ímpeto",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Zelin aumenta seu deslocamento em +6m até o fim do turno. Recarga (reduzir uma criatura a 0 PV)."
+      },
+      {
+        "nome": "Marca da Presa",
+        "acao": "Movimento",
+        "texto": "Zelin analisa uma criatura em alcance curto. Até o fim da cena, ele recebe +1d8 nas rolagens de dano contra essa criatura. Se a criatura for um humanoide não humano, esse bônus aumenta para +2d8."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 3,
+      "con": 3,
+      "int": 1,
+      "sab": 2,
+      "car": 1
+    },
+    "pericias": "Atletismo +7",
+    "equipamento": "Couro batido reforçado, espada bastarda certeira, espada curta",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 27,
+    "nivel": 1
+  },
+  {
+    "nome": "Milla Hofforva",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 27,
+    "iniciativa": 4,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 0,
+    "ref": 5,
+    "von": 11,
+    "defesas": "",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 19,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arcano de Batalha",
+        "acao": null,
+        "texto": "Milla soma sua Inteligência nas rolagens de dano com magias e com seu raio arcano (já contabilizado)."
+      },
+      {
+        "nome": "Raio Arcano",
+        "acao": "Padrão",
+        "texto": "Uma criatura em alcance curto sofre 2d6+4 pontos de dano de essência (Ref CD 16 reduz à metade."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Milla lança magias como uma maga de 5º nível (CD 16). 1º — Armadura Arcana, Seta Infalível; 2º — Bola de Fogo, Dissipar Magia."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 2,
+      "int": 4,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Conhecimento +6, Misticismo +8",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 28,
+    "nivel": 1
+  },
+  {
+    "nome": "Ruschel Vodorov",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 27,
+    "iniciativa": 11,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 5,
+    "ref": 9,
+    "von": 2,
+    "defesas": "",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +7 (1d8+4, 19).",
+    "aDistancia": "Besta pesada +9 (1d12+6, 18).",
+    "habilidades": [
+      {
+        "nome": "Mira Apurada",
+        "acao": null,
+        "texto": "Quando usa a ação mirar, Ruschel recebe +2 em testes de ataque e na margem de ameaça com ataques à distância até o fim do turno."
+      },
+      {
+        "nome": "Recarga Rápida",
+        "acao": "Movimento",
+        "texto": "Ruschel recarrega sua besta pesada."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 4,
+      "con": 2,
+      "int": 0,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Besta pesada precisa, couraça, espada longa, virotes x20",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 28,
+    "nivel": 1
+  },
+  {
+    "nome": "Igor Raitter",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 27,
+    "iniciativa": 3,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 7,
+    "ref": 2,
+    "von": 13,
+    "defesas": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 19,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Martelo de guerra +10 (1d8+6, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Igor lança magias como um clérigo de 5º nível (CD 18). 1º — Arma Espiritual, Curar Ferimentos, Escudo da Fé; 2º — Oração, Soco de Arsenal."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 3,
+      "int": 1,
+      "sab": 4,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "Escudo leve reforçado, martelo de guerra, meia armadura reforçada, símbolo sagrado",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 28,
+    "nivel": 1
+  },
+  {
+    "nome": "Anão Capanga",
+    "nd": "1/2",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 44,
+    "iniciativa": 1,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 7,
+    "ref": 3,
+    "von": 0,
+    "defesas": "",
+    "pv": 13,
+    "pvTexto": "13",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machado de batalha +10 (1d8+6 x3).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 2,
+      "des": -1,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Cota de malha, escudo leve, machado de batalha",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 45,
+    "nivel": 1
+  },
+  {
+    "nome": "Anão veterano",
+    "nd": "2",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 44,
+    "iniciativa": 2,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 13,
+    "ref": 2,
+    "von": 7,
+    "defesas": "",
+    "pv": 33,
+    "pvTexto": "33",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machado anão +12 (1d10+10, x3).",
+    "aDistancia": "Besta pesada +12 (1d12, 19).",
+    "habilidades": [],
+    "atributos": {
+      "for": 3,
+      "des": -1,
+      "con": 4,
+      "int": 0,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Besta pesada, escudo pesado, machado anão, meia armadura, virotes x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 45,
+    "nivel": 1
+  },
+  {
+    "nome": "Humano Mercenário",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 44,
+    "iniciativa": 5,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 6,
+    "ref": 10,
+    "von": 1,
+    "defesas": "",
+    "pv": 12,
+    "pvTexto": "12",
+    "pm": 0,
+    "deslocamento": "9m (4q)",
+    "corpoACorpo": "Espada longa +11 (1d8+6, 19).",
+    "aDistancia": "Adaga +11 (1d4+4, 19).",
+    "habilidades": [
+      {
+        "nome": "Golpe Covarde",
+        "acao": null,
+        "texto": "Contra alvos flanqueados, o humano mercenário recebe +2 em testes de ataque corpo a corpo (para um total de +4) e causa +2d6 pontos de dano com esses ataques."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Adaga x4, couro batido, escudo leve, espada longa",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 45,
+    "nivel": 1
+  },
+  {
+    "nome": "Zhura",
+    "nd": "4",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 45,
+    "iniciativa": 6,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 24,
+    "fort": 16,
+    "ref": 10,
+    "von": 4,
+    "defesas": "",
+    "pv": 145,
+    "pvTexto": "145",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machado de guerra +16 (2d6+14, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ferreira Elemental",
+        "acao": "Movimento",
+        "texto": "Os ataques de Zhura causam +1d6 de dano de ácido, eletricidade, fogo ou frio, a sua escolha."
+      },
+      {
+        "nome": "Ordens",
+        "acao": "Movimento",
+        "texto": "Zhura grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 4,
+      "int": 1,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Escudo pesado reforçado, machado de guerra cruel, meia armadura",
+    "tesouro": "Nenhum Troll Rubi Na fase final de seus experimentos, Tallaka começou a testar suas ideias em criaturas vivas, começando por trolls capturados na guerra. Essas criaturas possuem pedaços de aço-rubi incrustados no corpo, sendo mais resistentes e perigosas. Enlouquecidos pelos experimentos, os trolls rubi atacam qualquer ser vivo que se aproxime deles. O aspecto avermelhado dos trolls, causado pelo aço-rubi, pode fazer com que sejam confundidos com demônios da Tormenta",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 46,
+    "nivel": 1
+  },
+  {
+    "nome": "Humano Matador",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 42,
+    "iniciativa": 8,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 18,
+    "fort": 7,
+    "ref": 12,
+    "von": 3,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "9m (4q)",
+    "corpoACorpo": "Espada longa +13 (1d8+8, 19).",
+    "aDistancia": "Arco longo +13 (1d8+8, x3).",
+    "habilidades": [
+      {
+        "nome": "Golpe Covarde",
+        "acao": null,
+        "texto": "Contra alvos flanqueados, o humano mercenário recebe +2 em testes de ataque corpo a corpo (para um total de +4) e causa +3d6 pontos de dano com esses ataques."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 3,
+      "con": 1,
+      "int": 0,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Arco longo, couro batido reforçado, espada longa, flechas x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 43,
+    "nivel": 1
+  },
+  {
+    "nome": "Jaren",
+    "nd": "5",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 43,
+    "iniciativa": 12,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 17,
+    "ref": 11,
+    "von": 5,
+    "defesas": "",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "9m (4q)",
+    "corpoACorpo": "Espada longa +14 (1d8+10, 19, mais 2d4 ácido) e espada curta +14 (1d6+10, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bomba de Ácido",
+        "acao": "Padrão",
+        "texto": "Jaren dispara um frasco de ácido em um ponto em alcance curto. Criaturas num raio de 3m sofrem 6d4+6 pontos de dano de ácido e ficam vulneráveis (Ref CD 23 reduz o dano à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 5,
+      "con": 3,
+      "int": 2,
+      "sab": -1,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "Couraça reforçada, espada curta, espada longa de injeção alquímica, frascos de ácido x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 44,
+    "nivel": 1
+  },
+  {
+    "nome": "Guardião de Aço",
+    "nd": "4",
+    "tipo": "Construto Médio",
+    "pagina": 43,
+    "iniciativa": 4,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 14,
+    "ref": 4,
+    "von": 9,
+    "defesas": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Duas pancadas +16 (1d10+7).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Pancada Atordoante",
+        "acao": null,
+        "texto": "Uma criatura atingida pela pancada do guardião de aço fica atordoada por uma rodada (Fort CD 17 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": null,
+      "sab": 1,
+      "car": -4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 44,
+    "nivel": 1
+  },
+  {
+    "nome": "Guardião de Rubi",
+    "nd": "5",
+    "tipo": "Construto Grande",
+    "pagina": 43,
+    "iniciativa": 5,
+    "percepcao": 14,
+    "sentidos": "visão no escuro",
+    "defesa": 24,
+    "fort": 17,
+    "ref": 5,
+    "von": 11,
+    "defesas": "fortificação 75%",
+    "pv": 190,
+    "pvTexto": "190",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas pancadas +17 (2d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Pancada Rubi",
+        "acao": null,
+        "texto": "As pancadas do guardião ignoram 10 pontos de redução de dano. Além disso, uma criatura atingida pela pancada do guardião de rubi fica sangrando (Fort CD 20 evita)."
+      },
+      {
+        "nome": "Sensores",
+        "acao": "Movimento",
+        "texto": "O guardião lança Visão da Verdade com alcance de 9m e duração de uma rodada."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 0,
+      "con": 5,
+      "int": null,
+      "sab": 3,
+      "car": -4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 44,
+    "nivel": 1
+  },
+  {
+    "nome": "Troll rubi",
+    "nd": "5",
+    "tipo": "Monstro Grande",
+    "pagina": 45,
+    "iniciativa": 5,
+    "percepcao": 14,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 17,
+    "ref": 5,
+    "von": 11,
+    "defesas": "cura acelerada 15/ácido, fortificação 50%, imunidade a fogo",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas garras +17 (1d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dilacerar",
+        "acao": null,
+        "texto": "Se o troll rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+10 pontos de dano."
+      },
+      {
+        "nome": "Pisando no Freio O Segredo das Minas",
+        "acao": null,
+        "texto": "é a aventura mais linear de Coração de Rubi. É uma “exploração de masmorras”, o tipo de aventura mais antigo de todos, e queríamos que os jogadores da primeira Jornada Heroica tivessem essa experiência clássica em pelo menos um ponto da campanha. Um grupo iniciante pode levar várias sessões de jogo explorando as diversas salas da câmara anã, especialmente se tiver que voltar várias vezes a Yuvalin para descansar. Porém, um grupo veterano pode terminar os andares mais rapidamente — talvez até mesmo um andar por sessão, o que faria com que subissem de nível ao fim de cada jogo! Se você achar isso demais, pode inserir cenas ou mesmo uma aventura para o grupo resolver entre os andares. Dentro da campanha, este é um ótimo momento para resolver tramas pessoais dos personagens. Os heróis já não são iniciantes a ponto de não conseguirem fazer muita coisa, mas ainda não são poderosos a ponto das questões de seus históricos terem se tornado irrelevants. Você pode inserir cenas novas sempre que o grupo voltar à Yuvalin, de confrontos com bandidos ou guardas corruptos a cenas de interpretação — afinal, a cidade não para apenas porque os heróis estão explorando o subterrâneo! Uma inspiração para isso são as missões da primeira aventura. Outra opção é adicionar mais um andar na câmara, com salas e desafios de sua criação. Por fim, se quiser inserir uma aventura inteira, o melhor momento é após o grupo terminar o segundo andar e antes de começar o terceiro. O desafio do segundo andar tem um certo limite de tempo — Jaren não ficaria esperando para sempre! Porém, todas as coisas que estão no terceiro andar em diante estão paradas, e continuarão assim até que alguém (no caso, o grupo de personagens) chegue para perturbá-las..."
+      },
+      {
+        "nome": "Garras Rubi",
+        "acao": null,
+        "texto": "As garras do troll ignoram 10 pontos de redução de dano."
+      },
+      {
+        "nome": "Organismo Metálico",
+        "acao": null,
+        "texto": "Uma vez por rodada, quando sofre dano de fogo, o troll recebe uma ação de movimento adicional em seu próximo turno."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 2,
+      "con": 4,
+      "int": -3,
+      "sab": -2,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 46,
+    "nivel": 1
+  },
+  {
+    "nome": "Abominação Rubi",
+    "nd": "8",
+    "tipo": "Construto Grande",
+    "pagina": 42,
+    "iniciativa": 8,
+    "percepcao": 12,
+    "sentidos": "visão no escuro",
+    "defesa": 33,
+    "fort": 21,
+    "ref": 8,
+    "von": 15,
+    "defesas": "cura acelerada 10, fortificação 75%, imunidade a atordoamento e paralisia",
+    "pv": 322,
+    "pvTexto": "322",
+    "pm": 0,
+    "deslocamento": "12m (9q)",
+    "corpoACorpo": "Duas garras +26 (1d6+12), pancada +26 (2d6+12 mais sangramento) e mordida +26 (1d8+12, x3, mais atordoamento).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dilacerar",
+        "acao": null,
+        "texto": "Se a abominação rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+12 pontos de dano."
+      },
+      {
+        "nome": "Mordida Esmagadora",
+        "acao": null,
+        "texto": "Uma criatura atingida pela mordida da abominação fica atordoada por uma rodada (Fort CD 26 evita). Uma mesma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+      },
+      {
+        "nome": "Pancada Rubi",
+        "acao": null,
+        "texto": "As pancadas da abominação ignoram 15 pontos de redução de dano. Além disso, uma criatura atingida pela pancada fica sangrando (Fort CD 26 evita)."
+      },
+      {
+        "nome": "Sensores",
+        "acao": "Movimento",
+        "texto": "A abominação lança Visão da Verdade com alcance de 9m e duração de uma rodada."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 0,
+      "con": 5,
+      "int": null,
+      "sab": 1,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 43,
+    "nivel": 1
+  },
+  {
+    "nome": "Sihnion & Sillion",
+    "nd": "5",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 61,
+    "iniciativa": 13,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 25,
+    "fort": 13,
+    "ref": 18,
+    "von": 6,
+    "defesas": "visão na penumbra",
+    "pv": 52,
+    "pvTexto": "52",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Florete x2 +22 (1d6+14, 17).",
+    "aDistancia": "Adaga +16 (1d4+10, 19).",
+    "habilidades": [
+      {
+        "nome": "Prepare-se para a encrenca…",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é atingido por um ataque, Sillion (ou Sihnion) pode fazer um teste de ataque (modificador +27). Se o resultado do seu teste for maior que o do oponente, ele evita o ataque. … em dobro (Reação) Uma vez por rodada, quando Sihnion (ou Sillion) acerta um ataque corpo a corpo, seu irmão pode fazer um ataque corpo contra o mesmo alvo."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 6,
+      "con": 2,
+      "int": 3,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Acrobacia +15, Intimidação +7",
+    "equipamento": "Adaga x2, florete pungente de mitral, couro batido reforçado sob medida",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 62,
+    "nivel": 1
+  },
+  {
+    "nome": "Siora",
+    "nd": "6",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 61,
+    "iniciativa": 11,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 18,
+    "fort": 6,
+    "ref": 12,
+    "von": 19,
+    "defesas": "visão na penumbra",
+    "pv": 134,
+    "pvTexto": "134",
+    "pm": 61,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Adaga +13 (1d4–1, 19).",
+    "aDistancia": "Adaga +16 (1d4+10, 19).",
+    "habilidades": [
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Siora lança magias como uma maga de 9º nível (CD 25, limite de PM 10). 1º — Amedrontar; 2º — Crânio Voador de Vladislav; 3º — Manto de Sombras, Tentáculos de Trevas."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 5,
+      "con": 2,
+      "int": 7,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "Conhecimento +18, Misticismo +21",
+    "equipamento": "Adaga de mitral, orbe cristalina",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 62,
+    "nivel": 1
+  },
+  {
+    "nome": "Enxame de Papa-dim",
+    "nd": "8",
+    "tipo": "Monstro Grande",
+    "pagina": 60,
+    "iniciativa": 12,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 19,
+    "ref": 14,
+    "von": 8,
+    "defesas": "",
+    "pv": 69,
+    "pvTexto": "69",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Enxame",
+        "acao": null,
+        "texto": "8d8+20 pontos de dano de perfuração."
+      },
+      {
+        "nome": "Ganância",
+        "acao": null,
+        "texto": "Quando um personagem sofre dano do enxame de papa-dim, perde T$ 1 por ponto de dano. Se um personagem jogar moedas ou objetos no valor de T$ 100 ou mais no enxame, os papa-dim se concentram em devorar os objetos, ficando atordoados por uma rodada."
+      },
+      {
+        "nome": "Mordida Trituradora",
+        "acao": null,
+        "texto": "Uma criatura que sofra dano do enxame fica atordoada por uma rodada e sangrando (Fort CD 24). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 1,
+      "con": 5,
+      "int": -2,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Moedas e gemas no valor de T$ 6d6 x 100",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 61,
+    "nivel": 1
+  },
+  {
+    "nome": "Assassino Putrefato",
+    "nd": "9",
+    "tipo": "Morto-Vivo Médio",
+    "pagina": 59,
+    "iniciativa": 15,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 24,
+    "fort": 14,
+    "ref": 19,
+    "von": 7,
+    "defesas": "evasão aprimorada, redução de dano 10/mágico, resistência a magia +5",
+    "pv": 50,
+    "pvTexto": "50",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada púrpura +25 (1d8+16, 19, mais 4d8 trevas e sangramento). Ataque Furtivo +7d6.",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Emanação de Trevas",
+        "acao": "Padrão",
+        "texto": "O assassino putrefato emana tentáculos de energia negativa que envolvem uma criatura viva em alcance médio; a vítima sofre 6d8+6 pontos de dano de trevas e fica fatigada (Fort CD 24 reduz o dano à metade e evita a condição)."
+      },
+      {
+        "nome": "Espada Púrpura",
+        "acao": null,
+        "texto": "O sangramento causado pela arma do assassino é cumulativo. Cada espada púrpura funciona apenas com o assassino putrefato para o qual foi feita; caso a criatura morra, a espada se desfaz em poeira."
+      },
+      {
+        "nome": "Vulto Mortal",
+        "acao": "Movimento",
+        "texto": "O assassino se cobre em sombras até o fim da cena. Ele recebe camuflagem leve, +10 em Furtividade e pode fintar como ação de movimento."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 7,
+      "con": 2,
+      "int": 1,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Acrobacia +15 Furtividade +20",
+    "equipamento": "Couro batido ajustado e reforçado, gazua, manto camuflado (urbano)",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 60,
+    "nivel": 1
+  },
+  {
+    "nome": "Rà",
+    "nd": "11",
+    "tipo": "Humanoide (humana) Média",
+    "pagina": 61,
+    "iniciativa": 19,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 22,
+    "fort": 10,
+    "ref": 22,
+    "von": 16,
+    "defesas": "evasão aprimorada, imunidade a atordoamento e encantamento",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 70,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Florete magnífico x2 +27 (1d6+18, 16).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Distração",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é atingida por um ataque, Rà pode fazer um teste de Atuação. Se o resultado do teste for maior que o ataque do oponente, ela evita o ataque."
+      },
+      {
+        "nome": "Espetáculo Mortal",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando usa a ação agredir ou lança uma magia com execução de uma ação padrão, Rà faz um ataque adicional com seu florete."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Rà lança magias como uma barda de 12º nível (CD 30). 1º — Amedrontar, Criar Ilusão, Disfarce Ilusório, Imagem Espelhada, Leque Cromático; 2º — Bola de Fogo, Toque Vampírico, Velocidade."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 6,
+      "con": 3,
+      "int": 4,
+      "sab": 1,
+      "car": 6
+    },
+    "pericias": "Acrobacia +19, Atuação +21, Enganação +21, Jogatina +21",
+    "equipamento": "Armadura de couro ajustada, reforçada e defensora, cosmético x2, estojo de disfarces aprimorado, florete magnífico",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 62,
+    "nivel": 1
+  },
+  {
+    "nome": "Kaminari & Raijin",
+    "nd": "10",
+    "tipo": "Espírito (aggelus) Médio",
+    "pagina": 81,
+    "iniciativa": 15,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 36,
+    "fort": 16,
+    "ref": 21,
+    "von": 11,
+    "defesas": "",
+    "pv": 80,
+    "pvTexto": "80",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Presa da Tempestade +36 (4d8+26, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bandos",
+        "acao": null,
+        "texto": "Um bando é uma criatura formada por um grupo de indivíduos. Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área. Um personagem com o poder Trespassar que acerte o bando pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno). Criaturas com essa habilidade possuem o ícone em sua linha de tipo."
+      },
+      {
+        "nome": "Espadachim da Tempestade",
+        "acao": "Completa",
+        "texto": "O suraggel percorre até o dobro de seu deslocamento voando, e faz até três ataques contra criaturas diferentes em seu caminho."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 6,
+      "con": 2,
+      "int": 1,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Acrobacia +18",
+    "equipamento": "Presa da Tempestade (katana pungente de mitral e formidável)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 82,
+    "nivel": 1
+  },
+  {
+    "nome": "Turba de Zumbis do Pântano",
+    "nd": "7",
+    "tipo": "Morto-Vivo Grande",
+    "pagina": 83,
+    "iniciativa": 2,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 16,
+    "ref": 11,
+    "von": 6,
+    "defesas": "",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "[bando] Pancada +26 (4d6+36).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Inchaço da Turba",
+        "acao": null,
+        "texto": "Quando a turba de zumbis do pântano sofre 20 ou mais pontos de dano de um só ataque, o corpo inchado de um zumbi explode em pústula necromântica. Todas as criaturas vivas adjacentes sofrem 10d6 de pontos de dano de trevas e ficam enjoadas até o final de seu próximo turno (Fort CD 19 reduz o dano à metade e evita o enjoo)."
+      },
+      {
+        "nome": "Vômito Corrosivo",
+        "acao": "Movimento",
+        "texto": "Todas as criaturas vivas em alcance curto sofrem 8d6+20 pontos de dano de ácido (Ref CD 19 reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": -1,
+      "con": 0,
+      "int": null,
+      "sab": -1,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 84,
+    "nivel": 1
+  },
+  {
+    "nome": "Pudim Alvinegro",
+    "nd": "13",
+    "tipo": "Monstro Colossal",
+    "pagina": 82,
+    "iniciativa": 10,
+    "percepcao": 10,
+    "sentidos": "percepção às cegas",
+    "defesa": 30,
+    "fort": 30,
+    "ref": 24,
+    "von": 19,
+    "defesas": "imunidade a atordoamento, paralisia, metamorfose e sono, resistência a magia +4",
+    "pv": 650,
+    "pvTexto": "650",
+    "pm": 0,
+    "deslocamento": "9m (6q), escalar 9m (6q), natação 9m (6q).",
+    "corpoACorpo": "Pancada +37 (4d8+10 mais 4d8 ácido) e protuberâncias ósseas +37 (4d12+26 perfuração mais 4d8 ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Pancada (teste +39)."
+      },
+      {
+        "nome": "Corpo Ácido",
+        "acao": null,
+        "texto": "Um personagem que acerte um ataque desarmado ou com uma arma natural contra o pudim alvinegro, ou que inicie seu turno agarrado a ele, sofre 6d6 pontos de dano de ácido. Uma arma de metal ou madeira não mágica que acerte o monstro é destruída (Ref CD 30 evita)."
+      },
+      {
+        "nome": "Cuspe Ácido",
+        "acao": "Movimento",
+        "texto": "O pudim arremessa uma bola de muco em uma criatura em alcance médio. A criatura sofre 10d12 pontos de dano de ácido e fica vulnerável (Ref CD 30 reduz o dano à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 0,
+      "con": 6,
+      "int": -2,
+      "sab": 0,
+      "car": -4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 83,
+    "nivel": 1
+  },
+  {
+    "nome": "Aaron Sauer",
+    "nd": "11",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 79,
+    "iniciativa": 17,
+    "percepcao": 12,
+    "sentidos": "imunidade a adivinhação",
+    "defesa": 39,
+    "fort": 11,
+    "ref": 24,
+    "von": 18,
+    "defesas": "evasão",
+    "pv": 295,
+    "pvTexto": "295",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Florete x2 +32 (3d6+20, 16/x3, mais sangramento).",
+    "aDistancia": "Pistola +32 (3d6+25, 18/x3).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+8d6."
+      },
+      {
+        "nome": "Espião de Elite",
+        "acao": null,
+        "texto": "Aaron pode fazer uma ação de movimento extra por turno e, uma vez por rodada quando sofre dano, pode reduzir esse dano à metade."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Aaron recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."
+      },
+      {
+        "nome": "Saque Rápido",
+        "acao": null,
+        "texto": "Aaron pode sacar itens como uma ação livre e recarregar sua pistola como uma ação de movimento."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 6,
+      "con": 2,
+      "int": 4,
+      "sab": 1,
+      "car": 3
+    },
+    "pericias": "Cavalgar +15, Diplomacia +14, Enganação +14, Furtividade +17, Intimidação +14, Intuição +10, Investigação +14, Jogatina +14, Ladinagem +17, Misticismo +15, Nobreza +13, Pilotagem +15",
+    "equipamento": "Anel do escudo mental, armadura de couro ajustada, florete maciço pungente sanguinário, estojo de disfarces, granada de Dissipar Magia, granada de Sopro das Uivantes (8d8 de dano), pistola de adamante precisa de mira telescópica, poção de campo de força (50 PV temporários), poção de Concentração de Combate (duração cena)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 80,
+    "nivel": 1
+  },
+  {
+    "nome": "Capitã Alurra",
+    "nd": "9",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 80,
+    "iniciativa": 15,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 30,
+    "fort": 16,
+    "ref": 22,
+    "von": 10,
+    "defesas": "evasão",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Florete +23 (1d6+15, 18).",
+    "aDistancia": "Duas pistolas +26 (3d6+12, 16/x3).",
+    "habilidades": [
+      {
+        "nome": "Andar na Prancha",
+        "acao": "Padrão",
+        "texto": "Quando faz um acerto crítico com uma pistola, Alurra empurra o alvo 6m na direção oposta."
+      },
+      {
+        "nome": "Movam-se, Sacripantas!",
+        "acao": "Movimento",
+        "texto": "Alurra grita ordens para seus subalternos. Seus aliados em alcance médio recebem +4 em testes de perícia e rolagens de dano até o fim da cena."
+      },
+      {
+        "nome": "Pernas do Mar",
+        "acao": null,
+        "texto": "Quando está se equilibrando ou escalando, Alurra não fica desprevenida e seu deslocamento não é reduzido à metade."
+      },
+      {
+        "nome": "Pistoleira dos Céus",
+        "acao": null,
+        "texto": "Os ataques de pistola de Alurra têm alcance médio e não sofrem penalidade contra oponentes envolvidos em combate corpo a corpo. Além disso, ela consegue recarregar as duas pistolas com uma única ação de movimento."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 5,
+      "con": 2,
+      "int": 3,
+      "sab": -1,
+      "car": 4
+    },
+    "pericias": "Acrobacia +17, Atletismo +13, Furtividade +15, Intimidação +14, Pilotagem +18",
+    "equipamento": "Couro batido reforçado, florete pungente, pistolas de adamante precisas x2",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 81,
+    "nivel": 1
+  },
+  {
+    "nome": "Goblin",
+    "nd": "10",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 81,
+    "iniciativa": 16,
+    "percepcao": 12,
+    "sentidos": "visão na penumbra",
+    "defesa": 35,
+    "fort": 15,
+    "ref": 18,
+    "von": 9,
+    "defesas": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Espada longa x3 +34 (2d8+25, 18).",
+    "aDistancia": "Arco longo x2 +34 (3d8+25, x3).",
+    "habilidades": [
+      {
+        "nome": "Soldado de Lenórienn",
+        "acao": null,
+        "texto": "Quando faz um ataque, Goblin rola dois dados e usa o melhor resultado."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 7,
+      "con": 1,
+      "int": 2,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Acrobacia +18, Atletismo +11, Furtividade +20",
+    "equipamento": "Arco longo pungente, couraça delicada, espada longa precisa",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 82,
+    "nivel": 1
+  },
+  {
+    "nome": "Bando Pirata",
+    "nd": "6",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 79,
+    "iniciativa": 5,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 25,
+    "fort": 12,
+    "ref": 17,
+    "von": 7,
+    "defesas": "",
+    "pv": 56,
+    "pvTexto": "56",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "[bando] Cimitarra x2 +24 (2d6+16, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Pernas do Mar",
+        "acao": null,
+        "texto": "Quando está se equilibrando ou escalando, o bando pirata não fica desprevenido e seu deslocamento não é reduzido à metade."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 1,
+      "int": 0,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Acrobacia +10, Atletismo +9",
+    "equipamento": "Armadura de couro, cimitarra (1d6 cada)",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 80,
+    "nivel": 1
+  },
+  {
+    "nome": "Thalliathos",
+    "nd": "14",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 82,
+    "iniciativa": 11,
+    "percepcao": 10,
+    "sentidos": "visão no escuro",
+    "defesa": 30,
+    "fort": 14,
+    "ref": 22,
+    "von": 28,
+    "defesas": "redução de fogo 10",
+    "pv": 480,
+    "pvTexto": "480",
+    "pm": 96,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Herdeiro de Sckhar",
+        "acao": null,
+        "texto": "Thalliathos pode lançar duas magias com uma ação padrão, desde que cada uma tenha tempo de execução de uma ação padrão ou menos. Além disso, cada dado de dano de suas magias aumenta em dois passos."
+      },
+      {
+        "nome": "Transformação em Dragão",
+        "acao": "Reação",
+        "texto": "Quando é reduzido a 0 PV, Thalliathos se transforma em um dragão adulto (Tormenta20, p. 311), com PV e PM restaurados."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Thalliathos lança magias como um conjurador arcano de 15º nível (CD 40). 1º — Amedrontar, Armadura Arcana, Enfeitiçar; 2º — Bola de Fogo, Campo de Força; 3º — Vidência; 4º — Mão Poderosa de Talude, Talho Invisível de Edauros."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 0,
+      "con": 2,
+      "int": 7,
+      "sab": -1,
+      "car": 4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 83,
+    "nivel": 1
+  },
+  {
+    "nome": "Bhalorg",
+    "nd": "14",
+    "tipo": "Monstro Enorme",
+    "pagina": 80,
+    "iniciativa": 11,
+    "percepcao": 20,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 46,
+    "fort": 28,
+    "ref": 14,
+    "von": 22,
+    "defesas": "imunidade a frio, redução de dano 10, resistência a magia +4",
+    "pv": 700,
+    "pvTexto": "700",
+    "pm": 77,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +39 (4d6+36, 17) e duas garras +39 (3d6+32, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, 4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Bhalorg muda a execução dela para livre."
+      },
+      {
+        "nome": "Trespassar",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando Bhalorg faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode fazer um ataque adicional contra outra criatura dentro do seu alcance."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Bhalrog lança magias como um druida de Megalokk de 14º nível (CD 38, limite de PM 21). 1º — Curar Ferimentos, Despedaçar; 2º — Dissipar Magia, Tempestade Divina; 3º — Erupção Glacial; 4º — Conjurar Elemental (somente água), Raio Polar."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 0,
+      "con": 10,
+      "int": 0,
+      "sab": 7,
+      "car": -1
+    },
+    "pericias": "Atletismo +21, Religião +18, Sobrevivência +18",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 81,
+    "nivel": 1
+  },
+  {
+    "nome": "Hidra Helicoide",
+    "nd": "14",
+    "tipo": "Construto Colossal",
+    "pagina": 103,
+    "iniciativa": 11,
+    "percepcao": 11,
+    "sentidos": "",
+    "defesa": 44,
+    "fort": 28,
+    "ref": 22,
+    "von": 14,
+    "defesas": "imunidade a eletricidade, redução de dano 20",
+    "pv": 600,
+    "pvTexto": "600",
+    "pm": 0,
+    "deslocamento": "vôo 15m (10q)",
+    "corpoACorpo": "Hélices +39 (12d6+37 corte, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Canhões Elétricos",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, a Hidra Helicoide pode disparar dois relâmpagos. Cada um causa 12d6 pontos de dano de eletricidade numa linha com alcance longo (Ref CD 38 reduz à metade)."
+      },
+      {
+        "nome": "Hélices Hipnóticas",
+        "acao": null,
+        "texto": "Uma vez por rodada, quando a Hidra acerta um ataque corpo a corpo, todas as criaturas que sejam capazes de vê-la ficam fascinadas (Von CD 38 evita)."
+      },
+      {
+        "nome": "Invisibilidade Noturna",
+        "acao": null,
+        "texto": "Durante a noite, a Hidra recebe camuflagem total e +20 em Furtividade."
+      },
+      {
+        "nome": "Mil Hélices",
+        "acao": null,
+        "texto": "O ataque de hélices da Hidra atinge todas as criaturas ao seu redor. Ela faz uma única jogada de ataque e compara o resultado com a Defesa de cada criatura adjacente."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 0,
+      "con": 10,
+      "int": null,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Furtividade +16",
+    "equipamento": "",
+    "tesouro": "Padrão, mais 1d6 engrenagens (CD 30 para extrair; cada engrenagem conta como T$ 1.000 em matéria-prima para fabricar engenhocas)",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 104,
+    "nivel": 1
+  },
+  {
+    "nome": "Diligência Dracocérbera",
+    "nd": "14",
+    "tipo": "Construto Colossal",
+    "pagina": 102,
+    "iniciativa": 11,
+    "percepcao": 11,
+    "sentidos": "",
+    "defesa": 44,
+    "fort": 28,
+    "ref": 14,
+    "von": 22,
+    "defesas": "redução de dano 20",
+    "pv": 600,
+    "pvTexto": "600",
+    "pm": 0,
+    "deslocamento": "vôo 18m (12q)",
+    "corpoACorpo": "Três mordidas +39 (4d10+25, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Uma criatura que comece seu turno em alcance longo da Diligência Dracocérbera fica abalada até o fim da cena (Von CD 38 evita e a criatura não pode mais ser abalada por esta habilidade até o fim da cena)."
+      },
+      {
+        "nome": "Canhões",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, a Diligência dispara seus canhões em uma criatura em alcance longo. O alvo sofre 6d6 pontos de dano de impacto (Ref CD 38 reduz à metade) e criaturas adjacentes a ele sofrem metade desse dano (Ref CD 38 evita)."
+      },
+      {
+        "nome": "Escudo Humanoide",
+        "acao": null,
+        "texto": "A blindagem da Diligência ostenta 10d10 não humanos acorrentados e expostos a ataques externos (role no início da cena). Sempre que ela sofre mais de 20 pontos de dano letal, 1d10 reféns morrem. Dano não letal não mata reféns."
+      },
+      {
+        "nome": "Invisibilidade Noturna",
+        "acao": null,
+        "texto": "Durante a noite, a Diligência recebe camuflagem total e +20 em Furtividade."
+      },
+      {
+        "nome": "Sopro Triplo",
+        "acao": "Completa",
+        "texto": "Todas as criaturas em um cone de 24m sofrem 18d12 pontos de dano de trevas e ficam enjoadas por 1d4 rodadas (Ref CD 38 reduz o dano à metade e evita a condição). Recarga (padrão)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 0,
+      "con": 10,
+      "int": null,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Furtividade +16",
+    "equipamento": "",
+    "tesouro": "Padrão, mais 1d6 engrenagens (CD 30 para extrair; cada engrenagem conta como T$ 1.000 em matéria-prima para fabricar engenhocas)",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 103,
+    "nivel": 1
+  },
+  {
+    "nome": "Corvo de Krauser",
+    "nd": "15",
+    "tipo": "Construto Colossal",
+    "pagina": 101,
+    "iniciativa": 17,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 50,
+    "fort": 28,
+    "ref": 22,
+    "von": 15,
+    "defesas": "cura acelerada 20, redução de dano 10, resistência a magia +5",
+    "pv": 700,
+    "pvTexto": "700",
+    "pm": 0,
+    "deslocamento": "vôo 18m (12q)",
+    "corpoACorpo": "Pancada +43 (8d6+10).",
+    "aDistancia": "Dois canhões +43 (6d8+10 impacto, 19/x3, alcance longo).",
+    "habilidades": [
+      {
+        "nome": "Brilhantismo Bélico",
+        "acao": null,
+        "texto": "Quando faz um ataque, o Corvo de Krauser rola dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "Goblins Consertadores",
+        "acao": null,
+        "texto": "Goblins engenhoqueiros rastejam por dentro da aeronave, o que fornece ao Corvo cura acelerada 20. Por estarem dentro da estrutura, eles são imunes a dano, mas ainda podem ser afetados por efeitos mentais. Eles têm Vontade +4 (mas recebem a resistência a magia da aeronave) e, se forem afetados por qualquer condição, a cura acelerada deixa de funcionar."
+      },
+      {
+        "nome": "Invisibilidade Noturna",
+        "acao": null,
+        "texto": "Durante a noite, o Corvo recebe camuflagem total e +20 em Furtividade."
+      },
+      {
+        "nome": "Ordem Inquestionável",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, o Corvo gera um efeito igual ao da magia Comando (CD 40). Esta não é uma habilidade mágica, e provém da autoridade militar do capitão da aeronave."
+      },
+      {
+        "nome": "Saraivada",
+        "acao": "Completa",
+        "texto": "O Corvo dispara todos os seus canhões. Todas as criaturas em alcance médio sofrem 16d12 pontos de dano de impacto (Ref CD 40 reduz à metade). Recarga (padrão)."
+      },
+      {
+        "nome": "Tiro Livre",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, o Corvo faz dois ataques de canhão."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 4,
+      "con": 10,
+      "int": null,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Furtividade +18",
+    "equipamento": "",
+    "tesouro": "Padrão, mais 1d6 engrenagens (CD 30 para extrair; cada engrenagem conta como T$ 1.000 em matéria-prima para fabricar engenhocas)",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 102,
+    "nivel": 1
+  },
+  {
+    "nome": "Bateria de Artilharia",
+    "nd": "9",
+    "tipo": "Construto Grande",
+    "pagina": 100,
+    "iniciativa": 2,
+    "percepcao": 12,
+    "sentidos": "visão no escuro",
+    "defesa": 32,
+    "fort": 15,
+    "ref": 9,
+    "von": 21,
+    "defesas": "redução de dano 10, vulnerabilidade a fogo",
+    "pv": 252,
+    "pvTexto": "252",
+    "pm": 0,
+    "deslocamento": "3m (2q)",
+    "corpoACorpo": "",
+    "aDistancia": "Dois canhões +25 (4d10+17, 19/x3, alcance longo).",
+    "habilidades": [
+      {
+        "nome": "Explosivo",
+        "acao": null,
+        "texto": "Quando é reduzida a 0 PV ou menos, a bateria de artilharia começa a tremer e expelir fumaça. No início de seu próximo turno, ela explode, causando 12d6 pontos de dano de fogo em todas as criaturas em alcance curto (Ref CD 30 reduz à metade)."
+      },
+      {
+        "nome": "Sistema de Mira",
+        "acao": null,
+        "texto": "A bateria não sofre a penalidade de –5 no teste de ataque à distância contra oponentes envolvidos em combate corpo a corpo e, quando faz a ação mirar, ignora chance de falha por camuflagem."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": -2,
+      "con": 5,
+      "int": null,
+      "sab": 4,
+      "car": -4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 101,
+    "nivel": 1
+  },
+  {
+    "nome": "Manada de Ber-baram",
+    "nd": "12",
+    "tipo": "Espírito (elemental) Enorme",
+    "pagina": 101,
+    "iniciativa": 11,
+    "percepcao": 12,
+    "sentidos": "visão no escuro",
+    "defesa": 30,
+    "fort": 22,
+    "ref": 19,
+    "von": 9,
+    "defesas": "imunidade a acertos críticos e efeitos de atordoamento, cansaço, fogo, metabolismo e paralisia, vulnerabilidade a frio",
+    "pv": 1600,
+    "pvTexto": "1600",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "[bando] Marrada +36 (4d10+24 mais 6d6 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Baforada Flamejante",
+        "acao": "Movimento",
+        "texto": "A manada de ber’baram sopra fogo num cone de 9m. Criaturas na área sofrem 14d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas). Recarga (movimento)."
+      },
+      {
+        "nome": "Marrada Explosiva",
+        "acao": "Livre",
+        "texto": "Quando acerta um ataque de marrada em investida, a manada causa uma explosão de chamas em um raio de 6m ao redor do alvo da marrada. As criaturas na área sofrem 12d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas). Recarga (movimento)."
+      },
+      {
+        "nome": "Sangue de Lava",
+        "acao": null,
+        "texto": "Quando a manada sofre dano de corte ou perfuração, criaturas adjacentes a ela sofrem 8d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 5,
+      "con": 5,
+      "int": -2,
+      "sab": 2,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 102,
+    "nivel": 1
+  },
+  {
+    "nome": "Grupo de Assalto de Elite",
+    "nd": "7",
+    "tipo": "Humanoide (humano) Grande",
+    "pagina": 102,
+    "iniciativa": 6,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 16,
+    "ref": 11,
+    "von": 7,
+    "defesas": "",
+    "pv": 525,
+    "pvTexto": "525",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "[bando] Espada bastarda +16 (2d12+30, 19).",
+    "aDistancia": "Besta pesada +22 (2d12+20, 19).",
+    "habilidades": [
+      {
+        "nome": "Táticas de Elite",
+        "acao": null,
+        "texto": "Quando usa a ação agredir, o grupo de assalto de elite pode fazer um ataque corpo a corpo e um ataque à distância. Além disso, ele recarrega suas bestas com uma ação de movimento ao invés de padrão."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 2,
+      "con": 5,
+      "int": 1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Besta pesada, escudo pesado, espada bastarda aumentada, meia armadura reforçada, virotes x10 (1d6 de cada)",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 103,
+    "nivel": 1
+  },
+  {
+    "nome": "Golem de reconhecimento",
+    "nd": "8",
+    "tipo": "Construto Grande",
+    "pagina": 102,
+    "iniciativa": 13,
+    "percepcao": 13,
+    "sentidos": "visão no escuro",
+    "defesa": 26,
+    "fort": 13,
+    "ref": 17,
+    "von": 7,
+    "defesas": "imunidade a eletricidade, redução de dano 10",
+    "pv": 64,
+    "pvTexto": "64",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Pancada x2 +26 (3d8+18, x3).",
+    "aDistancia": "Arco embutido x2 +26 (2d10+18, x3, alcance médio).",
+    "habilidades": [
+      {
+        "nome": "Sensor de Caça",
+        "acao": "Movimento",
+        "texto": "O golem de reconhecimento analisa um inimigo em alcance curto. Até o fim da cena, ele recebe +5 em testes de Percepção e +2d8 nas rolagens de dano contra essa criatura. Esses bônus são dobrados se o alvo for um humanoide. Recarga (reduzir o alvo a 0 PV ou menos)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 5,
+      "con": 4,
+      "int": 0,
+      "sab": 5,
+      "car": -4
+    },
+    "pericias": "Sobrevivência +13",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 103,
+    "nivel": 1
+  },
+  {
+    "nome": "Príncipe Conrad Kor Kovith",
+    "nd": "16",
+    "tipo": "Morto-vivo (osteon) Médio",
+    "pagina": 103,
+    "iniciativa": 20,
+    "percepcao": 14,
+    "sentidos": "visão no escuro",
+    "defesa": 53,
+    "fort": 30,
+    "ref": 24,
+    "von": 16,
+    "defesas": "imunidade a fogo e frio, redução de corte e perfuração 10",
+    "pv": 800,
+    "pvTexto": "800",
+    "pm": 0,
+    "deslocamento": "6m (4q), teletransporte 18m (12q)",
+    "corpoACorpo": "Espada longa x2 +46 (1d8+35, 17, mais 2d6 fogo e 2d6 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Chamas Tumulares",
+        "acao": null,
+        "texto": "Kor Kovith emana uma aura de labaredas necrótica. No início de cada turno dele, todas as criaturas em alcance curto sofrem 4d6 pontos de dano (metade fogo, metade trevas)."
+      },
+      {
+        "nome": "Correntes de Ódio",
+        "acao": "Movimento",
+        "texto": "Labaredas envolvem uma criatura em alcance médio. A vítima sofre 12d6 pontos de dano (metade fogo, metade trevas) e fica agarrada (Ref CD 42 reduz o dano à metade e evita a condição). Uma criatura agarrada sofre 4d6 pontos de dano (metade fogo, metade trevas) no início de cada um de seus turnos. Ela pode escapar gastando uma ação completa e passando em um teste de Acrobacia ou Atletismo (CD 42) ou causando 20 pontos de dano de frio ou luz nas labaredas, o que as destrói."
+      },
+      {
+        "nome": "Príncipe Infernal",
+        "acao": null,
+        "texto": "Quando sofre dano de fogo, Kor Kovith em vez disso recupera PV igual ao dano que sofreria. Além disso, quando faz um acerto crítico com sua espada, Kor Kovith multiplica seus dados de dano de fogo, além dos dados da arma."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 6,
+      "con": 6,
+      "int": 4,
+      "sab": 0,
+      "car": 4
+    },
+    "pericias": "Atletismo +20, Guerra +18, Intimidação +18",
+    "equipamento": "Armadura completa defensora, escudo pesado defensor, espada longa formidável ameaçadora",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 104,
+    "nivel": 1
+  },
+  {
+    "nome": "Arquemis-B",
+    "nd": "17",
+    "tipo": "Construto Colossal",
+    "pagina": 100,
+    "iniciativa": 15,
+    "percepcao": 17,
+    "sentidos": "imunidade a camuflagem e escuridão (incluindo mágicas)",
+    "defesa": 54,
+    "fort": 30,
+    "ref": 17,
+    "von": 24,
+    "defesas": "cura acelerada 30, imunidade a atordoamento, ilusão e movimento, redução de dano 20, resistência a magia +5",
+    "pv": 1020,
+    "pvTexto": "1020",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Quatro espadas titânicas +47 (4d12+23, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Blindagem Adaptativa",
+        "acao": "Reação",
+        "texto": "Na primeira vez que sofre dano na rodada, o ARQUEMIS-B evita esse dano e se torna imune a esse tipo de dano até o início de seu próximo turno."
+      },
+      {
+        "nome": "Campo de Distorção",
+        "acao": null,
+        "texto": "Criaturas que terminem seu turno em alcance médio do ARQUEMIS-B ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 44 evita). Tormenta."
+      },
+      {
+        "nome": "Fissão do Reator",
+        "acao": null,
+        "texto": "Quando é reduzido a 0 PV ou menos em uma rodada na qual sua Tripulação de Elite está inativa, o reator do ARQUEMIS-B entra em fissão. Uma sirene soa por duas rodadas; ao fim desse período, o colosso é destruído em uma explosão com 30m de raio. Criaturas nessa área sofrem 150 pontos de dano de essência e itens mágicos (exceto artefatos) tornam-se mundanos permanentemente (Fort CD 44 reduz o dano à metade e reduz o efeito em itens para 1 dia)."
+      },
+      {
+        "nome": "Irrefreável",
+        "acao": "Movimento",
+        "texto": "O ARQUEMIS-B sempre percorre seu deslocamento padrão em direção à Yuvalin, passando por qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada dessa forma sofre 6d8 pontos de dano de impacto (Ref CD 44 reduz à metade)."
+      },
+      {
+        "nome": "Resíduos Tóxicos",
+        "acao": null,
+        "texto": "Uma criatura que cause dano ao ARQUEMIS-B com um ataque corpo a corpo sofre 4d6 pontos de dano de fogo e perde 1d6 PM. Criaturas usando armas alongadas não sofrem esse efeito."
+      },
+      {
+        "nome": "Torres de Artilharia",
+        "acao": "Livre",
+        "texto": "O ARQUEMIS-B tem quatro torres magibélicas. Cada torre lança uma das seguintes magias, uma vez por turno: Seta Infalível de Talude, Flecha Ácida, Lança Ígnea de Aleph e Raio Polar. Ele tem 180 PM de “munição” e pode usar até 10 PM em aprimoramentos em cada magia (sem necessidade de pagar o custo básico). Todas são consideradas sob efeito de Magia Ampliada."
+      },
+      {
+        "nome": "Tripulação de Elite",
+        "acao": null,
+        "texto": "Engenhoqueiros e arcanistas trabalham dentro do ARQUEMIS-B fazendo reparos, o que fornece ao colosso cura acelerada 30. Por estar dentro do construto, a tripulação é imune a dano, mas ainda pode ser afetada por efeitos mentais. Ela possui Vontade +10 (e recebe a resistência à magia do colosso) e, se for afetada por qualquer condição mental, a cura acelerada deixa de funcionar."
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 0,
+      "con": 12,
+      "int": null,
+      "sab": 2,
+      "car": -4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 101,
+    "nivel": 1
+  },
+  {
+    "nome": "Reator de Tormenta",
+    "nd": "17",
+    "tipo": "Monstro (lefeu) Enorme",
+    "pagina": 103,
+    "iniciativa": 19,
+    "percepcao": 24,
+    "sentidos": "visão no escuro",
+    "defesa": 52,
+    "fort": 30,
+    "ref": 22,
+    "von": 24,
+    "defesas": "redução de dano 20, resistência a magia +10",
+    "pv": 714,
+    "pvTexto": "714",
+    "pm": 0,
+    "deslocamento": "vôo 18m (12q)",
+    "corpoACorpo": "Mordida +50 (4d8+45, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arauto da Tempestade",
+        "acao": "Padrão",
+        "texto": "O reator lança duas das seguintes magias, sem custo em PM: Desintegrar, Enxame Rubro de Ichabod, Metamorfose (apenas a versão que transforma um alvo em algo inofensivo) ou Relâmpago. Ele pode usar até 10 PM em aprimoramentos entre as duas magias, além de quaisquer PM absorvidos por seu Campo de Anulação (veja abaixo)."
+      },
+      {
+        "nome": "Campo de Anulação",
+        "acao": "Reação",
+        "texto": "O reator faz uma contramágica automática contra qualquer magia de outra fonte lançada em alcance médio. Se vencer, além de anular a magia, ele recebe PM temporário iguais aos PM gastos para lançá-la. esses PM duram até o fim do próximo turno do reator."
+      },
+      {
+        "nome": "Campo de Distorção",
+        "acao": null,
+        "texto": "Criaturas que terminem seu turno em alcance médio do reator ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 44 evita). Tormenta."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 5,
+      "con": 10,
+      "int": -2,
+      "sab": 5,
+      "car": -2
+    },
+    "pericias": "Misticismo +24",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 104,
+    "nivel": 1
+  },
+  {
+    "nome": "Esmagador Coletivo",
+    "nd": "15",
+    "tipo": "Construto Enorme",
+    "pagina": 124,
+    "iniciativa": 12,
+    "percepcao": 13,
+    "sentidos": "não pode ser flanqueado, visão no escuro",
+    "defesa": 39,
+    "fort": 32,
+    "ref": 12,
+    "von": 18,
+    "defesas": "imunidade a acertos críticos e a efeitos de metabolismo, metamorfose e paralisia, redução de dano 15",
+    "pv": 800,
+    "pvTexto": "800",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Três pancadas +39 (4d10+28).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Absorver",
+        "acao": "Completa",
+        "texto": "O esmagador coletivo absorve uma criatura Média ou menor que ele esteja agarrando há três turnos consecutivos. A criatura morre instantaneamente e, para cada nível que ela tinha, o esmagador recebe 20 PV temporários."
+      },
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Pancada (teste +41)."
+      },
+      {
+        "nome": "Arranhar",
+        "acao": null,
+        "texto": "No início de seus turnos, o esmagador causa 4d10+28 pontos de dano de corte em qualquer criatura que esteja agarrando."
+      },
+      {
+        "nome": "Corpos Arremessados",
+        "acao": "Padrão",
+        "texto": "O esmagador arremessa 1d4+2 corpos humanoides em um alvo em alcance longo, causando 4d8+15 pontos de dano de impacto por corpo (Ref CD 40 evita)."
+      },
+      {
+        "nome": "Forma Horrenda",
+        "acao": null,
+        "texto": "Uma criatura que inicie seu turno em alcance médio do esmagador fica apavorada por 1d4 rodadas e depois abalada (Von CD 40 muda para abalado por 1d4 rodadas e a criatura não pode ser afetada por esta habilidade até o fim da cena)."
+      },
+      {
+        "nome": "Pancada Estonteante",
+        "acao": null,
+        "texto": "Uma criatura atingida pela pancada do esmagador fica atordoada por uma rodada (Fort CD 40 evita). Uma criatura só pode ser atordoada por essa habilidade uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": -1,
+      "con": 15,
+      "int": null,
+      "sab": 0,
+      "car": null
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 125,
+    "nivel": 1
+  },
+  {
+    "nome": "Rhond, O Deus das Armas",
+    "nd": "20",
+    "tipo": "Humanoide Grande",
+    "pagina": 127,
+    "iniciativa": 17,
+    "percepcao": 24,
+    "sentidos": "percepção às cegas",
+    "defesa": 60,
+    "fort": 34,
+    "ref": 20,
+    "von": 28,
+    "defesas": "imunidade às condições desprevenido e surpreendido, a efeitos mentais, de metabolismo e de metamorfose e a veneno, redução de dano 20, resistência a magia +10",
+    "pv": 1200,
+    "pvTexto": "1200",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Armamento de Rhond x6 +48 (veja abaixo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Armamento de Rhond",
+        "acao": null,
+        "texto": "Rhond possui seis ataques, cada um feito com uma das armas abaixo. • Lança Rasgacéus (1d8+25 essência, x3, mais 1d6 eletricidade, ignora 20 pontos de RD). Uma criatura atingida sofre 4d8+4 pontos de dano de eletricidade (Fort CD 47 reduz à metade). • Mangual Punição (1d12+31, mais sangrando cumulativo e fraco, e então debilitado). Quando acerta um ataque com essa arma, Rhond lança a magia Dissipar Magia contra o alvo do ataque. • Martelo de Guerra Implacável (1d10+35, 17). Uma criatura atingida por essa arma deve fazer um teste de Fortitude (CD 47). Se falhar, fica caída, é empurrada 1,5m na direção oposta a Rhond, mais 1,5m para cada 5 pontos de diferença entre o teste e a CD, e caso se choque contra algum objeto, sofre 1d6 pontos de dano de impacto para casa 1,5m que tenha sido empurrado. • Espada Bastarda Vitória (1d12+35, 19). Quando faz um ataque com essa arma, Rhond rola dois dados e usa o melhor resultado. • Maça Estilhaçadora (1d12+25, x3, mais 2d8 contra construtos e objetos). Ataques com essa arma ignoram a redução de dano de construtos e objetos, e um objeto destruído por essa arma explode em estilhaços, causando 3d6 pontos de dano de corte em todas as criaturas adjacentes. • Espada Longa Devoradora (1d10+35, 19). Uma criatura atingida por esta arma perde PM em quantidade igual à metade do dano sofrido."
+      },
+      {
+        "nome": "Ferreiro Divino",
+        "acao": null,
+        "texto": "Rhond é capaz de fabricar armas com até quatro melhorias e três encantos, sem ter de sacrificar PM. Além disso, pode imbuir outros poderes nas armas (Veja “As Armas de Rhond” na Parte 1)."
+      },
+      {
+        "nome": "Atacar Braços",
+        "acao": null,
+        "texto": "É possível atacar um dos braços de Rhond (Defesa 62). Se o ataque causar pelo menos 150 pontos de dano ao braço, ele é desabilitado temporariamente; Rhond perde um de seus ataques por uma rodada."
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 1,
+      "con": 12,
+      "int": 8,
+      "sab": 8,
+      "car": 5
+    },
+    "pericias": "Ofício (armeiro) +33, Religião +28",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 128,
+    "nivel": 1
+  },
+  {
+    "nome": "Queklain, Cardeal da Devoção",
+    "nd": "19",
+    "tipo": "Monstro (lefeu) Grande",
+    "pagina": 127,
+    "iniciativa": 15,
+    "percepcao": 19,
+    "sentidos": "percepção às cegas",
+    "defesa": 64,
+    "fort": 32,
+    "ref": 25,
+    "von": 26,
+    "defesas": "redução de dano 20",
+    "pv": 916,
+    "pvTexto": "916",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de guerra x2 +54 (3d6+28, 19/x3, mais 1d6 matéria vermelha).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Almas Acorrentadas",
+        "acao": "Livre",
+        "texto": "Os fantasmas da armadura de Quelkain agarram até quatro criaturas em alcance médio (teste +28). No final do turno, cada criatura agarrada sofre 3d6 pontos de dano de ácido e 3d6 de trevas e perde 2d8 PM. Cada alma acorrentada tem Defesa 26, 56 PV, as mesmas imunidades que Quelkain e só pode ser atacada pela criatura que está agarrando. Cada vez que é atingida por um ataque corpo a corpo, a alma causa 3d6 pontos de dano (metade ácido, metade trevas) ao atacante.."
+      },
+      {
+        "nome": "Baluarte da Devoção Absoluta",
+        "acao": null,
+        "texto": "Se Queklain passar num teste de resistência contra magia que o tenha como alvo, ela é revertida contra o conjurador."
+      },
+      {
+        "nome": "Expurgar os Impuros",
+        "acao": "Movimento",
+        "texto": "Queklain emite uma onda de energia da Tormenta que causa 8d6 pontos de dano de trevas em todas criaturas não-lefeu em alcance médio (Von CD 47 reduz à metade)."
+      },
+      {
+        "nome": "Golpe Profano",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando faz um ataque corpo a corpo, Queklain recebe +6d8 na rolagem de dano."
+      },
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "3d10 PM (Vontade CD 47 evita)."
+      },
+      {
+        "nome": "Vida Infindável",
+        "acao": "Movimento",
+        "texto": "Queklain recupera 60 PV."
+      }
+    ],
+    "atributos": {
+      "for": 13,
+      "des": 0,
+      "con": 15,
+      "int": 1,
+      "sab": 5,
+      "car": 7
+    },
+    "pericias": "Conhecimento +16, Diplomacia +22, Intuição +20, Religião +20",
+    "equipamento": "Machado de guerra aumentado de matéria vermelha, atroz, preciso e drenante",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 128,
+    "nivel": 1
+  },
+  {
+    "nome": "Hashmalan, Cardeal da Assimilação",
+    "nd": "20",
+    "tipo": "Construto (lefeu) Médio",
+    "pagina": 125,
+    "iniciativa": 33,
+    "percepcao": 33,
+    "sentidos": "percepção às cegas",
+    "defesa": 45,
+    "fort": 33,
+    "ref": 33,
+    "von": 33,
+    "defesas": "imunidade encantamento e ilusão",
+    "pv": 800,
+    "pvTexto": "800",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Conhecimento Universal",
+        "acao": null,
+        "texto": "Hashmalan pode fazer testes de qualquer perícia como se fosse treinado, com um bônus de +33."
+      },
+      {
+        "nome": "Dobra no Tempo",
+        "acao": "Padrão",
+        "texto": "Hashmalan lança duas magias com execução de ação padrão ou menor."
+      },
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "3d12 PM (Vontade CD 49 evita)."
+      },
+      {
+        "nome": "Potencial Mágico Ilimitado",
+        "acao": null,
+        "texto": "Hashmalan pode lançar e sustentar qualquer magia (arcana ou divina) sem gastar PM como um conjurador de 20º nível (CD 51, limite de PM 32), mas só pode sustentar uma magia por rodada."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 6,
+      "con": 7,
+      "int": 12,
+      "sab": 10,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 126,
+    "nivel": 1
+  },
+  {
+    "nome": "Adramalek, Cardeal da Dominação",
+    "nd": "20",
+    "tipo": "Monstro (lefeu) Grande",
+    "pagina": 122,
+    "iniciativa": 31,
+    "percepcao": 23,
+    "sentidos": "percepção às cegas",
+    "defesa": 63,
+    "fort": 34,
+    "ref": 30,
+    "von": 20,
+    "defesas": "fortificação 25%, resistência a magia +5",
+    "pv": 1200,
+    "pvTexto": "1200",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Lâmina Carmesim +45 (4d6+40, 16, mais 1d6 matéria vermelha).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Assimilar",
+        "acao": "Movimento",
+        "texto": "Adramalek pode usar uma habilidade da qual tenha sido alvo desde o início de seu turno anterior. Essa habilidade usa seus parâmetros originais, mas tem CD 49."
+      },
+      {
+        "nome": "Defesa Adaptativa",
+        "acao": null,
+        "texto": "Adramalek está constantemente envolto em um escudo elemental. No início do combate, e sempre que o escudo se reformar, escolha aleatoriamente entre ácido, eletricidade, fogo e frio. Enquanto o escudo estiver ativo, Adramalek é imune a todo o tipo de dano, exceto do tipo escolhido e, no início de cada um de seus turnos, causa 10d10 pontos de dano desse tipo a todas as criaturas em alcance curto (Ref CD 49 reduz à metade). O escudo é destruído se Adramalek sofrer 50 pontos de dano do tipo escolhido, e se forma novamente após duas rodadas."
+      },
+      {
+        "nome": "Distorção Temporal",
+        "acao": null,
+        "texto": "Adramalek pode fazer duas ações padrão e duas ações de movimento a cada turno."
+      },
+      {
+        "nome": "Fúria Rubra",
+        "acao": "Movimento",
+        "texto": "Adramalek entra em uma fúria que fornece +10 em testes de ataque e rolagens de dano e cura acelerada 30. A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil."
+      },
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "3d12 PM (Vontade CD 49 evita)."
+      },
+      {
+        "nome": "Sangue dos Inimigos",
+        "acao": null,
+        "texto": "Enquanto estiver em fúria, sempre que fizer um acerto crítico ou reduzir um inimigo a 0 PV ou menos, Adramalek recebe um bônus cumulativo de +1 nos testes de ataque e rolagens de dano. Esse bônus termina se a fúria rubra terminar."
+      },
+      {
+        "nome": "Tornado da Morte",
+        "acao": "Padrão",
+        "texto": "Adramalek ataca todos os inimigos ao seu redor. Ele faz uma única jogada de ataque e compara o resultado com a Defesa de cada criatura em seu alcance, e faz uma única rolagem de dano corpo a corpo e a aplica a todas as criaturas atingidas."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 13,
+      "con": 15,
+      "int": 1,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "Lâmina Carmesim (montante aumentado de matéria vermelha, certeira, cruel, precisa, ameaçadora e magnífica), couraça de matéria vermelha",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 123,
+    "nivel": 1
+  },
+  {
+    "nome": "Ezequias Heldret",
+    "nd": "20",
+    "tipo": "Monstro (lefeu) Grande",
+    "pagina": 124,
+    "iniciativa": 29,
+    "percepcao": 29,
+    "sentidos": "",
+    "defesa": 46,
+    "fort": 20,
+    "ref": 36,
+    "von": 34,
+    "defesas": "redução de dano 20, resistência a magia divina +5",
+    "pv": 900,
+    "pvTexto": "900",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Coração de Rubi x2 +50 (1d8+35 mais os efeitos de um Coração da Tormenta por 1d4 rodadas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Criações Insanas",
+        "acao": null,
+        "texto": "Ezequias pode manipular a matéria vermelha em seu corpo para produzir ferramentas biológicas bizarras que funcionam como engenhocas. Ele pode ter até 10 bioengenhocas em seu corpo, cada uma capaz de simular uma magia qualquer. Ativar uma bioengenhoca exige uma ação de movimento e um teste de Ofício (engenhoqueiro) com CD 15 + custo em PM do efeito. Modificar uma engenhoca para ter um novo efeito exige uma ação completa que deixa Ezequias desprevenido. Suas engenhocas mais usadas incluem as magias Controlar o Tempo, Engenho de Mana e Intervenção Divina."
+      },
+      {
+        "nome": "Espécime Perfeito",
+        "acao": null,
+        "texto": "Vislumbrar a forma de Ezequias causa um efeito semelhante à Insanidade da Tormenta; a criatura perde 3d12 PM e fica fascinada (Vont CD 51 evita e a criatura fica imune a este efeito por uma cena; se falhar por 10 ou mais, entretanto, fica pasma por 1d4 rodadas)."
+      },
+      {
+        "nome": "Distorção Temporal",
+        "acao": null,
+        "texto": "Ezequias realiza uma ação padrão e uma ação de movimento adicionais por turno."
+      },
+      {
+        "nome": "Momento de Tormenta",
+        "acao": "Completa",
+        "texto": "Perfurando a realidade com o Coração de Rubi, Ezequias invoca uma área de Tormenta com 2 km de raio e duração de um dia."
+      },
+      {
+        "nome": "Sumo-Sacerdote",
+        "acao": null,
+        "texto": "Para um devoto de Aharadak, desobedecer à Ezequias conta como violar suas Obrigações e Restrições."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 5,
+      "con": 5,
+      "int": 15,
+      "sab": 8,
+      "car": 5
+    },
+    "pericias": "Conhecimento +33, Diplomacia +23, Intuição +26, Misticismo +33, Ofício (engenhoqueiro) +36, Religião +26",
+    "equipamento": "Coração de Rubi",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 125,
+    "nivel": 1
+  },
+  {
+    "nome": "Revoada de Serpes",
+    "nd": "9",
+    "tipo": "Monstro Enorme",
+    "pagina": 82,
+    "iniciativa": 7,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 24,
+    "fort": 12,
+    "ref": 18,
+    "von": 7,
+    "defesas": "imunidade a paralisia",
+    "pv": 1000,
+    "pvTexto": "1000",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "[bando] Mordida +27 (4d6+24) e ferrão +27 (2d8+24 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida +32."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fortitude CD 20 reduz a duração para uma rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 1,
+      "con": 6,
+      "int": -2,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "8d4 doses de peçonha concentrada (CD 24 para extrair)",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 83,
+    "nivel": 1
+  },
+  {
+    "nome": "MAGO Matador",
+    "nd": "3",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 42,
+    "iniciativa": 6,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 3,
+    "ref": 15,
+    "von": 8,
+    "defesas": "",
+    "pv": 49,
+    "pvTexto": "49",
+    "pm": 28,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +12 (1d4+2, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arcano de Batalha",
+        "acao": null,
+        "texto": "O mago matador soma sua Inteligência nas rolagens de dano com magias (já contabilizado)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "O mago lança magias como um mago de 5º nível (CD 19). 1º — Armadura Arcana, Imagem Espelhada, Luz, Seta Infalível de Talude, Teia. 2º — Bola de Fogo, Campo de Força, Velocidade."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": 1,
+      "int": 4,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "Conhecimento +10, Misticismo +10",
+    "equipamento": "Varinha arcana",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 43,
+    "nivel": 1
+  },
+  {
+    "nome": "Stoka",
+    "nd": "3",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 44,
+    "iniciativa": 9,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 21,
+    "fort": 16,
+    "ref": 10,
+    "von": 4,
+    "defesas": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Martelo de guerra +14 (1d8+6, x3) e escudo pesado + 14 (1d6+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bloqueio com escudo",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando sofre dano, Stroka recebe redução de dano 5 contra este dano."
+      },
+      {
+        "nome": "Contra-golpe",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, Stroka pode fazer um ataque de escudo contra um inimigo que errou um ataque corpo a corpo contra ela."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 4,
+      "int": 1,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Escudo pesado reforçado, martelo de guerra cruel, meia armadura",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 45,
+    "nivel": 1
+  },
+  {
+    "nome": "Forma de Centopeia-Dragão",
+    "nd": "20",
+    "tipo": "Monstro (lefeu) Enorme",
+    "pagina": 123,
+    "iniciativa": 26,
+    "percepcao": 28,
+    "sentidos": "percepção às cegas",
+    "defesa": 64,
+    "fort": 34,
+    "ref": 35,
+    "von": 20,
+    "defesas": "redução de dano 10",
+    "pv": 400,
+    "pvTexto": "400",
+    "pm": 0,
+    "deslocamento": "18m (12q), escavar 9m (6q)",
+    "corpoACorpo": "Mordida +59 (4d8+25 mais 2d12 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida (teste +64)."
+      },
+      {
+        "nome": "Aura de Calor",
+        "acao": null,
+        "texto": "No início de cada turno de Eridibus, todas as criaturas em alcance curto sofrem 8d12 pontos de dano de fogo."
+      },
+      {
+        "nome": "Engolir",
+        "acao": "Padrão",
+        "texto": "Se Eridibus começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 4d6+25 pontos de dano de impacto, mais 5d12 ponto de dano de fogo no início de cada turno do cardeal. Ele só pode manter uma criatura engolida por vez. Uma criatura engolida pode escapar causando 50 pontos de dano ao estômago do lefeu (Defesa 20). Isso faz com que a criatura seja regurgitada e fique caída na frente do monstro."
+      },
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "3d12 PM (Vontade CD 49 evita)."
+      },
+      {
+        "nome": "Sangue Fervente",
+        "acao": null,
+        "texto": "Criaturas que causem dano com um ataque corpo a corpo em Eridibus sofrem 2d12 pontos de dano de fogo. Criaturas que ataquem com armas alongadas não sofrem esse dano."
+      },
+      {
+        "nome": "Sopro de Plasma",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 18m sofrem 20d12 pontos de dano de fogo e ficam em chamas (Ref CD 49 reduz o dano à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 10,
+      "con": 15,
+      "int": 5,
+      "sab": 7,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 124,
+    "nivel": 1
+  },
+  {
+    "nome": "Forma de Bisão da Montanha",
+    "nd": "20",
+    "tipo": "Monstro (lefeu) Enorme",
+    "pagina": 123,
+    "iniciativa": 21,
+    "percepcao": 28,
+    "sentidos": "percepção às cegas",
+    "defesa": 64,
+    "fort": 34,
+    "ref": 28,
+    "von": 20,
+    "defesas": "redução de dano 20, resistência a magia +5",
+    "pv": 700,
+    "pvTexto": "700",
+    "pm": 0,
+    "deslocamento": "18m (12q)",
+    "corpoACorpo": "Chifres x2 +57 (4d10+33, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Passar por Cima",
+        "acao": "Completa",
+        "texto": "Eridibus percorre até o dobro do seu deslocamento, atropelando qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada sofre 15d10+33 pontos de dano de impacto (Ref CD 49 reduz à metade)."
+      },
+      {
+        "nome": "Pelagem Rubra",
+        "acao": null,
+        "texto": "Todo dano de corte, impacto e perfuração que Eridibus sofre é reduzido à metade."
+      },
+      {
+        "nome": "Sopro Gélido",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 18m sofrem 12d12 pontos de dano de frio e ficam lentas (Ref CD 49 reduz o dano à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 5,
+      "con": 18,
+      "int": 5,
+      "sab": 7,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 124,
+    "nivel": 1
+  },
+  {
+    "nome": "Forma de Lula abissal",
+    "nd": "20",
+    "tipo": "Monstro (lefeu) Enorme",
+    "pagina": 123,
+    "iniciativa": 31,
+    "percepcao": 28,
+    "sentidos": "percepção às cegas",
+    "defesa": 64,
+    "fort": 20,
+    "ref": 29,
+    "von": 34,
+    "defesas": "redução de dano 10",
+    "pv": 400,
+    "pvTexto": "400",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 24m (16q)",
+    "corpoACorpo": "Oito tentáculos +54 (1d10+15 mais veneno carmesim).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Tentáculo (teste +59)."
+      },
+      {
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, Eridibus causa 2d10+15 pontos de dano de impacto em cada criatura que estiver agarrando."
+      },
+      {
+        "nome": "Veneno Carmesim",
+        "acao": null,
+        "texto": "Paralisado por 1 rodada (Fort CD 49 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 15,
+      "con": 10,
+      "int": 5,
+      "sab": 7,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 124,
+    "nivel": 1
+  },
+  {
+    "nome": "Lefeu, Sarektril",
+    "nd": "14",
+    "tipo": "Monstro (lefeu) Grande",
+    "pagina": 126,
+    "iniciativa": 20,
+    "percepcao": 22,
+    "sentidos": "visão no escuro",
+    "defesa": 50,
+    "fort": 28,
+    "ref": 26,
+    "von": 14,
+    "defesas": "redução de dano 10",
+    "pv": 700,
+    "pvTexto": "700",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Espada da Tormenta +43 (3d6+20, 17, mais 1d6 matéria vermelha), duas lâminas +41 (2d10+16, 19) e duas pinças +41 (4d6+16), corte.",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Comandante Lefeu",
+        "acao": "Movimento",
+        "texto": "Até o próximo turno do sarektril, sempre que outro lefeu em alcance médio fizer um ataque, rola dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "Espinhos",
+        "acao": null,
+        "texto": "Uma criatura que atinja o sarektril com um ataque corpo a corpo sofre 2d10 pontos de dano de perfuração. Ataques com armas alongadas ignoram esse dano."
+      },
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "2d10 (Vontade CD 38 evita)."
+      },
+      {
+        "nome": "Instinto Guerreiro",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando uma criatura em alcance corpo a corpo do sarektril fica desprevenida ou se move voluntariamente para fora do alcance dele, o lefeu faz um ataque corpo a corpo contra esse alvo."
+      },
+      {
+        "nome": "Pinças Estilhaçadoras",
+        "acao": null,
+        "texto": "Se um ataque de pinça do sarektril exceder a Defesa do alvo por 10 ou mais, deixa sua armadura avariada (–5 na Defesa, se for avariada novamente é destruída; armaduras de de aço-rubi são imunes). Se o alvo não usa armadura, em vez disso sofre +2d8 pontos de dano."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 7,
+      "con": 5,
+      "int": 3,
+      "sab": 4,
+      "car": 2
+    },
+    "pericias": "Guerra +21, Intuição +19",
+    "equipamento": "",
+    "tesouro": "Espada da Tormenta. Esta arma possui lâmina serrilhada, com centenas de dentes que crescem a olhos vistos, enquanto os dentes antigos caem e são substituídos por novos. O cabo lembra o corpo de uma lacraia, com garras que se cravam na mão do usuário. A espada da Tormenta é uma espada bastarda aumentada atroz de matéria vermelha ameaçadora formidável que fornece +5 em testes para evitar ser desarmada. Arma específica maior; preço T$ 46.600",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 127,
+    "nivel": 1
+  },
+  {
+    "nome": "Lefeu, Zirradak",
+    "nd": "18",
+    "tipo": "Monstro (lefeu) Médio",
+    "pagina": 126,
+    "iniciativa": 25,
+    "percepcao": 24,
+    "sentidos": "",
+    "defesa": 55,
+    "fort": 20,
+    "ref": 36,
+    "von": 28,
+    "defesas": "redução de dano 15",
+    "pv": 1050,
+    "pvTexto": "1050",
+    "pm": 0,
+    "deslocamento": "18m (12q)",
+    "corpoACorpo": "Dois ataques entre lâmina +46 (2d10+25, 17, corte), marreta +46 (2d12+25, x3, impacto) e lança +46 (2d8+25, perfuração, alongada).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Alternar Forma",
+        "acao": "Livre",
+        "texto": "O zirradak se transforma em outra criatura, como o efeito da magia Metamorfose, com qualquer aprimoramento e sem gasto de PM."
+      },
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+10d6 (sem limite de usos por rodada)."
+      },
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "3d10 PM (Vontade CD 46 evita)."
+      },
+      {
+        "nome": "Mutação Mortífera",
+        "acao": null,
+        "texto": "Os alvos dos ataques do zirradak são sempre considerados desprevenidos contra ele, mesmo que sejam imunes a esta condição."
+      },
+      {
+        "nome": "Velocidade Aberrante",
+        "acao": null,
+        "texto": "O zirradak realiza uma ação padrão ou de movimento adicional por turno."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 8,
+      "con": 7,
+      "int": 5,
+      "sab": 4,
+      "car": 5
+    },
+    "pericias": "Enganação +25, Furtividade +25, Intuição +21",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 127,
+    "nivel": 1
+  }
+]

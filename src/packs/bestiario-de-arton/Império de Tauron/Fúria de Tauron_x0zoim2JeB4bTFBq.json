@@ -413,7 +413,7 @@
       "fort": {
         "value": 0,
         "atributo": "con",
-        "outros": 1,
+        "outros": 4,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -582,7 +582,7 @@
       "perc": {
         "value": 5,
         "atributo": "sab",
-        "outros": -1,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -660,7 +660,7 @@
       "vont": {
         "value": 0,
         "atributo": "sab",
-        "outros": 4,
+        "outros": 1,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -871,7 +871,7 @@
                 ""
               ],
               [
-                "+7",
+                "+13",
                 ""
               ]
             ],

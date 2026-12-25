@@ -14,7 +14,7 @@
       "des": {
         "value": 0,
         "bonus": 0,
-        "base": 1,
+        "base": 0,
         "racial": 0
       },
       "con": {
@@ -66,7 +66,7 @@
         "hover": false
       },
       "defesa": {
-        "base": 64,
+        "base": 65,
         "value": 10,
         "outros": 0,
         "atributo": "des",
@@ -101,7 +101,7 @@
         "limit": 0
       },
       "treino": 0,
-      "nd": "20"
+      "nd": "S"
     },
     "detalhes": {
       "biography": {
@@ -458,7 +458,7 @@
       "inic": {
         "value": 25,
         "atributo": "des",
-        "outros": 8,
+        "outros": 9,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -588,7 +588,7 @@
       "perc": {
         "value": 32,
         "atributo": "sab",
-        "outros": 16,
+        "outros": 7,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -614,7 +614,7 @@
       "pont": {
         "value": 0,
         "atributo": "des",
-        "outros": 0,
+        "outros": 1,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -627,7 +627,7 @@
       "refl": {
         "value": 0,
         "atributo": "des",
-        "outros": 11,
+        "outros": 12,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -640,7 +640,7 @@
       "reli": {
         "value": 35,
         "atributo": "sab",
-        "outros": 5,
+        "outros": 10,
         "treinado": true,
         "st": false,
         "pda": true,

@@ -1,0 +1,299 @@
+[
+  {
+    "nome": "Carvarel Enfraquecido",
+    "nd": "1",
+    "tipo": "Espírito (abissal) Médio",
+    "pagina": 28,
+    "iniciativa": 4,
+    "percepcao": 2,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 16,
+    "fort": 9,
+    "ref": 7,
+    "von": 5,
+    "defesas": "imunidade a ácido e venenos, redução de dano 5, redução de fogo e frio 10",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de guerra +9 (1d12+5, x3) ou chifres +9 (2d6+5 impacto).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Marrada",
+        "acao": "Completa",
+        "texto": "O carvarel faz uma investida e ataca com seu machado de guerra e seus chifres. Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 3,
+      "int": -3,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "Atletismo +6, Intimidação +2",
+    "equipamento": "Machado de guerra cruel",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #23 - Glória à Humanidade",
+    "paginaPdf": 28,
+    "nivel": 1
+  },
+  {
+    "nome": "Carvarel fullgori",
+    "nd": "2",
+    "tipo": "Espírito (abissal) Médio",
+    "pagina": 28,
+    "iniciativa": 6,
+    "percepcao": 3,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 18,
+    "fort": 10,
+    "ref": 8,
+    "von": 2,
+    "defesas": "imunidade a ácido e venenos, redução de dano 10, resistência a magia divina +2",
+    "pv": 65,
+    "pvTexto": "65",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Machado de guerra +13 (1d12+5, x3) e chifres +13 (2d6+5 impacto).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Decepador Divino",
+        "acao": null,
+        "texto": "O machado de guerra do carvarel fullgori causa +1d6 de dano de essência contra devotos e suraggel."
+      },
+      {
+        "nome": "Marrada Fullgori",
+        "acao": "Completo",
+        "texto": "O carvarel percorre até o dobro do seu deslocamento em linha reta, golpeando todas as criaturas em seu caminho. Ele faz um teste de ataque com o machado de guerra e chifres e compara com a Defesa de cada criatura adjacente aos espaços por onde passou."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 3,
+      "con": 4,
+      "int": -3,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Atletismo +8, Intimidação +5",
+    "equipamento": "Machado de guerra cruel",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #23 - Glória à Humanidade",
+    "paginaPdf": 28,
+    "nivel": 1
+  },
+  {
+    "nome": "Cultista da Pureza Divina",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 29,
+    "iniciativa": 4,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 3,
+    "ref": 0,
+    "von": 5,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Martelo de guerra +7 (1d8+3, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Como um purista, o cultista recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 1,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Brunea, martelo de guerra",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #23 - Glória à Humanidade",
+    "paginaPdf": 29,
+    "nivel": 1
+  },
+  {
+    "nome": "Espião Purista",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 30,
+    "iniciativa": 7,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 0,
+    "ref": 11,
+    "von": 5,
+    "defesas": "evasão",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +7 (1d4+1, 19, mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+2d6."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Como um purista, o espião recebe +5 em testes de Vontade quando está seguindo as ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."
+      },
+      {
+        "nome": "Um Na Multidão",
+        "acao": null,
+        "texto": "O espião purista recebe +10 em testes de Enganação para manter seu disfarce e em testes de Vontade contra efeitos que possam revelar sua verdadeira identidade."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha comum (perde 1d12 PV, Fort CD 16 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 3,
+      "con": 2,
+      "int": 1,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Acrobacia +5, Enganação +9, Furtividade +10, Intuição +5, Investigação +5, Ladinagem +7",
+    "equipamento": "Adaga, armadura de couro, dose de peçonha comum x6, estojo de disfarces aprimorado, gazua",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #23 - Glória à Humanidade",
+    "paginaPdf": 30,
+    "nivel": 1
+  },
+  {
+    "nome": "Acólito da Pureza Divina",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 30,
+    "iniciativa": 4,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 17,
+    "fort": 7,
+    "ref": 1,
+    "von": 13,
+    "defesas": "imunidade a medo",
+    "pv": 56,
+    "pvTexto": "56",
+    "pm": 18,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Martelo de guerra +10 (1d8+5, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Como um purista, o acólito da Pureza Divina recebe +5 em testes de Vontade quando está seguindo as ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Arsenal de 3º nível (CD 16, limite de PM 3). • Arma Espiritual (Padrão, 3 PM, sustentada) Uma vez por rodada, como uma ação livre, o acólito causa 2d6 pontos de dano de impacto automaticamente a uma criatura adjacente. Se não fizer isso e sofrer um ataque corpo a corpo nesta rodada, ele pode usar uma reação para causar este dano ao atacante. • Arma Mágica (Padrão, 3 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano. • Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. • Curar Ferimentos (Padrão, 3 PM) Uma criatura adjacente cura 4d8+4 PV."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 3,
+      "int": 0,
+      "sab": 3,
+      "car": -1
+    },
+    "pericias": "Misticismo +3, Religião +6",
+    "equipamento": "Escudo leve, martelo de guerra, meia armadura, símbolo sagrado",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #23 - Glória à Humanidade",
+    "paginaPdf": 30,
+    "nivel": 1
+  },
+  {
+    "nome": "Ídolo Fullgori",
+    "nd": "1",
+    "tipo": "Espírito (fullgori) Grande",
+    "pagina": 31,
+    "iniciativa": 4,
+    "percepcao": 6,
+    "sentidos": "percepção às cegas",
+    "defesa": 22,
+    "fort": 16,
+    "ref": 4,
+    "von": 10,
+    "defesas": "imunidade a efeitos de movimento e a medo, redução de dano 10, resistência a magia divina +5",
+    "pv": 150,
+    "pvTexto": "150",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pancada x2 +14 (1d10+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Almejar o Fullgor",
+        "acao": null,
+        "texto": "Quando o ídolo fullgori faz um teste de perícia, um resultado de 19 ou mais no dado sempre é um sucesso, não importando o valor a ser alcançado."
+      },
+      {
+        "nome": "Arsenal Fullgurante",
+        "acao": "Completo",
+        "texto": "O ídolo manifesta armas douradas e golpeia todas as criaturas ao seu redor. Ele faz um único teste de ataque de pancada e compara com a Defesa de cada criatura em seu alcance. Se acertar, causa o dano do ataque +1d8 pontos de dano de essência. Recarga (movimento)."
+      },
+      {
+        "nome": "Grilhões Luminosos",
+        "acao": "Movimento",
+        "texto": "Correntes de luz doentia se enroscam em uma criatura em alcance curto, deixando-a agarrada (Ref CD 18 evita). Uma vítima agarrada pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo ou Vontade (CD 18). Uma criatura que comece seu turno agarrada por essa habilidade sofre 1d8+1 pontos de dano de essência. O ídolo pode manter até duas criaturas agarradas desta maneira."
+      },
+      {
+        "nome": "Ódio Fullgori",
+        "acao": null,
+        "texto": "O ídolo recebe +5 em testes de Vontade contra efeitos causados por não humanos e recebe +2 em rolagens de dano contra não humanos e devotos."
+      },
+      {
+        "nome": "Sinos Infinitos",
+        "acao": "Padrão",
+        "texto": "O ídolo pisoteia o chão, emitindo um som retumbante. Todas as criaturas em alcance curto sofrem 4d8+4 pontos de Habilidades Fullgori Todos os fullgori partilham as seguintes habilidades. Teofagia. Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas. Imunidades. Fullgori são imunes a acertos críticos, cansaço, metabolismo, metamorfose e paralisia. dano de essência, ficam surdas por 1d4 rodadas e atordoadas por 1 rodada (Fort CD 18 reduz o dano à metade e evita as condições). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena. Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 0,
+      "con": 6,
+      "int": -2,
+      "sab": 2,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #23 - Glória à Humanidade",
+    "paginaPdf": 31,
+    "nivel": 1
+  }
+]

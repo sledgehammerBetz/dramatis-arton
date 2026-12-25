@@ -1,0 +1,64 @@
+[
+  {
+    "nome": "Maximus Caius Terceiro",
+    "nd": "2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 32,
+    "iniciativa": 6,
+    "percepcao": 6,
+    "sentidos": "faro",
+    "defesa": 17,
+    "fort": 5,
+    "ref": 7,
+    "von": 12,
+    "defesas": "imunidade a efeitos mentais",
+    "pv": 49,
+    "pvTexto": "49",
+    "pm": 28,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Gládio +10 (1d6+5, 19/x3) e chifres +10 (1d6+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Benção do Gatuno",
+        "acao": "Livre",
+        "texto": "Uma vez por cena, Maximus pode lançar uma magia como ação livre, pagando seu custo normal."
+      },
+      {
+        "nome": "Forma de Macaco",
+        "acao": "Completa, 2 PM",
+        "texto": "Maximus se transforma em um macaco. Ele adquire tamanho minúsculo (+5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de escalar 9m. Seu equipamento desaparece (e ele perde seus benefícios) até voltar ao normal, mas suas outras estatísticas não são alteradas. A transformação dura indefinidamente, mas termina caso faça um ataque, lance uma magia ou sofra dano. e"
+      },
+      {
+        "nome": "Malandragem Divina",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando faz um teste de perícia, Maximus usa Enganação no lugar da perícia original."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Maximus lança magias como um clérigo de Hyninn de 5º nível (CD 18). • Arma Espiritual (Padrão, 4 PM) Maximus recebe +2 na Defesa e, uma vez por rodada, quando sofre um ataque corpo a corpo, pode usar uma reação para causar automaticamente 2d6 pontos de dano de corte no atacante. • Comando (Padrão, 4 PM) Maximus dá uma ordem irresistível a duas criaturas em alcance curto capazes de ouvir (Von anula). Veja Tormenta20, p.184, para possíveis efeitos. • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV."
+      },
+      {
+        "nome": "Medroso",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), Maximus fica abalado. Além disso, quando faz um teste para resistir um efeito de medo, Maximus rola dois dados e fica com o menor."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 2,
+      "int": -1,
+      "sab": 2,
+      "car": 3
+    },
+    "pericias": "Enganação +13, Furtividade +3, Religião +5",
+    "equipamento": "Couro batido, gládio, símbolo sagrado de Tauron (Hyninn)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #195",
+    "paginaPdf": 32,
+    "nivel": 2
+  }
+]

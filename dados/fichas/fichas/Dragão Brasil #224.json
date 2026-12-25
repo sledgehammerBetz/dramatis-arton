@@ -1,0 +1,106 @@
+[
+  {
+    "nome": "Autômato de Segurança",
+    "nd": "1",
+    "tipo": "Construto Médio",
+    "pagina": 82,
+    "iniciativa": 1,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 16,
+    "fort": 11,
+    "ref": 5,
+    "von": 0,
+    "defesas": "redução de dano 2",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Duas pancadas +9 (1d8+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Engrenagens Soltas",
+        "acao": null,
+        "texto": "Quando sofre um acerto crítico ou se for atingido em pontos frágeis (Defesa 21), o autômato de segurança tomba como uma pilha de sucata. Ele fica caído e vulnerável, falha automaticamente em testes de Reflexos e precisa gastar uma ação de movimento para se remontar e encerrar estes efeitos."
+      },
+      {
+        "nome": "Golpe Atordoante",
+        "acao": null,
+        "texto": "Uma criatura que sofra dano da pancada do autômato de segurança fica atordoada (Fort CD 14 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": -1,
+      "con": 3,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Pilha de sucata (vale T$ 100 para fabricar engenhocas)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #224",
+    "paginaPdf": 82,
+    "nivel": 2
+  },
+  {
+    "nome": "Sir Duncan",
+    "nd": "3",
+    "tipo": "Humano médio",
+    "pagina": 102,
+    "iniciativa": 5,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 15,
+    "ref": 9,
+    "von": 3,
+    "defesas": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +14 (2d8+12)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Carga Montada",
+        "acao": null,
+        "texto": "Quando está montado e faz uma investida, o dano de Sir Duncan aumenta em +2d6."
+      },
+      {
+        "nome": "Durão",
+        "acao": null,
+        "texto": "O primeiro dano que Sir Duncan sofre em cada rodada é reduzido à metade."
+      },
+      {
+        "nome": "Montaria",
+        "acao": null,
+        "texto": "Se estiver montado, o deslocamento de Sir Duncan muda para 12m, e ele pode fazer uma ação de movimento extra por rodada, mas apenas para se deslocar."
+      },
+      {
+        "nome": "Parceiro Egg",
+        "acao": null,
+        "texto": "Uma vez por rodada, Sir Duncan pode rolar novamente um teste de resistência ou Percepção."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 4,
+      "int": 0,
+      "sab": 2,
+      "car": 2
+    },
+    "pericias": "Cavalgar +5, Intimidação +5, Nobreza +3",
+    "equipamento": "cavalo de montaria, armadura de couro batido reforçada, espada longa, escudo pesado",
+    "tesouro": "metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #224",
+    "paginaPdf": 102,
+    "nivel": 2
+  }
+]

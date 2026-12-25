@@ -1,0 +1,814 @@
+[
+  {
+    "nome": "Arrax",
+    "nd": "6",
+    "tipo": "Monstro (dragão) Grande",
+    "pagina": 37,
+    "iniciativa": 11,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 27,
+    "fort": 18,
+    "ref": 12,
+    "von": 6,
+    "defesas": "ifortificação 25%, imunidade a fogo, redução de dano 10",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida x2 +20 (2d6+10, 19) e cauda +20 (1d12+5, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+3d6."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 12m sofrem 5d12 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 6,
+      "con": 7,
+      "int": -4,
+      "sab": 4,
+      "car": 5
+    },
+    "pericias": "Intimidação +13, Intuição +9",
+    "equipamento": "",
+    "tesouro": "2 peças de osso de dragão (CD 21 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 37,
+    "nivel": 2
+  },
+  {
+    "nome": "Asaprata",
+    "nd": "14",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 37,
+    "iniciativa": 16,
+    "percepcao": 17,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 46,
+    "fort": 28,
+    "ref": 22,
+    "von": 14,
+    "defesas": "fortificação 75%, imunidade a fogo, redução de dano 20",
+    "pv": 700,
+    "pvTexto": "700",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida x2 +39 (4d8+30, 17) e cauda +39 (2d12+20, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 38 evita."
+      },
+      {
+        "nome": "Combater em Grupo",
+        "acao": null,
+        "texto": "Contra alvos flanqueados por outro dragão Targaryen, Asaprata recebe +2 em testes de ataque corpo a corpo (para um total de +4). Além disso, se um dos dragões for Vermithor, ambos causam +3d6 pontos de dano em ataques corpo a corpo."
+      },
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+5d6."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 15m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 5,
+      "con": 9,
+      "int": -4,
+      "sab": 6,
+      "car": 9
+    },
+    "pericias": "Intimidação +20, Intuição +17",
+    "equipamento": "",
+    "tesouro": "4 peças de osso de dragão (CD 29 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 37,
+    "nivel": 2
+  },
+  {
+    "nome": "Bailalua",
+    "nd": "5",
+    "tipo": "Monstro (dragão) Grande",
+    "pagina": 38,
+    "iniciativa": 10,
+    "percepcao": 8,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 24,
+    "fort": 11,
+    "ref": 17,
+    "von": 5,
+    "defesas": "fortificação 25%, imunidade a fogo, redução de dano 10",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 27m (18q)",
+    "corpoACorpo": "Mordida x2 +17 (1d6+10, 19) e cauda +17 (1d10+4, 19)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+3d6."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 12m sofrem 4d12 pontos de dano de fogo e ficam em chamas (Ref CD 20 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 6,
+      "con": 7,
+      "int": -4,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "Intimidação +8, Intuição +8",
+    "equipamento": "",
+    "tesouro": "2 peças de osso de dragão (CD 20 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 38,
+    "nivel": 2
+  },
+  {
+    "nome": "Caraxes",
+    "nd": "15",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 39,
+    "iniciativa": 18,
+    "percepcao": 19,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 51,
+    "fort": 28,
+    "ref": 22,
+    "von": 15,
+    "defesas": "fortificação 75%, imunidade a fogo, redução de dano 20",
+    "pv": 750,
+    "pvTexto": "750",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida x2 +43 (4d8+60, 17) e cauda +43 (3d6+20 , 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 40 evita."
+      },
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+5d6."
+      },
+      {
+        "nome": "Pescoço Alongado",
+        "acao": null,
+        "texto": "Por sua estrutura física, o alcance corpo a corpo de Caraxes é de 7,5m, mesmo sendo uma criatura Enorme."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 18m sofrem 16d12 pontos de dano de fogo e ficam em chamas (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 5,
+      "con": 9,
+      "int": -4,
+      "sab": 6,
+      "car": 9
+    },
+    "pericias": "Intimidação +22, Intuição +19",
+    "equipamento": "",
+    "tesouro": "4 peças de osso de dragão (CD 30 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 39,
+    "nivel": 2
+  },
+  {
+    "nome": "Dreamfyre",
+    "nd": "14",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 39,
+    "iniciativa": 16,
+    "percepcao": 17,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 46,
+    "fort": 28,
+    "ref": 22,
+    "von": 14,
+    "defesas": "fortificação 75%, imunidade a fogo, redução de dano 20",
+    "pv": 700,
+    "pvTexto": "700",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida x2 +39 (4d8+56, 17) e cauda +39 (3d6+5, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 38 evita."
+      },
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+5d6."
+      },
+      {
+        "nome": "Sacrifício",
+        "acao": "Reação",
+        "texto": "Sempre que o cavaleiro de Dreamfyre for sofrer dano, a dragoa pode sofrer em seu lugar."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 18m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 5,
+      "con": 10,
+      "int": -4,
+      "sab": 6,
+      "car": 9
+    },
+    "pericias": "Intimidação +20, Intuição +17",
+    "equipamento": "",
+    "tesouro": "4 peças de osso de dragão (CD 29 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 39,
+    "nivel": 2
+  },
+  {
+    "nome": "Fumaresia",
+    "nd": "8",
+    "tipo": "Monstro (dragão) Grande",
+    "pagina": 40,
+    "iniciativa": 14,
+    "percepcao": 12,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 33,
+    "fort": 21,
+    "ref": 15,
+    "von": 8,
+    "defesas": "fortificação 25%, imunidade a fogo, redução de dano 10",
+    "pv": 340,
+    "pvTexto": "340",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida x2 +26 (3d6+21, 19) e cauda +26 (1d12+15, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+3d6."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 12m sofrem 7d12 pontos de dano de fogo e ficam em chamas (Ref CD 26 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 6,
+      "con": 7,
+      "int": -4,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "Intimidação +12, Intuição +12",
+    "equipamento": "",
+    "tesouro": "Padrão e 2 peças de osso de dragão (CD 23 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 40,
+    "nivel": 2
+  },
+  {
+    "nome": "Meleys",
+    "nd": "17",
+    "tipo": "Monstro (dragão) Colossal",
+    "pagina": 41,
+    "iniciativa": 19,
+    "percepcao": 20,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 55,
+    "fort": 31,
+    "ref": 17,
+    "von": 24,
+    "defesas": "imunidade a fogo, redução de dano 20, fortificação 75%, maior que a morte",
+    "pv": 1100,
+    "pvTexto": "1100",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 21m (14q)",
+    "corpoACorpo": "Mordida x2 +43 (4d8+45, 17) e cauda +43 (3d6+4, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 45 evita."
+      },
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida (teste +53)."
+      },
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+5d6."
+      },
+      {
+        "nome": "Investida Imparável",
+        "acao": "Completa",
+        "texto": "Meleys se move até o dobro do seu deslocamento, passando por qualquer criatura Grande ou menor. Criaturas em seu caminho sofrem 10d8+15 pontos de dano de corte, e são empurradas até o fim do deslocamento da dragoa além de ficarem caídas em sua frente (Ref CD 44 reduz à metade e evita o empurrão, mas não a condição caído). Recarga (movimento)."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 18m sofrem 18d12 pontos de dano de fogo e ficam em chamas (Ref CD 45 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 5,
+      "con": 10,
+      "int": -4,
+      "sab": 6,
+      "car": 9
+    },
+    "pericias": "Intimidação +23, Intuição +20",
+    "equipamento": "",
+    "tesouro": "5 peças de osso de dragão (CD 32 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 41,
+    "nivel": 2
+  },
+  {
+    "nome": "Tessarion",
+    "nd": "6",
+    "tipo": "Monstro (dragão) Grande",
+    "pagina": 41,
+    "iniciativa": 11,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 27,
+    "fort": 18,
+    "ref": 13,
+    "von": 6,
+    "defesas": "fortificação 25%, imunidade a fogo, redução de dano 10",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida x2 +20 (3d6+15, 19) e cauda +20 (1d12+20, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+3d6."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 12m sofrem 5d12 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 6,
+      "con": 7,
+      "int": -4,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "Intimidação +9, Intuição +9",
+    "equipamento": "",
+    "tesouro": "Padrão e 2 peças de osso de dragão (CD 21 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 41,
+    "nivel": 2
+  },
+  {
+    "nome": "Tyraxes",
+    "nd": "4",
+    "tipo": "Monstro (dragão) Médio",
+    "pagina": 42,
+    "iniciativa": 10,
+    "percepcao": 8,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 10,
+    "von": 5,
+    "defesas": "fortificação 25%, imunidade a fogo, redução de dano 5",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 21m (14q)",
+    "corpoACorpo": "Mordida +16 (2d6+3) e cauda +16 (1d4+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 12m sofrem 3d12 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 6,
+      "con": 7,
+      "int": -4,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "Intimidação +8, Intuição +6",
+    "equipamento": "",
+    "tesouro": "1 peça de osso de dragão (CD 19 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 42,
+    "nivel": 2
+  },
+  {
+    "nome": "Sunfyre",
+    "nd": "10",
+    "tipo": "Monstro (dragão) Grande",
+    "pagina": 42,
+    "iniciativa": 15,
+    "percepcao": 13,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 29,
+    "fort": 22,
+    "ref": 16,
+    "von": 10,
+    "defesas": "fortificação 25%, imunidade a fogo, redução de dano 10",
+    "pv": 440,
+    "pvTexto": "440",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida x2 +22 (3d6+25, 19) e cauda +22 (1d12+4, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+3d6."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 12m sofrem 10d12 pontos de dano de fogo e ficam em chamas (Ref CD 30 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 6,
+      "con": 7,
+      "int": -4,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "Intimidação +13, Intuição +13",
+    "equipamento": "",
+    "tesouro": "3 peças de osso de dragão (CD 25 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 42,
+    "nivel": 2
+  },
+  {
+    "nome": "Syrax",
+    "nd": "13",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 43,
+    "iniciativa": 15,
+    "percepcao": 16,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 44,
+    "fort": 26,
+    "ref": 20,
+    "von": 13,
+    "defesas": "fortificação 75%, imunidade a fogo, redução de dano 20",
+    "pv": 650,
+    "pvTexto": "650",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +37 (4d8+30, 18) e cauda +37 (3d6+25, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 35 evita."
+      },
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+4d6."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 15m sofrem 14d12 pontos de dano de fogo e ficam em chamas (Ref CD 35 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 5,
+      "con": 9,
+      "int": -4,
+      "sab": 6,
+      "car": 9
+    },
+    "pericias": "Intimidação +19, Intuição +16",
+    "equipamento": "",
+    "tesouro": "4 peças de osso de dragão (CD 28 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 43,
+    "nivel": 2
+  },
+  {
+    "nome": "Verminthor",
+    "nd": "14",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 43,
+    "iniciativa": 16,
+    "percepcao": 17,
+    "sentidos": "faro, percepção às cegas, visão no escuro",
+    "defesa": 46,
+    "fort": 28,
+    "ref": 22,
+    "von": 14,
+    "defesas": "fortificação 75%, redução de dano 20",
+    "pv": 700,
+    "pvTexto": "700",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida x2 +39 (4d8+62, 17) e cauda +39 (3d6+12, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 38 evita."
+      },
+      {
+        "nome": "Combater em Grupo",
+        "acao": null,
+        "texto": "Contra alvos flanqueados por outro dragão Targaryen, Vermithor recebe +2 em testes de ataque corpo a corpo (para um total de +4). Além disso, se um dos dragões for Asaprata, ambos causam +3d6 pontos de dano em ataques corpo a corpo."
+      },
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+5d6."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 18m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 5,
+      "con": 9,
+      "int": -4,
+      "sab": 6,
+      "car": 9
+    },
+    "pericias": "Intimidação +20, Intuição +17",
+    "equipamento": "",
+    "tesouro": "Padrão e 4 peças de osso de dragão (CD 29 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 43,
+    "nivel": 2
+  },
+  {
+    "nome": "Vaghar",
+    "nd": "17",
+    "tipo": "Monstro (dragão) Colossal",
+    "pagina": 44,
+    "iniciativa": 20,
+    "percepcao": 20,
+    "sentidos": "faro, percepção às cegas, visão no escuro",
+    "defesa": 53,
+    "fort": 31,
+    "ref": 25,
+    "von": 17,
+    "defesas": "fortificação 75%, maior que a morte, redução de dano 20",
+    "pv": 1050,
+    "pvTexto": "1050",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida x2 +47 (8d8+35, 17) e cauda +47 (4d6+30, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 45 evita."
+      },
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida (teste +53)."
+      },
+      {
+        "nome": "Vhagar Engolir",
+        "acao": "Padrão",
+        "texto": "No início de cada um dos turnos de Vhagar, a criatura engolida sofre 6d12+41 pontos de dano de impacto mais 6d12+41 pontos de dano de fogo. Ela pode escapar causando um total de 125 pontos de dano a ela (Defesa 20, redução de dano 10)."
+      },
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+5d6."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 18m sofrem 18d12 pontos de dano de fogo e ficam em chamas (Ref CD 45 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 11,
+      "des": 6,
+      "con": 9,
+      "int": -4,
+      "sab": 6,
+      "car": 9
+    },
+    "pericias": "Intimidação +23, Intuição +20",
+    "equipamento": "",
+    "tesouro": "8 peças de osso de dragão (CD 32 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 44,
+    "nivel": 2
+  },
+  {
+    "nome": "Vermax",
+    "nd": "4",
+    "tipo": "Monstro (dragão) Grande",
+    "pagina": 45,
+    "iniciativa": 8,
+    "percepcao": 8,
+    "sentidos": "faro, percepção às cegas, visão no escuro",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 10,
+    "von": 4,
+    "defesas": "fortificação 25%, redução de dano 10",
+    "pv": 130,
+    "pvTexto": "130",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida x2 +16 (2d6+3) e cauda +16 (1d4+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Investida de Valíria",
+        "acao": null,
+        "texto": "+3d6."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 12m sofrem 3d12 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 6,
+      "con": 7,
+      "int": -4,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "Intimidação +8, Intuição +8",
+    "equipamento": "",
+    "tesouro": "Padrão e 2 peças de osso de dragão (CD 19 para extrair, cada peça equivale a um couro de dragão, Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 45,
+    "nivel": 2
+  },
+  {
+    "nome": "Dracnídea Cáustica",
+    "nd": "1",
+    "tipo": "Monstro Grande",
+    "pagina": 73,
+    "iniciativa": 6,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 16,
+    "fort": 5,
+    "ref": 11,
+    "von": 0,
+    "defesas": "imunidade a ácido, flanquear, paralisia, surpreendido e à magia Teia",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalar 12m (8q)",
+    "corpoACorpo": "Mordida +9 (2d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Tece-Ácido",
+        "acao": "Padrão",
+        "texto": "A dracnídea dispara uma teia de ácido em uma área de 3m de lado em alcance curto. Criaturas na área sofrem 1d6 pontos de dano de ácido e ficam enredadas (Ref CD 14 reduz o dano à metade e evita a condição). Enquanto estiverem enredadas, sofrem mais 1d6 de dano de ácido no início do turno da dracnídea. Uma criatura pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20) ou cortando a teia (cada espaço de 1,5m de teia tem 15 PV e RD 5). A dracnídea também pode usar a teia para cobrir uma área quadrada de 6m de lado. Uma criatura que entre na área fica enredada e uma criatura que comece seu turno na área sofre 1d6 pontos de dano de ácido. A dracnídea pode andar na própria teia sem se enredar. Ela percebe automaticamente qualquer criatura em sua teia, como se tivesse percepção às cegas."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 4,
+      "con": 2,
+      "int": -5,
+      "sab": 0,
+      "car": -4
+    },
+    "pericias": "Furtividade +9",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 73,
+    "nivel": 2
+  },
+  {
+    "nome": "A Besta da Floresta",
+    "nd": "2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 73,
+    "iniciativa": 5,
+    "percepcao": 6,
+    "sentidos": "faro",
+    "defesa": 17,
+    "fort": 7,
+    "ref": 2,
+    "von": 13,
+    "defesas": "",
+    "pv": 65,
+    "pvTexto": "65",
+    "pm": 11,
+    "deslocamento": "9m (6q), sem redução por terreno difícil",
+    "corpoACorpo": "Ataque desarmado +12 (1d4+3) e chifre +12 (1d6+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Forma Monstruosa",
+        "acao": "Completa, 3 PM",
+        "texto": "A Besta da Floresta assume a forma de uma fera. Ela recebe Força +3, +2 na Defesa e um ataque corpo a corpo adicional de garra +12 (1d8+3). Nessa forma, ele não pode falar, empunhar itens ou lançar magias. e Voz dos Monstros A Besta está sempre sob efeito da magia Voz Divina, apenas para falar com monstros. e Magias Como um druida de Megalokk de 2º nível (CD 18). • Amedrontar (Padrão, 1 PM) Um animal ou humanoide em alcance curto fica apavorado por 1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Armamento da Natureza (Movimento, 1 PM) O ataque de chifre da Besta se torna mágico e seu dano muda para 1d8+3."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 2,
+      "int": -2,
+      "sab": 3,
+      "car": -1
+    },
+    "pericias": "Adestramento + 4, Atletismo +6, Furtividade +7, Sobrevivência +8",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #207",
+    "paginaPdf": 73,
+    "nivel": 2
+  }
+]

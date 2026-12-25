@@ -1,4 +1,4 @@
-// Gera dist/bestiario-de-arton-<versão>.zip com o que o Foundry precisa
+// Gera dist/dramatis-arton-<versão>.zip com o que o Foundry precisa
 // (module.json, README, CHANGELOG, CREDITOS, assets/ e packs/). Rode npm run build antes.
 import fs from "node:fs";
 import path from "node:path";
@@ -11,7 +11,7 @@ fs.mkdirSync(dist, { recursive: true });
 const out = path.join(dist, `${MODULE_ID}-${version}.zip`);
 const zip = archiver("zip", { zlib: { level: 9 } });
 zip.pipe(fs.createWriteStream(out));
-for (const f of ["module.json", "README.md", "CHANGELOG.md", "CREDITOS.md"]) {
+for (const f of ["module.json", "README.md", "CHANGELOG.md", "CREDITOS.md", "LICENSE"]) {
   if (fs.existsSync(path.join(ROOT, f))) zip.file(path.join(ROOT, f), { name: `${MODULE_ID}/${f}` });
 }
 for (const d of ["assets", "packs"]) {

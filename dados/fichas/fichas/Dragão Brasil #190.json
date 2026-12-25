@@ -1,0 +1,237 @@
+[
+  {
+    "nome": "Ngarka",
+    "nd": "1",
+    "tipo": "Humanoide (bugbear) Médio",
+    "pagina": 38,
+    "iniciativa": 4,
+    "percepcao": 3,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 16,
+    "fort": 11,
+    "ref": 4,
+    "von": 0,
+    "defesas": "resistência a medo +2",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Montante +9 (3d6+5, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Êxtase no Medo",
+        "acao": null,
+        "texto": "Ngarka sofre metade do dano de criaturas sob algum efeito de medo."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 3,
+      "int": -1,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +7, Furtividade +4, Intimidação +7",
+    "equipamento": "Bálsamo restaurador x2, couraça, montante aumentada",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #190",
+    "paginaPdf": 38,
+    "nivel": 2
+  },
+  {
+    "nome": "Greng",
+    "nd": "1",
+    "tipo": "Humanoide (hobgoblin) Médio",
+    "pagina": 38,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "sentidos",
+    "defesa": 12,
+    "fort": 7,
+    "ref": null,
+    "von": 9,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 22,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada curta +4 (1d6+2, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Greng lança magias como um arcanista de 3º nível (CD 16). • Adaga Mental (Padrão, 3 PM) Uma criatura em alcance curto sofre 3d6 pontos de dano psíquico e fica atordoada por uma rodada (Vontade reduz o dano à metade e evita a condição). Uma criatura só pode ficar atordoada por essa magia uma vez por cena. • Amedrontar (Padrão, 3 PM) Um humanoide em alcance curto fica apavorado por 1d4+1 rodadas, e depois abalado pela cena (Vontade muda para abalado por 1d4 rodadas). • Armadura Arcana (Reação, 2 PM) Quando sofre um ataque, Greng recebe +5 na Defesa contra esse ataque."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 2,
+      "int": 4,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Espada curta, essência de mana x3, grimório (com as magias acima e mais três de 1º círculo à escolha do mestre)",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #190",
+    "paginaPdf": 38,
+    "nivel": 2
+  },
+  {
+    "nome": "Guardião Espectral",
+    "nd": "3",
+    "tipo": "Espírito Médio",
+    "pagina": 38,
+    "iniciativa": 4,
+    "percepcao": 3,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 21,
+    "fort": 9,
+    "ref": 3,
+    "von": 15,
+    "defesas": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Relíquia Fantasmagórica +14 (3d6+12 corte, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Entre Planos",
+        "acao": "Movimento",
+        "texto": "O guardião se torna incorpóreo. Caso sofra dano por algum efeito mágico, deixa de ser incorpóreo. Recarga (sofrer dano mundano)."
+      },
+      {
+        "nome": "Relíquia Fantasmagórica",
+        "acao": null,
+        "texto": "A lâmina projetada da antiga relíquia é capaz de causar dano contra inimigos incorpóreos quando o guardião está em sua forma física, e contra criaturas físicas quando ele está na forma incorpórea.e"
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 2,
+      "con": 2,
+      "int": -1,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #190",
+    "paginaPdf": 38,
+    "nivel": 2
+  },
+  {
+    "nome": "Lester, alquimista de guerra",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 38,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 7,
+    "ref": 11,
+    "von": 0,
+    "defesas": "",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 0,
+    "deslocamento": "",
+    "corpoACorpo": "",
+    "aDistancia": "Besta leve +5 (1d8, 19).",
+    "habilidades": [
+      {
+        "nome": "Alquimista Veterano",
+        "acao": null,
+        "texto": "Todos os itens alquímicos usados por Lester têm CD 16 para resistir e ele aplica bálsamos res tauradores com uma ação de movimento, em vez de uma ação completa."
+      },
+      {
+        "nome": "Granadas Arcanas",
+        "acao": "Movimento",
+        "texto": "Lester arremessa uma de suas granadas em alcance curto, causando o efeito abaixo a partir do ponto que ela atinge (CD 16 para resistir).e • Área Escorregadia. A granada cobre um quadrado de 3m, e as criaturas na área caem (Reflexos evita). Nas rodadas seguintes, criaturas que tentem se movimentar pela área devem fazer um teste de Acrobacia para equilíbrio (CD 15). • Explosão de Chamas. Cria um cone de 6m; criaturas na área sofrem 3d6 pontos de dano de fogo e ficam em chamas (Reflexos reduz o dano à metade e evita a condição). • Leque Cromático. Um cone de 4,5m surge, deixando ani mais e humanoides no interior atordoados por 1 rodada e ofuscados e vulneráveis pela cena (Vontade anula o atordoamento). Uma criatura só pode ser atordoada dessa forma uma vez por cena. • Névoa. Uma nuvem verde cáustica e espessa, com 6m de raio e 6m de altura, faz com que criaturas a até 1,5m tenham camuflagem leve e criaturas a partir de 3m tenham camuflagem total. Além disso, todas as criaturas no interior sofrem 2d4 pontos de dano de ácido. • Ódio Puro. Lester recebe +5 em Vontade quando está seguindo ordens de um purista com ND maior e +2 em rolagens de dano contra humanoides não humanos."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 1,
+      "int": 4,
+      "sab": -1,
+      "car": 1
+    },
+    "pericias": "Enganação +5, Misticismo +8, Ofício (Alquimia) +8",
+    "equipamento": "Ácido x2, bálsamo restaurador x4, bandoleira de poções, besta leve, fogo alquímico x2, máscara de boticário aprimorada (fornece +2 em Fortitude), pó do desapareci mento x2 e virotes x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #190",
+    "paginaPdf": 38,
+    "nivel": 2
+  },
+  {
+    "nome": "Ahlotrak",
+    "nd": "13",
+    "tipo": "Monstro Médio",
+    "pagina": 39,
+    "iniciativa": 25,
+    "percepcao": 29,
+    "sentidos": "visão no escuro",
+    "defesa": 43,
+    "fort": 15,
+    "ref": 25,
+    "von": 21,
+    "defesas": "imune a efeitos mentais, de metabolismo e de metamorfose",
+    "pv": 649,
+    "pvTexto": "649",
+    "pm": 0,
+    "deslocamento": "13,5m (9q), escalada 9m, natação 9m",
+    "corpoACorpo": "Pancada x2 +39 (5d10+13, 19) e cauda espinhosa +35 (7d12+13 impacto, x3, mais 4d8 ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Anatomia Amórfica",
+        "acao": "livre",
+        "texto": "A estrutura do corpo do ahlotrak pode se alterar conforme sua vontade. Ele alterar seu tamanho entre Pequeno e Grande e passar através das menores frestas como se fosse líquido. A criatura muitas vezes evita fazê-lo porque deixa suas roupas para trás; apenas a cartola permanece, não importa a forma assumida."
+      },
+      {
+        "nome": "Armamento Amórfico",
+        "acao": null,
+        "texto": "Como uma ação de movimento, o ahlotrak pode trocar o dano de sua pancada para corte, perfuração, fogo, frio, eletricidade ou ácido. Esse armamento é sempre um pouco esdrúxulo, com os punhos da criatura assumindo a forma de um cogumelo fluorescente ácido, ou um ferro quente de marcar com formato de coração."
+      },
+      {
+        "nome": "Cartola Dimensional",
+        "acao": null,
+        "texto": "O ahlotrak pode usar sua cartola como uma mochila de carga."
+      },
+      {
+        "nome": "Elegância Fascinante",
+        "acao": null,
+        "texto": "O porte, a postura e a eloquência do ahlotrak são fascinantes. Quando o ahlotrak termina um turno sem realizar uma ação rude (como fazer um ataque), todas as criaturas em alcance médio ficam fascinadas (Vontade CD 35 evita) e a criatura fica imune a essa habilidade por 1d3 horas. Uma vítima fascinada permanece assim até o fim da cena ou até que o ahlotrak faça alguma coisa rude (como fazer um ataque)."
+      }
+    ],
+    "atributos": {
+      "for": 9,
+      "des": 5,
+      "con": 7,
+      "int": 3,
+      "sab": 3,
+      "car": 7
+    },
+    "pericias": "Acrobacia +15, Diplomacia +27, Nobreza +13",
+    "equipamento": "",
+    "tesouro": "Cartola amaldiçoada",
+    "avisos": [],
+    "fonte": "Dragão Brasil #190",
+    "paginaPdf": 39,
+    "nivel": 2
+  }
+]

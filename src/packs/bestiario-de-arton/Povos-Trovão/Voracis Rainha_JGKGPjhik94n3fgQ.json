@@ -8,37 +8,37 @@
       "for": {
         "value": 0,
         "bonus": 0,
-        "base": 1,
+        "base": 3,
         "racial": 0
       },
       "des": {
         "value": 0,
         "bonus": 0,
-        "base": 4,
+        "base": 7,
         "racial": 0
       },
       "con": {
         "value": 0,
         "bonus": 0,
-        "base": 0,
+        "base": 3,
         "racial": 0
       },
       "int": {
         "value": 0,
         "bonus": 0,
-        "base": 0,
+        "base": -1,
         "racial": 0
       },
       "sab": {
         "value": 0,
         "bonus": 0,
-        "base": 0,
+        "base": 2,
         "racial": 0
       },
       "car": {
         "value": 0,
         "bonus": 0,
-        "base": 0,
+        "base": 1,
         "racial": 0
       }
     },
@@ -66,7 +66,7 @@
         "hover": false
       },
       "defesa": {
-        "base": 37,
+        "base": 34,
         "value": 10,
         "outros": 0,
         "atributo": "des",
@@ -325,7 +325,7 @@
       "atle": {
         "value": 12,
         "atributo": "for",
-        "outros": 2,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -416,7 +416,7 @@
       "fort": {
         "value": 0,
         "atributo": "con",
-        "outros": 13,
+        "outros": 10,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -429,7 +429,7 @@
       "furt": {
         "value": 16,
         "atributo": "des",
-        "outros": 3,
+        "outros": 0,
         "treinado": true,
         "st": true,
         "pda": false,
@@ -455,7 +455,7 @@
       "inic": {
         "value": 16,
         "atributo": "des",
-        "outros": 3,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -468,7 +468,7 @@
       "inti": {
         "value": 10,
         "atributo": "car",
-        "outros": 1,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -533,7 +533,7 @@
       "luta": {
         "value": 0,
         "atributo": "for",
-        "outros": 24,
+        "outros": 22,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -585,7 +585,7 @@
       "perc": {
         "value": 11,
         "atributo": "sab",
-        "outros": 2,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -611,7 +611,7 @@
       "pont": {
         "value": 0,
         "atributo": "des",
-        "outros": 0,
+        "outros": -3,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -624,7 +624,7 @@
       "refl": {
         "value": 0,
         "atributo": "des",
-        "outros": 15,
+        "outros": 12,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -650,7 +650,7 @@
       "sobr": {
         "value": 0,
         "atributo": "sab",
-        "outros": 4,
+        "outros": 2,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -663,7 +663,7 @@
       "vont": {
         "value": 0,
         "atributo": "sab",
-        "outros": 6,
+        "outros": 4,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -905,7 +905,7 @@
           }
         ],
         "criticoM": 20,
-        "criticoX": 2,
+        "criticoX": 3,
         "alcance": "",
         "tipoUso": "sim",
         "propriedades": {

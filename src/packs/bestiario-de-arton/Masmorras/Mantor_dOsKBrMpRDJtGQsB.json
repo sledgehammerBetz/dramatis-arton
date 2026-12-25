@@ -61,7 +61,7 @@
         "climb": 0,
         "fly": 18,
         "swim": 0,
-        "walk": 9,
+        "walk": 0,
         "unit": "m",
         "hover": false
       },
@@ -427,7 +427,7 @@
       "furt": {
         "value": 11,
         "atributo": "des",
-        "outros": 2,
+        "outros": 4,
         "treinado": true,
         "st": true,
         "pda": false,
@@ -873,7 +873,7 @@
                 ""
               ],
               [
-                "+10",
+                "+11",
                 "",
                 ""
               ]
@@ -1012,7 +1012,7 @@
                 ""
               ],
               [
-                "+10",
+                "+11",
                 "",
                 ""
               ]

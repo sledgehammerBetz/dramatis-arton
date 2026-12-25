@@ -1,0 +1,63 @@
+# Gera a versão do módulo quando uma tag vX.Y.Z é enviada ou uma Release é publicada no site.
+# Compila src/packs -> packs, monta module.zip e publica a Release com module.json e module.zip.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+      - run: npm run check
+      - run: npm run build
+
+      - name: Conferir versão da tag x module.json
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          VER=$(node -p "require('./module.json').version")
+          if [ "$TAG" != "$VER" ]; then
+            echo "A tag é v$TAG, mas o module.json diz $VER. Corrija um dos dois."; exit 1
+          fi
+
+      - name: Apontar os links para este repositório e esta versão
+        run: |
+          node -e '
+            const fs = require("fs");
+            const m = JSON.parse(fs.readFileSync("module.json", "utf8"));
+            const repo = `https://github.com/${process.env.GITHUB_REPOSITORY}`;
+            m.url = repo;
+            m.bugs = `${repo}/issues`;
+            m.manifest = `${repo}/releases/latest/download/module.json`;
+            m.download = `${repo}/releases/download/${process.env.GITHUB_REF_NAME}/module.zip`;
+            fs.writeFileSync("module.json", JSON.stringify(m, null, 2) + "\n");
+          '
+
+      - run: npm run zip
+      - run: cp dist/dramatis-arton-*.zip module.zip
+
+      - name: Publicar a Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" module.json module.zip --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" module.json module.zip \
+              --title "Dramatis Arton $GITHUB_REF_NAME" \
+              --notes "Veja o CHANGELOG.md para as mudanças desta versão."
+          fi

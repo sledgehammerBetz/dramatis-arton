@@ -416,7 +416,7 @@
       "enga": {
         "value": 9,
         "atributo": "car",
-        "outros": 2,
+        "outros": 0,
         "treinado": true,
         "st": false,
         "pda": false,
@@ -598,7 +598,7 @@
       "perc": {
         "value": 6,
         "atributo": "sab",
-        "outros": 0,
+        "outros": 1,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -1077,7 +1077,7 @@
                 ""
               ],
               [
-                "+12",
+                "+14",
                 ""
               ]
             ],
@@ -1221,7 +1221,7 @@
                 ""
               ],
               [
-                "+12",
+                "+14",
                 ""
               ]
             ],

@@ -1,0 +1,148 @@
+[
+  {
+    "nome": "Bárbaro Púrpura",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 24,
+    "iniciativa": 3,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 12,
+    "ref": 7,
+    "von": 3,
+    "defesas": "",
+    "pv": 21,
+    "pvTexto": "21",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de guerra +14 (2d12+8, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Fúria Púrpura",
+        "acao": "Movimento",
+        "texto": "O bárbaro púrpura recebe 10 PV temporários e +2 em testes de ataque e rolagens de dano até o final da cena. Se passar uma rodada sem fazer um ataque ou ser alvo de uma habilidade ofensiva, a fúria se encerra. Recarga (fazer um acerto crítico)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 2,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Sobrevivência +7",
+    "equipamento": "Gibão de peles, machado de guerra",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #08 - Águas Turvas",
+    "paginaPdf": 24,
+    "nivel": 1
+  },
+  {
+    "nome": "Capitão tabalinn",
+    "nd": "8",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 25,
+    "iniciativa": 12,
+    "percepcao": 8,
+    "sentidos": "(+10 no subterrâneo), visão no escuro",
+    "defesa": 31,
+    "fort": 20,
+    "ref": 14,
+    "von": 7,
+    "defesas": "",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machadinha x2 +26 (3d8+20, x4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Coragem Ribeirinha",
+        "acao": null,
+        "texto": "Quando Tabalinn faz um acerto crítico ou reduz um inimigo a 0 PV, ele recebe 20 PV temporários, além de +2 em seus testes de ataque e rolagens de dano até o fim da cena."
+      },
+      {
+        "nome": "Investida Acrobática",
+        "acao": "Completa",
+        "texto": "Tabalinn faz uma investida. Ele não precisa se mover em linha reta e pode fazer seus dois ataques de machadinha contra o alvo. Como parte dessa investida, ele faz um teste oposto de Acrobacia contra Reflexos do alvo. Se passar, Tabalinn recebe +5 na rolagem de dano de cada ataque dessa investida."
+      },
+      {
+        "nome": "Mestre das Águas",
+        "acao": null,
+        "texto": "Taballin pode escolher 10 em testes de Pilotagem independente da situação."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 4,
+      "con": 4,
+      "int": 0,
+      "sab": 0,
+      "car": 3
+    },
+    "pericias": "Acrobacia +12, Diplomacia +11, Intimidação +10, Pilotagem +12",
+    "equipamento": "Armadura de couro reforçada ajustada, machadinhas de adamante maciça x2",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #08 - Águas Turvas",
+    "paginaPdf": 25,
+    "nivel": 1
+  },
+  {
+    "nome": "Veskaranda",
+    "nd": "6",
+    "tipo": "Humanoide (meio-orc) Médio",
+    "pagina": 28,
+    "iniciativa": 6,
+    "percepcao": 4,
+    "sentidos": "(+6 no subterrâneo), visão no escuro",
+    "defesa": 26,
+    "fort": 19,
+    "ref": 10,
+    "von": 7,
+    "defesas": "",
+    "pv": 250,
+    "pvTexto": "250",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa x2 +20 (2d8+14, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Veskaranda causa 3d6 pontos de dano extra."
+      },
+      {
+        "nome": "Cutucar Vespeiro",
+        "acao": "Padrão",
+        "texto": "Veskaranda grita ordens para seus aliados em alcance médio. Eles recebem +5 em testes de ataque e +1d10 de dano por 1 rodada."
+      },
+      {
+        "nome": "Ferrão da Vespa",
+        "acao": "Reação",
+        "texto": "Quando Veskaranda acerta um ataque furtivo, o alvo fica enjoado por 1 rodada (Fort CD 22 evita). Recarga (usar Cutucar Vespeiro)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 4,
+      "int": 1,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Conhecimento +7, Intimidação +7, Guerra +7, Sobrevivência +8",
+    "equipamento": "Couraça, espada longa",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #08 - Águas Turvas",
+    "paginaPdf": 28,
+    "nivel": 1
+  }
+]
