@@ -110,7 +110,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 205,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #08 - Águas Turvas",
@@ -141,7 +141,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Acólito",
@@ -183,7 +183,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 56,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Acólito de Kally",
@@ -205,7 +205,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 495,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Açucena de Allihanna",
@@ -216,10 +216,10 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 147,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Açucena de kallyadranoch",
+   "nome": "Açucena de Kallyadranoch",
    "nd": "12",
    "tipo": "Monstro (kallyanach) Médio",
    "fonte": "Revista T20 #12 - A Casa Oculta",
@@ -227,7 +227,7 @@
    "nivel": 1,
    "defesa": 40,
    "pv": 607,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Adramalek, Cardeal da Dominação",
@@ -291,7 +291,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Água-viva",
@@ -335,7 +335,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 370,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ahlotrak",
@@ -368,7 +368,7 @@
    "nivel": 1,
    "defesa": 40,
    "pv": 455,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Al-khab, o Guardião de Azgher",
@@ -390,10 +390,10 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 500,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Alcaide de valkaria",
+   "nome": "Alcaide de Valkaria",
    "nd": "4",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - Guia de NPCs",
@@ -533,10 +533,10 @@
    "nivel": 1,
    "defesa": 40,
    "pv": 455,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Alto sacerdote",
+   "nome": "Alto Sacerdote",
    "nd": "9",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - Guia de NPCs",
@@ -597,7 +597,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 145,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #08 - Águas Turvas",
@@ -655,7 +655,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 24,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Amazona de Pedra",
@@ -666,7 +666,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 100,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ameaça Malboro",
@@ -721,7 +721,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 550,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Anaconda",
@@ -777,7 +777,7 @@
    "noModulo": false
   },
   {
-   "nome": "Anão veterano",
+   "nome": "Anão Veterano",
    "nd": "2",
    "tipo": "Humanoide (anão) Médio",
    "fonte": "T20 - Coração de Rubi",
@@ -1120,7 +1120,7 @@
    ]
   },
   {
-   "nome": "Ária /Aranzirius",
+   "nome": "Ária/Aranzirius",
    "nd": "8",
    "tipo": "Monstro (dragão) Médio",
    "fonte": "Revista T20 #09 - O Último Sorriso",
@@ -1128,7 +1128,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 320,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #08 - Águas Turvas",
@@ -1225,7 +1225,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 60,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Arqueiro de Glórienn",
@@ -1261,7 +1261,7 @@
    "noModulo": true
   },
   {
-   "nome": "Arquemis-a",
+   "nome": "Arquemis-A",
    "nd": "15",
    "tipo": "Construto Colossal",
    "fonte": "T20 - Guerra Artoniana",
@@ -1269,7 +1269,7 @@
    "nivel": 1,
    "defesa": 49,
    "pv": 815,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Arquemis-B",
@@ -1408,7 +1408,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 230,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aspecto da Divina Serpente",
@@ -1593,7 +1593,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 550,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Assassino Espinha",
@@ -1604,7 +1604,7 @@
    "nivel": 1,
    "defesa": 46,
    "pv": 390,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Assassino Putrefato",
@@ -1690,7 +1690,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 120,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Aharadak",
@@ -1717,7 +1717,7 @@
    "mesmoNome": 2
   },
   {
-   "nome": "Avatar de allihanna",
+   "nome": "Avatar de Allihanna",
    "nd": "20",
    "tipo": "Espírito Enorme",
    "fonte": "T20 - Deuses de Arton",
@@ -1728,7 +1728,7 @@
    "noModulo": false
   },
   {
-   "nome": "Avatar de arsenal",
+   "nome": "Avatar de Arsenal",
    "nd": "18",
    "tipo": "Espirito Médio",
    "fonte": "T20 - Deuses de Arton",
@@ -1848,7 +1848,7 @@
    "nivel": 1,
    "defesa": 61,
    "pv": 4777,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -1860,7 +1860,7 @@
    "nivel": 1,
    "defesa": 60,
    "pv": 1111,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -2207,7 +2207,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 150,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bando de Deinonicos",
@@ -2263,7 +2263,7 @@
    "noModulo": false
   },
   {
-   "nome": "Bando de mestres assassinos",
+   "nome": "Bando de Mestres Assassinos",
    "nd": "14",
    "tipo": "Humanoide (elfo) Grande",
    "fonte": "Revista T20 #16 - Coroa de Fogo",
@@ -2271,7 +2271,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 490,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bando de Pamgras",
@@ -2304,7 +2304,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 60,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bando de Vermes do Pântano",
@@ -2315,7 +2315,7 @@
    "nivel": 1,
    "defesa": 52,
    "pv": 160,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bando Desesperado",
@@ -2386,7 +2386,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 180,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bandoleiro",
@@ -2461,7 +2461,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 21,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Barcaça de Mercadores Rancorosos",
@@ -2596,7 +2596,7 @@
    "nivel": 1,
    "defesa": 66,
    "pv": 2400,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Beluhga, a Dragoa-Rainha do Gelo e da Luz",
@@ -2607,7 +2607,7 @@
    "nivel": 1,
    "defesa": 68,
    "pv": 4000,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Beluhga, a Voz de Kallyadranoch",
@@ -2618,7 +2618,7 @@
    "nivel": 1,
    "defesa": 71,
    "pv": 4000,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Benthos",
@@ -2640,7 +2640,7 @@
    "nivel": 1,
    "defesa": 66,
    "pv": 3200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ber-baram",
@@ -2841,7 +2841,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 70,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bossk/Vassk",
@@ -2852,7 +2852,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 75,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bovino Ensandecido",
@@ -3070,7 +3070,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 65,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Caçador Capanga",
@@ -3369,7 +3369,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 77,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Capanga",
@@ -3427,7 +3427,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 12,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Capanga de Elite",
@@ -3438,7 +3438,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 72,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Capanga Minotauro",
@@ -3452,7 +3452,7 @@
    "noModulo": true
   },
   {
-   "nome": "Capanga sszzaazita",
+   "nome": "Capanga Sszzaazita",
    "nd": "1/4",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - A Libertação de Valkaria",
@@ -3604,7 +3604,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 410,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Capitão Mercenário",
@@ -3649,7 +3649,7 @@
    "noModulo": false
   },
   {
-   "nome": "Capitão tabalinn",
+   "nome": "Capitão Tabalinn",
    "nd": "8",
    "tipo": "Humanoide (anão) Médio",
    "fonte": "Revista T20 #08 - Águas Turvas",
@@ -3657,7 +3657,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 360,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #09 - O Último Sorriso",
@@ -3815,7 +3815,7 @@
    "noModulo": false
   },
   {
-   "nome": "Cardume de mega-selakos",
+   "nome": "Cardume de Mega-selakos",
    "nd": "18",
    "tipo": "Animal Colossal",
    "fonte": "Revista T20 #18 - Das Nuvens Para o Mar",
@@ -3823,7 +3823,7 @@
    "nivel": 1,
    "defesa": 51,
    "pv": 630,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cardume de Selakos",
@@ -3982,10 +3982,10 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 30,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Carvarel fullgori",
+   "nome": "Carvarel Fullgori",
    "nd": "2",
    "tipo": "Espírito (abissal) Médio",
    "fonte": "Revista T20 #23 - Glória à Humanidade",
@@ -3993,7 +3993,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 65,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cascavel",
@@ -4016,7 +4016,7 @@
    ]
   },
   {
-   "nome": "Cassiella fullgori",
+   "nome": "Cassiella Fullgori",
    "nd": "8",
    "tipo": "Espírito (fullgori) Médio",
    "fonte": "Revista T20 #27 - Dia e Noite",
@@ -4024,10 +4024,10 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Cassiella semi-fullgori",
+   "nome": "Cassiella Semi-Fullgori",
    "nd": "7",
    "tipo": "Espírito (suraggel) Médio",
    "fonte": "Revista T20 #27 - Dia e Noite",
@@ -4035,7 +4035,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Castelão",
@@ -4126,7 +4126,7 @@
    "noModulo": false
   },
   {
-   "nome": "Cavaleiro da Luz, veterano",
+   "nome": "Cavaleiro da Luz, Veterano",
    "nd": "9",
    "tipo": "Humano 18, Médio",
    "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -4165,7 +4165,7 @@
    "nivel": 1,
    "defesa": 35,
    "pv": 250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cavaleiro de Serpe",
@@ -4176,7 +4176,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 190,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cavaleiro Desonrado",
@@ -4240,7 +4240,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 100,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
@@ -4455,7 +4455,7 @@
    "noModulo": true
   },
   {
-   "nome": "Centauro combatente",
+   "nome": "Centauro Combatente",
    "nd": "1",
    "tipo": "Humanoide (centauro) Grande",
    "fonte": "T20 - Livro Básico",
@@ -4646,7 +4646,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cerianthar",
@@ -4668,7 +4668,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 60,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Chacal",
@@ -4861,7 +4861,7 @@
    "nivel": 1,
    "defesa": 12,
    "pv": 8,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cidney",
@@ -4897,7 +4897,7 @@
    "noModulo": false
   },
   {
-   "nome": "Clériga de kallyadranoch",
+   "nome": "Clériga de Kallyadranoch",
    "nd": "8",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "Revista T20 #10 - Castelo Escarlate",
@@ -4905,7 +4905,7 @@
    "nivel": 1,
    "defesa": 29,
    "pv": 224,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #11 - Bruma Ardente",
@@ -4936,7 +4936,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 49,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Clérigo de Kally",
@@ -5150,7 +5150,7 @@
    "mesmoNome": 2
   },
   {
-   "nome": "Concílio forjador",
+   "nome": "Concílio Forjador",
    "nd": "13",
    "tipo": "Humanoide (humano) Grande",
    "fonte": "T20 - Ameaças de Arton",
@@ -5191,7 +5191,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 1200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Constritora Arenosa",
@@ -5310,7 +5310,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 360,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Coronel Henrik Zuraw",
@@ -5321,7 +5321,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 440,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Coronel Reggar Wortric",
@@ -5332,10 +5332,10 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 330,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Corrente animada",
+   "nome": "Corrente Animada",
    "nd": "1",
    "tipo": "Construto Pequeno",
    "fonte": "T20 - A Libertação de Valkaria",
@@ -5418,7 +5418,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 700,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2,
    "substitui": [
     {
@@ -5439,7 +5439,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 600,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -5495,7 +5495,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 6,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Crocodilo",
@@ -5537,7 +5537,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 6,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cultista da Pureza Divina",
@@ -5548,7 +5548,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 6,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cultista de Castaria",
@@ -5570,7 +5570,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 6,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cultista de Sszzaas",
@@ -5944,7 +5944,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 5,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Defensor Rochoso",
@@ -6013,7 +6013,7 @@
    "noModulo": false
   },
   {
-   "nome": "Dennis stramm",
+   "nome": "Dennis Stramm",
    "nd": "7",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "Revista T20 #06 - Promessas Sopradas na Brisa",
@@ -6021,7 +6021,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Destruidor Vulcânico",
@@ -6171,7 +6171,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 540,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Dillan",
@@ -6364,7 +6364,7 @@
    ]
   },
   {
-   "nome": "Dragão Adulto da tirania",
+   "nome": "Dragão Adulto da Tirania",
    "nd": "11",
    "tipo": "Monstro (dragão) Enorme",
    "fonte": "T20 - Ameaças de Arton",
@@ -6620,7 +6620,7 @@
    "noModulo": true
   },
   {
-   "nome": "Dragão venerável da ruína",
+   "nome": "Dragão Venerável da Ruína",
    "nd": "15",
    "tipo": "Monstro (dragão) Enorme",
    "fonte": "Revista T20 #18 - Das Nuvens Para o Mar",
@@ -6628,7 +6628,7 @@
    "nivel": 1,
    "defesa": 51,
    "pv": 760,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Dragão Venerável do Gelo",
@@ -6639,10 +6639,10 @@
    "nivel": 1,
    "defesa": 52,
    "pv": 820,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Dragão Venerável dos recifes",
+   "nome": "Dragão Venerável dos Recifes",
    "nd": "15",
    "tipo": "Monstro (dragão) Enorme",
    "fonte": "T20 - Ameaças de Arton",
@@ -6792,7 +6792,7 @@
    "noModulo": true
   },
   {
-   "nome": "Duende maior",
+   "nome": "Duende Maior",
    "nd": "5",
    "tipo": "Espírito Médio",
    "fonte": "T20 - Deuses de Arton",
@@ -6803,7 +6803,7 @@
    "noModulo": false
   },
   {
-   "nome": "Duende menor",
+   "nome": "Duende Menor",
    "nd": "1",
    "tipo": "Espírito Pequeno",
    "fonte": "T20 - Deuses de Arton",
@@ -6844,7 +6844,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Duquesa Alfraye",
@@ -6858,7 +6858,7 @@
    "noModulo": false
   },
   {
-   "nome": "Durgalinn Trança-castanha",
+   "nome": "Durgalinn Trança-Castanha",
    "nd": "4",
    "tipo": "Humanoide (anão) Médio",
    "fonte": "Revista T20 #05 - Víbora Enjaulada",
@@ -6866,7 +6866,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 143,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Eco",
@@ -6888,7 +6888,7 @@
    "nivel": 1,
    "defesa": 61,
    "pv": 1200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Edmond Gillern",
@@ -7214,7 +7214,7 @@
    "noModulo": true
   },
   {
-   "nome": "Ellyn, a criatura",
+   "nome": "Ellyn, a Criatura",
    "nd": "—",
    "tipo": "Construto Grande",
    "fonte": "Dragão Brasil #198",
@@ -7244,7 +7244,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 100,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Empalhado Corvo",
@@ -7599,7 +7599,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Equidna Helicoide",
@@ -7610,7 +7610,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 540,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Eridibus (Forma de Bisão da Montanha)",
@@ -7676,7 +7676,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 160,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Escorpião Enorme -",
@@ -7756,7 +7756,7 @@
    "noModulo": false
   },
   {
-   "nome": "Esmagador coletivo",
+   "nome": "Esmagador Coletivo",
    "nd": "15",
    "tipo": "Construto Enorme",
    "fonte": "T20 - Ameaças de Arton",
@@ -7841,7 +7841,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 20,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Espíritos Revoltados",
@@ -7893,7 +7893,7 @@
    "noModulo": false
   },
   {
-   "nome": "Esqueleto de elite",
+   "nome": "Esqueleto de Elite",
    "nd": "4",
    "tipo": "Morto-vivo Médio",
    "fonte": "T20 - Livro Básico",
@@ -8089,7 +8089,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 360,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Falcão",
@@ -8530,7 +8530,7 @@
    "noModulo": false
   },
   {
-   "nome": "Forma de Lula abissal",
+   "nome": "Forma de Lula Abissal",
    "nd": "20",
    "tipo": "Monstro (lefeu) Enorme",
    "fonte": "T20 - Coração de Rubi",
@@ -8565,13 +8565,13 @@
   {
    "nome": "Frisiano",
    "nd": "1",
-   "tipo": "Humanoide (minauro) Médio",
+   "tipo": "Humanoide (minotauro) Médio",
    "fonte": "Revista T20 #04 - Resposta Fria",
    "pagina": 15,
    "nivel": 1,
    "defesa": 14,
    "pv": 25,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Fumaresia",
@@ -8776,7 +8776,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 99,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gangue Goblin",
@@ -8825,7 +8825,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 580,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gárgula Assassina",
@@ -9019,7 +9019,7 @@
    "nivel": 1,
    "defesa": 61,
    "pv": 650,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Geraktril",
@@ -9061,7 +9061,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 680,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -9073,7 +9073,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 372,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -9184,7 +9184,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 72,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Coração de Rubi",
@@ -9248,7 +9248,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 64,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Giralon",
@@ -9357,7 +9357,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 15,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Glop de Óleo",
@@ -9486,7 +9486,7 @@
    "noModulo": true
   },
   {
-   "nome": "Gnoll saqueador",
+   "nome": "Gnoll Saqueador",
    "nd": "1",
    "tipo": "Humanoide (gnoll) Médio",
    "fonte": "T20 - Livro Básico",
@@ -9651,7 +9651,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 190,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Goblin Engenhoqueiro",
@@ -9835,7 +9835,7 @@
    "nivel": 1,
    "defesa": 47,
    "pv": 750,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Golem de Matéria Vermelha",
@@ -9857,7 +9857,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 35,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Golem de Nor Enorme",
@@ -9913,7 +9913,7 @@
    "noModulo": true
   },
   {
-   "nome": "Golem de reconhecimento",
+   "nome": "Golem de Reconhecimento",
    "nd": "8",
    "tipo": "Construto Grande",
    "fonte": "T20 - Coração de Rubi",
@@ -9948,7 +9948,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Golem Guardião",
@@ -10080,7 +10080,7 @@
    "noModulo": true
   },
   {
-   "nome": "Gorlogg de estimação",
+   "nome": "Gorlogg de Estimação",
    "nd": "2",
    "tipo": "Animal Grande",
    "fonte": "T20 - Guia de NPCs",
@@ -10108,7 +10108,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 16,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gorr, o Carniceiro dos Deuses",
@@ -10315,7 +10315,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 525,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2,
    "substitui": [
     {
@@ -10336,7 +10336,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 325,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -10348,7 +10348,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 60,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Guarda Corrupto",
@@ -10462,7 +10462,7 @@
    ]
   },
   {
-   "nome": "Guarda do portão",
+   "nome": "Guarda do Portão",
    "nd": "6",
    "tipo": "Humanoide (gigante) Grande",
    "fonte": "T20 - Guia de NPCs",
@@ -10509,7 +10509,7 @@
    ]
   },
   {
-   "nome": "Guarda-costas de elite",
+   "nome": "Guarda-costas de Elite",
    "nd": "—",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - Guia de NPCs",
@@ -10559,7 +10559,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 20,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Guardião de Aço",
@@ -10635,7 +10635,7 @@
    "noModulo": true
   },
   {
-   "nome": "Guardião do, Lamento Abissal",
+   "nome": "Guardião do Lamento Abissal",
    "nd": "9",
    "tipo": "Monstro Enorme",
    "fonte": "Revista T20 #29 - Dor Profunda",
@@ -10643,7 +10643,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 560,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Guardião Espectral",
@@ -10795,7 +10795,7 @@
    "nivel": 1,
    "defesa": 55,
    "pv": 1000,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
@@ -10815,7 +10815,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 380,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Harkash",
@@ -10840,7 +10840,7 @@
    "noModulo": false
   },
   {
-   "nome": "Harpia saqueadora",
+   "nome": "Harpia Saqueadora",
    "nd": "4",
    "tipo": "Monstro (harpia) Médio",
    "fonte": "T20 - Ameaças de Arton",
@@ -10871,7 +10871,7 @@
    ]
   },
   {
-   "nome": "Hassaram/kazirim",
+   "nome": "Hassaram/Kazirim",
    "nd": "12",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "Revista T20 #14 - Contos de Durtras",
@@ -10879,7 +10879,7 @@
    "nivel": 1,
    "defesa": 43,
    "pv": 650,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Havorarr",
@@ -10904,7 +10904,7 @@
    "noModulo": false
   },
   {
-   "nome": "Hellaron Danificado (Primeira forma)",
+   "nome": "Hellaron Danificado (Primeira Forma)",
    "nd": "1",
    "tipo": "Construto 3, Médio",
    "fonte": "Dragão Brasil #164",
@@ -10915,7 +10915,7 @@
    "noModulo": false
   },
   {
-   "nome": "Hellaron Danificado (segunda forma)",
+   "nome": "Hellaron Danificado (Segunda Forma)",
    "nd": "1",
    "tipo": "Construto 3, Médio",
    "fonte": "Dragão Brasil #164",
@@ -10956,7 +10956,7 @@
    "nivel": 1,
    "defesa": 65,
    "pv": 750,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Hermann Von Krauser com Shorder",
@@ -10967,7 +10967,7 @@
    "nivel": 1,
    "defesa": 65,
    "pv": 750,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Hesti, Chama-Viva",
@@ -11073,7 +11073,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 140,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #17 - O Rei, A Rainha e O Intruso",
@@ -11162,7 +11162,7 @@
    "noModulo": false
   },
   {
-   "nome": "Hit, a guardiã de nimb",
+   "nome": "Hit, a Guardiã de Nimb",
    "nd": "2",
    "tipo": "Espírito Médio",
    "fonte": "T20 - A Libertação de Valkaria",
@@ -11321,7 +11321,7 @@
    "noModulo": true
   },
   {
-   "nome": "Horda de kallyagrai da eletricidade",
+   "nome": "Horda de Kallyagrai da Eletricidade",
    "nd": "12",
    "tipo": "Espírito Grande",
    "fonte": "Revista T20 #18 - Das Nuvens Para o Mar",
@@ -11329,10 +11329,10 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 120,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Horda de kallyagrai das trevas",
+   "nome": "Horda de Kallyagrai das Trevas",
    "nd": "14",
    "tipo": "Espírito Colossal",
    "fonte": "Revista T20 #19 - As Trevas Jazem Além da Floresta",
@@ -11340,7 +11340,7 @@
    "nivel": 1,
    "defesa": 45,
    "pv": 140,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Horda de Ko-Kabuto",
@@ -11354,7 +11354,7 @@
    "noModulo": true
   },
   {
-   "nome": "Horda de lacedons",
+   "nome": "Horda de Lacedons",
    "nd": "14",
    "tipo": "Morto-vivo Colossal",
    "fonte": "Revista T20 #19 - As Trevas Jazem Além da Floresta",
@@ -11362,7 +11362,7 @@
    "nivel": 1,
    "defesa": 45,
    "pv": 140,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Horda de Otyughs",
@@ -11415,7 +11415,7 @@
    "nivel": 1,
    "defesa": 55,
    "pv": 500,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Hornet",
@@ -11481,14 +11481,14 @@
   },
   {
    "nome": "Hydora, Dragão-Rei das Nuvens",
-   "nd": "s",
+   "nd": "S",
    "tipo": "Monstro (dragão, deus menor) Colossal",
    "fonte": "Revista T20 #18 - Das Nuvens Para o Mar",
    "pagina": 23,
    "nivel": 1,
    "defesa": 68,
    "pv": 3000,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Hynne Dormente",
@@ -11521,7 +11521,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 150,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Igor Raitter",
@@ -11607,7 +11607,7 @@
    "nivel": 1,
    "defesa": 52,
    "pv": 640,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -11619,7 +11619,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 420,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -11741,7 +11741,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 47,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Íris, Duelista Mercenária",
@@ -11838,7 +11838,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 220,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Jadão",
@@ -11849,7 +11849,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 105,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Jadunan",
@@ -12116,7 +12116,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 49,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Kaijin BRUTO",
@@ -12171,10 +12171,10 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 48,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Kallyagrai da luz",
+   "nome": "Kallyagrai da Luz",
    "nd": "6",
    "tipo": "Espírito Médio",
    "fonte": "Revista T20 #13 - Ninho Cálido",
@@ -12182,10 +12182,10 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 170,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Kallyagrai das trevas",
+   "nome": "Kallyagrai das Trevas",
    "nd": "6",
    "tipo": "Espírito Médio",
    "fonte": "Revista T20 #13 - Ninho Cálido",
@@ -12193,10 +12193,10 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 48,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Kallyagrai do ácido superior",
+   "nome": "Kallyagrai do Ácido Superior",
    "nd": "6",
    "tipo": "Espírito Pequeno",
    "fonte": "Revista T20 #12 - A Casa Oculta",
@@ -12204,7 +12204,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 170,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Kallyagrai do Fogo Inferior",
@@ -12215,7 +12215,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 105,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #11 - Bruma Ardente",
@@ -12227,7 +12227,7 @@
    ]
   },
   {
-   "nome": "Kallyagrai do fogo superior",
+   "nome": "Kallyagrai do Fogo Superior",
    "nd": "7",
    "tipo": "Espírito Grande",
    "fonte": "Revista T20 #12 - A Casa Oculta",
@@ -12235,7 +12235,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 280,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #10 - Castelo Escarlate",
@@ -12262,7 +12262,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 36,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #01 - Inverno Inesperado",
@@ -12282,7 +12282,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 100,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Kallyagrai do Veneno Inferior",
@@ -12293,10 +12293,10 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 35,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Kallyagrai do veneno superior",
+   "nome": "Kallyagrai do Veneno Superior",
    "nd": "6",
    "tipo": "Espírito Médio",
    "fonte": "Revista T20 #12 - A Casa Oculta",
@@ -12304,7 +12304,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 220,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
@@ -12334,7 +12334,7 @@
    "noModulo": true
   },
   {
-   "nome": "Kallyanach ceifador",
+   "nome": "Kallyanach Ceifador",
    "nd": "9",
    "tipo": "Monstro (kallyanach) Médio",
    "fonte": "Revista T20 #11 - Bruma Ardente",
@@ -12342,7 +12342,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 340,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Kallyanach Morte Glacial",
@@ -12395,7 +12395,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 500,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Kappa BrigãO",
@@ -12453,7 +12453,7 @@
    "noModulo": false
   },
   {
-   "nome": "Kashtrrak, acólito de Aharadak",
+   "nome": "Kashtrrak, Acólito de Aharadak",
    "nd": "2",
    "tipo": "Monstro (lefou) Médio",
    "fonte": "Dragão Brasil #205",
@@ -12503,7 +12503,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 46,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Kazan Shaku, Samurai do Vulcão",
@@ -12558,7 +12558,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Khand Bierhoff III, Arquimago da Ordem Magibélica",
@@ -12569,7 +12569,7 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 420,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Kharad Mecanizado",
@@ -12624,7 +12624,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 330,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #16 - Coroa de Fogo",
@@ -12728,7 +12728,7 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 410,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2,
    "substitui": [
     {
@@ -12749,7 +12749,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 250,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -12799,7 +12799,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 45,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
@@ -12926,7 +12926,7 @@
    "nivel": 1,
    "defesa": 48,
    "pv": 530,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Kraken",
@@ -12948,7 +12948,7 @@
    "nivel": 1,
    "defesa": 55,
    "pv": 1150,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Kritauro",
@@ -12970,7 +12970,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 180,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Kuroryuh",
@@ -13006,7 +13006,7 @@
    "noModulo": false
   },
   {
-   "nome": "Ladrão de partes",
+   "nome": "Ladrão de Partes",
    "nd": "5",
    "tipo": "Construto 10, Minúsculo",
    "fonte": "Dragão Brasil #169",
@@ -13220,7 +13220,7 @@
    "nivel": 1,
    "defesa": 43,
    "pv": 720,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lavih",
@@ -13347,7 +13347,7 @@
    "noModulo": false
   },
   {
-   "nome": "Lefeu, veridak",
+   "nome": "Lefeu, Veridak",
    "nd": "8",
    "tipo": "Monstro (lefeu) Grande",
    "fonte": "T20 - Ameaças de Arton",
@@ -13456,10 +13456,10 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 410,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Lester, alquimista de guerra",
+   "nome": "Lester, Alquimista de Guerra",
    "nd": "1",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "Dragão Brasil #190",
@@ -13470,7 +13470,7 @@
    "noModulo": false
   },
   {
-   "nome": "Letho, o esqueleto",
+   "nome": "Letho, o Esqueleto",
    "nd": "1",
    "tipo": "Morto-Vivo 4, Médio",
    "fonte": "Dragão Brasil #164",
@@ -13699,7 +13699,7 @@
    "noModulo": false
   },
   {
-   "nome": "Liriavel, forma de quimera",
+   "nome": "Liriavel, Forma de Quimera",
    "nd": "8",
    "tipo": "Espírito (sílfide) Grande",
    "fonte": "Revista T20 #28 - Aço e Arcano",
@@ -13707,7 +13707,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 333,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lisandra",
@@ -13844,7 +13844,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 14,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lobo da Tormenta",
@@ -13869,7 +13869,7 @@
    "noModulo": false
   },
   {
-   "nome": "Lobo das uivantes",
+   "nome": "Lobo das Uivantes",
    "nd": "3",
    "tipo": "Monstro 7, Grande",
    "fonte": "Dragão Brasil #161",
@@ -13963,7 +13963,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 455,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lorde Niebling",
@@ -13985,7 +13985,7 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 455,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lorde Vectorius",
@@ -14007,7 +14007,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 135,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lorde Zayrrenn",
@@ -14018,7 +14018,7 @@
    "nivel": 1,
    "defesa": 46,
    "pv": 650,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lula-Gigante",
@@ -14093,7 +14093,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 22,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lynel",
@@ -14241,7 +14241,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 210,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Makhs/Tarkhs Venn",
@@ -14252,7 +14252,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 222,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Malafex",
@@ -14375,7 +14375,7 @@
    "nivel": 1,
    "defesa": 43,
    "pv": 132,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mandrágora -",
@@ -14462,7 +14462,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 585,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mantícora Primal",
@@ -14526,7 +14526,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 360,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #14 - Contos de Durtras",
@@ -14567,7 +14567,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 650,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
@@ -14579,7 +14579,7 @@
    ]
   },
   {
-   "nome": "Martio, coletor iniciado",
+   "nome": "Martio, Coletor Iniciado",
    "nd": "4",
    "tipo": "Humanoide (qareen) Médio",
    "fonte": "Dragão Brasil #206",
@@ -14629,7 +14629,7 @@
    "nivel": 1,
    "defesa": 54,
    "pv": 660,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mashin Monge",
@@ -14879,7 +14879,7 @@
    ]
   },
   {
-   "nome": "Menestrel elfo",
+   "nome": "Menestrel Elfo",
    "nd": "1/2",
    "tipo": "Humanoide (elfo) Médio",
    "fonte": "T20 - A Libertação de Valkaria",
@@ -14934,7 +14934,7 @@
    "mesmoNome": 2
   },
   {
-   "nome": "Mercador onírico",
+   "nome": "Mercador Onírico",
    "nd": "9",
    "tipo": "Espírito 14, Grande (alto)",
    "fonte": "Dragão Brasil #169",
@@ -14964,7 +14964,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 60,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mercenário de Aslothia",
@@ -15047,7 +15047,7 @@
    ]
   },
   {
-   "nome": "Mestre da caça Haggar",
+   "nome": "Mestre da Caça Haggar",
    "nd": "2",
    "tipo": "Humano Médio",
    "fonte": "Dragão Brasil #183",
@@ -15117,7 +15117,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mestre Mercador",
@@ -15289,7 +15289,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 70,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Minotauro Chefe da Manada",
@@ -15322,7 +15322,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 6,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Minotauro da Manada Adulto",
@@ -15333,7 +15333,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 16,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Minotauro do Labirinto",
@@ -15388,7 +15388,7 @@
    "nivel": 1,
    "defesa": 51,
    "pv": 750,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Moggo Navalha",
@@ -15399,10 +15399,10 @@
    "nivel": 1,
    "defesa": 29,
    "pv": 200,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Mojo’sarindi, dragoa adulta das estrelas",
+   "nome": "Mojo’sarindi, Dragoa Adulta das Estrelas",
    "nd": "13",
    "tipo": "Monstro (dragão) Enorme",
    "fonte": "Revista T20 #13 - Ninho Cálido",
@@ -15410,7 +15410,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 650,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
@@ -15433,7 +15433,7 @@
    "noModulo": false
   },
   {
-   "nome": "Molosso deheoni",
+   "nome": "Molosso Deheoni",
    "nd": "2",
    "tipo": "Animal Grande",
    "fonte": "T20 - Guia de NPCs",
@@ -15444,7 +15444,7 @@
    "noModulo": false
   },
   {
-   "nome": "Monge do sonho",
+   "nome": "Monge do Sonho",
    "nd": "7",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - A Libertação de Valkaria",
@@ -15604,7 +15604,7 @@
    "nivel": 1,
    "defesa": 63,
    "pv": 1950,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Nagah Adoradora",
@@ -15753,7 +15753,7 @@
    "noModulo": false
   },
   {
-   "nome": "Nahtia, filha do vulcão",
+   "nome": "Nahtia, Filha do Vulcão",
    "nd": "2",
    "tipo": "Humana 7, média",
    "fonte": "Dragão Brasil #174",
@@ -15814,7 +15814,7 @@
    "nivel": 1,
    "defesa": 37,
    "pv": 550,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Nandira, Nandara e Nandora",
@@ -15836,7 +15836,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 280,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -15848,7 +15848,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 125,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -15904,7 +15904,7 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 125,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Necrodraco Lich",
@@ -16270,7 +16270,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 126,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ogro",
@@ -16440,7 +16440,7 @@
    "nivel": 1,
    "defesa": 54,
    "pv": 1010,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Opala",
@@ -16451,7 +16451,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 143,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Optix",
@@ -16462,7 +16462,7 @@
    "nivel": 1,
    "defesa": 54,
    "pv": 1000,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Orc",
@@ -16523,7 +16523,7 @@
    ]
   },
   {
-   "nome": "Orc combatente",
+   "nome": "Orc Combatente",
    "nd": "1/2",
    "tipo": "Humanoide (orc) Médio",
    "fonte": "T20 - Livro Básico",
@@ -16565,7 +16565,7 @@
    "noModulo": false
   },
   {
-   "nome": "Orc ladino",
+   "nome": "Orc Ladino",
    "nd": "1/4",
    "tipo": "Humanoide (orc) Médio",
    "fonte": "T20 - A Libertação de Valkaria",
@@ -16576,7 +16576,7 @@
    "noModulo": false
   },
   {
-   "nome": "Orc mutante",
+   "nome": "Orc Mutante",
    "nd": "5",
    "tipo": "Humanoide (orc) Médio",
    "fonte": "T20 - Livro Básico",
@@ -16906,7 +16906,7 @@
    "noModulo": false
   },
   {
-   "nome": "Patrulheiro de valkaria",
+   "nome": "Patrulheiro de Valkaria",
    "nd": "2",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - Guia de NPCs",
@@ -16958,7 +16958,7 @@
    "nivel": 1,
    "defesa": 54,
    "pv": 1040,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Pequena Chama",
@@ -17199,7 +17199,7 @@
    "noModulo": true
   },
   {
-   "nome": "Ponthus, druida do Oceano",
+   "nome": "Ponthus, Druida do Oceano",
    "nd": "2",
    "tipo": "Humanoide (elfo-do-mar) Médio",
    "fonte": "Dragão Brasil #197",
@@ -17240,7 +17240,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 58,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Prado Verdejante",
@@ -17287,7 +17287,7 @@
    "noModulo": false
   },
   {
-   "nome": "Primus, centurião de outrora",
+   "nome": "Primus, Centurião de Outrora",
    "nd": "1",
    "tipo": "Humanoide (minotauro) Médio",
    "fonte": "Dragão Brasil #225",
@@ -17370,7 +17370,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 45,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Protetor",
@@ -17403,7 +17403,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Protetor Fullgori",
@@ -17414,7 +17414,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 80,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Protetor-Refém",
@@ -17703,7 +17703,7 @@
    "nivel": 1,
    "defesa": 56,
    "pv": 825,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Rarvnaak",
@@ -17725,7 +17725,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Rato Gigante",
@@ -17836,7 +17836,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 25,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Recruta do Clã do Lótus",
@@ -18066,7 +18066,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 1000,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2,
    "substitui": [
     {
@@ -18087,7 +18087,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 1000,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -18428,7 +18428,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 98,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sacerdote Finntroll",
@@ -18450,7 +18450,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 218,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Saedius Caecilianus, Legado da XIII",
@@ -18472,7 +18472,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 152,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sahuagin Metamorfo",
@@ -18556,10 +18556,10 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 310,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Samurai visitante",
+   "nome": "Samurai Visitante",
    "nd": "9",
    "tipo": "Espírito (aggelus) Médio",
    "fonte": "T20 - A Libertação de Valkaria",
@@ -18581,7 +18581,7 @@
    "noModulo": false
   },
   {
-   "nome": "Sandura Ninteles, raposa bucaneira",
+   "nome": "Sandura Ninteles, Raposa Bucaneira",
    "nd": "2",
    "tipo": "Humanoide (moreau) Médio",
    "fonte": "Dragão Brasil #218",
@@ -18644,7 +18644,7 @@
    "nivel": 1,
    "defesa": 12,
    "pv": 6,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Saqueador das Uivantes (Machadinhas)",
@@ -18655,7 +18655,7 @@
    "nivel": 1,
    "defesa": 10,
    "pv": 4,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Saqueador Líder de Bando",
@@ -18688,7 +18688,7 @@
    "nivel": 1,
    "defesa": 52,
    "pv": 715,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sarcodio",
@@ -18891,7 +18891,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 105,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sargento-mór Sazin Kozar",
@@ -18902,7 +18902,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 360,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sarriel de Marah",
@@ -18982,7 +18982,7 @@
    "noModulo": false
   },
   {
-   "nome": "Sckhar, Dragão-Rei do fogo",
+   "nome": "Sckhar, Dragão-Rei do Fogo",
    "nd": "S+",
    "tipo": "Monstro (dragão) Colossal",
    "fonte": "T20 - Ameaças de Arton",
@@ -19010,7 +19010,7 @@
    "nivel": 1,
    "defesa": 71,
    "pv": 4000,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Secundus Enfurecido",
@@ -19085,7 +19085,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 51,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Senhor da Montanha",
@@ -19121,7 +19121,7 @@
    "noModulo": true
   },
   {
-   "nome": "Senhor do Gigante Rubro forma inicial",
+   "nome": "Senhor do Gigante Rubro Forma Inicial",
    "nd": "9",
    "tipo": "Monstro Grande",
    "fonte": "T20 - Ameaças de Arton",
@@ -19227,7 +19227,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 140,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Serpe de Fogo",
@@ -19238,7 +19238,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Serpe Esqueleto",
@@ -19260,7 +19260,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 120,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
@@ -19357,7 +19357,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 6,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Shiradi",
@@ -19401,7 +19401,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 850,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Shou Lao",
@@ -19476,7 +19476,7 @@
    "nivel": 1,
    "defesa": 54,
    "pv": 1020,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Siora",
@@ -19507,7 +19507,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 650,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
@@ -19549,7 +19549,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 700,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
@@ -19580,7 +19580,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sir Robert Perish",
@@ -19602,7 +19602,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sir Walthon Bronze",
@@ -19613,7 +19613,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 135,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sirrannamena",
@@ -19695,7 +19695,7 @@
    "nivel": 1,
    "defesa": 12,
    "pv": 15,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Slime –",
@@ -19740,7 +19740,7 @@
    ]
   },
   {
-   "nome": "Soldado da fortuna",
+   "nome": "Soldado da Fortuna",
    "nd": "1",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - Guia de NPCs",
@@ -19864,7 +19864,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 105,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Soldado Superior",
@@ -19964,10 +19964,10 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 28,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Soterrado vagante",
+   "nome": "Soterrado Vagante",
    "nd": "2",
    "tipo": "Morto-vivo Médio",
    "fonte": "T20 - Ameaças de Arton",
@@ -20303,7 +20303,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 590,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -20315,7 +20315,7 @@
    "nivel": 1,
    "defesa": 43,
    "pv": 590,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -20391,7 +20391,7 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 455,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tempestade de Lagartos",
@@ -20573,7 +20573,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 200,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #17 - O Rei, A Rainha e O Intruso",
@@ -20646,7 +20646,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 70,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Thurab",
@@ -20668,7 +20668,7 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 470,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Thuwarokk",
@@ -20741,7 +20741,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 205,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tigre-de-Hyninn Primordial",
@@ -20992,7 +20992,7 @@
    "nivel": 1,
    "defesa": 29,
    "pv": 195,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Trio de Carvarel",
@@ -21014,7 +21014,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 365,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Trobo",
@@ -21138,7 +21138,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 80,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Troglodita do Pântano",
@@ -21214,7 +21214,7 @@
    "noModulo": true
   },
   {
-   "nome": "Troll rubi",
+   "nome": "Troll Rubi",
    "nd": "5",
    "tipo": "Monstro Grande",
    "fonte": "T20 - Coração de Rubi",
@@ -21344,7 +21344,7 @@
    "noModulo": false
   },
   {
-   "nome": "Turba de infectos",
+   "nome": "Turba de Infectos",
    "nd": "7",
    "tipo": "Morto-vivo Grande",
    "fonte": "T20 - Ameaças de Arton",
@@ -21405,7 +21405,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Turba Zumbi",
@@ -21428,7 +21428,7 @@
    ]
   },
   {
-   "nome": "Turukuto desu, guardião de keenn",
+   "nome": "Turukuto Desu, Guardião de Keenn",
    "nd": "18",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - A Libertação de Valkaria",
@@ -21447,7 +21447,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 252,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tyrant",
@@ -21500,7 +21500,7 @@
    "nivel": 1,
    "defesa": 52,
    "pv": 800,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Unicórnio",
@@ -21555,7 +21555,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Urrash das Sombras Frias",
@@ -21566,7 +21566,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 140,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Urso",
@@ -21580,7 +21580,7 @@
    "noModulo": false
   },
   {
-   "nome": "Urso branco",
+   "nome": "Urso Branco",
    "nd": "3",
    "tipo": "Animal 8, Grande",
    "fonte": "Dragão Brasil #161",
@@ -22019,7 +22019,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 64,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Coração de Rubi",
@@ -22079,7 +22079,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Vestígio da Encruzilhada",
@@ -22167,7 +22167,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 286,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Viperdiss",
@@ -22189,7 +22189,7 @@
    "nivel": 1,
    "defesa": 43,
    "pv": 550,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Vladislav Tpish",
@@ -22255,7 +22255,7 @@
    "nivel": 1,
    "defesa": 53,
    "pv": 800,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Vórtice de Mana",
@@ -22319,7 +22319,7 @@
    "nivel": 1,
    "defesa": 49,
    "pv": 1010,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Wandinha",
@@ -22416,7 +22416,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 168,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Xendarezzi",
@@ -22427,7 +22427,7 @@
    "nivel": 1,
    "defesa": 39,
    "pv": 385,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Yasuke, o Samurai",
@@ -22474,7 +22474,7 @@
    "noModulo": false
   },
   {
-   "nome": "Yon-Ude, o dragão guerreiro",
+   "nome": "Yon-Ude, o Dragão Guerreiro",
    "nd": "11",
    "tipo": "Espírito (dragão celestial) Grande",
    "fonte": "T20 - A Libertação de Valkaria",
@@ -22485,7 +22485,7 @@
    "noModulo": false
   },
   {
-   "nome": "Yon-Ude, o monge",
+   "nome": "Yon-Ude, o Monge",
    "nd": "10",
    "tipo": "Humanoide (nagah) Médio",
    "fonte": "T20 - A Libertação de Valkaria",
@@ -22504,10 +22504,10 @@
    "nivel": 1,
    "defesa": 62,
    "pv": 2200,
-   "noModulo": false
+   "noModulo": true
   },
   {
-   "nome": "Zagar, Cobaia “purificada”",
+   "nome": "Zagar, Cobaia “Purificada”",
    "nd": "1/4",
    "tipo": "Monstro (lefou) Médio",
    "fonte": "T20 - Fim dos Tempos Arco 1",
@@ -22537,7 +22537,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 285,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zangão",
@@ -22590,7 +22590,7 @@
    "nivel": 1,
    "defesa": 48,
    "pv": 525,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zardu",
@@ -22615,7 +22615,7 @@
    "noModulo": false
   },
   {
-   "nome": "Zelin alexevich",
+   "nome": "Zelin Alexevich",
    "nd": "2",
    "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - Coração de Rubi",
@@ -22783,7 +22783,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 6,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zyrrinaz",

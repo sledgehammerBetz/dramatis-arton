@@ -22,12 +22,14 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, o capanga causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+        "texto": "Uma vez por rodada, o capanga causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, o capanga causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 28 reduz a duração para 1 rodada)."
+        "texto": "Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 28 reduz a duração para 1 rodada).",
+        "html": "<p>Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 28 reduz a duração para 1 rodada).</p>"
       }
     ],
     "atributos": {
@@ -44,10 +46,11 @@
     "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 16,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
-    "nome": "Hassaram/kazirim",
+    "nome": "Hassaram/Kazirim",
     "nd": "12",
     "tipo": "Humanoide (humano) Médio",
     "pagina": 17,
@@ -69,42 +72,51 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, Hassaram/Kazirim causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
-      },
-      {
-        "nome": "“Preparem-se",
-        "acao": null,
-        "texto": "“Preparem-se | “Encrenca “Encrenca para encrenca!” para encrenca!” | em dobro!” em dobro!” — Hassaram — Hassaram | — Kazirim — Kazirim Contos de Durtras"
+        "texto": "Uma vez por rodada, Hassaram/Kazirim causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, Hassaram/Kazirim causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.</p>"
       },
       {
         "nome": "Aparar",
         "acao": "Reação, 1 PM",
-        "texto": "Uma vez por rodada, quando é atingido por um ataque, Hassaram/Kazirim pode fazer um teste de ataque com seu florete e receber redução de dano igual ao resultado contra esse ataque."
+        "texto": "Uma vez por rodada, quando é atingido por um ataque, Hassaram/Kazirim pode fazer um teste de ataque com seu florete e receber redução de dano igual ao resultado contra esse ataque.",
+        "html": "<p>Uma vez por rodada, quando é atingido por um ataque, Hassaram/Kazirim pode fazer um teste de ataque com seu florete e receber redução de dano igual ao resultado contra esse ataque.</p>"
       },
       {
         "nome": "Finta Aprimorada",
         "acao": null,
-        "texto": "Hassaram/Kazirim pode fintar como uma ação de movimento."
+        "texto": "Hassaram/Kazirim pode fintar como uma ação de movimento.",
+        "html": "<p>Hassaram/Kazirim pode fintar como uma ação de movimento.</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Hassaram/Kazirim muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Hassaram/Kazirim muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Hassaram/Kazirim muda a execução dela para livre.</p>"
       },
       {
         "nome": "Roubo de Mana",
         "acao": "Livre",
-        "texto": "Quando causa dano com um ataque furtivo, Hassaram/Kazirim recebe 6 PM temporários e a criatura perde 6 PM. Hassaram/Kazirim só pode usar este poder uma vez por cena contra uma mesma criatura."
+        "texto": "Quando causa dano com um ataque furtivo, Hassaram/Kazirim recebe 6 PM temporários e a criatura perde 6 PM. Hassaram/Kazirim só pode usar este poder uma vez por cena contra uma mesma criatura.",
+        "html": "<p>Quando causa dano com um ataque furtivo, Hassaram/Kazirim recebe 6 PM temporários e a criatura perde 6 PM. Hassaram/Kazirim só pode usar este poder uma vez por cena contra uma mesma criatura.</p>"
       },
       {
         "nome": "Velocidade Ladina",
         "acao": "Livre, 2 PM",
-        "texto": "Uma vez por rodada, Hassaram/Kazirim pode fazer uma ação de movimento adicional."
+        "texto": "Uma vez por rodada, Hassaram/Kazirim pode fazer uma ação de movimento adicional.",
+        "html": "<p>Uma vez por rodada, Hassaram/Kazirim pode fazer uma ação de movimento adicional.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um conjurador arcano de 12° nível (CD 33). • Imagem Espelhada (Padrão, 5 PM) Hassaram/Kazirim cria 4 cópias ilusórias de si mesmo que fornecem +8 na Defesa. Cada vez que um ataque contra ele erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada. • Invisibilidade (Padrão, 6 PM) Hassaram/Kazirim fica invisível até o fim da cena (recebe camuflagem total, +10 em Furtividade contra ouvir e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques). A magia termina se Hassaram/Kazirim fizer uma ação hostil contra uma criatura. • Névoa (Padrão, 8 PM) Forma uma nuvem que ocupa um cubo de 6m em alcance curto e dura até o fim da cena. Criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total (Hassaram/Kazirim ignora essa camuflagem). Um vento forte dispersa a névoa em 4 rodadas e um vendaval a dispersa em 1 rodada. Criaturas dentro da nuvem têm seu deslocamento reduzido para 3m e sofrem –2 em testes de ataque e rolagens de dano. • Primor Atlético (Padrão, 4 PM) Até o fim da cena, Hassaram/ Kazirim recebe deslocamento +9m, +10 em Atletismo e, quando faz um teste de uma perícia baseada em Força, Destreza e Constituição, exceto de ataque ou resistência, rola dois dados e escolhe o melhor. • Teia (Padrão, 4 PM) Hassaram/Kazirim cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo."
+        "texto": "Como um conjurador arcano de 12° nível (CD 33). • Imagem Espelhada (Padrão, 5 PM) Hassaram/Kazirim cria 4 cópias ilusórias de si mesmo que fornecem +8 na Defesa. Cada vez que um ataque contra ele erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada. • Invisibilidade (Padrão, 6 PM) Hassaram/Kazirim fica invisível até o fim da cena (recebe camuflagem total, +10 em Furtividade contra ouvir e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques). A magia termina se Hassaram/Kazirim fizer uma ação hostil contra uma criatura. • Névoa (Padrão, 8 PM) Forma uma nuvem que ocupa um cubo de 6m em alcance curto e dura até o fim da cena. Criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total (Hassaram/Kazirim ignora essa camuflagem). Um vento forte dispersa a névoa em 4 rodadas e um vendaval a dispersa em 1 rodada. Criaturas dentro da nuvem têm seu deslocamento reduzido para 3m e sofrem –2 em testes de ataque e rolagens de dano. • Primor Atlético (Padrão, 4 PM) Até o fim da cena, Hassaram/ Kazirim recebe deslocamento +9m, +10 em Atletismo e, quando faz um teste de uma perícia baseada em Força, Destreza e Constituição, exceto de ataque ou resistência, rola dois dados e escolhe o melhor. • Teia (Padrão, 4 PM) Hassaram/Kazirim cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.",
+        "html": "<p>Como um conjurador arcano de 12° nível (CD 33).</p><ul><li><em>Imagem Espelhada (Padrão, 5 PM)</em> Hassaram/Kazirim cria 4 cópias ilusórias de si mesmo que fornecem +8 na Defesa. Cada vez que um ataque contra ele erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada.</li><li><em>Invisibilidade (Padrão, 6 PM)</em> Hassaram/Kazirim fica invisível até o fim da cena (recebe camuflagem total, +10 em Furtividade contra ouvir e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques). A magia termina se Hassaram/Kazirim fizer uma ação hostil contra uma criatura.</li><li><em>Névoa (Padrão, 8 PM)</em> Forma uma nuvem que ocupa um cubo de 6m em alcance curto e dura até o fim da cena. Criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total (Hassaram/Kazirim ignora essa camuflagem). Um vento forte dispersa a névoa em 4 rodadas e um vendaval a dispersa em 1 rodada. Criaturas dentro da nuvem têm seu deslocamento reduzido para 3m e sofrem –2 em testes de ataque e rolagens de dano.</li><li><em>Primor Atlético (Padrão, 4 PM)</em> Até o fim da cena, Hassaram/ Kazirim recebe deslocamento +9m, +10 em Atletismo e, quando faz um teste de uma perícia baseada em Força, Destreza e Constituição, exceto de ataque ou resistência, rola dois dados e escolhe o melhor.</li><li><em>Teia (Padrão, 4 PM)</em> Hassaram/Kazirim cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.</li></ul>",
+        "itens": [
+          "Imagem Espelhada (Padrão, 5 PM) Hassaram/Kazirim cria 4 cópias ilusórias de si mesmo que fornecem +8 na Defesa. Cada vez que um ataque contra ele erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada.",
+          "Invisibilidade (Padrão, 6 PM) Hassaram/Kazirim fica invisível até o fim da cena (recebe camuflagem total, +10 em Furtividade contra ouvir e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques). A magia termina se Hassaram/Kazirim fizer uma ação hostil contra uma criatura.",
+          "Névoa (Padrão, 8 PM) Forma uma nuvem que ocupa um cubo de 6m em alcance curto e dura até o fim da cena. Criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total (Hassaram/Kazirim ignora essa camuflagem). Um vento forte dispersa a névoa em 4 rodadas e um vendaval a dispersa em 1 rodada. Criaturas dentro da nuvem têm seu deslocamento reduzido para 3m e sofrem –2 em testes de ataque e rolagens de dano.",
+          "Primor Atlético (Padrão, 4 PM) Até o fim da cena, Hassaram/ Kazirim recebe deslocamento +9m, +10 em Atletismo e, quando faz um teste de uma perícia baseada em Força, Destreza e Constituição, exceto de ataque ou resistência, rola dois dados e escolhe o melhor.",
+          "Teia (Padrão, 4 PM) Hassaram/Kazirim cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo."
+        ]
       }
     ],
     "atributos": {
@@ -121,7 +133,8 @@
     "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 17,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Khaltass",
@@ -146,27 +159,32 @@
       {
         "nome": "Agilidade Ígnea",
         "acao": null,
-        "texto": "Khaltass pode fazer uma ação de movimento adicional por rodada."
+        "texto": "Khaltass pode fazer uma ação de movimento adicional por rodada.",
+        "html": "<p>Khaltass pode fazer uma ação de movimento adicional por rodada.</p>"
       },
       {
         "nome": "Arco Ardente",
         "acao": "Movimento",
-        "texto": "Todas as criaturas a até 1,5m de Khaltass sofrem 6d6 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz o dano à metade e evita a condição)."
+        "texto": "Todas as criaturas a até 1,5m de Khaltass sofrem 6d6 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz o dano à metade e evita a condição).",
+        "html": "<p>Todas as criaturas a até 1,5m de Khaltass sofrem 6d6 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz o dano à metade e evita a condição).</p>"
       },
       {
         "nome": "Finta Aprimorada",
         "acao": null,
-        "texto": "Khaltass pode fintar como uma ação de movimento."
+        "texto": "Khaltass pode fintar como uma ação de movimento.",
+        "html": "<p>Khaltass pode fintar como uma ação de movimento.</p>"
       },
       {
         "nome": "Esfera de Fogo",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance curto sofre 6d12 pontos de dano de fogo (Ref CD 22 reduz o dano à metade e evita a condição). Recarga (movimento)."
+        "texto": "Uma criatura em alcance curto sofre 6d12 pontos de dano de fogo (Ref CD 22 reduz o dano à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Uma criatura em alcance curto sofre 6d12 pontos de dano de fogo (Ref CD 22 reduz o dano à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Presença Real",
         "acao": "Movimento",
-        "texto": "Uma criatura em alcance curto fica atordoada (Von CD 22 evita). Essa habilidade só pode ser usada enquanto Khaltass tiver todos seus pontos de vida."
+        "texto": "Uma criatura em alcance curto fica atordoada (Von CD 22 evita). Essa habilidade só pode ser usada enquanto Khaltass tiver todos seus pontos de vida.",
+        "html": "<p>Uma criatura em alcance curto fica atordoada (Von CD 22 evita). Essa habilidade só pode ser usada enquanto Khaltass tiver todos seus pontos de vida.</p>"
       }
     ],
     "atributos": {
@@ -183,7 +201,8 @@
     "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 19,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Lorde Seyrus",
@@ -208,27 +227,46 @@
       {
         "nome": "Arcano de Batalha",
         "acao": null,
-        "texto": "Seyrus soma sua Inteligência nas rolagens de dano quando lança magias ou usa seu raio arcano (já contabilizado)."
+        "texto": "Seyrus soma sua Inteligência nas rolagens de dano quando lança magias ou usa seu raio arcano (já contabilizado).",
+        "html": "<p>Seyrus soma sua Inteligência nas rolagens de dano quando lança magias ou usa seu raio arcano (já contabilizado).</p>"
       },
       {
         "nome": "Chamas Ardentes",
         "acao": null,
-        "texto": "As magias que causam dano de fogo e o Raio Arcano de Seryus ignoram 10 pontos de redução de dano."
+        "texto": "As magias que causam dano de fogo e o Raio Arcano de Seryus ignoram 10 pontos de redução de dano.",
+        "html": "<p>As magias que causam dano de fogo e o Raio Arcano de Seryus ignoram 10 pontos de redução de dano.</p>"
       },
       {
         "nome": "Contramágica Superior",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando vê uma magia ser conjurada, Seyrus faz uma contramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado."
+        "texto": "Uma vez por rodada, quando vê uma magia ser conjurada, Seyrus faz uma contramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado.",
+        "html": "<p>Uma vez por rodada, quando vê uma magia ser conjurada, Seyrus faz uma contramágica. Se usar <em>Dissipar Magia</em> para isso, ele rola dois dados e usa o melhor resultado.</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando usa seu Raio Arcano ou lança uma magia com execução de ação completa ou menor, Seyrus muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando usa seu Raio Arcano ou lança uma magia com execução de ação completa ou menor, Seyrus muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando usa seu Raio Arcano ou lança uma magia com execução de ação completa ou menor, Seyrus muda a execução dela para livre.</p>"
       },
       {
         "nome": "Raio Arcano",
         "acao": "Padrão, 1 PM",
-        "texto": "Uma criatura em alcance médio sofre 4d12+5 pontos de dano de fogo e fica em chamas (Ref CD 37 reduz à metade e evita a condição). e Magias Como um mago de 13º nível (CD 37). • Armadura Arcana (Padrão, 13 PM) Seyrus recebe +10 na Defesa por um dia (já contabilizado). • Bola de Fogo (Padrão, 13 PM) Seyrus causa 17d6+5 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 7 PM) Quando sofre dano, Seyrus recebe redução de dano 50 contra este dano. • Dissipar Magia (Padrão, 3 PM) Seyrus escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Velocidade (Padrão, 10 PM, sustentada) Seyrus pode executar uma ação padrão adicional por turno."
+        "texto": "Uma criatura em alcance médio sofre 4d12+5 pontos de dano de fogo e fica em chamas (Ref CD 37 reduz à metade e evita a condição).",
+        "html": "<p>Uma criatura em alcance médio sofre 4d12+5 pontos de dano de fogo e fica em chamas (Ref CD 37 reduz à metade e evita a condição).</p>",
+        "magica": true
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 13º nível (CD 37). • Armadura Arcana (Padrão, 13 PM) Seyrus recebe +10 na Defesa por um dia (já contabilizado). • Bola de Fogo (Padrão, 13 PM) Seyrus causa 17d6+5 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 7 PM) Quando sofre dano, Seyrus recebe redução de dano 50 contra este dano. • Dissipar Magia (Padrão, 3 PM) Seyrus escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Velocidade (Padrão, 10 PM, sustentada) Seyrus pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como um mago de 13º nível (CD 37).</p><ul><li><em>Armadura Arcana (Padrão, 13 PM)</em> Seyrus recebe +10 na Defesa por um dia (já contabilizado).</li><li><em>Bola de Fogo (Padrão, 13 PM)</em> Seyrus causa 17d6+5 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).</li><li><em>Campo de Força (Reação, 7 PM)</em> Quando sofre dano, Seyrus recebe redução de dano 50 contra este dano.</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Seyrus escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Seyrus pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Armadura Arcana (Padrão, 13 PM) Seyrus recebe +10 na Defesa por um dia (já contabilizado).",
+          "Bola de Fogo (Padrão, 13 PM) Seyrus causa 17d6+5 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).",
+          "Campo de Força (Reação, 7 PM) Quando sofre dano, Seyrus recebe redução de dano 50 contra este dano.",
+          "Dissipar Magia (Padrão, 3 PM) Seyrus escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Velocidade (Padrão, 10 PM, sustentada) Seyrus pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -245,7 +283,8 @@
     "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 19,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Lorde Zayrrenn",
@@ -270,12 +309,14 @@
       {
         "nome": "Ciclone de Mitral",
         "acao": "Livre",
-        "texto": "Zayrrenn recebe +2 na margem de ameaça com cimitarras (já contabilizado). Uma vez por rodada, quando faz um acerto crítico com cimitarra, Zayrrenn pode fazer outro ataque com cimitarra ou percorrer seu deslocamento."
+        "texto": "Zayrrenn recebe +2 na margem de ameaça com cimitarras (já contabilizado). Uma vez por rodada, quando faz um acerto crítico com cimitarra, Zayrrenn pode fazer outro ataque com cimitarra ou percorrer seu deslocamento.",
+        "html": "<p>Zayrrenn recebe +2 na margem de ameaça com cimitarras (já contabilizado). Uma vez por rodada, quando faz um acerto crítico com cimitarra, Zayrrenn pode fazer outro ataque com cimitarra ou percorrer seu deslocamento.</p>"
       },
       {
         "nome": "Sopro de Dragão",
         "acao": "Padrão",
-        "texto": "Criaturas em um cone de 6m sofrem 12d12 pontos de dano de frio e ficam ofuscadas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Criaturas em um cone de 6m sofrem 12d12 pontos de dano de frio e ficam ofuscadas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Criaturas em um cone de 6m sofrem 12d12 pontos de dano de frio e ficam ofuscadas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -292,7 +333,8 @@
     "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 19,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Mari Lanceira",
@@ -317,27 +359,33 @@
       {
         "nome": "Danificar as Asas",
         "acao": null,
-        "texto": "Quando faz um ataque, Mari pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena."
+        "texto": "Quando faz um ataque, Mari pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena.",
+        "html": "<p>Quando faz um ataque, Mari pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena.</p>"
       },
       {
         "nome": "Destemor Inflamado",
         "acao": null,
-        "texto": "Mari é imune a efeitos de medo, mas faz testes de resistência contra eles normalmente. Se passar, recebe +3 em testes de perícia e rolagens de dano por 1 rodada."
+        "texto": "Mari é imune a efeitos de medo, mas faz testes de resistência contra eles normalmente. Se passar, recebe +3 em testes de perícia e rolagens de dano por 1 rodada.",
+        "html": "<p>Mari é imune a efeitos de medo, mas faz testes de resistência contra eles normalmente. Se passar, recebe +3 em testes de perícia e rolagens de dano por 1 rodada.</p>"
       },
       {
         "nome": "Esfera de Fogo",
         "acao": null,
-        "texto": "Um alvo no alcance curto sofre 10d6 pontos de dano de fogo e fica em chamas (Ref CD 35 reduz o dano à metade e evita a condição). Recarga (movimento)."
+        "texto": "Um alvo no alcance curto sofre 10d6 pontos de dano de fogo e fica em chamas (Ref CD 35 reduz o dano à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Um alvo no alcance curto sofre 10d6 pontos de dano de fogo e fica em chamas (Ref CD 35 reduz o dano à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Entortar Escamas",
         "acao": null,
-        "texto": "Quando Mari faz um acerto crítico, além dos efeitos normais, ela danifica as defesas. A criatura sofre –3 na Defesa e sua redução de dano diminui em 10."
+        "texto": "Quando Mari faz um acerto crítico, além dos efeitos normais, ela danifica as defesas. A criatura sofre –3 na Defesa e sua redução de dano diminui em 10.",
+        "html": "<p>Quando Mari faz um acerto crítico, além dos efeitos normais, ela danifica as defesas. A criatura sofre –3 na Defesa e sua redução de dano diminui em 10.</p>"
       },
       {
         "nome": "Tatuagem Mística",
         "acao": null,
-        "texto": "Mari pode lançar a magia Primor Atlético. Ela frequentemente usa um aprimoramento para, ao custo de 2 PM e uma ação de movimento, saltar muito alto e pousar em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua alabarda causa dois dados extras de dano do mesmo tipo durante este ataque. e"
+        "texto": "Mari pode lançar a magia Primor Atlético. Ela frequentemente usa um aprimoramento para, ao custo de 2 PM e uma ação de movimento, saltar muito alto e pousar em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua alabarda causa dois dados extras de dano do mesmo tipo durante este ataque.",
+        "html": "<p>Mari pode lançar a magia <em>Primor Atlético</em>. Ela frequentemente usa um aprimoramento para, ao custo de 2 PM e uma ação de movimento, saltar muito alto e pousar em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua alabarda causa dois dados extras de dano do mesmo tipo durante este ataque.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -354,7 +402,8 @@
     "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 20,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Serpe de Fogo",
@@ -379,17 +428,20 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Mordida (teste +26)."
+        "texto": "Mordida (teste +26).",
+        "html": "<p>Mordida (teste +26).</p>"
       },
       {
         "nome": "Sangue Ardente",
         "acao": null,
-        "texto": "Quando a serpe de fogo sofre dano por um ataque corpo a corpo, o atacante sofre 1d12 pontos de dano de fogo, a menos que esteja usando uma arma alongada."
+        "texto": "Quando a serpe de fogo sofre dano por um ataque corpo a corpo, o atacante sofre 1d12 pontos de dano de fogo, a menos que esteja usando uma arma alongada.",
+        "html": "<p>Quando a serpe de fogo sofre dano por um ataque corpo a corpo, o atacante sofre 1d12 pontos de dano de fogo, a menos que esteja usando uma arma alongada.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha flamejante (perde 1d12 pontos de vida e fica em chamas por rodada durante 3 rodadas, Fort CD 24 reduz a duração para 1 rodada e evita a condição)."
+        "texto": "Peçonha flamejante (perde 1d12 pontos de vida e fica em chamas por rodada durante 3 rodadas, Fort CD 24 reduz a duração para 1 rodada e evita a condição).",
+        "html": "<p>Peçonha flamejante (perde 1d12 pontos de vida e fica em chamas por rodada durante 3 rodadas, Fort CD 24 reduz a duração para 1 rodada e evita a condição).</p>"
       }
     ],
     "atributos": {
@@ -406,7 +458,8 @@
     "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 21,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Sir Daran Jamak",
@@ -431,52 +484,63 @@
       {
         "nome": "Baluarte",
         "acao": "Reação, 4 PM",
-        "texto": "Quando sofre um ataque ou faz um teste de resistência, Daran pode gastar 1 PM para receber +8 na Defesa e nos testes de resistência até o início do seu próximo turno."
+        "texto": "Quando sofre um ataque ou faz um teste de resistência, Daran pode gastar 1 PM para receber +8 na Defesa e nos testes de resistência até o início do seu próximo turno.",
+        "html": "<p>Quando sofre um ataque ou faz um teste de resistência, Daran pode gastar 1 PM para receber +8 na Defesa e nos testes de resistência até o início do seu próximo turno.</p>"
       },
       {
         "nome": "Código de Honra",
         "acao": null,
-        "texto": "Caso Daran se rebaixe ao nível dos covardes, se beneficiando do bônus de flanquear ou atacando um inimigo caído, desprevenido ou incapaz de lutar, ele perde todos os seus PM e só pode recuperá-los a partir do próximo dia."
+        "texto": "Caso Daran se rebaixe ao nível dos covardes, se beneficiando do bônus de flanquear ou atacando um inimigo caído, desprevenido ou incapaz de lutar, ele perde todos os seus PM e só pode recuperá-los a partir do próximo dia.",
+        "html": "<p>Caso Daran se rebaixe ao nível dos covardes, se beneficiando do bônus de flanquear ou atacando um inimigo caído, desprevenido ou incapaz de lutar, ele perde todos os seus PM e só pode recuperá-los a partir do próximo dia.</p>"
       },
       {
         "nome": "Danificar as Asas",
         "acao": null,
-        "texto": "Quando faz um ataque, Daran pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena."
+        "texto": "Quando faz um ataque, Daran pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena.",
+        "html": "<p>Quando faz um ataque, Daran pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena.</p>"
       },
       {
         "nome": "Duelo",
         "acao": "4 PM",
-        "texto": "Daran pode gastar 2 PM para escolher um oponente em alcance curto e receber +4 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se ele atacar outro oponente, o bônus termina."
+        "texto": "Daran pode gastar 2 PM para escolher um oponente em alcance curto e receber +4 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se ele atacar outro oponente, o bônus termina.",
+        "html": "<p>Daran pode gastar 2 PM para escolher um oponente em alcance curto e receber +4 em testes de ataque e rolagens de dano contra ele até o fim da cena. Se ele atacar outro oponente, o bônus termina.</p>"
       },
       {
         "nome": "Entortar Escamas",
         "acao": null,
-        "texto": "Quando Daran faz um acerto crítico, além dos efeitos normais, ele danifica as defesas do alvo. A criatura sofre –5 na Defesa e sua redução de dano diminui em –20."
+        "texto": "Quando Daran faz um acerto crítico, além dos efeitos normais, ele danifica as defesas do alvo. A criatura sofre –5 na Defesa e sua redução de dano diminui em –20.",
+        "html": "<p>Quando Daran faz um acerto crítico, além dos efeitos normais, ele danifica as defesas do alvo. A criatura sofre –5 na Defesa e sua redução de dano diminui em –20.</p>"
       },
       {
         "nome": "Esfera Flamejante",
         "acao": "Padrão, 2 PM",
-        "texto": "Uma criatura em alcance médio sofre 6d6 pontos de dano de fogo (Ref CD 38 reduz à metade)."
+        "texto": "Uma criatura em alcance médio sofre 6d6 pontos de dano de fogo (Ref CD 38 reduz à metade).",
+        "html": "<p>Uma criatura em alcance médio sofre 6d6 pontos de dano de fogo (Ref CD 38 reduz à metade).</p>"
       },
       {
         "nome": "Em Nome do Rei",
         "acao": "Livre, 10 PV+",
-        "texto": "Daran pode sacrificar PV para recuperar PM. Cada 10 PV sacrificados recuperam 1 PM até um máximo de 30 PV. Quando usar este poder pela primeira vez na cena, Daran recebe uma ação padrão extra. Em usos subsequentes, ele fica fatigado."
+        "texto": "Daran pode sacrificar PV para recuperar PM. Cada 10 PV sacrificados recuperam 1 PM até um máximo de 30 PV. Quando usar este poder pela primeira vez na cena, Daran recebe uma ação padrão extra. Em usos subsequentes, ele fica fatigado.",
+        "html": "<p>Daran pode sacrificar PV para recuperar PM. Cada 10 PV sacrificados recuperam 1 PM até um máximo de 30 PV. Quando usar este poder pela primeira vez na cena, Daran recebe uma ação padrão extra. Em usos subsequentes, ele fica fatigado.</p>"
       },
       {
         "nome": "Lança Ardente",
         "acao": "Livre, 1 PM",
-        "texto": "Daran concede o encanto flamejante a arma que está empunhando até o final da cena. Enquanto empunhar a arma flamejante, recebe redução de fogo 10 (já contabilizado)."
+        "texto": "Daran concede o encanto flamejante a arma que está empunhando até o final da cena. Enquanto empunhar a arma flamejante, recebe redução de fogo 10 (já contabilizado).",
+        "html": "<p>Daran concede o encanto <em>flamejante</em> a arma que está empunhando até o final da cena. Enquanto empunhar a arma <em>flamejante</em>, recebe redução de fogo 10 (já contabilizado).</p>"
       },
       {
         "nome": "Mestre Dragoeiro",
         "acao": null,
-        "texto": "Daran soma sua Con na Defesa (já contabilizado) e seus ataques Sir Daran Jamak Sir Daran Jamak montado em uma montado em uma serpe de fogo serpe de fogo Contos de Durtras ignoram 5 pontos de redução de dano de seus alvos. Além disso, ele não quebra seu Código de Honra quando flanqueia ou ataca um dragão caído, desprevenido ou incapaz de lutar."
+        "texto": "Daran soma sua Con na Defesa (já contabilizado) e seus ataques ignoram 5 pontos de redução de dano de seus alvos. Além disso, ele não quebra seu Código de Honra quando flanqueia ou ataca um dragão caído, desprevenido ou incapaz de lutar.",
+        "html": "<p>Daran soma sua Con na Defesa (já contabilizado) e seus ataques ignoram 5 pontos de redução de dano de seus alvos. Além disso, ele não quebra seu Código de Honra quando flanqueia ou ataca um dragão caído, desprevenido ou incapaz de lutar.</p>"
       },
       {
         "nome": "Tatuagem Mística",
         "acao": "Reação, 2 PM",
-        "texto": "Daran pode lançar a magia Armadura Arcana para receber +5 na Defesa contra um ataque. e"
+        "texto": "Daran pode lançar a magia Armadura Arcana para receber +5 na Defesa contra um ataque.",
+        "html": "<p>Daran pode lançar a magia <em>Armadura Arcana</em> para receber +5 na Defesa contra um ataque.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -493,7 +557,8 @@
     "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 22,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Teluris",
@@ -518,27 +583,40 @@
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Teluris muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Teluris muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Teluris muda a execução dela para livre.</p>"
       },
       {
         "nome": "Olhar Atordoante",
-        "acao": "Movimen to, 1 PM",
-        "texto": "Uma criatura em alcance curto à escolha de Teluris fica atordoada por uma rodada (Fort evita a condição, CD 37). Uma criatura só pode ser atordoada dessa forma uma vez por cena."
+        "acao": "Movimento, 1 PM",
+        "texto": "Uma criatura em alcance curto à escolha de Teluris fica atordoada por uma rodada (Fort evita a condição, CD 37). Uma criatura só pode ser atordoada dessa forma uma vez por cena.",
+        "html": "<p>Uma criatura em alcance curto à escolha de Teluris fica atordoada por uma rodada (Fort evita a condição, CD 37). Uma criatura só pode ser atordoada dessa forma uma vez por cena.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Criaturas em uma linha de 9m perdem 6d12 pontos de vida por veneno e ficam envenenadas (perde 2d12 PV) por 1d4 rodadas (Fort CD 37 reduz a perda de vida à metade e evita a condição). Recarga (movimento)."
+        "texto": "Criaturas em uma linha de 9m perdem 6d12 pontos de vida por veneno e ficam envenenadas (perde 2d12 PV) por 1d4 rodadas (Fort CD 37 reduz a perda de vida à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Criaturas em uma linha de 9m perdem 6d12 pontos de vida por veneno e ficam envenenadas (perde 2d12 PV) por 1d4 rodadas (Fort CD 37 reduz a perda de vida à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha potente (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 37 reduz para 1 rodada)."
+        "texto": "Peçonha potente (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 37 reduz para 1 rodada).",
+        "html": "<p>Peçonha potente (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 37 reduz para 1 rodada).</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma feiticeira de 13º nível (CD 37). • Adaga Mental (Padrão, 8 PM) Uma criatura em alcance curto sofre 6d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Amedrontar (Padrão, 9 PM) Criaturas à escolha de Teluris em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas). • Crânio Voador de Vladislav (Padrão, 10 PM) Um crânio de energia negativa causa 8d8+8 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Imagem Espelhada (Padrão, 8 PM) Seis cópias ilusórias de Teluris surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra a medusa, uma das cópias desaparece e o bônus na Defesa diminui em –2, mas a criatura atacante fica ofuscada por 1 rodada. • Marionete (Padrão, 9 PM, sustentada) Teluris controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada. • Tentáculos de Trevas (Padrão, 6 PM) Até o fim da cena, tentáculos surgem em uma esfera de 6m em alcance médio e tentam agarrar todas as criaturas na área. Ao lançar a magia e no início de cada um de seus turnos, Teluris faz um teste da manobra agarrar (usando Misticismo) contra cada criatura na área. Se ela passar, a criatura é agarrada; se a vítima já está agarrada, é esmagada, sofrendo 4d6 pontos de dano de trevas. A área conta como terreno difícil e os tentáculos são imunes a dano."
+        "texto": "Como uma feiticeira de 13º nível (CD 37). • Adaga Mental (Padrão, 8 PM) Uma criatura em alcance curto sofre 6d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Amedrontar (Padrão, 9 PM) Criaturas à escolha de Teluris em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas). • Crânio Voador de Vladislav (Padrão, 10 PM) Um crânio de energia negativa causa 8d8+8 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Imagem Espelhada (Padrão, 8 PM) Seis cópias ilusórias de Teluris surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra a medusa, uma das cópias desaparece e o bônus na Defesa diminui em –2, mas a criatura atacante fica ofuscada por 1 rodada. • Marionete (Padrão, 9 PM, sustentada) Teluris controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada. • Tentáculos de Trevas (Padrão, 6 PM) Até o fim da cena, tentáculos surgem em uma esfera de 6m em alcance médio e tentam agarrar todas as criaturas na área. Ao lançar a magia e no início de cada um de seus turnos, Teluris faz um teste da manobra agarrar (usando Misticismo) contra cada criatura na área. Se ela passar, a criatura é agarrada; se a vítima já está agarrada, é esmagada, sofrendo 4d6 pontos de dano de trevas. A área conta como terreno difícil e os tentáculos são imunes a dano.",
+        "html": "<p>Como uma feiticeira de 13º nível (CD 37).</p><ul><li><em>Adaga Mental (Padrão, 8 PM)</em> Uma criatura em alcance curto sofre 6d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.</li><li><em>Amedrontar (Padrão, 9 PM)</em> Criaturas à escolha de Teluris em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas).</li><li><em>Crânio Voador de Vladislav (Padrão, 10 PM)</em> Um crânio de energia negativa causa 8d8+8 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).</li><li><em>Imagem Espelhada (Padrão, 8 PM)</em> Seis cópias ilusórias de Teluris surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra a medusa, uma das cópias desaparece e o bônus na Defesa diminui em –2, mas a criatura atacante fica ofuscada por 1 rodada.</li><li><em>Marionete (Padrão, 9 PM, sustentada)</em> Teluris controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada.</li><li><em>Tentáculos de Trevas (Padrão, 6 PM)</em> Até o fim da cena, tentáculos surgem em uma esfera de 6m em alcance médio e tentam agarrar todas as criaturas na área. Ao lançar a magia e no início de cada um de seus turnos, Teluris faz um teste da manobra agarrar (usando Misticismo) contra cada criatura na área. Se ela passar, a criatura é agarrada; se a vítima já está agarrada, é esmagada, sofrendo 4d6 pontos de dano de trevas. A área conta como terreno difícil e os tentáculos são imunes a dano.</li></ul>",
+        "itens": [
+          "Adaga Mental (Padrão, 8 PM) Uma criatura em alcance curto sofre 6d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.",
+          "Amedrontar (Padrão, 9 PM) Criaturas à escolha de Teluris em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas).",
+          "Crânio Voador de Vladislav (Padrão, 10 PM) Um crânio de energia negativa causa 8d8+8 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).",
+          "Imagem Espelhada (Padrão, 8 PM) Seis cópias ilusórias de Teluris surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra a medusa, uma das cópias desaparece e o bônus na Defesa diminui em –2, mas a criatura atacante fica ofuscada por 1 rodada.",
+          "Marionete (Padrão, 9 PM, sustentada) Teluris controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada.",
+          "Tentáculos de Trevas (Padrão, 6 PM) Até o fim da cena, tentáculos surgem em uma esfera de 6m em alcance médio e tentam agarrar todas as criaturas na área. Ao lançar a magia e no início de cada um de seus turnos, Teluris faz um teste da manobra agarrar (usando Misticismo) contra cada criatura na área. Se ela passar, a criatura é agarrada; se a vítima já está agarrada, é esmagada, sofrendo 4d6 pontos de dano de trevas. A área conta como terreno difícil e os tentáculos são imunes a dano."
+        ]
       }
     ],
     "atributos": {
@@ -555,7 +633,8 @@
     "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 24,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Amazona de Pedra",
@@ -580,12 +659,14 @@
       {
         "nome": "Ataque Atordoante",
         "acao": null,
-        "texto": "Uma vítima atingida duas vezes pela espada de pedra na mesma rodada fica atordoada por 1 rodada (Fort CD 30 evita a condição). Uma criatura só pode ser atordoada dessa forma uma vez por cena."
+        "texto": "Uma vítima atingida duas vezes pela espada de pedra na mesma rodada fica atordoada por 1 rodada (Fort CD 30 evita a condição). Uma criatura só pode ser atordoada dessa forma uma vez por cena.",
+        "html": "<p>Uma vítima atingida duas vezes pela espada de pedra na mesma rodada fica atordoada por 1 rodada (Fort CD 30 evita a condição). Uma criatura só pode ser atordoada dessa forma uma vez por cena.</p>"
       },
       {
         "nome": "Imobilidade",
         "acao": null,
-        "texto": "Uma amazona de pedra pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 40) para perceber que ela é uma criatura e não uma estátua."
+        "texto": "Uma amazona de pedra pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 40) para perceber que ela é uma criatura e não uma estátua.",
+        "html": "<p>Uma amazona de pedra pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 40) para perceber que ela é uma criatura e não uma estátua.</p>"
       }
     ],
     "atributos": {
@@ -602,6 +683,7 @@
     "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 24,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   }
 ]

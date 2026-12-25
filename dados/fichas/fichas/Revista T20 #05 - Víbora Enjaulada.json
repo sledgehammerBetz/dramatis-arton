@@ -16,18 +16,20 @@
     "pvTexto": "70",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "[bando] Pancadaria +12 (5d6+1)",
+    "corpoACorpo": "[Bando] Pancadaria +12 (5d6+1)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Bando",
         "acao": null,
-        "texto": "Se um ataque do bando de mineiros bêbados exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área (sofre 50% a mais de dano). Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno)."
+        "texto": "Se um ataque do bando de mineiros bêbados exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área (sofre 50% a mais de dano). Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).",
+        "html": "<p>Se um ataque do bando de mineiros bêbados exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área (sofre 50% a mais de dano). Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).</p>"
       },
       {
         "nome": "Bêbados De Cair",
         "acao": null,
-        "texto": "O bando sofre –2 em testes de perícias baseadas em Destreza e Sabedoria (já contabilizado)."
+        "texto": "O bando sofre –2 em testes de perícias baseadas em Destreza e Sabedoria (já contabilizado).",
+        "html": "<p>O bando sofre –2 em testes de perícias baseadas em Destreza e Sabedoria (já contabilizado).</p>"
       }
     ],
     "atributos": {
@@ -44,10 +46,11 @@
     "avisos": [],
     "fonte": "Revista T20 #05 - Víbora Enjaulada",
     "paginaPdf": 17,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
-    "nome": "Durgalinn Trança-castanha",
+    "nome": "Durgalinn Trança-Castanha",
     "nd": "4",
     "tipo": "Humanoide (anão) Médio",
     "pagina": 18,
@@ -69,12 +72,14 @@
       {
         "nome": "Motivação Bruta",
         "acao": "Movimento",
-        "texto": "Durgalinn concede 2d6 PV temporários para um aliado em alcance curto que possa vê-lo e ouvi-lo. Uma criatura só pode se beneficiar dessa habilidade uma vez por cena."
+        "texto": "Durgalinn concede 2d6 PV temporários para um aliado em alcance curto que possa vê-lo e ouvi-lo. Uma criatura só pode se beneficiar dessa habilidade uma vez por cena.",
+        "html": "<p>Durgalinn concede 2d6 PV temporários para um aliado em alcance curto que possa vê-lo e ouvi-lo. Uma criatura só pode se beneficiar dessa habilidade uma vez por cena.</p>"
       },
       {
         "nome": "Aproveite a Brecha",
         "acao": "Reação",
-        "texto": "Quando um aliado em alcance médio faz um acerto crítico, Durgalinn usa sua reação para fazer outro aliado em alcance médio realizar um ataque contra o mesmo alvo."
+        "texto": "Quando um aliado em alcance médio faz um acerto crítico, Durgalinn usa sua reação para fazer outro aliado em alcance médio realizar um ataque contra o mesmo alvo.",
+        "html": "<p>Quando um aliado em alcance médio faz um acerto crítico, Durgalinn usa sua reação para fazer outro aliado em alcance médio realizar um ataque contra o mesmo alvo.</p>"
       }
     ],
     "atributos": {
@@ -91,7 +96,8 @@
     "avisos": [],
     "fonte": "Revista T20 #05 - Víbora Enjaulada",
     "paginaPdf": 18,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Dame Lia",
@@ -116,37 +122,44 @@
       {
         "nome": "Baluarte",
         "acao": "Reação, 1 PM",
-        "texto": "Quando Dame Lia sofre um ataque ou faz um teste de resistência, ela recebe +2 na Defesa e nos testes de resistência até o início do seu próximo turno."
+        "texto": "Quando Dame Lia sofre um ataque ou faz um teste de resistência, ela recebe +2 na Defesa e nos testes de resistência até o início do seu próximo turno.",
+        "html": "<p>Quando <em>Dame</em> Lia sofre um ataque ou faz um teste de resistência, ela recebe +2 na Defesa e nos testes de resistência até o início do seu próximo turno.</p>"
       },
       {
         "nome": "Duelo",
         "acao": "Livre, 2 PM",
-        "texto": "Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente."
+        "texto": "Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente.",
+        "html": "<p>Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente.</p>"
       },
       {
         "nome": "Nascida na Sela",
         "acao": null,
-        "texto": "Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida montada, ela pode fazer dois ataques com seu mangual, causa +2d8 pontos de dano em cada um deles e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento."
+        "texto": "Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida montada, ela pode fazer dois ataques com seu mangual, causa +2d8 pontos de dano em cada um deles e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.",
+        "html": "<p>Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida montada, ela pode fazer dois ataques com seu mangual, causa +2d8 pontos de dano em cada um deles e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.</p>"
       },
       {
         "nome": "Olhar Atordoante",
         "acao": "Movimento, 1 PM",
-        "texto": "Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita)."
+        "texto": "Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita).",
+        "html": "<p>Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita).</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Perde 1d12 pontos de vida."
+        "texto": "Perde 1d12 pontos de vida.",
+        "html": "<p>Perde 1d12 pontos de vida.</p>"
       },
       {
         "nome": "Víbora",
         "acao": null,
-        "texto": "Lia cavalga Víbora, um cavalo de guerra. Enquanto estiver montada, seu deslocamento se torna 15m, ela recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo."
+        "texto": "Lia cavalga Víbora, um cavalo de guerra. Enquanto estiver montada, seu deslocamento se torna 15m, ela recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo.",
+        "html": "<p>Lia cavalga Víbora, um cavalo de guerra. Enquanto estiver montada, seu deslocamento se torna 15m, ela recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo.</p>"
       },
       {
         "nome": "Voar é Viver",
         "acao": null,
-        "texto": "Enquanto Lia está montada em Víbora, a égua desenvolve um par de asas mágicas brilhantes, concedendo deslocamento de voo 18m e resistência mental +5."
+        "texto": "Enquanto Lia está montada em Víbora, a égua desenvolve um par de asas mágicas brilhantes, concedendo deslocamento de voo 18m e resistência mental +5.",
+        "html": "<p>Enquanto Lia está montada em Víbora, a égua desenvolve um par de asas mágicas brilhantes, concedendo deslocamento de voo 18m e resistência mental +5.</p>"
       }
     ],
     "atributos": {
@@ -163,7 +176,8 @@
     "avisos": [],
     "fonte": "Revista T20 #05 - Víbora Enjaulada",
     "paginaPdf": 20,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Ogra Escravizada",
@@ -182,13 +196,20 @@
     "pvTexto": "126",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Tacape +16 (1d12+18). Burro Demais... A ogra sofre –5 em testes de Intuição e Vontade (já contabilizados). ...Para Morrer! Todo o dano de corte, impacto e perfuração que a ogra sofre é reduzido à metade.",
+    "corpoACorpo": "Tacape +16 (1d12+18).",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Vista de Villent para a",
+        "nome": "Burro Demais",
         "acao": null,
-        "texto": "Vista de Villent para a Garganta do Troll Garganta do Troll Víbora Enjaulada"
+        "texto": "A ogra sofre –5 em testes de Intuição e Vontade (já contabilizados).",
+        "html": "<p>A ogra sofre –5 em testes de Intuição e Vontade (já contabilizados).</p>"
+      },
+      {
+        "nome": "...Para Morrer!",
+        "acao": null,
+        "texto": "Todo o dano de corte, impacto e perfuração que a ogra sofre é reduzido à metade.",
+        "html": "<p>Todo o dano de corte, impacto e perfuração que a ogra sofre é reduzido à metade.</p>"
       }
     ],
     "atributos": {
@@ -205,7 +226,8 @@
     "avisos": [],
     "fonte": "Revista T20 #05 - Víbora Enjaulada",
     "paginaPdf": 20,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Sargento-mor Purista",
@@ -230,12 +252,14 @@
       {
         "nome": "Lutar em Formação",
         "acao": null,
-        "texto": "Se o sargento-mor purista estiver adjacente a um aliado que também possua este poder, recebe +2 em testes de ataque e Defesa."
+        "texto": "Se o sargento-mor purista estiver adjacente a um aliado que também possua este poder, recebe +2 em testes de ataque e Defesa.",
+        "html": "<p>Se o sargento-mor purista estiver adjacente a um aliado que também possua este poder, recebe +2 em testes de ataque e Defesa.</p>"
       },
       {
         "nome": "Varrer",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando o sargento-mor faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura em seu alcance."
+        "texto": "Uma vez por rodada, quando o sargento-mor faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura em seu alcance.",
+        "html": "<p>Uma vez por rodada, quando o sargento-mor faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura em seu alcance.</p>"
       }
     ],
     "atributos": {
@@ -252,6 +276,7 @@
     "avisos": [],
     "fonte": "Revista T20 #05 - Víbora Enjaulada",
     "paginaPdf": 21,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

@@ -22,42 +22,60 @@
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 51 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Beluhga sofre 6d6 pontos de dano psíquico."
+        "texto": "Vontade CD 51 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Beluhga sofre 6d6 pontos de dano psíquico.",
+        "html": "<p>Vontade CD 51 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Beluhga sofre 6d6 pontos de dano psíquico.</p>"
       },
       {
         "nome": "Escamas Refletoras",
         "acao": null,
-        "texto": "Sempre que Beluhga passa em um teste de resistência contra um efeito mágico que tenha ela como um de seus alvos, o efeito é refletido para seu usuário. O efeito mantém suas características originais e afeta os demais alvos normalmente. O novo alvo tem direito a um teste de resistência como normal, se aplicável."
+        "texto": "Sempre que Beluhga passa em um teste de resistência contra um efeito mágico que tenha ela como um de seus alvos, o efeito é refletido para seu usuário. O efeito mantém suas características originais e afeta os demais alvos normalmente. O novo alvo tem direito a um teste de resistência como normal, se aplicável.",
+        "html": "<p>Sempre que Beluhga passa em um teste de resistência contra um efeito mágico que tenha ela como um de seus alvos, o efeito é refletido para seu usuário. O efeito mantém suas características originais e afeta os demais alvos normalmente. O novo alvo tem direito a um teste de resistência como normal, se aplicável.</p>"
       },
       {
         "nome": "Fluxo de Mana",
         "acao": null,
-        "texto": "Beluhga pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um)."
+        "texto": "Beluhga pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).",
+        "html": "<p>Beluhga pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Beluhga muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Beluhga muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Beluhga muda a execução dela para livre.</p>"
       },
       {
         "nome": "Senhora do Frio",
         "acao": null,
-        "texto": "Beluhga emite uma aura de frio em um raio de 30m. Nessa área, efeitos que causam dano de frio custam –1 PM para serem usados e causam +1 ponto de dano por dado, e efeitos que causam dano de fogo custam +1 PM para serem usados e causam –1 ponto de dano por dado (já contabilizados nas magias e no sopro). Dano de frio causado por Beluhga nessa área ignora redução de dano e, contra criaturas imunes a frio, ainda causa metade do dano."
+        "texto": "Beluhga emite uma aura de frio em um raio de 30m. Nessa área, efeitos que causam dano de frio custam –1 PM para serem usados e causam +1 ponto de dano por dado, e efeitos que causam dano de fogo custam +1 PM para serem usados e causam –1 ponto de dano por dado (já contabilizados nas magias e no sopro). Dano de frio causado por Beluhga nessa área ignora redução de dano e, contra criaturas imunes a frio, ainda causa metade do dano.",
+        "html": "<p>Beluhga emite uma aura de frio em um raio de 30m. Nessa área, efeitos que causam dano de frio custam –1 PM para serem usados e causam +1 ponto de dano por dado, e efeitos que causam dano de fogo custam +1 PM para serem usados e causam –1 ponto de dano por dado (já contabilizados nas magias e no sopro). Dano de frio causado por Beluhga nessa área ignora redução de dano e, contra criaturas imunes a frio, ainda causa metade do dano.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 24m sofrem 24d12 pontos de dano de frio e, se forem Grandes Duelo de Dragões ou menores, ficam caídas e são empurradas 9m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre 2d6 pontos de dano de impacto (Ref CD 51 reduz à metade e evita a condição e o empurrão). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 24m sofrem 24d12 pontos de dano de frio e, se forem Grandes ou menores, ficam caídas e são empurradas 9m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre 2d6 pontos de dano de impacto (Ref CD 51 reduz à metade e evita a condição e o empurrão). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 24m sofrem 24d12 pontos de dano de frio e, se forem Grandes ou menores, ficam caídas e são empurradas 9m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre 2d6 pontos de dano de impacto (Ref CD 51 reduz à metade e evita a condição e o empurrão). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Varrer",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando Beluhga faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+        "texto": "Uma vez por rodada, quando Beluhga faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando Beluhga faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma conjuradora arcana de 20º nível (CD 51, limite de PM 32). • Campo de Força (Reação, 11 PM) Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano. • Dardo Gélido (Padrão, 31 PM) Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição). • Dissipar Magia (Padrão, 3 PM) Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor. • Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito. • Muralha Elemental (Padrão, 6 PM, somente gelo) Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200). • Sopro da Salvação (Padrão, 32 PM) Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 13d8+26 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo. • Velocidade (Padrão, 10 PM, sustentada) Beluhga pode executar uma ação padrão adicional por turno."
+        "texto": "Como uma conjuradora arcana de 20º nível (CD 51, limite de PM 32). • Campo de Força (Reação, 11 PM) Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano. • Dardo Gélido (Padrão, 31 PM) Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição). • Dissipar Magia (Padrão, 3 PM) Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor. • Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito. • Muralha Elemental (Padrão, 6 PM, somente gelo) Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200). • Sopro da Salvação (Padrão, 32 PM) Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 13d8+26 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo. • Velocidade (Padrão, 10 PM, sustentada) Beluhga pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como uma conjuradora arcana de 20º nível (CD 51, limite de PM 32).</p><ul><li><em>Campo de Força (Reação, 11 PM)</em> Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano.</li><li><em>Dardo Gélido (Padrão, 31 PM)</em> Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Globo de Invulnerabilidade (Padrão, 15 PM, sustentada)</em> Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor.</li><li><em>Imobilizar (Padrão, 9 PM)</em> Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito.</li><li><em>Muralha Elemental (Padrão, 6 PM, somente gelo)</em> Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja <em>Tormenta20</em>, p. 200).</li><li><em>Sopro da Salvação (Padrão, 32 PM)</em> Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 13d8+26 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo.</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Beluhga pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Campo de Força (Reação, 11 PM) Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano.",
+          "Dardo Gélido (Padrão, 31 PM) Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição).",
+          "Dissipar Magia (Padrão, 3 PM) Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor.",
+          "Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito.",
+          "Muralha Elemental (Padrão, 6 PM, somente gelo) Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200).",
+          "Sopro da Salvação (Padrão, 32 PM) Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 13d8+26 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo.",
+          "Velocidade (Padrão, 10 PM, sustentada) Beluhga pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -74,7 +92,8 @@
     "avisos": [],
     "fonte": "Revista T20 #20 - Duelo de Dragões",
     "paginaPdf": 23,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Beluhga, a Voz de Kallyadranoch",
@@ -99,57 +118,79 @@
       {
         "nome": "Alcance Divino",
         "acao": null,
-        "texto": "Apesar de ser Média, Beluhga tem alcance natural de 9m."
+        "texto": "Apesar de ser Média, Beluhga tem alcance natural de 9m.",
+        "html": "<p>Apesar de ser Média, Beluhga tem alcance natural de 9m.</p>"
       },
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 55 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Beluhga sofre 6d6 pontos de dano psíquico."
+        "texto": "Vontade CD 55 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Beluhga sofre 6d6 pontos de dano psíquico.",
+        "html": "<p>Vontade CD 55 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Beluhga sofre 6d6 pontos de dano psíquico.</p>"
       },
       {
         "nome": "Escamas Refletoras",
         "acao": null,
-        "texto": "Sempre que Beluhga passa em um teste de resistência contra um efeito mágico que tenha ela como um de seus alvos, o efeito é refletido para seu usuário. O efeito mantém suas características originais e afeta os demais alvos normalmente. O novo alvo tem direito a um teste de resistência como normal, se aplicável."
+        "texto": "Sempre que Beluhga passa em um teste de resistência contra um efeito mágico que tenha ela como um de seus alvos, o efeito é refletido para seu usuário. O efeito mantém suas características originais e afeta os demais alvos normalmente. O novo alvo tem direito a um teste de resistência como normal, se aplicável.",
+        "html": "<p>Sempre que Beluhga passa em um teste de resistência contra um efeito mágico que tenha ela como um de seus alvos, o efeito é refletido para seu usuário. O efeito mantém suas características originais e afeta os demais alvos normalmente. O novo alvo tem direito a um teste de resistência como normal, se aplicável.</p>"
       },
       {
         "nome": "Fluxo de Mana",
         "acao": null,
-        "texto": "Beluhga pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um)."
+        "texto": "Beluhga pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).",
+        "html": "<p>Beluhga pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Beluhga muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Beluhga muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Beluhga muda a execução dela para livre.</p>"
       },
       {
         "nome": "Proteção Divina",
         "acao": null,
-        "texto": "Beluhga passa automaticamente em testes de resistência contra magias divinas lançadas por devotos de Kallyadranoch."
+        "texto": "Beluhga passa automaticamente em testes de resistência contra magias divinas lançadas por devotos de Kallyadranoch.",
+        "html": "<p>Beluhga passa automaticamente em testes de resistência contra magias divinas lançadas por devotos de Kallyadranoch.</p>"
       },
       {
         "nome": "Senhora do Frio",
         "acao": null,
-        "texto": "Beluhga emite uma aura de frio em um raio de 30m. Nessa área, efeitos que causam dano de frio custam –1 PM para serem usados e causam +1 ponto de dano por dado, e efeitos que causam dano de fogo custam +1 PM para serem usados e causam –1 ponto de dano por dado (já contabilizados nas magias e no sopro). Dano de frio causado por Beluhga nessa área ignora redução de dano e, contra criaturas imunes a frio, ainda causa metade do dano."
+        "texto": "Beluhga emite uma aura de frio em um raio de 30m. Nessa área, efeitos que causam dano de frio custam –1 PM para serem usados e causam +1 ponto de dano por dado, e efeitos que causam dano de fogo custam +1 PM para serem usados e causam –1 ponto de dano por dado (já contabilizados nas magias e no sopro). Dano de frio causado por Beluhga nessa área ignora redução de dano e, contra criaturas imunes a frio, ainda causa metade do dano.",
+        "html": "<p>Beluhga emite uma aura de frio em um raio de 30m. Nessa área, efeitos que causam dano de frio custam –1 PM para serem usados e causam +1 ponto de dano por dado, e efeitos que causam dano de fogo custam +1 PM para serem usados e causam –1 ponto de dano por dado (já contabilizados nas magias e no sopro). Dano de frio causado por Beluhga nessa área ignora redução de dano e, contra criaturas imunes a frio, ainda causa metade do dano.</p>"
       },
       {
         "nome": "Servos de Kallyadranoch",
         "acao": "Livre",
-        "texto": "Uma vez por cena, Beluhga invoca 6 capangas dragões campeões (um de cada tipo entre ácido, eletricidade, fogo, frio, luz e trevas) que surgem em espaços desocupados em alcance longo. Eles agem no início da próxima rodada de Beluhga, têm deslocamento de voo 18m e podem gastar uma ação padrão para emitir um sopro em um cone de 9m, que causa 6d12 pontos de dano de seu tipo de energia. Os dragões são Grandes, têm For 5, Des 1, 110 PV, Defesa 32, imunidades de dragão e a dano de seu tipo, usam os valores de Beluhga com –5 para qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena. e"
+        "texto": "Uma vez por cena, Beluhga invoca 6 capangas dragões campeões (um de cada tipo entre ácido, eletricidade, fogo, frio, luz e trevas) que surgem em espaços desocupados em alcance longo. Eles agem no início da próxima rodada de Beluhga, têm deslocamento de voo 18m e podem gastar uma ação padrão para emitir um sopro em um cone de 9m, que causa 6d12 pontos de dano de seu tipo de energia. Os dragões são Grandes, têm For 5, Des 1, 110 PV, Defesa 32, imunidades de dragão e a dano de seu tipo, usam os valores de Beluhga com –5 para qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena.",
+        "html": "<p>Uma vez por cena, Beluhga invoca 6 capangas dragões campeões (um de cada tipo entre ácido, eletricidade, fogo, frio, luz e trevas) que surgem em espaços desocupados em alcance longo. Eles agem no início da próxima rodada de Beluhga, têm deslocamento de voo 18m e podem gastar uma ação padrão para emitir um sopro em um cone de 9m, que causa 6d12 pontos de dano de seu tipo de energia. Os dragões são Grandes, têm For 5, Des 1, 110 PV, Defesa 32, imunidades de dragão e a dano de seu tipo, usam os valores de Beluhga com –5 para qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena.</p>",
+        "magica": true
       },
       {
         "nome": "Sopro Supremo",
         "acao": "Padrão",
-        "texto": "Beluhga exala uma combinação de energias em um cone de 30m. Criaturas nessa área sofrem 7d12 pontos de dano de cada tipo de energia entre ácido, eletricidade, fogo, frio, luz e trevas (42d12 no total; Ref CD 55 reduz à metade). Sempre que rolar um 12 em um dado de dano, Beluhga causa +1d12 pontos de dano do mesmo tipo. O sopro ignora RD, e imunidade a esses tipos de dano apenas o reduz à metade. Recarga (movimento)."
+        "texto": "Beluhga exala uma combinação de energias em um cone de 30m. Criaturas nessa área sofrem 7d12 pontos de dano de cada tipo de energia entre ácido, eletricidade, fogo, frio, luz e trevas (42d12 no total; Ref CD 55 reduz à metade). Sempre que rolar um 12 em um dado de dano, Beluhga causa +1d12 pontos de dano do mesmo tipo. O sopro ignora RD, e imunidade a esses tipos de dano apenas o reduz à metade. Recarga (movimento).",
+        "html": "<p>Beluhga exala uma combinação de energias em um cone de 30m. Criaturas nessa área sofrem 7d12 pontos de dano de cada tipo de energia entre ácido, eletricidade, fogo, frio, luz e trevas (42d12 no total; Ref CD 55 reduz à metade). Sempre que rolar um 12 em um dado de dano, Beluhga causa +1d12 pontos de dano do mesmo tipo. O sopro ignora RD, e imunidade a esses tipos de dano apenas o reduz à metade. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Varrer",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando Beluhga faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+        "texto": "Uma vez por rodada, quando Beluhga faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando Beluhga faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como Beluhga, Dragoa-Rainha do Gelo."
+        "texto": "Como Beluhga, Dragoa-Rainha do Gelo. • Campo de Força (Reação, 11 PM) Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano. • Dardo Gélido (Padrão, 31 PM) Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição). • Dissipar Magia (Padrão, 3 PM) Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor. • Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito. • Muralha Elemental (Padrão, 6 PM, somente gelo) Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200). • Sopro da Salvação (Padrão, 32 PM) Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 13d8+26 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo. • Velocidade (Padrão, 10 PM, sustentada) Beluhga pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como Beluhga, Dragoa-Rainha do Gelo.</p><ul><li><em>Campo de Força (Reação, 11 PM)</em> Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano.</li><li><em>Dardo Gélido (Padrão, 31 PM)</em> Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Globo de Invulnerabilidade (Padrão, 15 PM, sustentada)</em> Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor.</li><li><em>Imobilizar (Padrão, 9 PM)</em> Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito.</li><li><em>Muralha Elemental (Padrão, 6 PM, somente gelo)</em> Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja <em>Tormenta20</em>, p. 200).</li><li><em>Sopro da Salvação (Padrão, 32 PM)</em> Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 13d8+26 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo.</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Beluhga pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Campo de Força (Reação, 11 PM) Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano.",
+          "Dardo Gélido (Padrão, 31 PM) Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição).",
+          "Dissipar Magia (Padrão, 3 PM) Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor.",
+          "Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito.",
+          "Muralha Elemental (Padrão, 6 PM, somente gelo) Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200).",
+          "Sopro da Salvação (Padrão, 32 PM) Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 13d8+26 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo.",
+          "Velocidade (Padrão, 10 PM, sustentada) Beluhga pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -166,7 +207,8 @@
     "avisos": [],
     "fonte": "Revista T20 #20 - Duelo de Dragões",
     "paginaPdf": 24,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Beluhga, a Dragoa-Rainha do Gelo e da Luz",
@@ -191,52 +233,73 @@
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 55 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Beluhga sofre 8d6 pontos de dano psíquico."
+        "texto": "Vontade CD 55 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Beluhga sofre 8d6 pontos de dano psíquico.",
+        "html": "<p>Vontade CD 55 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Beluhga sofre 8d6 pontos de dano psíquico.</p>"
       },
       {
         "nome": "Escamas Refletoras",
         "acao": null,
-        "texto": "Sempre que Beluhga passa em um teste de resistência contra um efeito mágico que tenha ela como um de seus alvos, o efeito é refletido para seu usuário. O efeito mantém suas características originais e afeta os demais alvos normalmente. O novo alvo tem direito a um teste de resistência como normal, se aplicável."
+        "texto": "Sempre que Beluhga passa em um teste de resistência contra um efeito mágico que tenha ela como um de seus alvos, o efeito é refletido para seu usuário. O efeito mantém suas características originais e afeta os demais alvos normalmente. O novo alvo tem direito a um teste de resistência como normal, se aplicável.",
+        "html": "<p>Sempre que Beluhga passa em um teste de resistência contra um efeito mágico que tenha ela como um de seus alvos, o efeito é refletido para seu usuário. O efeito mantém suas características originais e afeta os demais alvos normalmente. O novo alvo tem direito a um teste de resistência como normal, se aplicável.</p>"
       },
       {
         "nome": "Fluxo de Mana",
         "acao": null,
-        "texto": "Beluhga pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um)."
+        "texto": "Beluhga pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).",
+        "html": "<p>Beluhga pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).</p>"
       },
       {
         "nome": "Luz da Aurora",
         "acao": null,
-        "texto": "Quando Beluhga usa um efeito de luz para curar, o resultado é maximizado."
+        "texto": "Quando Beluhga usa um efeito de luz para curar, o resultado é maximizado.",
+        "html": "<p>Quando Beluhga usa um efeito de luz para curar, o resultado é maximizado.</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Beluhga muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Beluhga muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Beluhga muda a execução dela para livre.</p>"
       },
       {
         "nome": "Senhora do Frio",
         "acao": null,
-        "texto": "Beluhga emite uma aura de frio em um raio de 30m. Nessa área, efeitos que causam dano de frio custam –1 PM para serem usados e causam +1 ponto de dano por dado, e efeitos que causam dano de fogo custam +1 PM para serem usados e causam –1 ponto de dano por dado (já contabilizados nas magias e no sopro). Dano de frio causado por Beluhga nessa área ignora redução de dano e, contra criaturas imunes a frio, ainda causa metade do dano."
+        "texto": "Beluhga emite uma aura de frio em um raio de 30m. Nessa área, efeitos que causam dano de frio custam –1 PM para serem usados e causam +1 ponto de dano por dado, e efeitos que causam dano de fogo custam +1 PM para serem usados e causam –1 ponto de dano por dado (já contabilizados nas magias e no sopro). Dano de frio causado por Beluhga nessa área ignora redução de dano e, contra criaturas imunes a frio, ainda causa metade do dano.",
+        "html": "<p>Beluhga emite uma aura de frio em um raio de 30m. Nessa área, efeitos que causam dano de frio custam –1 PM para serem usados e causam +1 ponto de dano por dado, e efeitos que causam dano de fogo custam +1 PM para serem usados e causam –1 ponto de dano por dado (já contabilizados nas magias e no sopro). Dano de frio causado por Beluhga nessa área ignora redução de dano e, contra criaturas imunes a frio, ainda causa metade do dano.</p>"
       },
       {
         "nome": "Sopro de Gelo",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 24m sofrem 24d12 pontos de dano de frio e, se forem Grandes ou menores, ficam caídas e são empurradas 9m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre 2d6 pontos de dano de impacto (Ref CD 55 reduz à metade e evita a condição e o empurrão). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 24m sofrem 24d12 pontos de dano de frio e, se forem Grandes ou menores, ficam caídas e são empurradas 9m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre 2d6 pontos de dano de impacto (Ref CD 55 reduz à metade e evita a condição e o empurrão). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 24m sofrem 24d12 pontos de dano de frio e, se forem Grandes ou menores, ficam caídas e são empurradas 9m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre 2d6 pontos de dano de impacto (Ref CD 55 reduz à metade e evita a condição e o empurrão). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Sopro de Luz",
         "acao": "Padrão",
-        "texto": "Todos os inimigos em um cone de 24m sofrem 24d12+24 pontos de dano de luz e ficam cegos por 1d4 rodadas (Ref CD 55 reduz à metade e evita a condição). Os aliados na mesma área curam 312 pontos de vida. Recarga (movimento)."
+        "texto": "Todos os inimigos em um cone de 24m sofrem 24d12+24 pontos de dano de luz e ficam cegos por 1d4 rodadas (Ref CD 55 reduz à metade e evita a condição). Os aliados na mesma área curam 312 pontos de vida. Recarga (movimento).",
+        "html": "<p>Todos os inimigos em um cone de 24m sofrem 24d12+24 pontos de dano de luz e ficam cegos por 1d4 rodadas (Ref CD 55 reduz à metade e evita a condição). Os aliados na mesma área curam 312 pontos de vida. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Varrer",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando Beluhga faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+        "texto": "Uma vez por rodada, quando Beluhga faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando Beluhga faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma conjuradora arcana de 20º nível (CD 55, limite de PM 35). • Campo de Força (Reação, 11 PM) Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 144 PV ou criaturas escolhidas em alcance curto curam 99. • Dardo Gélido (Padrão, 31 PM) Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição). • Dissipar Magia (Padrão, 3 PM) Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor. • Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito. • Muralha Elemental (Padrão, 6 PM, somente gelo) Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200). • Sopro da Salvação (Padrão, 32 PM) Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 130 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo. • Velocidade (Padrão, 10 PM, sustentada) Beluhga pode executar uma ação padrão adicional por turno."
+        "texto": "Como uma conjuradora arcana de 20º nível (CD 55, limite de PM 35). • Campo de Força (Reação, 11 PM) Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 144 PV ou criaturas escolhidas em alcance curto curam 99. • Dardo Gélido (Padrão, 31 PM) Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição). • Dissipar Magia (Padrão, 3 PM) Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor. • Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito. • Muralha Elemental (Padrão, 6 PM, somente gelo) Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200). • Sopro da Salvação (Padrão, 32 PM) Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 130 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo. • Velocidade (Padrão, 10 PM, sustentada) Beluhga pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como uma conjuradora arcana de 20º nível (CD 55, limite de PM 35).</p><ul><li><em>Campo de Força (Reação, 11 PM)</em> Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano.</li><li><em>Curar Ferimentos (Padrão, 15 PM)</em> Uma criatura adjacente cura 144 PV ou criaturas escolhidas em alcance curto curam 99.</li><li><em>Dardo Gélido (Padrão, 31 PM)</em> Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Globo de Invulnerabilidade (Padrão, 15 PM, sustentada)</em> Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor.</li><li><em>Imobilizar (Padrão, 9 PM)</em> Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito.</li><li><em>Muralha Elemental (Padrão, 6 PM, somente gelo)</em> Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja <em>Tormenta20</em>, p. 200).</li><li><em>Sopro da Salvação (Padrão, 32 PM)</em> Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 130 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo.</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Beluhga pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Campo de Força (Reação, 11 PM) Quando sofre dano, Beluhga recebe redução de dano 70 contra esse dano.",
+          "Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 144 PV ou criaturas escolhidas em alcance curto curam 99.",
+          "Dardo Gélido (Padrão, 31 PM) Cinco criaturas em alcance curto sofrem 29d8+29 pontos de dano de frio e ficam lentas por 1 rodada (Fort reduz à metade e evita a condição).",
+          "Dissipar Magia (Padrão, 3 PM) Beluhga escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Beluhga é envolta por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor.",
+          "Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito.",
+          "Muralha Elemental (Padrão, 6 PM, somente gelo) Uma muralha de gelo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200).",
+          "Sopro da Salvação (Padrão, 32 PM) Beluhga sopra um cone de luz de 9m. Aliados nessa área curam 130 PV e perdem todas as condições entre abalado, alquebrado, apavorado, atordoado, cego, confuso, debilitado, enfeitiçado, enjoado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, paralisado, pasmo e surdo.",
+          "Velocidade (Padrão, 10 PM, sustentada) Beluhga pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -253,7 +316,8 @@
     "avisos": [],
     "fonte": "Revista T20 #20 - Duelo de Dragões",
     "paginaPdf": 25,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Edauros, Sumo-Sacerdote de Kallyadranoch",
@@ -278,32 +342,73 @@
       {
         "nome": "Aparar Magia",
         "acao": "Reação, 2 PM",
-        "texto": "Uma vez por rodada, quando falha em um teste de resistência contra uma habilidade mágica, Edauros faz um teste de ataque e usar seu resultado como seu teste de resistência. Se passar nesse teste por 10 ou mais, em vez disso, ele evita totalmente o efeito da habilidade e o reflete contra a fonte dela, que passa a ser afetada em seu lugar. e Arcano de Batalha Edauros soma seu Carisma (+6) nas rolagens de dano com magias (já contabilizado)."
+        "texto": "Uma vez por rodada, quando falha em um teste de resistência contra uma habilidade mágica, Edauros faz um teste de ataque e usar seu resultado como seu teste de resistência. Se passar nesse teste por 10 ou mais, em vez disso, ele evita totalmente o efeito da habilidade e o reflete contra a fonte dela, que passa a ser afetada em seu lugar.",
+        "html": "<p>Uma vez por rodada, quando falha em um teste de resistência contra uma habilidade mágica, Edauros faz um teste de ataque e usar seu resultado como seu teste de resistência. Se passar nesse teste por 10 ou mais, em vez disso, ele evita totalmente o efeito da habilidade e o reflete contra a fonte dela, que passa a ser afetada em seu lugar.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Arcano de Batalha",
+        "acao": null,
+        "texto": "Edauros soma seu Carisma (+6) nas rolagens de dano com magias (já contabilizado).",
+        "html": "<p>Edauros soma seu Carisma (+6) nas rolagens de dano com magias (já contabilizado).</p>"
       },
       {
         "nome": "Aura de Medo",
         "acao": "Livre, 2 PM",
-        "texto": "Edauros gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrem na aura ficam abalados até o fim da cena (Von CD 49 evita e a criatura fica imune a esta habilidade por um dia). e Autoridade Divina Sempre que aplica uma condição de medo a um ou mais inimigos, Edauros recupera 1d4 PM."
+        "texto": "Edauros gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrem na aura ficam abalados até o fim da cena (Von CD 49 evita e a criatura fica imune a esta habilidade por um dia).",
+        "html": "<p>Edauros gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrem na aura ficam abalados até o fim da cena (Von CD 49 evita e a criatura fica imune a esta habilidade por um dia).</p>",
+        "magica": true
+      },
+      {
+        "nome": "Autoridade Divina",
+        "acao": null,
+        "texto": "Sempre que aplica uma condição de medo a um ou mais inimigos, Edauros recupera 1d4 PM.",
+        "html": "<p>Sempre que aplica uma condição de medo a um ou mais inimigos, Edauros recupera 1d4 PM.</p>"
       },
       {
         "nome": "Contramágica Dracônica",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando vê uma magia ser lançada, Edauros faz uma contramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado."
+        "texto": "Uma vez por rodada, quando vê uma magia ser lançada, Edauros faz uma contramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado.",
+        "html": "<p>Uma vez por rodada, quando vê uma magia ser lançada, Edauros faz uma contramágica. Se usar <em>Dissipar Magia</em> para isso, ele rola dois dados e usa o melhor resultado.</p>"
       },
       {
         "nome": "Preparação Veloz",
         "acao": "Livre",
-        "texto": "Na primeira rodada de combate, Edauros lança uma magia com alcance pessoal (normalmente Arma Espiritual ou Concentração de Combate) como uma ação livre."
+        "texto": "Na primeira rodada de combate, Edauros lança uma magia com alcance pessoal (normalmente Arma Espiritual ou Concentração de Combate) como uma ação livre.",
+        "html": "<p>Na primeira rodada de combate, Edauros lança uma magia com alcance pessoal (normalmente <em>Arma Espiritual</em> ou <em>Concentração de Combate</em>) como uma ação livre.</p>"
       },
       {
         "nome": "Proteção Divina",
         "acao": null,
-        "texto": "Edauros passa automaticamente em testes de resistência contra magias divinas lançadas por devotos de Kallyadranoch."
+        "texto": "Edauros passa automaticamente em testes de resistência contra magias divinas lançadas por devotos de Kallyadranoch.",
+        "html": "<p>Edauros passa automaticamente em testes de resistência contra magias divinas lançadas por devotos de Kallyadranoch.</p>"
       },
       {
         "nome": "Golpes Arcanos",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando faz a ação agredir, Edauros lança uma de suas magias, que tenha tempo de conjuração de uma ação padrão ou menor, como parte dessa ação. Em sua forma de dragão, ele tem preferência por Talho Invisível de Edauros. e Magias Como um feiticeiro dracônico de 20º nível (CD 49, limite de PM 26). • Amedrontar (Padrão, 9 PM) Criaturas à escolha de Edauros em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas). • Arma Espiritual (Padrão, 12 PM) Até o fim da cena, duas vezes por rodada, quando sofre um ataque corpo a corpo, Edauros pode usar uma reação para causar 5d6+6 pontos de dano de perfuração no atacante. • Bola de Fogo (Padrão, 11 PM) Edauros causa 15d6+6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 11 PM) Quando sofre dano, Edauros recebe RD 70 contra esse dano. • Concentração de Combate (Padrão, 8 PM) Até o fim da cena, quando faz um ataque, Edauros rola dois dados e usa o melhor resultado e, quando um oponente ataca o druida, rola dois dados e usa o pior resultado. • Dissipar Magia (Padrão, 3 PM) Edauros escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Flecha Ácida (Padrão, 10 PM) Uma flecha ácida causa 4d6+6 pontos de dano de ácido em uma criatura em alcance médio e deixa o alvo coberto por um muco corrosivo, causando mais 2d6 de dano de ácido no início de seus dois próximos turnos. Se o alvo estiver usando armadura ou escudo, o item é corroído, diminuindo sua Defesa em 4 pontos permanentemente (Ref reduz à metade e evita o muco). • Muralha Elemental (Padrão, 9 PM) Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos de Edauros. Atravessar a muralha causa 12d8 pontos de dano de fogo. • Relâmpago (Padrão, 7 PM) Edauros lança um relâmpago em cada criatura escolhida em alcance médio, causando 8d8+6 pontos de dano de eletricidade (Ref reduz à metade). • Sopro das Uivantes (Padrão, 6 PM) Criaturas em um cone de 9m sofrem 8d8+6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Talho Invisível de Edauros (Padrão, 22 PM) Criaturas em um cone de 9m sofrem 22d8+6 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição). • Toque da Morte (Padrão, 17 PM) Uma criatura em alcance curto sofre 10d8+6 pontos de dano de trevas. Se estiver com menos da metade de seus PV, em vez disso ela deve fazer um teste de Fortitude; se passar, sofre o dano normal; caso contrário, seus PV são reduzidos a –10."
+        "texto": "Uma vez por rodada, quando faz a ação agredir, Edauros lança uma de suas magias, que tenha tempo de conjuração de uma ação padrão ou menor, como parte dessa ação. Em sua forma de dragão, ele tem preferência por Talho Invisível de Edauros.",
+        "html": "<p>Uma vez por rodada, quando faz a ação agredir, Edauros lança uma de suas magias, que tenha tempo de conjuração de uma ação padrão ou menor, como parte dessa ação. Em sua forma de dragão, ele tem preferência por <em>Talho Invisível de Edauros</em>.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um feiticeiro dracônico de 20º nível (CD 49, limite de PM 26). • Amedrontar (Padrão, 9 PM) Criaturas à escolha de Edauros em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas). • Arma Espiritual (Padrão, 12 PM) Até o fim da cena, duas vezes por rodada, quando sofre um ataque corpo a corpo, Edauros pode usar uma reação para causar 5d6+6 pontos de dano de perfuração no atacante. • Bola de Fogo (Padrão, 11 PM) Edauros causa 15d6+6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 11 PM) Quando sofre dano, Edauros recebe RD 70 contra esse dano. • Concentração de Combate (Padrão, 8 PM) Até o fim da cena, quando faz um ataque, Edauros rola dois dados e usa o melhor resultado e, quando um oponente ataca o druida, rola dois dados e usa o pior resultado. • Dissipar Magia (Padrão, 3 PM) Edauros escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Flecha Ácida (Padrão, 10 PM) Uma flecha ácida causa 4d6+6 pontos de dano de ácido em uma criatura em alcance médio e deixa o alvo coberto por um muco corrosivo, causando mais 2d6 de dano de ácido no início de seus dois próximos turnos. Se o alvo estiver usando armadura ou escudo, o item é corroído, diminuindo sua Defesa em 4 pontos permanentemente (Ref reduz à metade e evita o muco). • Muralha Elemental (Padrão, 9 PM) Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos de Edauros. Atravessar a muralha causa 12d8 pontos de dano de fogo. • Relâmpago (Padrão, 7 PM) Edauros lança um relâmpago em cada criatura escolhida em alcance médio, causando 8d8+6 pontos de dano de eletricidade (Ref reduz à metade). • Sopro das Uivantes (Padrão, 6 PM) Criaturas em um cone de 9m sofrem 8d8+6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Talho Invisível de Edauros (Padrão, 22 PM) Criaturas em um cone de 9m sofrem 22d8+6 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição). • Toque da Morte (Padrão, 17 PM) Uma criatura em alcance curto sofre 10d8+6 pontos de dano de trevas. Se estiver com menos da metade de seus PV, em vez disso ela deve fazer um teste de Fortitude; se passar, sofre o dano normal; caso contrário, seus PV são reduzidos a –10.",
+        "html": "<p>Como um feiticeiro dracônico de 20º nível (CD 49, limite de PM 26).</p><ul><li><em>Amedrontar (Padrão, 9 PM)</em> Criaturas à escolha de Edauros em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas).</li><li><em>Arma Espiritual (Padrão, 12 PM)</em> Até o fim da cena, duas vezes por rodada, quando sofre um ataque corpo a corpo, Edauros pode usar uma reação para causar 5d6+6 pontos de dano de perfuração no atacante.</li><li><em>Bola de Fogo (Padrão, 11 PM)</em> Edauros causa 15d6+6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).</li><li><em>Campo de Força (Reação, 11 PM)</em> Quando sofre dano, Edauros recebe RD 70 contra esse dano.</li><li><em>Concentração de Combate (Padrão, 8 PM)</em> Até o fim da cena, quando faz um ataque, Edauros rola dois dados e usa o melhor resultado e, quando um oponente ataca o druida, rola dois dados e usa o pior resultado.</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Edauros escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Flecha Ácida (Padrão, 10 PM)</em> Uma flecha ácida causa 4d6+6 pontos de dano de ácido em uma criatura em alcance médio e deixa o alvo coberto por um muco corrosivo, causando mais 2d6 de dano de ácido no início de seus dois próximos turnos. Se o alvo estiver usando armadura ou escudo, o item é corroído, diminuindo sua Defesa em 4 pontos permanentemente (Ref reduz à metade e evita o muco).</li><li><em>Muralha Elemental (Padrão, 9 PM)</em> Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos de Edauros. Atravessar a muralha causa 12d8 pontos de dano de fogo.</li><li><em>Relâmpago (Padrão, 7 PM)</em> Edauros lança um relâmpago em cada criatura escolhida em alcance médio, causando 8d8+6 pontos de dano de eletricidade (Ref reduz à metade).</li><li><em>Sopro das Uivantes (Padrão, 6 PM)</em> Criaturas em um cone de 9m sofrem 8d8+6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão).</li><li><em>Talho Invisível de Edauros (Padrão, 22 PM)</em> Criaturas em um cone de 9m sofrem 22d8+6 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição).</li><li><em>Toque da Morte (Padrão, 17 PM)</em> Uma criatura em alcance curto sofre 10d8+6 pontos de dano de trevas. Se estiver com menos da metade de seus PV, em vez disso ela deve fazer um teste de Fortitude; se passar, sofre o dano normal; caso contrário, seus PV são reduzidos a –10.</li></ul>",
+        "itens": [
+          "Amedrontar (Padrão, 9 PM) Criaturas à escolha de Edauros em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas).",
+          "Arma Espiritual (Padrão, 12 PM) Até o fim da cena, duas vezes por rodada, quando sofre um ataque corpo a corpo, Edauros pode usar uma reação para causar 5d6+6 pontos de dano de perfuração no atacante.",
+          "Bola de Fogo (Padrão, 11 PM) Edauros causa 15d6+6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).",
+          "Campo de Força (Reação, 11 PM) Quando sofre dano, Edauros recebe RD 70 contra esse dano.",
+          "Concentração de Combate (Padrão, 8 PM) Até o fim da cena, quando faz um ataque, Edauros rola dois dados e usa o melhor resultado e, quando um oponente ataca o druida, rola dois dados e usa o pior resultado.",
+          "Dissipar Magia (Padrão, 3 PM) Edauros escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Flecha Ácida (Padrão, 10 PM) Uma flecha ácida causa 4d6+6 pontos de dano de ácido em uma criatura em alcance médio e deixa o alvo coberto por um muco corrosivo, causando mais 2d6 de dano de ácido no início de seus dois próximos turnos. Se o alvo estiver usando armadura ou escudo, o item é corroído, diminuindo sua Defesa em 4 pontos permanentemente (Ref reduz à metade e evita o muco).",
+          "Muralha Elemental (Padrão, 9 PM) Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos de Edauros. Atravessar a muralha causa 12d8 pontos de dano de fogo.",
+          "Relâmpago (Padrão, 7 PM) Edauros lança um relâmpago em cada criatura escolhida em alcance médio, causando 8d8+6 pontos de dano de eletricidade (Ref reduz à metade).",
+          "Sopro das Uivantes (Padrão, 6 PM) Criaturas em um cone de 9m sofrem 8d8+6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão).",
+          "Talho Invisível de Edauros (Padrão, 22 PM) Criaturas em um cone de 9m sofrem 22d8+6 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição).",
+          "Toque da Morte (Padrão, 17 PM) Uma criatura em alcance curto sofre 10d8+6 pontos de dano de trevas. Se estiver com menos da metade de seus PV, em vez disso ela deve fazer um teste de Fortitude; se passar, sofre o dano normal; caso contrário, seus PV são reduzidos a –10."
+        ]
       }
     ],
     "atributos": {
@@ -320,7 +425,8 @@
     "avisos": [],
     "fonte": "Revista T20 #20 - Duelo de Dragões",
     "paginaPdf": 27,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Sckhar, o Dragão-Rei do Fogo",
@@ -345,62 +451,88 @@
       {
         "nome": "Aqui Está, Aqui Pertence",
         "acao": null,
-        "texto": "Uma criatura em alcance longo que use habilidades de transporte planar (como Teletransporte) deve fazer um teste de Vontade (CD 55). Se falhar, a habilidade não tem efeito, mas os PM são gastos mesmo assim."
+        "texto": "Uma criatura em alcance longo que use habilidades de transporte planar (como Teletransporte) deve fazer um teste de Vontade (CD 55). Se falhar, a habilidade não tem efeito, mas os PM são gastos mesmo assim.",
+        "html": "<p>Uma criatura em alcance longo que use habilidades de transporte planar (como <em>Teletransporte</em>) deve fazer um teste de Vontade (CD 55). Se falhar, a habilidade não tem efeito, mas os PM são gastos mesmo assim.</p>"
       },
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 55 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Sckhar sofre 8d6 pontos de dano psíquico."
+        "texto": "Vontade CD 55 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Sckhar sofre 8d6 pontos de dano psíquico.",
+        "html": "<p>Vontade CD 55 evita. Uma criatura que falhe no teste de Vontade contra a Aura Aterradora de Sckhar sofre 8d6 pontos de dano psíquico.</p>"
       },
       {
         "nome": "Deus das Chamas",
         "acao": null,
-        "texto": "As magias de fogo de Sckhar estão sob efeito de Magia Ampliada e seus dados de dano aumentam, cada um, em dois passos (já contabilizado). Todo dano de fogo causado por Sckhar ignora redução de dano e, contra criaturas imunes a fogo, ainda causa metade do dano."
+        "texto": "As magias de fogo de Sckhar estão sob efeito de Magia Ampliada e seus dados de dano aumentam, cada um, em dois passos (já contabilizado). Todo dano de fogo causado por Sckhar ignora redução de dano e, contra criaturas imunes a fogo, ainda causa metade do dano.",
+        "html": "<p>As magias de fogo de Sckhar estão sob efeito de Magia Ampliada e seus dados de dano aumentam, cada um, em dois passos (já contabilizado). Todo dano de fogo causado por Sckhar ignora redução de dano e, contra criaturas imunes a fogo, ainda causa metade do dano.</p>"
       },
       {
         "nome": "Ego",
         "acao": "Reação, 5 PM",
-        "texto": "Uma vez por rodada, quando Sckhar faz um teste de perícia (exceto de ataque), passa automaticamente nesse teste."
+        "texto": "Uma vez por rodada, quando Sckhar faz um teste de perícia (exceto de ataque), passa automaticamente nesse teste.",
+        "html": "<p>Uma vez por rodada, quando Sckhar faz um teste de perícia (exceto de ataque), passa automaticamente nesse teste.</p>"
       },
       {
         "nome": "Escamas Supremas",
         "acao": null,
-        "texto": "Sckhar sofre apenas metade do dano de fontes mundanas."
+        "texto": "Sckhar sofre apenas metade do dano de fontes mundanas.",
+        "html": "<p>Sckhar sofre apenas metade do dano de fontes mundanas.</p>"
       },
       {
         "nome": "Fluxo de Mana",
         "acao": null,
-        "texto": "Sckhar pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um)."
+        "texto": "Sckhar pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).",
+        "html": "<p>Sckhar pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).</p>"
       },
       {
         "nome": "Imposição Real",
         "acao": "Completa",
-        "texto": "Sckhar altera a temperatura de uma área de qualquer tamanho em Sckharshantallas, variando de clima ameno até calor extremo, por uma cena (veja Tormenta20, p. 267)."
+        "texto": "Sckhar altera a temperatura de uma área de qualquer tamanho em Sckharshantallas, variando de clima ameno até calor extremo, por uma cena (veja Tormenta20, p. 267).",
+        "html": "<p>Sckhar altera a temperatura de uma área de qualquer tamanho em Sckharshantallas, variando de clima ameno até calor extremo, por uma cena (veja <em>Tormenta20</em>, p. 267).</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Sckhar muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Sckhar muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Sckhar muda a execução dela para livre.</p>"
       },
       {
         "nome": "Poder Incontestável",
         "acao": null,
-        "texto": "A primeira magia que Sckhar lança em cada rodada não pode ser alvo de contramágica."
+        "texto": "A primeira magia que Sckhar lança em cada rodada não pode ser alvo de contramágica.",
+        "html": "<p>A primeira magia que Sckhar lança em cada rodada não pode ser alvo de contramágica.</p>"
       },
       {
-        "nome": "Duelo de Dragões Sopro",
+        "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 30m sofrem 30d12 pontos de dano de fogo e ficam em chamas (Ref CD 55 reduz o dano à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 30m sofrem 30d12 pontos de dano de fogo e ficam em chamas (Ref CD 55 reduz o dano à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 30m sofrem 30d12 pontos de dano de fogo e ficam em chamas (Ref CD 55 reduz o dano à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Varrer",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando Sckhar faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+        "texto": "Uma vez por rodada, quando Sckhar faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando Sckhar faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um conjurador arcano de 20º nível (CD 55, limite de PM 32). • Aprisionamento (Completa, 15 PM) Sckhar aprisiona uma criatura (veja Tormenta20, p. 180; Von anula). • Bola de Fogo (Padrão, 27 PM) Sckhar cria uma poderosa explosão em alcance médio que causa 18d10 pontos de dano de fogo em todas as criaturas em um raio de 12m (Ref reduz à metade). • Campo de Força (Reação, 11 PM) Quando sofre dano, Sckhar recebe redução de dano 70 contra este dano. • Chuva de Meteoros (Completa, 15 PM) Meteoros caem em um quadrado de 36m em alcance longo. Criaturas na área sofrem 15d6 pontos de dano de impacto, 15d10 pontos de dano de fogo e ficam caídas e presas (agarradas) sob os escombros (Ref reduz o dano à metade e evita a condição; veja Tormenta20, p. 183). • Coluna de Chamas (Padrão, 16 PM) Um cilindro de fogo com 6m de raio e 30m de altura em alcance longo causa 16d10 pontos de dano de fogo e 6d6 pontos de dano de luz em criaturas e objetos livres na área. Ref reduz à metade. • Controlar Fogo (Padrão, 3 PM) Sckhar cria, molda, move ou extingue chamas e emanações de calor em alcance médio (veja Tormenta20, p. 187). • Dissipar Magia (Padrão, 3 PM) Sckhar escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Sckhar é envolto por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor. • Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, se liberta do efeito. • Muralha Elemental (Padrão, 6 PM, somente fogo) Uma muralha de fogo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200). • Segunda Chance (Padrão, 25 PM) Uma criatura adjacente cura 400 PV e condições (veja Tormenta20, p. 205). • Velocidade (Padrão, 10 PM, sustentada) Sckhar pode executar uma ação padrão adicional por turno."
+        "texto": "Como um conjurador arcano de 20º nível (CD 55, limite de PM 32). • Aprisionamento (Completa, 15 PM) Sckhar aprisiona uma criatura (veja Tormenta20, p. 180; Von anula). • Bola de Fogo (Padrão, 27 PM) Sckhar cria uma poderosa explosão em alcance médio que causa 18d10 pontos de dano de fogo em todas as criaturas em um raio de 12m (Ref reduz à metade). • Campo de Força (Reação, 11 PM) Quando sofre dano, Sckhar recebe redução de dano 70 contra este dano. • Chuva de Meteoros (Completa, 15 PM) Meteoros caem em um quadrado de 36m em alcance longo. Criaturas na área sofrem 15d6 pontos de dano de impacto, 15d10 pontos de dano de fogo e ficam caídas e presas (agarradas) sob os escombros (Ref reduz o dano à metade e evita a condição; veja Tormenta20, p. 183). • Coluna de Chamas (Padrão, 16 PM) Um cilindro de fogo com 6m de raio e 30m de altura em alcance longo causa 16d10 pontos de dano de fogo e 6d6 pontos de dano de luz em criaturas e objetos livres na área. Ref reduz à metade. • Controlar Fogo (Padrão, 3 PM) Sckhar cria, molda, move ou extingue chamas e emanações de calor em alcance médio (veja Tormenta20, p. 187). • Dissipar Magia (Padrão, 3 PM) Sckhar escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Sckhar é envolto por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor. • Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, se liberta do efeito. • Muralha Elemental (Padrão, 6 PM, somente fogo) Uma muralha de fogo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200). • Segunda Chance (Padrão, 25 PM) Uma criatura adjacente cura 400 PV e condições (veja Tormenta20, p. 205). • Velocidade (Padrão, 10 PM, sustentada) Sckhar pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como um conjurador arcano de 20º nível (CD 55, limite de PM 32).</p><ul><li><em>Aprisionamento (Completa, 15 PM)</em> Sckhar aprisiona uma criatura (veja <em>Tormenta20</em>, p. 180; Von anula).</li><li><em>Bola de Fogo (Padrão, 27 PM)</em> Sckhar cria uma poderosa explosão em alcance médio que causa 18d10 pontos de dano de fogo em todas as criaturas em um raio de 12m (Ref reduz à metade).</li><li><em>Campo de Força (Reação, 11 PM)</em> Quando sofre dano, Sckhar recebe redução de dano 70 contra este dano.</li><li><em>Chuva de Meteoros (Completa, 15 PM)</em> Meteoros caem em um quadrado de 36m em alcance longo. Criaturas na área sofrem 15d6 pontos de dano de impacto, 15d10 pontos de dano de fogo e ficam caídas e presas (agarradas) sob os escombros (Ref reduz o dano à metade e evita a condição; veja <em>Tormenta20</em>, p. 183).</li><li><em>Coluna de Chamas (Padrão, 16 PM)</em> Um cilindro de fogo com 6m de raio e 30m de altura em alcance longo causa 16d10 pontos de dano de fogo e 6d6 pontos de dano de luz em criaturas e objetos livres na área. Ref reduz à metade.</li><li><em>Controlar Fogo (Padrão, 3 PM)</em> Sckhar cria, molda, move ou extingue chamas e emanações de calor em alcance médio (veja <em>Tormenta20</em>, p. 187).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Sckhar escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Globo de Invulnerabilidade (Padrão, 15 PM, sustentada)</em> Sckhar é envolto por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor.</li><li><em>Imobilizar (Padrão, 9 PM)</em> Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, se liberta do efeito.</li><li><em>Muralha Elemental (Padrão, 6 PM, somente fogo)</em> Uma muralha de fogo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja <em>Tormenta20</em>, p. 200).</li><li><em>Segunda Chance (Padrão, 25 PM)</em> Uma criatura adjacente cura 400 PV e condições (veja <em>Tormenta20</em>, p. 205).</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Sckhar pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Aprisionamento (Completa, 15 PM) Sckhar aprisiona uma criatura (veja Tormenta20, p. 180; Von anula).",
+          "Bola de Fogo (Padrão, 27 PM) Sckhar cria uma poderosa explosão em alcance médio que causa 18d10 pontos de dano de fogo em todas as criaturas em um raio de 12m (Ref reduz à metade).",
+          "Campo de Força (Reação, 11 PM) Quando sofre dano, Sckhar recebe redução de dano 70 contra este dano.",
+          "Chuva de Meteoros (Completa, 15 PM) Meteoros caem em um quadrado de 36m em alcance longo. Criaturas na área sofrem 15d6 pontos de dano de impacto, 15d10 pontos de dano de fogo e ficam caídas e presas (agarradas) sob os escombros (Ref reduz o dano à metade e evita a condição; veja Tormenta20, p. 183).",
+          "Coluna de Chamas (Padrão, 16 PM) Um cilindro de fogo com 6m de raio e 30m de altura em alcance longo causa 16d10 pontos de dano de fogo e 6d6 pontos de dano de luz em criaturas e objetos livres na área. Ref reduz à metade.",
+          "Controlar Fogo (Padrão, 3 PM) Sckhar cria, molda, move ou extingue chamas e emanações de calor em alcance médio (veja Tormenta20, p. 187).",
+          "Dissipar Magia (Padrão, 3 PM) Sckhar escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Globo de Invulnerabilidade (Padrão, 15 PM, sustentada) Sckhar é envolto por uma esfera mágica de 3m que detém qualquer magia de 4º círculo ou menor.",
+          "Imobilizar (Padrão, 9 PM) Uma criatura em alcance curto fica paralisada (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, se liberta do efeito.",
+          "Muralha Elemental (Padrão, 6 PM, somente fogo) Uma muralha de fogo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 6m de raio (veja Tormenta20, p. 200).",
+          "Segunda Chance (Padrão, 25 PM) Uma criatura adjacente cura 400 PV e condições (veja Tormenta20, p. 205).",
+          "Velocidade (Padrão, 10 PM, sustentada) Sckhar pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -417,6 +549,7 @@
     "avisos": [],
     "fonte": "Revista T20 #20 - Duelo de Dragões",
     "paginaPdf": 28,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

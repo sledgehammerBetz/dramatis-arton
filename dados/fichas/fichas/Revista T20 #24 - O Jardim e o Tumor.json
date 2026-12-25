@@ -11,7 +11,7 @@
     "fort": 10,
     "ref": 4,
     "von": 16,
-    "defesas": "cura acelerada 10, redução de dano 5",
+    "defesas": "cura acelerada 10, redução de dano 5, imunidade a acertos críticos, cansaço, metabolismo, metamorfose e paralisia",
     "pv": 100,
     "pvTexto": "100",
     "pm": 0,
@@ -22,27 +22,37 @@
       {
         "nome": "Absorver Energia Positiva",
         "acao": "Reação",
-        "texto": "Se um inimigo em alcance curto da Emissária for afetado por uma habilidade mágica que recupera PV, a Emissária recupera PV em vez desse inimigo. A criatura que usou a habilidade pode fazer um teste de Vontade (CD 20) para evitar esse efeito."
+        "texto": "Se um inimigo em alcance curto da Emissária for afetado por uma habilidade mágica que recupera PV, a Emissária recupera PV em vez desse inimigo. A criatura que usou a habilidade pode fazer um teste de Vontade (CD 20) para evitar esse efeito.",
+        "html": "<p>Se um inimigo em alcance curto da Emissária for afetado por uma habilidade mágica que recupera PV, a Emissária recupera PV em vez desse inimigo. A criatura que usou a habilidade pode fazer um teste de Vontade (CD 20) para evitar esse efeito.</p>"
       },
       {
         "nome": "Asas Cortantes",
         "acao": null,
-        "texto": "O alcance natural da Emissária Deturpada é de 3m, e a cada ação agredir, ela pode fazer um ataque de asas cortantes contra cada criatura em seu alcance, ou dois ataques contra uma única criatura."
+        "texto": "O alcance natural da Emissária Deturpada é de 3m, e a cada ação agredir, ela pode fazer um ataque de asas cortantes contra cada criatura em seu alcance, ou dois ataques contra uma única criatura.",
+        "html": "<p>O alcance natural da Emissária Deturpada é de 3m, e a cada ação agredir, ela pode fazer um ataque de asas cortantes contra cada criatura em seu alcance, ou dois ataques contra uma única criatura.</p>"
       },
       {
         "nome": "Chuva de Lágrimas",
         "acao": "Completa",
-        "texto": "Todas as criaturas em alcance curto da Emissária sofrem 3d6 pontos de dano de essência e ficam alquebradas (Ref CD 20 reduz à metade e evita a condição). Recarga (padrão)."
+        "texto": "Todas as criaturas em alcance curto da Emissária sofrem 3d6 pontos de dano de essência e ficam alquebradas (Ref CD 20 reduz à metade e evita a condição). Recarga (padrão).",
+        "html": "<p>Todas as criaturas em alcance curto da Emissária sofrem 3d6 pontos de dano de essência e ficam alquebradas (Ref CD 20 reduz à metade e evita a condição). <em>Recarga (padrão)</em>.</p>"
       },
       {
         "nome": "Fullgor pelas Mãos",
         "acao": "Movimento",
-        "texto": "Uma criatura adjacente à Emissária perde de 1d8+1 PV e não pode recuperar PV por 1 rodada (Von CD 20 evita). A emissária recupera PV igual a metade do valor perdido pela criatura. [Mágica]"
+        "texto": "Uma criatura adjacente à Emissária perde de 1d8+1 PV e não pode recuperar PV por 1 rodada (Von CD 20 evita). A emissária recupera PV igual a metade do valor perdido pela criatura. [Mágica]",
+        "html": "<p>Uma criatura adjacente à Emissária perde de 1d8+1 PV e não pode recuperar PV por 1 rodada (Von CD 20 evita). A emissária recupera PV igual a metade do valor perdido pela criatura. [Mágica]</p>"
       },
       {
         "nome": "Implorar por Misericórdia",
         "acao": null,
-        "texto": "Uma vez por rodada, se uma criatura for atingida por um ataque de Asas Cortantes da Emissária e não tiver causado dano à ela, a criatura pode fazer um teste de Diplomacia oposto à Vontade da Emissária. Se vencer, esse ataque não causa dano."
+        "texto": "Uma vez por rodada, se uma criatura for atingida por um ataque de Asas Cortantes da Emissária e não tiver causado dano à ela, a criatura pode fazer um teste de Diplomacia oposto à Vontade da Emissária. Se vencer, esse ataque não causa dano.",
+        "html": "<p>Uma vez por rodada, se uma criatura for atingida por um ataque de Asas Cortantes da Emissária e não tiver causado dano à ela, a criatura pode fazer um teste de Diplomacia oposto à Vontade da Emissária. Se vencer, esse ataque não causa dano.</p>"
+      },
+      {
+        "nome": "Teofagia",
+        "texto": "Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.",
+        "html": "<p>Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.</p>"
       }
     ],
     "atributos": {
@@ -59,7 +69,8 @@
     "avisos": [],
     "fonte": "Revista T20 #24 - O Jardim e o Tumor",
     "paginaPdf": 27,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Zumbis Fullgori",
@@ -73,7 +84,7 @@
     "fort": 5,
     "ref": 3,
     "von": 0,
-    "defesas": "imunidade à dano de luz, vulnerabilidade a trevas",
+    "defesas": "imunidade à dano de luz, vulnerabilidade a trevas, imunidade a acertos críticos, cansaço, metabolismo, metamorfose e paralisia",
     "pv": 6,
     "pvTexto": "6",
     "pm": 0,
@@ -84,17 +95,33 @@
       {
         "nome": "Cura Agressiva",
         "acao": null,
-        "texto": "Qualquer PV excedente fornecido pelas habilidades do zumbi fullgori se tornam PV temporários, até um valor máximo igual ao dobro do nível da criatura afetada, que duram até o fim da cena. Se a criatura receber mais PV temporários após esse limite, role 1d4. A criatura recebe a condição indicada (Fort CD 13 evita): 1 - apavorado; 2 - cego; 3 - debilitado; 4 - lento. Se sofrer duas vezes a mesma condição, a criatura explode em energia positiva e morre automaticamente."
+        "texto": "Qualquer PV excedente fornecido pelas habilidades do zumbi fullgori se tornam PV temporários, até um valor máximo igual ao dobro do nível da criatura afetada, que duram até o fim da cena. Se a criatura receber mais PV temporários após esse limite, role 1d4. A criatura recebe a condição indicada (Fort CD 13 evita): 1 - apavorado; 2 - cego; 3 - debilitado; 4 - lento. Se sofrer duas vezes a mesma condição, a criatura explode em energia positiva e morre automaticamente.",
+        "html": "<p>Qualquer PV excedente fornecido pelas habilidades do zumbi fullgori se tornam PV temporários, até um valor máximo igual ao dobro do nível da criatura afetada, que duram até o fim da cena. Se a criatura receber mais PV temporários após esse limite, role 1d4. A criatura recebe a condição indicada (Fort CD 13 evita): 1 - apavorado; 2 - cego; 3 - debilitado; 4 - lento. Se sofrer duas vezes a mesma condição, a criatura explode em energia positiva e morre automaticamente.</p>"
       },
       {
         "nome": "Detonação Regenerativa",
         "acao": "Reação",
-        "texto": "Quando é reduzido a 0 PV (exceto por dano de trevas), o zumbi explode. Criaturas a até 9m dessa explosão recuperam 2d6 pontos de vida por luz. e Mortos do Fullgor Apesar de ser um morto-vivo, o zumbi não é imune a trevas nem recupera PV com dano de trevas, e não sofre dano por efeitos mágicos de cura de luz."
+        "texto": "Quando é reduzido a 0 PV (exceto por dano de trevas), o zumbi explode. Criaturas a até 9m dessa explosão recuperam 2d6 pontos de vida por luz.",
+        "html": "<p>Quando é reduzido a 0 PV (exceto por dano de trevas), o zumbi explode. Criaturas a até 9m dessa explosão recuperam 2d6 pontos de vida por luz.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Mortos do Fullgor",
+        "acao": null,
+        "texto": "Apesar de ser um morto-vivo, o zumbi não é imune a trevas nem recupera PV com dano de trevas, e não sofre dano por efeitos mágicos de cura de luz.",
+        "html": "<p>Apesar de ser um morto-vivo, o zumbi não é imune a trevas nem recupera PV com dano de trevas, e não sofre dano por efeitos mágicos de cura de luz.</p>"
       },
       {
         "nome": "Toque Fullgori",
         "acao": null,
-        "texto": "Quando o zumbi acerta um ataque de toque fullgori, a criatura atingida recupera 1d6+3 pontos de vida por luz. e"
+        "texto": "Quando o zumbi acerta um ataque de toque fullgori, a criatura atingida recupera 1d6+3 pontos de vida por luz.",
+        "html": "<p>Quando o zumbi acerta um ataque de toque fullgori, a criatura atingida recupera 1d6+3 pontos de vida por luz.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Teofagia",
+        "texto": "Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.",
+        "html": "<p>Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.</p>"
       }
     ],
     "atributos": {
@@ -111,7 +138,8 @@
     "avisos": [],
     "fonte": "Revista T20 #24 - O Jardim e o Tumor",
     "paginaPdf": 28,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Criança do Solo Mudo",
@@ -125,7 +153,7 @@
     "fort": 0,
     "ref": 5,
     "von": 3,
-    "defesas": "vulnerabilidade a fogo",
+    "defesas": "vulnerabilidade a fogo, imunidade a acertos críticos, cansaço, metabolismo, metamorfose e paralisia",
     "pv": 6,
     "pvTexto": "6",
     "pm": 0,
@@ -136,17 +164,25 @@
       {
         "nome": "Prantos Desesperantes",
         "acao": "Livre",
-        "texto": "Todas as criaturas em alcance curto da criança do solo mudo ficam apavoradas por uma rodada e depois abaladas (Von CD 13 reduz para abalado por uma rodada e a criatura fica imune a esta habilidade até o fim da cena)."
+        "texto": "Todas as criaturas em alcance curto da criança do solo mudo ficam apavoradas por uma rodada e depois abaladas (Von CD 13 reduz para abalado por uma rodada e a criatura fica imune a esta habilidade até o fim da cena).",
+        "html": "<p>Todas as criaturas em alcance curto da criança do solo mudo ficam apavoradas por uma rodada e depois abaladas (Von CD 13 reduz para abalado por uma rodada e a criatura fica imune a esta habilidade até o fim da cena).</p>"
       },
       {
         "nome": "Semente do Fullgor",
         "acao": null,
-        "texto": "Habilidades mágicas de cura usadas em alcance curto da criança do solo mudo causam dano de luz em vez de recuperar PV."
+        "texto": "Habilidades mágicas de cura usadas em alcance curto da criança do solo mudo causam dano de luz em vez de recuperar PV.",
+        "html": "<p>Habilidades mágicas de cura usadas em alcance curto da criança do solo mudo causam dano de luz em vez de recuperar PV.</p>"
       },
       {
         "nome": "Toque do Solo Mudo",
         "acao": "Padrão",
-        "texto": "Uma criatura adjacente à criança do solo mudo perde 3d6 pontos de vida e fica fraca (Fort CD 13 evita)."
+        "texto": "Uma criatura adjacente à criança do solo mudo perde 3d6 pontos de vida e fica fraca (Fort CD 13 evita).",
+        "html": "<p>Uma criatura adjacente à criança do solo mudo perde 3d6 pontos de vida e fica fraca (Fort CD 13 evita).</p>"
+      },
+      {
+        "nome": "Teofagia",
+        "texto": "Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.",
+        "html": "<p>Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.</p>"
       }
     ],
     "atributos": {
@@ -163,6 +199,7 @@
     "avisos": [],
     "fonte": "Revista T20 #24 - O Jardim e o Tumor",
     "paginaPdf": 28,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   }
 ]

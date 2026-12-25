@@ -20,24 +20,29 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Ninho Cálido Danificar as Asas",
+        "nome": "Danificar as Asas",
         "acao": null,
-        "texto": "Quando faz um ataque, Mari pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena."
+        "texto": "Quando faz um ataque, Mari pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena.",
+        "html": "<p>Quando faz um ataque, Mari pode gastar 5 PM para machucar as asas, pernas ou qualquer outro membro locomotor do seu alvo. Se ela acertar o ataque, o alvo fica fraco e lento até o fim da cena. Se errar, porém, o alvo fica imune a esse poder até o fim da cena.</p>"
       },
       {
         "nome": "Destemor Inflamado",
         "acao": null,
-        "texto": "Mari é imune a efeitos de medo, mas faz testes de resistência contra eles normalmente. Se passar, recebe +3 em testes de perícia e rolagens de dano por 1 rodada."
+        "texto": "Mari é imune a efeitos de medo, mas faz testes de resistência contra eles normalmente. Se passar, recebe +3 em testes de perícia e rolagens de dano por 1 rodada.",
+        "html": "<p>Mari é imune a efeitos de medo, mas faz testes de resistência contra eles normalmente. Se passar, recebe +3 em testes de perícia e rolagens de dano por 1 rodada.</p>"
       },
       {
         "nome": "Entortar Escamas",
         "acao": null,
-        "texto": "Quando Mari faz um acerto crítico, além dos efeitos normais, ela danifica as defesas. A criatura sofre –3 na Defesa e sua redução de dano diminui em 10."
+        "texto": "Quando Mari faz um acerto crítico, além dos efeitos normais, ela danifica as defesas. A criatura sofre –3 na Defesa e sua redução de dano diminui em 10.",
+        "html": "<p>Quando Mari faz um acerto crítico, além dos efeitos normais, ela danifica as defesas. A criatura sofre –3 na Defesa e sua redução de dano diminui em 10.</p>"
       },
       {
         "nome": "Tatuagem Mística",
         "acao": null,
-        "texto": "Mari pode lançar a magia Primor Atlético. Ela frequentemente usa um aprimoramento para, ao custo de 2 PM e uma ação de movimento, saltar muito alto e pousar em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua alabarda causa dois dados extras de dano do mesmo tipo durante este ataque. e"
+        "texto": "Mari pode lançar a magia Primor Atlético. Ela frequentemente usa um aprimoramento para, ao custo de 2 PM e uma ação de movimento, saltar muito alto e pousar em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua alabarda causa dois dados extras de dano do mesmo tipo durante este ataque.",
+        "html": "<p>Mari pode lançar a magia <em>Primor Atlético</em>. Ela frequentemente usa um aprimoramento para, ao custo de 2 PM e uma ação de movimento, saltar muito alto e pousar em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e sua alabarda causa dois dados extras de dano do mesmo tipo durante este ataque.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -54,7 +59,8 @@
     "avisos": [],
     "fonte": "Revista T20 #13 - Ninho Cálido",
     "paginaPdf": 20,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Khirollandra",
@@ -79,12 +85,14 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, Khirollandra causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+        "texto": "Uma vez por rodada, Khirollandra causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, Khirollandra causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.</p>"
       },
       {
         "nome": "Invisibilidade",
         "acao": "Padrão",
-        "texto": "Ao colocar seu anel mágico, Khirollandra fica sob efeito de Invisibilidade. O efeito termina se ela fizer uma ação agressiva, mas ela pode tirar e recolocar o anel (ação padrão) para que ele volte a funcionar."
+        "texto": "Ao colocar seu anel mágico, Khirollandra fica sob efeito de Invisibilidade. O efeito termina se ela fizer uma ação agressiva, mas ela pode tirar e recolocar o anel (ação padrão) para que ele volte a funcionar.",
+        "html": "<p>Ao colocar seu anel mágico, Khirollandra fica sob efeito de <em>Invisibilidade</em>. O efeito termina se ela fizer uma ação agressiva, mas ela pode tirar e recolocar o anel (ação padrão) para que ele volte a funcionar.</p>"
       }
     ],
     "atributos": {
@@ -101,10 +109,11 @@
     "avisos": [],
     "fonte": "Revista T20 #13 - Ninho Cálido",
     "paginaPdf": 20,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
-    "nome": "Kallyagrai da luz",
+    "nome": "Kallyagrai da Luz",
     "nd": "6",
     "tipo": "Espírito Médio",
     "pagina": 19,
@@ -126,12 +135,22 @@
       {
         "nome": "Luz do Dragão",
         "acao": null,
-        "texto": "Quando um kallyagrai da luz morre, explode em uma onda de luz sagrada de Kallyadranoch. Todos os devotos de Kallyadranoch, kallyagrai e dragões em alcance curto curam 8d8+16 pontos de vida. e Névoa Mental Quando faz um teste, com um resultado 1, o kallyagrai fica confuso por 1d4 rodadas."
+        "texto": "Quando um kallyagrai da luz morre, explode em uma onda de luz sagrada de Kallyadranoch. Todos os devotos de Kallyadranoch, kallyagrai e dragões em alcance curto curam 8d8+16 pontos de vida.",
+        "html": "<p>Quando um kallyagrai da luz morre, explode em uma onda de luz sagrada de Kallyadranoch. Todos os devotos de Kallyadranoch, kallyagrai e dragões em alcance curto curam 8d8+16 pontos de vida.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Névoa Mental",
+        "acao": null,
+        "texto": "Quando faz um teste, com um resultado 1, o kallyagrai fica confuso por 1d4 rodadas.",
+        "html": "<p>Quando faz um teste, com um resultado 1, o kallyagrai fica confuso por 1d4 rodadas.</p>"
       },
       {
         "nome": "Olhar Restaurador",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance curto cura 6d8+12 pontos de vida. Recarga (devorar o coração de um humanoide). e"
+        "texto": "Uma criatura em alcance curto cura 6d8+12 pontos de vida. Recarga (devorar o coração de um humanoide).",
+        "html": "<p>Uma criatura em alcance curto cura 6d8+12 pontos de vida. <em>Recarga (devorar o coração de um humanoide)</em>.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -148,10 +167,11 @@
     "avisos": [],
     "fonte": "Revista T20 #13 - Ninho Cálido",
     "paginaPdf": 19,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
-    "nome": "Kallyagrai das trevas",
+    "nome": "Kallyagrai das Trevas",
     "nd": "6",
     "tipo": "Espírito Médio",
     "pagina": 19,
@@ -173,12 +193,22 @@
       {
         "nome": "Sombra do Dragão",
         "acao": null,
-        "texto": "Quando um kallyagrai das trevas morre, explode em uma onda de trevas profanas de Kallyadranoch. Todas as criaturas (exceto devotos de Kallyadranoch, kallyagrai e dragões) em alcance curto sofrem 10d10+20 pontos de dano de trevas (Reflexos CD 24 reduz à metade). e Névoa Mental Quando faz um teste, com um resultado 1, o kallyagrai fica confuso por 1d4 rodadas."
+        "texto": "Quando um kallyagrai das trevas morre, explode em uma onda de trevas profanas de Kallyadranoch. Todas as criaturas (exceto devotos de Kallyadranoch, kallyagrai e dragões) em alcance curto sofrem 10d10+20 pontos de dano de trevas (Reflexos CD 24 reduz à metade).",
+        "html": "<p>Quando um kallyagrai das trevas morre, explode em uma onda de trevas profanas de Kallyadranoch. Todas as criaturas (exceto devotos de Kallyadranoch, kallyagrai e dragões) em alcance curto sofrem 10d10+20 pontos de dano de trevas (Reflexos CD 24 reduz à metade).</p>",
+        "magica": true
+      },
+      {
+        "nome": "Névoa Mental",
+        "acao": null,
+        "texto": "Quando faz um teste, com um resultado 1, o kallyagrai fica confuso por 1d4 rodadas.",
+        "html": "<p>Quando faz um teste, com um resultado 1, o kallyagrai fica confuso por 1d4 rodadas.</p>"
       },
       {
         "nome": "Raio Necromântico",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance curto sofre 10d8+20 pontos de dano de trevas e não pode recuperar PV durante 1 rodada (Ref CD 24 reduz à metade e evita a não recuperação de PV). Recarga (devorar o coração de um humanoide). e"
+        "texto": "Uma criatura em alcance curto sofre 10d8+20 pontos de dano de trevas e não pode recuperar PV durante 1 rodada (Ref CD 24 reduz à metade e evita a não recuperação de PV). Recarga (devorar o coração de um humanoide).",
+        "html": "<p>Uma criatura em alcance curto sofre 10d8+20 pontos de dano de trevas e não pode recuperar PV durante 1 rodada (Ref CD 24 reduz à metade e evita a não recuperação de PV). <em>Recarga (devorar o coração de um humanoide)</em>.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -195,10 +225,11 @@
     "avisos": [],
     "fonte": "Revista T20 #13 - Ninho Cálido",
     "paginaPdf": 19,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
-    "nome": "Mojo’sarindi, dragoa adulta das estrelas",
+    "nome": "Mojo’sarindi, Dragoa Adulta das Estrelas",
     "nd": "13",
     "tipo": "Monstro (dragão) Enorme",
     "pagina": 21,
@@ -220,37 +251,50 @@
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 35 evita."
+        "texto": "Vontade CD 35 evita.",
+        "html": "<p>Vontade CD 35 evita.</p>"
       },
       {
         "nome": "Estrela da Verdade",
         "acao": null,
-        "texto": "Mojo’sarindi está permanentemente sob o efeito básico da magia Visão da Verdade."
+        "texto": "Mojo’sarindi está permanentemente sob o efeito básico da magia Visão da Verdade.",
+        "html": "<p>Mojo’sarindi está permanentemente sob o efeito básico da magia <em>Visão da Verdade</em>.</p>"
       },
       {
         "nome": "Escrito nas Estrelas",
         "acao": "Movimento",
-        "texto": "Mojo’sarindi pode gastar 3 PM para ler o futuro de uma criatura em alcance curto. Durante uma rodada, quando a criatura fizer um teste, deve rolar duas vezes e ficar com o resultado escolhido por Mojo."
+        "texto": "Mojo’sarindi pode gastar 3 PM para ler o futuro de uma criatura em alcance curto. Durante uma rodada, quando a criatura fizer um teste, deve rolar duas vezes e ficar com o resultado escolhido por Mojo.",
+        "html": "<p>Mojo’sarindi pode gastar 3 PM para ler o futuro de uma criatura em alcance curto. Durante uma rodada, quando a criatura fizer um teste, deve rolar duas vezes e ficar com o resultado escolhido por Mojo.</p>"
       },
       {
         "nome": "Magia Ampliada",
         "acao": "Livre, +2 PM",
-        "texto": "Quando lança uma magia, Mojo aumenta seu alcance em um passo (de curto para médio, de médio para longo) ou dobra sua área de efeito."
+        "texto": "Quando lança uma magia, Mojo aumenta seu alcance em um passo (de curto para médio, de médio para longo) ou dobra sua área de efeito.",
+        "html": "<p>Quando lança uma magia, Mojo aumenta seu alcance em um passo (de curto para médio, de médio para longo) ou dobra sua área de efeito.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Inimigos em um cone de 9m sofrem 12d12 pontos de dano de trevas e ficam enjoadas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). Aliados no mesmo cone curam pontos de vida iguais à metade do dano causado e removem uma condição (este é um efeito de luz). Uma criatura só pode ficar enjoada por esta habilidade uma vez por cena. Recarga (movimento)."
+        "texto": "Inimigos em um cone de 9m sofrem 12d12 pontos de dano de trevas e ficam enjoadas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). Aliados no mesmo cone curam pontos de vida iguais à metade do dano causado e removem uma condição (este é um efeito de luz). Uma criatura só pode ficar enjoada por esta habilidade uma vez por cena. Recarga (movimento).",
+        "html": "<p>Inimigos em um cone de 9m sofrem 12d12 pontos de dano de trevas e ficam enjoadas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). Aliados no mesmo cone curam pontos de vida iguais à metade do dano causado e removem uma condição (este é um efeito de luz). Uma criatura só pode ficar enjoada por esta habilidade uma vez por cena. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma conjuradora arcana de 13º nível (CD 35). • Campo de Força (Reação, 7 PM) Quando sofre dano, Mojo recebe redução de dano 50 contra este dano. • Compreensão (Padrão, 4 PM) Mojo vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula)."
-      },
-      {
-        "nome": "Ninho Cálido",
-        "acao": null,
-        "texto": "• Criar Ilusão (Padrão, 9 PM) Mojo pode criar ilusões com imagens e sons combinados em alcance médio. A ilusões podem ocupar até 9 cubos de 1,5m e também podem criar sensações táteis, como texturas. Criaturas que não saibam que essas são ilusões não conseguem atravessá-las. As ilusões ainda são incapazes de causar e sofrer dano (Von desacredita e permite atravessar as ilusões). • Curar Ferimentos (Padrão, 13 PM) Uma criatura adjacente cura 15d8+15 PV. • Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada). • Dissipar Magia (Padrão, 3 PM) Mojo escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Escuridão (Padrão, 3 PM) Uma criatura em alcance curto fica cega pela cena (Fort reduz para 1 rodada). • Raio Solar (Padrão, 12 PM) Criaturas vivas à escolha de Mojo em uma linha de 30m curam 7d8 pontos de vida. • Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim. • Velocidade (Padrão, 10 PM, sustentada) Mojo pode executar uma ação padrão adicional por turno."
+        "texto": "Como uma conjuradora arcana de 13º nível (CD 35). • Campo de Força (Reação, 7 PM) Quando sofre dano, Mojo recebe redução de dano 50 contra este dano. • Compreensão (Padrão, 4 PM) Mojo vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula). • Criar Ilusão (Padrão, 9 PM) Mojo pode criar ilusões com imagens e sons combinados em alcance médio. A ilusões podem ocupar até 9 cubos de 1,5m e também podem criar sensações táteis, como texturas. Criaturas que não saibam que essas são ilusões não conseguem atravessá-las. As ilusões ainda são incapazes de causar e sofrer dano (Von desacredita e permite atravessar as ilusões). • Curar Ferimentos (Padrão, 13 PM) Uma criatura adjacente cura 15d8+15 PV. • Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada). • Dissipar Magia (Padrão, 3 PM) Mojo escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Escuridão (Padrão, 3 PM) Uma criatura em alcance curto fica cega pela cena (Fort reduz para 1 rodada). • Raio Solar (Padrão, 12 PM) Criaturas vivas à escolha de Mojo em uma linha de 30m curam 7d8 pontos de vida. • Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim. • Velocidade (Padrão, 10 PM, sustentada) Mojo pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como uma conjuradora arcana de 13º nível (CD 35).</p><ul><li><em>Campo de Força (Reação, 7 PM)</em> Quando sofre dano, Mojo recebe redução de dano 50 contra este dano.</li><li><em>Compreensão (Padrão, 4 PM)</em> Mojo vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula).</li><li><em>Criar Ilusão (Padrão, 9 PM)</em> Mojo pode criar ilusões com imagens e sons combinados em alcance médio. A ilusões podem ocupar até 9 cubos de 1,5m e também podem criar sensações táteis, como texturas. Criaturas que não saibam que essas são ilusões não conseguem atravessá-las. As ilusões ainda são incapazes de causar e sofrer dano (Von desacredita e permite atravessar as ilusões).</li><li><em>Curar Ferimentos (Padrão, 13 PM)</em> Uma criatura adjacente cura 15d8+15 PV.</li><li><em>Desespero Esmagador (Padrão, 8 PM)</em> Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Mojo escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Escuridão (Padrão, 3 PM)</em> Uma criatura em alcance curto fica cega pela cena (Fort reduz para 1 rodada).</li><li><em>Raio Solar (Padrão, 12 PM)</em> Criaturas vivas à escolha de Mojo em uma linha de 30m curam 7d8 pontos de vida.</li><li><em>Selo de Mana (Padrão, 6 PM)</em> Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim.</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Mojo pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Campo de Força (Reação, 7 PM) Quando sofre dano, Mojo recebe redução de dano 50 contra este dano.",
+          "Compreensão (Padrão, 4 PM) Mojo vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula).",
+          "Criar Ilusão (Padrão, 9 PM) Mojo pode criar ilusões com imagens e sons combinados em alcance médio. A ilusões podem ocupar até 9 cubos de 1,5m e também podem criar sensações táteis, como texturas. Criaturas que não saibam que essas são ilusões não conseguem atravessá-las. As ilusões ainda são incapazes de causar e sofrer dano (Von desacredita e permite atravessar as ilusões).",
+          "Curar Ferimentos (Padrão, 13 PM) Uma criatura adjacente cura 15d8+15 PV.",
+          "Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada).",
+          "Dissipar Magia (Padrão, 3 PM) Mojo escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Escuridão (Padrão, 3 PM) Uma criatura em alcance curto fica cega pela cena (Fort reduz para 1 rodada).",
+          "Raio Solar (Padrão, 12 PM) Criaturas vivas à escolha de Mojo em uma linha de 30m curam 7d8 pontos de vida.",
+          "Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim.",
+          "Velocidade (Padrão, 10 PM, sustentada) Mojo pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -267,7 +311,8 @@
     "avisos": [],
     "fonte": "Revista T20 #13 - Ninho Cálido",
     "paginaPdf": 21,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Xendarezzi",
@@ -292,27 +337,47 @@
       {
         "nome": "Contramágica Aprimorada",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, Xendarezzi faz uma contramágica."
+        "texto": "Uma vez por rodada, Xendarezzi faz uma contramágica.",
+        "html": "<p>Uma vez por rodada, Xendarezzi faz uma contramágica.</p>"
       },
       {
         "nome": "Encantamento Persistente",
         "acao": "Livre",
-        "texto": "Quando Xendarezzi lança magias de encantamento com duração cena, a duração muda para um dia. Se o alvo tiver cinco níveis ou menos, ele pode gastar +2 PM para mudar a duração para uma semana."
+        "texto": "Quando Xendarezzi lança magias de encantamento com duração cena, a duração muda para um dia. Se o alvo tiver cinco níveis ou menos, ele pode gastar +2 PM para mudar a duração para uma semana.",
+        "html": "<p>Quando Xendarezzi lança magias de encantamento com duração cena, a duração muda para um dia. Se o alvo tiver cinco níveis ou menos, ele pode gastar +2 PM para mudar a duração para uma semana.</p>"
       },
       {
         "nome": "Magia Ampliada",
         "acao": "Livre, +2 PM",
-        "texto": "Quando lança uma magia, Xendarezzi aumenta seu alcance em um passo (de curto para médio, de médio para longo) ou dobra sua área de efeito."
+        "texto": "Quando lança uma magia, Xendarezzi aumenta seu alcance em um passo (de curto para médio, de médio para longo) ou dobra sua área de efeito.",
+        "html": "<p>Quando lança uma magia, Xendarezzi aumenta seu alcance em um passo (de curto para médio, de médio para longo) ou dobra sua área de efeito.</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Xendarezzi muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Xendarezzi muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Xendarezzi muda a execução dela para livre.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um conjurador arcano de 11º nível (CD 31, 33 para encantamento*). • Bola de Fogo (Padrão, 11 PM) Xendarezzi causa 15d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 7 PM) Quando sofre dano, Xendarezzi recebe redução de dano 50 contra este dano. • Compreensão (Padrão, 4 PM) Xendarezzi vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula). • Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada). • Enfeitiçar* (Padrão, 6 PM) Cada humanoide em alcance curto fica enfeitiçado por Xendarezzi até o final do dia, ou até Xendarezzi ou um de seus aliados tomar uma ação hostil contra a criatura. • Dissipar Magia (Padrão, 3 PM) Xendarezzi escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Escuridão (Padrão, 3 PM) Uma criatura em alcance curto fica cega pela cena (Fort reduz para 1 rodada). • Imobilizar* (Padrão, 10 PM) Até quatro criaturas em alcance curto ficam paralisadas (Von muda para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito. • Ligação Telepática (Padrão, 6 PM) Xendarezzi cria um elo mental que o permite ver e ouvir pelos sentidos da criatura, se gastar uma ação de movimento. Uma criatura involuntária pode fazer um teste de Vontade para suprimir a magia por uma hora. • Localização (12 PM) Xendarezzi pode encontrar uma criatura ou objeto a sua escolha em uma esfera de 9 quilômetros de raio. A magia indica a direção e distância da criatura ou objeto mais próximo das especificações, caso esteja ao alcance. Esta magia pode ser bloqueada por uma fina camada de chumbo. • Marca da Obediência* (Padrão, 6 PM) Xendarezzi ordena que uma criatura adjacente não ataque a ele ou a seus aliados até o fim do dia (Von evita). A criatura pode repetir o teste de Vontade em cada um de seus turnos subsequentes, mas, se falhar, sofre 3d6 pontos de dano psíquico. • Transmutar Objetos (Padrão, 11 PM) Xendarezzi pode usar matéria-prima mundana para criar um objeto de tamanho Grande ou menor e preço máximo de T$ 2500. O objeto reverte à matéria-prima no final da cena ou se for tocado por um objeto feito de chumbo. • Velocidade (Padrão, 10 PM, sustentada) Xendarezzi pode executar uma ação padrão adicional por turno."
+        "texto": "Como um conjurador arcano de 11º nível (CD 31, 33 para encantamento*). • Bola de Fogo (Padrão, 11 PM) Xendarezzi causa 15d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 7 PM) Quando sofre dano, Xendarezzi recebe redução de dano 50 contra este dano. • Compreensão (Padrão, 4 PM) Xendarezzi vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula). • Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada). • Enfeitiçar* (Padrão, 6 PM) Cada humanoide em alcance curto fica enfeitiçado por Xendarezzi até o final do dia, ou até Xendarezzi ou um de seus aliados tomar uma ação hostil contra a criatura. • Dissipar Magia (Padrão, 3 PM) Xendarezzi escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Escuridão (Padrão, 3 PM) Uma criatura em alcance curto fica cega pela cena (Fort reduz para 1 rodada). • Imobilizar* (Padrão, 10 PM) Até quatro criaturas em alcance curto ficam paralisadas (Von muda para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito. • Ligação Telepática (Padrão, 6 PM) Xendarezzi cria um elo mental que o permite ver e ouvir pelos sentidos da criatura, se gastar uma ação de movimento. Uma criatura involuntária pode fazer um teste de Vontade para suprimir a magia por uma hora. • Localização (12 PM) Xendarezzi pode encontrar uma criatura ou objeto a sua escolha em uma esfera de 9 quilômetros de raio. A magia indica a direção e distância da criatura ou objeto mais próximo das especificações, caso esteja ao alcance. Esta magia pode ser bloqueada por uma fina camada de chumbo. • Marca da Obediência* (Padrão, 6 PM) Xendarezzi ordena que uma criatura adjacente não ataque a ele ou a seus aliados até o fim do dia (Von evita). A criatura pode repetir o teste de Vontade em cada um de seus turnos subsequentes, mas, se falhar, sofre 3d6 pontos de dano psíquico. • Transmutar Objetos (Padrão, 11 PM) Xendarezzi pode usar matéria-prima mundana para criar um objeto de tamanho Grande ou menor e preço máximo de T$ 2500. O objeto reverte à matéria-prima no final da cena ou se for tocado por um objeto feito de chumbo. • Velocidade (Padrão, 10 PM, sustentada) Xendarezzi pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como um conjurador arcano de 11º nível (CD 31, 33 para encantamento*).</p><ul><li><em>Bola de Fogo (Padrão, 11 PM)</em> Xendarezzi causa 15d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).</li><li><em>Campo de Força (Reação, 7 PM)</em> Quando sofre dano, Xendarezzi recebe redução de dano 50 contra este dano.</li><li><em>Compreensão (Padrão, 4 PM)</em> Xendarezzi vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula).</li><li><em>Desespero Esmagador (Padrão, 8 PM)</em> Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada).</li><li><em>Enfeitiçar* (Padrão, 6 PM)</em> Cada humanoide em alcance curto fica enfeitiçado por Xendarezzi até o final do dia, ou até Xendarezzi ou um de seus aliados tomar uma ação hostil contra a criatura.</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Xendarezzi escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Escuridão (Padrão, 3 PM)</em> Uma criatura em alcance curto fica cega pela cena (Fort reduz para 1 rodada).</li><li><em>Imobilizar* (Padrão, 10 PM)</em> Até quatro criaturas em alcance curto ficam paralisadas (Von muda para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito.</li><li><em>Ligação Telepática (Padrão, 6 PM)</em> Xendarezzi cria um elo mental que o permite ver e ouvir pelos sentidos da criatura, se gastar uma ação de movimento. Uma criatura involuntária pode fazer um teste de Vontade para suprimir a magia por uma hora.</li><li><em>Localização (12 PM)</em> Xendarezzi pode encontrar uma criatura ou objeto a sua escolha em uma esfera de 9 quilômetros de raio. A magia indica a direção e distância da criatura ou objeto mais próximo das especificações, caso esteja ao alcance. Esta magia pode ser bloqueada por uma fina camada de chumbo.</li><li><em>Marca da Obediência* (Padrão, 6 PM)</em> Xendarezzi ordena que uma criatura adjacente não ataque a ele ou a seus aliados até o fim do dia (Von evita). A criatura pode repetir o teste de Vontade em cada um de seus turnos subsequentes, mas, se falhar, sofre 3d6 pontos de dano psíquico.</li><li><em>Transmutar Objetos (Padrão, 11 PM)</em> Xendarezzi pode usar matéria-prima mundana para criar um objeto de tamanho Grande ou menor e preço máximo de T$ 2500. O objeto reverte à matéria-prima no final da cena ou se for tocado por um objeto feito de chumbo.</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Xendarezzi pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Bola de Fogo (Padrão, 11 PM) Xendarezzi causa 15d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).",
+          "Campo de Força (Reação, 7 PM) Quando sofre dano, Xendarezzi recebe redução de dano 50 contra este dano.",
+          "Compreensão (Padrão, 4 PM) Xendarezzi vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula).",
+          "Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada).",
+          "Enfeitiçar* (Padrão, 6 PM) Cada humanoide em alcance curto fica enfeitiçado por Xendarezzi até o final do dia, ou até Xendarezzi ou um de seus aliados tomar uma ação hostil contra a criatura.",
+          "Dissipar Magia (Padrão, 3 PM) Xendarezzi escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Escuridão (Padrão, 3 PM) Uma criatura em alcance curto fica cega pela cena (Fort reduz para 1 rodada).",
+          "Imobilizar* (Padrão, 10 PM) Até quatro criaturas em alcance curto ficam paralisadas (Von muda para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito.",
+          "Ligação Telepática (Padrão, 6 PM) Xendarezzi cria um elo mental que o permite ver e ouvir pelos sentidos da criatura, se gastar uma ação de movimento. Uma criatura involuntária pode fazer um teste de Vontade para suprimir a magia por uma hora.",
+          "Localização (12 PM) Xendarezzi pode encontrar uma criatura ou objeto a sua escolha em uma esfera de 9 quilômetros de raio. A magia indica a direção e distância da criatura ou objeto mais próximo das especificações, caso esteja ao alcance. Esta magia pode ser bloqueada por uma fina camada de chumbo.",
+          "Marca da Obediência* (Padrão, 6 PM) Xendarezzi ordena que uma criatura adjacente não ataque a ele ou a seus aliados até o fim do dia (Von evita). A criatura pode repetir o teste de Vontade em cada um de seus turnos subsequentes, mas, se falhar, sofre 3d6 pontos de dano psíquico.",
+          "Transmutar Objetos (Padrão, 11 PM) Xendarezzi pode usar matéria-prima mundana para criar um objeto de tamanho Grande ou menor e preço máximo de T$ 2500. O objeto reverte à matéria-prima no final da cena ou se for tocado por um objeto feito de chumbo.",
+          "Velocidade (Padrão, 10 PM, sustentada) Xendarezzi pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -329,6 +394,7 @@
     "avisos": [],
     "fonte": "Revista T20 #13 - Ninho Cálido",
     "paginaPdf": 23,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   }
 ]

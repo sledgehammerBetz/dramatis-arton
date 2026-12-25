@@ -22,7 +22,8 @@
       {
         "nome": "Marrada",
         "acao": "Completa",
-        "texto": "O carvarel faz uma investida e ataca com seu machado de guerra e seus chifres. Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo."
+        "texto": "O carvarel faz uma investida e ataca com seu machado de guerra e seus chifres. Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo.",
+        "html": "<p>O carvarel faz uma investida e ataca com seu machado de guerra e seus chifres. Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo.</p>"
       }
     ],
     "atributos": {
@@ -39,10 +40,11 @@
     "avisos": [],
     "fonte": "Revista T20 #23 - Glória à Humanidade",
     "paginaPdf": 28,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
-    "nome": "Carvarel fullgori",
+    "nome": "Carvarel Fullgori",
     "nd": "2",
     "tipo": "Espírito (abissal) Médio",
     "pagina": 28,
@@ -53,7 +55,7 @@
     "fort": 10,
     "ref": 8,
     "von": 2,
-    "defesas": "imunidade a ácido e venenos, redução de dano 10, resistência a magia divina +2",
+    "defesas": "imunidade a ácido e venenos, redução de dano 10, resistência a magia divina +2, imunidade a acertos críticos, cansaço, metabolismo, metamorfose e paralisia",
     "pv": 65,
     "pvTexto": "65",
     "pm": 0,
@@ -64,12 +66,19 @@
       {
         "nome": "Decepador Divino",
         "acao": null,
-        "texto": "O machado de guerra do carvarel fullgori causa +1d6 de dano de essência contra devotos e suraggel."
+        "texto": "O machado de guerra do carvarel fullgori causa +1d6 de dano de essência contra devotos e suraggel.",
+        "html": "<p>O machado de guerra do carvarel fullgori causa +1d6 de dano de essência contra devotos e suraggel.</p>"
       },
       {
         "nome": "Marrada Fullgori",
         "acao": "Completo",
-        "texto": "O carvarel percorre até o dobro do seu deslocamento em linha reta, golpeando todas as criaturas em seu caminho. Ele faz um teste de ataque com o machado de guerra e chifres e compara com a Defesa de cada criatura adjacente aos espaços por onde passou."
+        "texto": "O carvarel percorre até o dobro do seu deslocamento em linha reta, golpeando todas as criaturas em seu caminho. Ele faz um teste de ataque com o machado de guerra e chifres e compara com a Defesa de cada criatura adjacente aos espaços por onde passou.",
+        "html": "<p>O carvarel percorre até o dobro do seu deslocamento em linha reta, golpeando todas as criaturas em seu caminho. Ele faz um teste de ataque com o machado de guerra e chifres e compara com a Defesa de cada criatura adjacente aos espaços por onde passou.</p>"
+      },
+      {
+        "nome": "Teofagia",
+        "texto": "Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.",
+        "html": "<p>Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.</p>"
       }
     ],
     "atributos": {
@@ -86,7 +95,8 @@
     "avisos": [],
     "fonte": "Revista T20 #23 - Glória à Humanidade",
     "paginaPdf": 28,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Cultista da Pureza Divina",
@@ -111,7 +121,8 @@
       {
         "nome": "Ódio Puro",
         "acao": null,
-        "texto": "Como um purista, o cultista recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."
+        "texto": "Como um purista, o cultista recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos.",
+        "html": "<p>Como um purista, o cultista recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos.</p>"
       }
     ],
     "atributos": {
@@ -128,7 +139,8 @@
     "avisos": [],
     "fonte": "Revista T20 #23 - Glória à Humanidade",
     "paginaPdf": 29,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Espião Purista",
@@ -153,22 +165,26 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+2d6."
+        "texto": "+2d6.",
+        "html": "<p>+2d6.</p>"
       },
       {
         "nome": "Ódio Puro",
         "acao": null,
-        "texto": "Como um purista, o espião recebe +5 em testes de Vontade quando está seguindo as ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."
+        "texto": "Como um purista, o espião recebe +5 em testes de Vontade quando está seguindo as ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos.",
+        "html": "<p>Como um purista, o espião recebe +5 em testes de Vontade quando está seguindo as ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos.</p>"
       },
       {
         "nome": "Um Na Multidão",
         "acao": null,
-        "texto": "O espião purista recebe +10 em testes de Enganação para manter seu disfarce e em testes de Vontade contra efeitos que possam revelar sua verdadeira identidade."
+        "texto": "O espião purista recebe +10 em testes de Enganação para manter seu disfarce e em testes de Vontade contra efeitos que possam revelar sua verdadeira identidade.",
+        "html": "<p>O espião purista recebe +10 em testes de Enganação para manter seu disfarce e em testes de Vontade contra efeitos que possam revelar sua verdadeira identidade.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha comum (perde 1d12 PV, Fort CD 16 evita)."
+        "texto": "Peçonha comum (perde 1d12 PV, Fort CD 16 evita).",
+        "html": "<p>Peçonha comum (perde 1d12 PV, Fort CD 16 evita).</p>"
       }
     ],
     "atributos": {
@@ -185,7 +201,8 @@
     "avisos": [],
     "fonte": "Revista T20 #23 - Glória à Humanidade",
     "paginaPdf": 30,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Acólito da Pureza Divina",
@@ -210,12 +227,20 @@
       {
         "nome": "Ódio Puro",
         "acao": null,
-        "texto": "Como um purista, o acólito da Pureza Divina recebe +5 em testes de Vontade quando está seguindo as ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."
+        "texto": "Como um purista, o acólito da Pureza Divina recebe +5 em testes de Vontade quando está seguindo as ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos.",
+        "html": "<p>Como um purista, o acólito da Pureza Divina recebe +5 em testes de Vontade quando está seguindo as ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um clérigo de Arsenal de 3º nível (CD 16, limite de PM 3). • Arma Espiritual (Padrão, 3 PM, sustentada) Uma vez por rodada, como uma ação livre, o acólito causa 2d6 pontos de dano de impacto automaticamente a uma criatura adjacente. Se não fizer isso e sofrer um ataque corpo a corpo nesta rodada, ele pode usar uma reação para causar este dano ao atacante. • Arma Mágica (Padrão, 3 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano. • Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. • Curar Ferimentos (Padrão, 3 PM) Uma criatura adjacente cura 4d8+4 PV."
+        "texto": "Como um clérigo de Arsenal de 3º nível (CD 16, limite de PM 3). • Arma Espiritual (Padrão, 3 PM, sustentada) Uma vez por rodada, como uma ação livre, o acólito causa 2d6 pontos de dano de impacto automaticamente a uma criatura adjacente. Se não fizer isso e sofrer um ataque corpo a corpo nesta rodada, ele pode usar uma reação para causar este dano ao atacante. • Arma Mágica (Padrão, 3 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano. • Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. •Curar Ferimentos (Padrão, 3 PM) Uma criatura adjacente cura 4d8+4 PV.",
+        "html": "<p>Como um clérigo de Arsenal de 3º nível (CD 16, limite de PM 3).</p><ul><li><em>Arma Espiritual (Padrão, 3 PM, sustentada)</em> Uma vez por rodada, como uma ação livre, o acólito causa 2d6 pontos de dano de impacto automaticamente a uma criatura adjacente. Se não fizer isso e sofrer um ataque corpo a corpo nesta rodada, ele pode usar uma reação para causar este dano ao atacante.</li><li><em>Arma Mágica (Padrão, 3 PM)</em> Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano.</li><li><em>Bênção (Padrão, 3 PM)</em> Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.</li><li><em>Curar Ferimentos (Padrão, 3 PM)</em> Uma criatura adjacente cura 4d8+4 PV.</li></ul>",
+        "itens": [
+          "Arma Espiritual (Padrão, 3 PM, sustentada) Uma vez por rodada, como uma ação livre, o acólito causa 2d6 pontos de dano de impacto automaticamente a uma criatura adjacente. Se não fizer isso e sofrer um ataque corpo a corpo nesta rodada, ele pode usar uma reação para causar este dano ao atacante.",
+          "Arma Mágica (Padrão, 3 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano.",
+          "Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.",
+          "Curar Ferimentos (Padrão, 3 PM) Uma criatura adjacente cura 4d8+4 PV."
+        ]
       }
     ],
     "atributos": {
@@ -232,7 +257,8 @@
     "avisos": [],
     "fonte": "Revista T20 #23 - Glória à Humanidade",
     "paginaPdf": 30,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Ídolo Fullgori",
@@ -246,7 +272,7 @@
     "fort": 16,
     "ref": 4,
     "von": 10,
-    "defesas": "imunidade a efeitos de movimento e a medo, redução de dano 10, resistência a magia divina +5",
+    "defesas": "imunidade a efeitos de movimento e a medo, redução de dano 10, resistência a magia divina +5, imunidade a acertos críticos, cansaço, metabolismo, metamorfose e paralisia",
     "pv": 150,
     "pvTexto": "150",
     "pm": 0,
@@ -257,27 +283,37 @@
       {
         "nome": "Almejar o Fullgor",
         "acao": null,
-        "texto": "Quando o ídolo fullgori faz um teste de perícia, um resultado de 19 ou mais no dado sempre é um sucesso, não importando o valor a ser alcançado."
+        "texto": "Quando o ídolo fullgori faz um teste de perícia, um resultado de 19 ou mais no dado sempre é um sucesso, não importando o valor a ser alcançado.",
+        "html": "<p>Quando o ídolo fullgori faz um teste de perícia, um resultado de 19 ou mais no dado sempre é um sucesso, não importando o valor a ser alcançado.</p>"
       },
       {
         "nome": "Arsenal Fullgurante",
         "acao": "Completo",
-        "texto": "O ídolo manifesta armas douradas e golpeia todas as criaturas ao seu redor. Ele faz um único teste de ataque de pancada e compara com a Defesa de cada criatura em seu alcance. Se acertar, causa o dano do ataque +1d8 pontos de dano de essência. Recarga (movimento)."
+        "texto": "O ídolo manifesta armas douradas e golpeia todas as criaturas ao seu redor. Ele faz um único teste de ataque de pancada e compara com a Defesa de cada criatura em seu alcance. Se acertar, causa o dano do ataque +1d8 pontos de dano de essência. Recarga (movimento).",
+        "html": "<p>O ídolo manifesta armas douradas e golpeia todas as criaturas ao seu redor. Ele faz um único teste de ataque de pancada e compara com a Defesa de cada criatura em seu alcance. Se acertar, causa o dano do ataque +1d8 pontos de dano de essência. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Grilhões Luminosos",
         "acao": "Movimento",
-        "texto": "Correntes de luz doentia se enroscam em uma criatura em alcance curto, deixando-a agarrada (Ref CD 18 evita). Uma vítima agarrada pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo ou Vontade (CD 18). Uma criatura que comece seu turno agarrada por essa habilidade sofre 1d8+1 pontos de dano de essência. O ídolo pode manter até duas criaturas agarradas desta maneira."
+        "texto": "Correntes de luz doentia se enroscam em uma criatura em alcance curto, deixando-a agarrada (Ref CD 18 evita). Uma vítima agarrada pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo ou Vontade (CD 18). Uma criatura que comece seu turno agarrada por essa habilidade sofre 1d8+1 pontos de dano de essência. O ídolo pode manter até duas criaturas agarradas desta maneira.",
+        "html": "<p>Correntes de luz doentia se enroscam em uma criatura em alcance curto, deixando-a agarrada (Ref CD 18 evita). Uma vítima agarrada pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo ou Vontade (CD 18). Uma criatura que comece seu turno agarrada por essa habilidade sofre 1d8+1 pontos de dano de essência. O ídolo pode manter até duas criaturas agarradas desta maneira.</p>"
       },
       {
         "nome": "Ódio Fullgori",
         "acao": null,
-        "texto": "O ídolo recebe +5 em testes de Vontade contra efeitos causados por não humanos e recebe +2 em rolagens de dano contra não humanos e devotos."
+        "texto": "O ídolo recebe +5 em testes de Vontade contra efeitos causados por não humanos e recebe +2 em rolagens de dano contra não humanos e devotos.",
+        "html": "<p>O ídolo recebe +5 em testes de Vontade contra efeitos causados por não humanos e recebe +2 em rolagens de dano contra não humanos e devotos.</p>"
       },
       {
         "nome": "Sinos Infinitos",
         "acao": "Padrão",
-        "texto": "O ídolo pisoteia o chão, emitindo um som retumbante. Todas as criaturas em alcance curto sofrem 4d8+4 pontos de Habilidades Fullgori Todos os fullgori partilham as seguintes habilidades. Teofagia. Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas. Imunidades. Fullgori são imunes a acertos críticos, cansaço, metabolismo, metamorfose e paralisia. dano de essência, ficam surdas por 1d4 rodadas e atordoadas por 1 rodada (Fort CD 18 reduz o dano à metade e evita as condições). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena. Recarga (movimento)."
+        "texto": "O ídolo pisoteia o chão, emitindo um som retumbante. Todas as criaturas em alcance curto sofrem 4d8+4 pontos de dano de essência, ficam surdas por 1d4 rodadas e atordoadas por 1 rodada (Fort CD 18 reduz o dano à metade e evita as condições). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena. Recarga (movimento).",
+        "html": "<p>O ídolo pisoteia o chão, emitindo um som retumbante. Todas as criaturas em alcance curto sofrem 4d8+4 pontos de dano de essência, ficam surdas por 1d4 rodadas e atordoadas por 1 rodada (Fort CD 18 reduz o dano à metade e evita as condições). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena. <em>Recarga (movimento)</em>.</p>"
+      },
+      {
+        "nome": "Teofagia",
+        "texto": "Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.",
+        "html": "<p>Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.</p>"
       }
     ],
     "atributos": {
@@ -294,6 +330,7 @@
     "avisos": [],
     "fonte": "Revista T20 #23 - Glória à Humanidade",
     "paginaPdf": 31,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

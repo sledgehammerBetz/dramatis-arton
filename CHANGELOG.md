@@ -2,6 +2,15 @@
 
 Da versão mais nova para a mais antiga.
 
+## 1.1.0
+
+- Compêndio Bestiário de Arton: 231 atores novos das campanhas, em três pastas novas: `Duelo de Dragões` (113, das Revistas Tormenta20 #01 a #20), `Fulgor dos Deuses` (39, das #21 a #29) e `Guerra Artoniana` (79). A Companhia Blindada de Elite, também de Guerra Artoniana, já estava no compêndio, na pasta Puristas.
+- Personagens que voltam mais fortes em outra aventura têm uma ficha por versão, com o ND no nome (Lady Alyssa, Sargento-Mor Ivan Zogarov). Dame Lia, que tem o mesmo ND nas duas, leva o número da revista.
+- Criaturas do Fulgor têm a Teofagia e as imunidades do quadro "Habilidades Fullgori". Puristas têm o texto de Ódio Puro, que o livro só cita pela página.
+- `dados/fichas`: Duelo de Dragões, Fulgor dos Deuses e Guerra Artoniana relidos direto do PDF. Em 47 fichas a lista de habilidades mudou, porque a primeira leitura tinha perdido habilidades e magias ou misturado texto da página.
+- `dados/fichas`: nomes de criaturas com as maiúsculas no padrão dos livros.
+- `tools/fichas`: `npm run atores` aceita o nome da campanha e não repete ficha que já está no compêndio.
+
 ## 1.0.0
 
 - Id próprio: `dramatis-arton` (era `bestiario-de-arton`, o mesmo do módulo original). Fichas já postas num mundo continuam nele; os links para o compêndio antigo não passam para o novo.

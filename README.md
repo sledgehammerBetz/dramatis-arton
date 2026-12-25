@@ -8,11 +8,11 @@ Projeto pessoal e sem fins lucrativos. Continua o [Bestiário de Arton](https://
 
 | Compêndio | Pack | Tipo | Documentos |
 |---|---|---|---|
-| Bestiário de Arton | `bestiario-de-arton` | Fichas | 623 |
+| Bestiário de Arton | `bestiario-de-arton` | Fichas | 854 |
 | Ameaças (Livro Básico) | `ameacas-livro-basico` | Fichas | 83 |
 | Habilidades do Bestiário | `habilidades-do-bestiario` | Itens | 83 |
 
-As 181 criaturas do livro *Bestiário de Arton* ficam na pasta `Bestiário de Arton` do compêndio de mesmo nome. As outras fichas vieram do módulo original; 247 foram [corrigidas pelos livros](dados/fichas/CORRECOES-DO-MODULO.md).
+As 181 criaturas do livro *Bestiário de Arton* ficam na pasta `Bestiário de Arton` do compêndio de mesmo nome. As campanhas têm uma pasta cada: `Duelo de Dragões` (113 fichas), `Fulgor dos Deuses` (39) e `Guerra Artoniana` (79). As outras fichas vieram do módulo original; 247 foram [corrigidas pelos livros](dados/fichas/CORRECOES-DO-MODULO.md).
 
 ## Instalação
 
@@ -64,11 +64,11 @@ No mesmo nível, a ordem é livro básico, suplementos e aventuras. Se os númer
 Para refazer a extração (precisa de Python com PyMuPDF):
 
 1. `python tools/fichas/pdf-negrito.py "<pasta dos PDFs>" "<pasta temporária>"`
-2. Só para o *Bestiário de Arton*: `python tools/fichas/livro-fontes.py "<PDF do livro>" "<pasta temporária>/<mesmo caminho do passo 1>.fontes.json"`. Lê a ficha pelas fontes da página, para não perder habilidades entre caixas e ilustrações.
+2. Para o *Bestiário de Arton*, *Guerra Artoniana* e as Revistas Tormenta20, um PDF por vez: `python tools/fichas/livro-fontes.py "<PDF do livro>" "<pasta temporária>/<mesmo caminho do passo 1>.fontes.json"`. Lê a ficha pelas fontes da página, para não perder habilidades entre caixas e ilustrações.
 3. `npm run fichas -- "<pasta _TEXTO>" "<pasta temporária>"`
 
 Acertos feitos à mão ficam em `tools/fichas/correcoes.json`, não nos arquivos gerados. Habilidades que o livro põe em quadros para várias criaturas ficam em `tools/fichas/quadros.json`.
 
 ### De ficha para ator
 
-`npm run atores -- "T20 - Bestiário de Arton"` cria em `src/packs/bestiario-de-arton/Bestiário de Arton/` um ator para cada ficha do livro que ainda não tem. Depois disso o JSON em `src/packs` é a fonte de verdade: pode editar à vontade. Com `--refazer` o comando sobrescreve tudo e apaga essas edições.
+`npm run atores -- "T20 - Bestiário de Arton"` cria em `src/packs/bestiario-de-arton/Bestiário de Arton/` um ator para cada ficha do livro que ainda não tem. Para as campanhas publicadas em várias revistas, use o nome dela: `npm run atores -- "Duelo de Dragões"` ou `"Fulgor dos Deuses"`. Depois disso o JSON em `src/packs` é a fonte de verdade: pode editar à vontade. Com `--refazer` o comando sobrescreve tudo e apaga essas edições.
