@@ -9,7 +9,8 @@
     "build": "node tools/build.mjs",
     "compare": "node tools/compare.mjs",
     "zip": "node tools/zip.mjs",
-    "fichas": "node tools/fichas/extrair.mjs"
+    "fichas": "node tools/fichas/extrair.mjs",
+    "atores": "node tools/fichas/gerar-atores.mjs"
   },
   "engines": {
     "node": ">=20"
