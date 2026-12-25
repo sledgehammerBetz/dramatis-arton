@@ -113,16 +113,11 @@
     "defesas": "resistência à magia +5.",
     "pv": 1950,
     "pvTexto": "1950",
-    "pm": 0,
+    "pm": 160,
     "deslocamento": "12m (8q)",
     "corpoACorpo": "",
     "aDistancia": "",
     "habilidades": [
-      {
-        "nome": "Pontos de Magia",
-        "acao": null,
-        "texto": "160"
-      },
       {
         "nome": "Inimiga dos Demônios",
         "acao": null,

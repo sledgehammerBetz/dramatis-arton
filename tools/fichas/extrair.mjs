@@ -6,6 +6,7 @@
 //   fichas/<fonte>.json   a ficha completa, só da versão que vale
 //   catalogo.json         todas as fichas, com a versão que vale e as que perderam
 //   CATALOGO.md           o mesmo resumo para ler
+import { emendador, mesclar, montarFicha, porQuadros } from "./fontes.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT, SRC, listJson, safeName } from "../lib.mjs";
@@ -14,6 +15,7 @@ import { lerFichas } from "./parser.mjs";
 const [pastaTexto, pastaPdf] = process.argv.slice(2);
 if (!pastaTexto) { console.error("Uso: node tools/fichas/extrair.mjs <pasta _TEXTO> [<pasta do pdf-negrito.py>]"); process.exit(1); }
 const SAIDA = path.join(ROOT, "dados", "fichas");
+const QUADROS = JSON.parse(fs.readFileSync(new URL("./quadros.json", import.meta.url), "utf8"));
 const CORRECOES = JSON.parse(fs.readFileSync(new URL("./correcoes.json", import.meta.url), "utf8"));
 
 export const NIVEIS = {
@@ -130,6 +132,10 @@ for (const arq of listar(pastaTexto).sort()) {
   const texto = fs.readFileSync(arq, "utf8");
   const desloc = deslocamentoDePagina(texto);
   const vistos = new Map();
+  // Leitura por fontes (livro-fontes.py), quando houver: separa a ficha das caixas e legendas da página.
+  const jsonFontes = jsonPdf?.replace(/\.json$/, ".fontes.json");
+  const emendar = jsonFontes && fs.existsSync(jsonFontes) && emendador(texto);
+  const montadas = emendar ? JSON.parse(fs.readFileSync(jsonFontes, "utf8")).map(l => montarFicha(l, emendar)) : null;
   for (const f of lerLivro(texto, pdf)) {
     // A correção é identificada por fonte, página do PDF, Defesa e PV ("#2" na segunda igual da página).
     let id = `${fonte.nome}|${f.pagina}|${f.defesa}|${f.pv}`;
@@ -147,6 +153,8 @@ for (const arq of listar(pastaTexto).sort()) {
     if (c) ficha.avisos = ficha.avisos.filter(a => !(a === "nome pela posição" || (a === "sem nome" && c.nome) || (a === "sem ND" && "nd" in c) || (a === "sem linha de tipo" && c.tipo) || (a === "sem atributos" && c.atributos) || (a === "atributos incompletos" && c.atributos) || (a === "conferir habilidades" && habilidades) || (a === "sem PV" && ("pv" in c || c.pvTexto)) || (c.aceitar ?? []).includes(a)));
     const pagina = f.pagina - desloc;
     Object.assign(ficha, { id, fonte: fonte.nome, paginaPdf: f.pagina, pagina, nivel: fonte.nivel, ordem: fonte.ordem });
+    if (montadas && !motivo && !mesclar(ficha, montadas)) console.warn(`Sem par na leitura por fontes: ${ficha.nome}`);
+    if (!motivo) porQuadros(ficha, QUADROS[fonte.nome] ?? []);
     if (motivo) excluidas.push({ nome: ficha.nome, fonte: `${fonte.nome} (pág. ${pagina})`, motivo });
     else todas.push(ficha);
   }

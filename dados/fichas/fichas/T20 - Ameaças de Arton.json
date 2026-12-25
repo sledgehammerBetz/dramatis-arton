@@ -10459,16 +10459,11 @@
     "defesas": "",
     "pv": 222,
     "pvTexto": "222",
-    "pm": 0,
+    "pm": 64,
     "deslocamento": "9m (6q), voo 12m (8q)",
     "corpoACorpo": "Duas katanas +26 (2d10+24, 19).",
     "aDistancia": "",
     "habilidades": [
-      {
-        "nome": "Pontos de Magia",
-        "acao": null,
-        "texto": "64"
-      },
       {
         "nome": "Asas Desorientadoras",
         "acao": null,

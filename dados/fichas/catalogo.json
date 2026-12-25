@@ -7071,6 +7071,17 @@
    ]
   },
   {
+   "nome": "Elfo Arqueiro Foragido",
+   "nd": "9",
+   "tipo": "Humanoide (elfo) Médio",
+   "fonte": "T20 - Bestiário de Arton",
+   "pagina": 64,
+   "nivel": 1,
+   "defesa": 34,
+   "pv": 64,
+   "noModulo": false
+  },
+  {
    "nome": "Elfo Espadachim Legionário",
    "nd": "13",
    "tipo": "Humanoide (elfo) Médio",
@@ -8483,17 +8494,6 @@
    "nivel": 2,
    "defesa": 56,
    "pv": 1080,
-   "noModulo": false
-  },
-  {
-   "nome": "Foragido",
-   "nd": "9",
-   "tipo": "Humanoide (elfo) Médio",
-   "fonte": "T20 - Bestiário de Arton",
-   "pagina": 64,
-   "nivel": 1,
-   "defesa": 34,
-   "pv": 64,
    "noModulo": false
   },
   {
@@ -17113,17 +17113,6 @@
    ]
   },
   {
-   "nome": "Piratas Condenados",
-   "nd": "15",
-   "tipo": "Morto-vivo Colossal",
-   "fonte": "T20 - Bestiário de Arton",
-   "pagina": 121,
-   "nivel": 1,
-   "defesa": 48,
-   "pv": null,
-   "noModulo": false
-  },
-  {
    "nome": "Pirohidra",
    "nd": "12",
    "tipo": "Monstro Enorme",
@@ -21893,6 +21882,17 @@
    "nivel": 4,
    "defesa": 31,
    "pv": 240,
+   "noModulo": false
+  },
+  {
+   "nome": "Veleiro de Piratas Condenados",
+   "nd": "15",
+   "tipo": "Morto-vivo Colossal",
+   "fonte": "T20 - Bestiário de Arton",
+   "pagina": 121,
+   "nivel": 1,
+   "defesa": 48,
+   "pv": null,
    "noModulo": false
   },
   {

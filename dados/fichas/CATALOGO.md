@@ -562,6 +562,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Elemental do Veneno Grande | 12 | T20 - Ameaças de Arton (pág. 329) | 1 | sim |  |  |
 | Elemental do Veneno Médio | 8 | T20 - Ameaças de Arton (pág. 328) | 1 | sim |  |  |
 | Elemental do Veneno Pequeno | 2 | T20 - Ameaças de Arton (pág. 328) | 1 | sim | Revista T20 #07 - Sombra do Deus Dragão (pág. 22); Dragão Brasil #219 (pág. 84) |  |
+| Elfo Arqueiro Foragido | 9 | T20 - Bestiário de Arton (pág. 64) | 1 |  |  |  |
 | Elfo Espadachim Legionário | 13 | T20 - Bestiário de Arton (pág. 64) | 1 |  |  |  |
 | Elfo Fora da Lei | 7 | T20 - Fim dos Tempos Arco 2 (pág. 119) | 1 |  |  |  |
 | Elfo Lanceiro Arcano | 4 | T20 - Bestiário de Arton (pág. 64) | 1 |  |  |  |
@@ -674,7 +675,6 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Fobossuco | 6 | T20 - Bestiário de Arton (pág. 83) | 1 |  |  |  |
 | Fofo | 1/2 | T20 - Ameaças de Arton (pág. 192) | 1 | sim |  |  |
 | Folião Funesto | 18 | Dragão Brasil #186 (pág. 41) | 2 |  |  |  |
-| Foragido | 9 | T20 - Bestiário de Arton (pág. 64) | 1 |  |  |  |
 | Forjador Litúrgico | 9 | T20 - Ameaças de Arton (pág. 137) | 1 | sim |  |  |
 | Forma de Bisão da Montanha | 20 | T20 - Coração de Rubi (pág. 123) | 1 |  |  |  |
 | Forma de Centopeia-Dragão | 20 | T20 - Coração de Rubi (pág. 123) | 1 |  |  |  |
@@ -1334,7 +1334,6 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Pileus Mago (Estágio Três) | 20 | T20 - Bestiário de Arton (pág. 132) | 1 |  |  |  |
 | Pilly | 3 | T20 - Deuses de Arton (pág. 274) | 1 |  |  |  |
 | Pirata | 1/2 | T20 - Ameaças de Arton (pág. 259) | 1 | sim | T20 - Guerra Artoniana (pág. 102); Dragão Brasil #221 (pág. 64); Dragão Brasil #218 (pág. 67); Dragão Brasil #186 (pág. 40), números diferentes; T20 - Guia de NPCs (1ª versão) (pág. 5), números diferentes |  |
-| Piratas Condenados | 15 | T20 - Bestiário de Arton (pág. 121) | 1 |  |  |  |
 | Pirohidra | 12 | T20 - A Libertação de Valkaria (pág. 139) | 1 |  |  |  |
 | Pistoleiro | 2 | T20 - Ameaças de Arton (pág. 260) | 1 | sim | T20 - Guerra Artoniana (pág. 141) |  |
 | Pistoleiro Mecânico | 11 | T20 - Bestiário de Arton (pág. 134) | 1 |  |  |  |
@@ -1700,6 +1699,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Varghar | 2 | T20 - Bestiário de Arton (pág. 165) | 1 |  |  |  |
 | Varu Amaldiçoada | 7 | Dragão Brasil #180 (pág. 46) | 4 |  |  |  |
 | Vecna | 7 | Dragão Brasil #181 (pág. 44) | 4 |  |  |  |
+| Veleiro de Piratas Condenados | 15 | T20 - Bestiário de Arton (pág. 121) | 1 |  |  |  |
 | Velha Bruxa | 9 | T20 - Deuses de Arton (pág. 294) | 1 |  |  |  |
 | Velocis Caçador | 4 | T20 - Ameaças de Arton (pág. 268) | 1 | sim |  |  |
 | Vendedito | 12 | Dragão Brasil #192 (pág. 41) | 2 |  |  |  |

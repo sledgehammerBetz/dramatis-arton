@@ -216,7 +216,7 @@ function tituloPorPosicao(dados, linha) {
 
 const ROTULOS = [
   ["iniciativa", /^(?:Sentidos\s+)?Iniciativa\b/i], ["defesa", /^Defesa\.?\s*\d/i], ["pv", /^(?:Pontos? de Vida|PVs?(?=\s*\d))\b/i], ["deslocamento", /^Deslocamento\b/i],
-  ["pm", /^Pontos de Mana\b/i], ["corpoACorpo", /^(?:A(?:taques?|TAQUES?)\s+[Cc]|C)(?:orpo a [Cc]orpo|ORPO A CORPO)\b/], ["aDistancia", /^(?:A(?:taques?|TAQUES?)\s+[ÀÁAàáa]|[ÀÁA])\s+(?:[Dd]istância|DISTÂNCIA)(?![a-zà-ú])/]
+  ["pm", /^Pontos de (?:Mana|Magia)\b/i], ["corpoACorpo", /^(?:A(?:taques?|TAQUES?)\s+[Cc]|C)(?:orpo a [Cc]orpo|ORPO A CORPO)\b/], ["aDistancia", /^(?:A(?:taques?|TAQUES?)\s+[ÀÁAàáa]|[ÀÁA])\s+(?:[Dd]istância|DISTÂNCIA)(?![a-zà-ú])/]
 ];
 
 function lerAtributos(texto) {

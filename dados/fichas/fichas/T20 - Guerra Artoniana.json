@@ -758,16 +758,11 @@
     "defesas": "evasão",
     "pv": 220,
     "pvTexto": "220",
-    "pm": 0,
+    "pm": 58,
     "deslocamento": "9m (6q)",
     "corpoACorpo": "Duas katanas +19 (2d10+19, 19).",
     "aDistancia": "",
     "habilidades": [
-      {
-        "nome": "Pontos de Magia",
-        "acao": null,
-        "texto": "58"
-      },
       {
         "nome": "Ataque Reflexo",
         "acao": "Reação",
