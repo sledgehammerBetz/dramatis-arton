@@ -1,0 +1,579 @@
+[
+  {
+    "nome": "Eco",
+    "nd": "3",
+    "tipo": "Morto-Vivo 9, Médio",
+    "pagina": 43,
+    "iniciativa": 14,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 11,
+    "ref": 14,
+    "von": 10,
+    "defesas": "RD 5",
+    "pv": 63,
+    "pvTexto": "63",
+    "pm": 9,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Toque da Ruína +14 (1d8+14 trevas, x3). Uma criatura atingida precisa fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e o Eco recebe 10 PV e 5 PM temporários.",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Á Distância",
+        "acao": null,
+        "texto": "Disparo Sombrio +11 (1d10+11 trevas 19, x2). Uma criatura atingida precisa fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e o Eco recebe 10 PV e 5 PM temporários."
+      },
+      {
+        "nome": "Movimentação Sombria",
+        "acao": "movimento, 1 PM",
+        "texto": "O Eco se teletransporta 12m para um espaço adjacente a outra criatura (ocupando o espaço da sombra dela)."
+      },
+      {
+        "nome": "Abraço da Noite",
+        "acao": "movimento, 2 PM",
+        "texto": "O Eco fica com camuflagem até o começo do seu próximo turno ou receber dano de luz."
+      },
+      {
+        "nome": "Vulnerabilidade",
+        "acao": null,
+        "texto": "Todo Eco recebe +50% de dano de luz."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": 22,
+      "con": 17,
+      "int": 12,
+      "sab": 14,
+      "car": 16
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 43,
+    "nivel": 4
+  },
+  {
+    "nome": "Arlong",
+    "nd": "8",
+    "tipo": "Tritão 16, Grande",
+    "pagina": 48,
+    "iniciativa": 9,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 22,
+    "ref": 9,
+    "von": 10,
+    "defesas": "",
+    "pv": 160,
+    "pvTexto": "160",
+    "pm": 16,
+    "deslocamento": "9m, Natação 18m",
+    "corpoACorpo": "Mordida +24 (14d6+10) ou dois kiribachi +26 (3d8+12).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dardo Tubarão",
+        "acao": "padrão, 2 PM",
+        "texto": "Arlong se move 9m em linha reta, através da água ou do ar. Qualquer alvo em seu caminho sofre um ataque por mordida."
+      },
+      {
+        "nome": "Força das Profundezas",
+        "acao": "padrão, 2 PM",
+        "texto": "Arlong faz uma jogada de manobra (+26) contra o alvo. Caso tenha sucesso, toma dele um item mundano sem aprimoramentos e o destrói. Alternativamente, ele pode atacar um objeto qualquer e causar dano dobrado."
+      },
+      {
+        "nome": "Sede de Sangue",
+        "acao": "passivo, 1 PM",
+        "texto": "Sempre que causa dano a um humanoide, Arlong pode gastar 1 PM para recuperar um ponto de vida por nível do alvo."
+      }
+    ],
+    "atributos": {
+      "for": 30,
+      "des": 14,
+      "con": 26,
+      "int": 12,
+      "sab": 14,
+      "car": 16
+    },
+    "pericias": "",
+    "equipamento": "Kiribachi (tridente brutal) 3D&T | 19N Características: F5 (corte), H3, R4, A2, PdF0; 20 PVs, 20 PMs. Perícias: Manipulação. Vantagens: Anfíbio, Ataque Especial (Shark on Darts; Força, Aproximação), Riqueza. Desvantagens: Má Fama, Monstruoso. Equipamento: kiribachi (F+1, brutal)",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 48,
+    "nivel": 4
+  },
+  {
+    "nome": "Odara",
+    "nd": "1",
+    "tipo": "Xamã centaura, Grande",
+    "pagina": 55,
+    "iniciativa": 0,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 4,
+    "ref": 2,
+    "von": 6,
+    "defesas": "",
+    "pv": 33,
+    "pvTexto": "33",
+    "pm": 6,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Bordão +4 (1d8+1) e cascos +4 (1d8+1).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Armamento da Natureza, Controlar Plan tas, Curar Ferimentos; CD 14"
+      },
+      {
+        "nome": "Medo De Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura, Odara fica abalada."
+      },
+      {
+        "nome": "Voz Da Natureza",
+        "acao": null,
+        "texto": "Odara está sempre sob efeito da magia Voz Divina, apenas para falar com animais."
+      }
+    ],
+    "atributos": {
+      "for": 11,
+      "des": 9,
+      "con": 13,
+      "int": 15,
+      "sab": 16,
+      "car": 14
+    },
+    "pericias": "Religião +6, Sobrevivência +6",
+    "equipamento": "Bordão aumentado, gibão de peles re forçado, símbolo de Allihanna",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 55,
+    "nivel": 4
+  },
+  {
+    "nome": "Lisandra, a Druida",
+    "nd": "3",
+    "tipo": "Dahllan, Média",
+    "pagina": 56,
+    "iniciativa": 4,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 13,
+    "fort": 5,
+    "ref": 6,
+    "von": 4,
+    "defesas": "",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 13,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espadão de Madeira +6 (1d10+7, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Amiga das Plantas",
+        "acao": null,
+        "texto": "Lisandra pode lançar a magia Controlar Plantas (atributo-chave Sabedoria), com seu custo diminuido em –1 PM."
+      },
+      {
+        "nome": "Armadura de Allihanna",
+        "acao": "Movimento, 1PM",
+        "texto": "Lisandra pode gastar uma ação de movimento e 1 PM para transformar sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena."
+      },
+      {
+        "nome": "Caminho dos Ermos",
+        "acao": null,
+        "texto": "Lisandra pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento e a CD para rastreá-lo aumenta em +10. Esta habilidade só funciona em terrenos naturais."
+      },
+      {
+        "nome": "Empatia Selvagem",
+        "acao": null,
+        "texto": "Lisandra pode se comunicar com animais por meio de linguagem corporal e vocalizações. Ela pode usar Adestramento para mudar atitude e pedir favores de animais."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Armamento da Natureza, Controlar Plantas, Curar Ferimentos; CD 12"
+      },
+      {
+        "nome": "Voz Da Natureza",
+        "acao": null,
+        "texto": "Lisandra está sempre sob efeito da magia Voz Divina, apenas para falar com animais."
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 17,
+      "con": 14,
+      "int": 12,
+      "sab": 13,
+      "car": 12
+    },
+    "pericias": "Adestramento +6, Cura +4, Furtividade +6, Religião +4, Sobrevivência +4",
+    "equipamento": "Espadão de madeira (tacape certeiro e preciso)",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 56,
+    "nivel": 4
+  },
+  {
+    "nome": "Tork, Troglodita Anão",
+    "nd": "1",
+    "tipo": "Troglodita anão 3, Médio",
+    "pagina": 56,
+    "iniciativa": 6,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 7,
+    "ref": 4,
+    "von": 0,
+    "defesas": "",
+    "pv": 45,
+    "pvTexto": "45",
+    "pm": 9,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado Garra da Lagosta-Demônio +11 (1d12+13, x4).",
+    "aDistancia": "Machado Garra da Lagosta-Demônio +8 (1d12+8, x4).",
+    "habilidades": [
+      {
+        "nome": "Ataque Especial",
+        "acao": "Livre, 1 PM",
+        "texto": "Quando faz um ataque, Tork pode gastar 1 PM para receber +4 no teste de ataque ou na rolagem de dano."
+      },
+      {
+        "nome": "Força Assustadora",
+        "acao": null,
+        "texto": "Tork usa seu modificador de Força no lugar de Carisma para Intimidação."
+      },
+      {
+        "nome": "Fúria",
+        "acao": "Livre, 2 PM",
+        "texto": "Tork entra em fúria até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração."
+      },
+      {
+        "nome": "TESOUROS ANCESTRAIS Mau Cheiro",
+        "acao": "Padrão, 2 PM",
+        "texto": "Tork expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto devem passar em um teste de Fortitude contra veneno (CD 15) ou ficarão enjoadas durante 1d6 rodadas. Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia."
+      },
+      {
+        "nome": "Sangue Frio",
+        "acao": null,
+        "texto": "Tork sofre 1 ponto de dano adicional por dado de dano de frio."
+      }
+    ],
+    "atributos": {
+      "for": 22,
+      "des": 16,
+      "con": 18,
+      "int": 12,
+      "sab": 9,
+      "car": 6
+    },
+    "pericias": "Atletismo +4, Intimidação +9, Sobrevivência +2",
+    "equipamento": "Machado Garra da Lagosta-Demônio (machado de guerra maciço de arremesso formidável), meia-armadura reforçada",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 56,
+    "nivel": 4
+  },
+  {
+    "nome": "Lobo das uivantes",
+    "nd": "3",
+    "tipo": "Monstro 7, Grande",
+    "pagina": 57,
+    "iniciativa": 8,
+    "percepcao": 12,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 16,
+    "fort": 13,
+    "ref": 8,
+    "von": 4,
+    "defesas": "imunidade a frio, vulnerabilidade a fogo",
+    "pv": 91,
+    "pvTexto": "91",
+    "pm": 7,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Mordida +11 (2d6+4 mais 2d6 de frio).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Se o lobo acerta um ataque de mordida, pode fazer a manobra derrubar (bônus +13)."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão, 2 PM",
+        "texto": "O lobo sopra ar gelado em um cone com alcance curto. Criaturas na área sofrem 3d6+3 pontos de dano de frio e ficam lentas (Ref CD 16 reduz o dano à metade e evita a lentidão)."
+      },
+      {
+        "nome": "Táticas de Alcatéia",
+        "acao": null,
+        "texto": "Quando flanqueia um inimigo, o lobo recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano)."
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 13,
+      "con": 16,
+      "int": 9,
+      "sab": 13,
+      "car": 10
+    },
+    "pericias": "Sobrevivência +8",
+    "equipamento": "",
+    "tesouro": "Pele de lobo (Sobrevivência CD 16 para extrair, vale T$ 300 como matéria-prima para fabricar uma armadura superior)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 57,
+    "nivel": 4
+  },
+  {
+    "nome": "Urso branco",
+    "nd": "3",
+    "tipo": "Animal 8, Grande",
+    "pagina": 57,
+    "iniciativa": 5,
+    "percepcao": 9,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 16,
+    "fort": 12,
+    "ref": 9,
+    "von": 5,
+    "defesas": "",
+    "pv": 64,
+    "pvTexto": "64",
+    "pm": 0,
+    "deslocamento": "12m (8q), natação 9m (6q)",
+    "corpoACorpo": "Mordida +16 (1d10+8) e 2 Garras +16 (1d8+8)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, o urso branco causa 2d8+8 pontos de dano de impacto em qualquer criatura que esteja agarrando."
+      },
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Se o urso branco acerta os dois ataques de garra em uma mesma criatura na mesma rodada, ele a agarra automaticamente."
+      }
+    ],
+    "atributos": {
+      "for": 27,
+      "des": 13,
+      "con": 19,
+      "int": 2,
+      "sab": 12,
+      "car": 6
+    },
+    "pericias": "Sobrevivência +9",
+    "equipamento": "",
+    "tesouro": "Antes do combate jogue 1d6, um resultado de 1 ou 2 indica que um dos ursos está usando uma armadura completa com a modificação banhada a ouro, aumente a sua Defesa para 25",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 57,
+    "nivel": 4
+  },
+  {
+    "nome": "Toscos (Médio)",
+    "nd": "1/2",
+    "tipo": "Construto 3, Médio",
+    "pagina": 58,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 18,
+    "fort": 5,
+    "ref": 3,
+    "von": 1,
+    "defesas": "",
+    "pv": 21,
+    "pvTexto": "21",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Arma exótica +5 (2d4+4, 19) ou mordida +5 (1d6+2) e 2 garras +5 (1d4+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Frenesi",
+        "acao": "Livre",
+        "texto": "Após receber dano o tosco menor entra em frenesi até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração."
+      },
+      {
+        "nome": "Maestria com armas",
+        "acao": null,
+        "texto": "Toscos menores são instintivamente proficientes com qualquer arma que tenham em mãos."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": 14,
+      "con": 14,
+      "int": null,
+      "sab": 10,
+      "car": 6
+    },
+    "pericias": "",
+    "equipamento": "Arma exótica atroz",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 58,
+    "nivel": 4
+  },
+  {
+    "nome": "Tosco",
+    "nd": "1",
+    "tipo": "Construto 6, Médio",
+    "pagina": 58,
+    "iniciativa": 5,
+    "percepcao": 3,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 18,
+    "fort": 8,
+    "ref": 5,
+    "von": 3,
+    "defesas": "",
+    "pv": 48,
+    "pvTexto": "48",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Arma exótica +10 (1d10+7, x3) ou mordida +10 (1d6+5) e 2 garras +10 (1d4+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Frenesi",
+        "acao": "Livre",
+        "texto": "Após receber dano, o tosco entra em frenesi até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração."
+      },
+      {
+        "nome": "Maestria com armas",
+        "acao": null,
+        "texto": "Toscos são instintivamente proficientes com qualquer arma que tenham em mãos."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 14,
+      "con": 16,
+      "int": null,
+      "sab": 10,
+      "car": 6
+    },
+    "pericias": "",
+    "equipamento": "Arma exótica atroz;",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 58,
+    "nivel": 4
+  },
+  {
+    "nome": "Serpente Guardiã",
+    "nd": "4",
+    "tipo": "Monstro 8, Grande",
+    "pagina": 58,
+    "iniciativa": 9,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 16,
+    "fort": 12,
+    "ref": 9,
+    "von": 11,
+    "defesas": "imunidade a veneno",
+    "pv": 104,
+    "pvTexto": "104",
+    "pm": 0,
+    "deslocamento": "6m (4q), escalar 9m (6q),",
+    "corpoACorpo": "4 Cimitarras +11 (1d8+5, 19) e Mordida +12 (1d8+3 mais 2d12 de veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se a serpente guardiã acerta um ataque de mordida, pode fazer a manobra agarrar (bônus +13)."
+      },
+      {
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, a serpente guardiã causa 2d8+3 pontos de dano de impacto em qualquer criatura que esteja agarrando"
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 13,
+      "con": 18,
+      "int": 10,
+      "sab": 17,
+      "car": 15
+    },
+    "pericias": "Furtividade +9",
+    "equipamento": "Cimitarra aumentada e atroz x4",
+    "tesouro": "Nenhum O Alto-Sacerdote Ao contrário do que possa parecer, não se trata de Nekapeth, ainda que ele possa querer deixar esse tipo de impressão transparecer durante a aventura. Ou não, e ele está nos enganando também desde o início!",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 58,
+    "nivel": 4
+  },
+  {
+    "nome": "O Alto-Sacerdote",
+    "nd": "6",
+    "tipo": "Monstro 12, Médio",
+    "pagina": 58,
+    "iniciativa": 17,
+    "percepcao": 18,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 22,
+    "fort": 12,
+    "ref": 13,
+    "von": 14,
+    "defesas": "resistência a veneno 5",
+    "pv": 144,
+    "pvTexto": "144",
+    "pm": 16,
+    "deslocamento": "9m (6q), escalar 6m (4q)",
+    "corpoACorpo": "Adaga +14 (1d4+3 mais 2d12 de veneno, 19) e Mordida +13 (1d6+2 mais 2d12 de veneno).",
+    "aDistancia": "Adaga +14 (1d4+3 mais 2d12 de veneno, 19).",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se o alto sacerdote acerta um ataque de mordida, pode fazer a manobra agarrar (bônus +13)."
+      },
+      {
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, a serpente guardiã causa 2d6+2 pontos de dano de impacto em qualquer criatura que esteja agarrando Magias 1º — Arma Mágica, Comando, Curar Ferimentos, Escuridão; 2º — Enxame de Pestes, Miasma Mefítico; CD 18"
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 16,
+      "con": 15,
+      "int": 19,
+      "sab": 18,
+      "car": 17
+    },
+    "pericias": "Enganação +13, Intuição +14, Religião +14",
+    "equipamento": "Adaga certeira x5, couraça, escudo leve, símbolo de Sszzaas",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #161",
+    "paginaPdf": 58,
+    "nivel": 4
+  }
+]

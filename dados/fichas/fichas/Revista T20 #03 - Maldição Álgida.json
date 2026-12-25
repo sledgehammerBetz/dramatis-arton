@@ -1,0 +1,257 @@
+[
+  {
+    "nome": "Kallyagrai do Frio Inferior",
+    "nd": "1",
+    "tipo": "Espírito Médio",
+    "pagina": 18,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 16,
+    "fort": 11,
+    "ref": 5,
+    "von": 0,
+    "defesas": "imunidade a frio, vulnerabilidade a fogo",
+    "pv": 36,
+    "pvTexto": "36",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Garras x2 +9 (1d8+3) ou mordida (1d10+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Caminhada Ártica",
+        "acao": null,
+        "texto": "O kallyagrai do frio inferior ignora terreno difícil em terreno ártico ou em solo que está coberto de neve ou gelo."
+      },
+      {
+        "nome": "Forma de Névoa",
+        "acao": "Completa",
+        "texto": "O kallyagrai se transforma em uma pequena nuvem gélida. Nessa forma, seu deslocamento se torna voo 6m, ele recebe imunidade a dano não mágico de corte, impacto e perfuração, e pode passar por qualquer fresta por onde ar poderia passar, mas não pode carregar itens (ao se transformar, ele larga quaisquer objetos que esteja segurando). Além disso, nessa forma ele pode ocupar o mesmo espaço que outras criaturas, e qualquer criatura que comece seu próprio turno no mesmo espaço que ele sofre 1d8 pontos de dano de frio (Fort CD 14 evita). Recarga (devorar o coração de um humanoide)."
+      },
+      {
+        "nome": "Sopro Gelado",
+        "acao": "Padrão",
+        "texto": "O kallyagrai sopra ar gélido em um cone de 9m, causando 3d8 pontos de dano de frio (Fort CD 14 reduz à metade). Criaturas de tamanho Médio ou menor que falhem na resistência ficam caídas e são empurradas 6m na direção oposta. Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 3,
+      "con": 5,
+      "int": -2,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #03 - Maldição Álgida",
+    "paginaPdf": 18,
+    "nivel": 1
+  },
+  {
+    "nome": "Cerise",
+    "nd": "3",
+    "tipo": "Monstro (kallyanach) Média",
+    "pagina": 16,
+    "iniciativa": 4,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 10,
+    "ref": 3,
+    "von": 14,
+    "defesas": "redução de frio 10",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 29,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cauda +13 (1d8+3)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura de Medo",
+        "acao": "Livre, 2 PM",
+        "texto": "Cerise gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrarem na aura ficam abalados até o fim da cena (Von CD 19 evita e a criatura fica imune a esta habilidade por um dia). e"
+      },
+      {
+        "nome": "Servos do Dragão",
+        "acao": "Completa, 2 PM",
+        "texto": "Cerise invoca 2d4+1 kobolds, que surgem em espaços desocupados em alcance curto. Quando são invocados, e no início de cada turno da acólita, cada kobold pode se mover 9m ou causar Maldição Álgida 1d6–1 pontos de dano de corte em uma criatura adjacente. Os kobolds têm For –1, Des 4, 1 PV, Defesa 12 e falham automaticamente em testes opostos e de resistência. e Magias Como um clérigo de Kallyadranoch de 5º nível (CD 19). • Comando (Padrão, 2 PM) Cerise ordena a uma criatura em alcance curto que se ajoelhe. A criatura fica caída e não pode se levantar até o começo de seu próximo turno (Von evita). • Escudo da Fé (Reação, 1 PM) Uma criatura em alcance curto recebe +2 na Defesa por 1 turno. • Perdição (Padrão, 3 PM) Criaturas escolhidas em alcance curto sofrem –2 em testes de ataque e rolagens de dano até o fim da cena. • Sopro das Uivantes (Padrão, 3 PM) Criaturas em um cone de 9m sofrem 4d6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 1,
+      "con": 2,
+      "int": 1,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "Intimidação +9, Misticismo +4, Religião +9",
+    "equipamento": "Gibão de peles, símbolo sagrado de Kallyadranoch",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Revista T20 #03 - Maldição Álgida",
+    "paginaPdf": 16,
+    "nivel": 1
+  },
+  {
+    "nome": "Hip Higgarin",
+    "nd": "5",
+    "tipo": "Humanoide (hynne) Pequeno",
+    "pagina": 17,
+    "iniciativa": 9,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 27,
+    "fort": 5,
+    "ref": 17,
+    "von": 11,
+    "defesas": "",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machadinha precisa x2 +17 (1d6+7 corte, 19/x3).",
+    "aDistancia": "Bola de neve x4 +17 (2d6+4 frio, alcance médio).",
+    "habilidades": [
+      {
+        "nome": "Campeão de Arremesso",
+        "acao": null,
+        "texto": "Hip guarda e saca bolas de neve e armas de arremesso como uma ação livre, e o alcance de seus ataques com essas armas aumenta em uma categoria (já contabilizado). Ele também pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade de –5 no teste de ataque."
+      },
+      {
+        "nome": "Saraivada Congelante",
+        "acao": null,
+        "texto": "Uma criatura atingida na mesma rodada por duas ou mais bolas de neve arremessadas por Hip fica lenta por 1 rodada (Fort CD 20 evita)."
+      },
+      {
+        "nome": "Sorte Salvadora",
+        "acao": null,
+        "texto": "Uma vez por cena, quando faz um teste de resistência, Hip pode rolar este teste novamente."
+      },
+      {
+        "nome": "Mira Apurada",
+        "acao": "Movimento",
+        "texto": "Hip recebe +2 na margem de ameaça e +1 no multiplicador de crítico com bolas de neve e armas de arremesso até o fim do turno."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 5,
+      "con": 2,
+      "int": 2,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Revista T20 #03 - Maldição Álgida",
+    "paginaPdf": 17,
+    "nivel": 1
+  },
+  {
+    "nome": "Kallyagrai do Frio Superior",
+    "nd": "3",
+    "tipo": "Espírito Grande",
+    "pagina": 18,
+    "iniciativa": 1,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 15,
+    "ref": 10,
+    "von": 2,
+    "defesas": "imunidade a frio, vulnerabilidade a fogo",
+    "pv": 100,
+    "pvTexto": "100",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Garras x2 +14 (1d10+5) ou mordida +14 (2d12+8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Caminhada Ártica",
+        "acao": null,
+        "texto": "O kallyagrai do frio superior ignora terreno difícil em terreno ártico ou em outros terrenos quando o solo está coberto de neve ou gelo."
+      },
+      {
+        "nome": "Forma de Névoa",
+        "acao": "Completa",
+        "texto": "O kallyagrai se transforma em uma pequena nuvem gélida. Nessa forma, seu deslocamento se torna voo 6m, ele recebe imunidade a dano não mágico de corte, impacto e perfuração, e pode passar por qualquer fresta por onde ar poderia passar, mas não pode carregar itens (ao se transformar, ele larga quaisquer objetos que esteja segurando). Além disso, nessa forma ele pode ocupar o mesmo espaço que outras criaturas e qualquer criatura que comece seu próprio turno no mesmo espaço que ele sofre 3d8 pontos de dano de frio (Fort CD 17 evita). Recarga (devorar o coração de um humanoide)."
+      },
+      {
+        "nome": "Sopro Gelado",
+        "acao": "Padrão",
+        "texto": "O kallyagrai sopra ar gélido em um cone de 9m, causando 4d10 pontos de dano de frio (Fort CD 17 reduz à metade). Criaturas de tamanho Grande ou menor que falhem na resistência ficam caídas e são empurradas 6m na direção oposta. Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 1,
+      "con": 5,
+      "int": -2,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #03 - Maldição Álgida",
+    "paginaPdf": 18,
+    "nivel": 1
+  },
+  {
+    "nome": "Kobold Corajoso",
+    "nd": "1",
+    "tipo": "Monstro (kobold) Pequeno",
+    "pagina": 19,
+    "iniciativa": 4,
+    "percepcao": 0,
+    "sentidos": "sensibilidade a luz, visão no escuro.",
+    "defesa": 15,
+    "fort": 0,
+    "ref": 5,
+    "von": 11,
+    "defesas": "resistência a medo +2",
+    "pv": 45,
+    "pvTexto": "45",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cimitarra cruel precisa x2 +9 (1d6+4, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aqui Tem Coragem",
+        "acao": "Reação",
+        "texto": "Quando o kobold corajoso fizer um acerto crítico, pode fazer um ataque com sua cimitarra."
+      },
+      {
+        "nome": "Pequeno, Mas Ruim",
+        "acao": null,
+        "texto": "Quando faz uma investida, o kobold não sofre penalidade na Defesa e não precisa percorrer uma linha reta."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 3,
+      "con": 2,
+      "int": -1,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "Furtividade +4",
+    "equipamento": "Brunea, cimitarra cruel precisa, escudo grande",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #03 - Maldição Álgida",
+    "paginaPdf": 19,
+    "nivel": 1
+  }
+]

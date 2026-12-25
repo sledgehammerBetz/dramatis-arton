@@ -1,0 +1,126 @@
+[
+  {
+    "nome": "Ferani Saqueador",
+    "nd": "1/2",
+    "tipo": "Humanoide (trog) Médio",
+    "pagina": 84,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 4,
+    "ref": 4,
+    "von": 0,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q), escavação 6m (4q)",
+    "corpoACorpo": "Lança +9 (1d6+2) e mordida +9(1d6+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "DANÇA DA AREIA",
+        "acao": null,
+        "texto": "Se o ferani tiver se deslocado pelo menos 6m sem passar pelo mesmo espaço duas vezes, ele recebe +1d4 em suas rolagens de dano contra alvos em alcance curto até o fim do seu turno."
+      },
+      {
+        "nome": "MAU CHEIRO",
+        "acao": "PADRÃO",
+        "texto": "O ferani expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fort CD 13 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno."
+      },
+      {
+        "nome": "SANGUE FRIO",
+        "acao": null,
+        "texto": "O ferani sofre 1 ponto de dano adicional por dado de dano de frio."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 3,
+      "con": 3,
+      "int": -1,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "Furtividade +10, Sobrevivência +4",
+    "equipamento": "Lança",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #219",
+    "paginaPdf": 84,
+    "nivel": 2
+  },
+  {
+    "nome": "Hornet",
+    "nd": "11",
+    "tipo": "Monstro (kaijin) Médio [solo]",
+    "pagina": 102,
+    "iniciativa": 24,
+    "percepcao": 18,
+    "sentidos": "",
+    "defesa": 41,
+    "fort": 11,
+    "ref": 24,
+    "von": 18,
+    "defesas": "fortifi- cação 50%, redução de dano 10, resistência a lefeu e Tormenta +5",
+    "pv": 550,
+    "pvTexto": "550",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Agulha x4 +34 (1d12+20, 18/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "AGILIDADE INSETOIDE",
+        "acao": null,
+        "texto": "Hornet pode fazer uma ação padrão adicional por turno."
+      },
+      {
+        "nome": "AGULHA E LINHA",
+        "acao": null,
+        "texto": "A arma mágica de Hornet, Agulha, permite que ela faça ataques corpo a corpo em alcance curto e puxe sua arma de volta como ação livre ou reação. Além disso, Hornet recebe +5 em testes de manobras e em testes de Acrobacia e Atletismo em que Agulha possa ser útil (como alcançar um local alto)."
+      },
+      {
+        "nome": "DISPARO DE SEDA",
+        "acao": "PADRÃO",
+        "texto": "Hornet pode fazer um ataque corpo a corpo em alcance longo com sua Agulha. Recarga (acertar um ataque)."
+      },
+      {
+        "nome": "NOVA ARMA MÁGICA: AGULHA DUALIDADE NOBRE",
+        "acao": null,
+        "texto": "Como uma criatura de origem Uma longa agulha de metal prateado, amarrada a um fio de seda etérea que nunca se rompe nem se desgasta. Quando empunhada, a Agulha se adequa magicamente ao tamanho do usuário, ajustando seu tamanho ade- quado sem sofrer nenhuma mudança em suas estatísticas. Seu portador pode usar da seda para fazer ataques corpo a corpo em alcance curto, puxando a arma de volta como ação livre ou reação. Além disso, recebe +5 em testes de manobras e em testes de Acrobacia e Atletismo em que Agulha possa ser útil (como alcançar um local alto). A Agulha também fornece as seguintes habilidades mágicas: • DISPARO DE SEDA: você pode gastar uma ação padrão e 3 PM para fazer um ataque corpo a corpo em alcance longo com a Agulha. • LAÇO DE SEDA: você pode gastar uma ação padrão e 1 PM ou mais para curar 1d8+1 PV para cada PM gasto (até o limite de 10 PM), de si mesmo ou de um aliado adjacente. • TEIA DE SEDA: você pode gastar uma ação padrão e 4 PM para criar um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que come- cem seu turno em seu interior, ficam enredadas e imóveis (Reflexos CD Des evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD Des). Arma Exótica • Corpo a Corpo Duas Mãos • T$ 50.000 • Dano 1d12 Crítico 18/x3 • Perfuração • 2 Espaços mágica nobre, mesmo sendo uma kaijin, Hornet mais fascina do que assusta. Criaturas que têm medo de seres da Tormenta e semelhantes (como lefou) sofrem –5 em testes de perícias baseadas em Carisma e de Vontade contra Hornet."
+      },
+      {
+        "nome": "LAÇO DE SEDA",
+        "acao": "PADRÃO",
+        "texto": "Hornet pode curar 10d8+10 PV de si mesma ou de um aliado adjacente. Recarga (acertar um ataque)."
+      },
+      {
+        "nome": "PERFURAR",
+        "acao": null,
+        "texto": "Se Hornet acerta os dois ataques com Agulha em uma mesma criatura no mesmo turno, causa mais 2d10+20 pontos de dano."
+      },
+      {
+        "nome": "TEIA DE SEDA",
+        "acao": "PADRÃO",
+        "texto": "Hornet cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Reflexos CD 31 evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD 31). Recarga (acertar um ataque)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 8,
+      "con": 2,
+      "int": 4,
+      "sab": 2,
+      "car": 3
+    },
+    "pericias": "Acrobacia +24, Atletismo +11, Atuação +19, Conhecimento +20, Diplomacia +19, Furtividade +24, Intimidação +19, Intuição +18, Sobrevivência +18",
+    "equipamento": "",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #219",
+    "paginaPdf": 102,
+    "nivel": 2
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "nome": "Doranya de Kallyadranoch",
+    "nd": "2",
+    "tipo": "Anã, 7, Média",
+    "pagina": 6,
+    "iniciativa": 1,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 5,
+    "ref": 1,
+    "von": 10,
+    "defesas": "",
+    "pv": 42,
+    "pvTexto": "42",
+    "pm": 17,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machado anão +9 (1d10+1).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "AURA DE MEDO",
+        "acao": "LIVRE 2 PM",
+        "texto": "Doranya cria uma aura de medo com alcance curto e duração até o fim da cena. Personagens que entrem na aura devem fazer um teste de Vontade (CD 14) ou ficam abalados até o fim da cena. Uma criatura que passe no teste de Vontade fica imune a esta habilidade por um dia."
+      },
+      {
+        "nome": "SERVOS DO DRAGÃO",
+        "acao": "COMPLETA 2 PM",
+        "texto": "Doranya invoca 2d4+1 kobolds em espaços desocupados em alcance curto. Ela pode usar uma ação de movimento para fazer os kobolds andarem (eles têm deslocamento 9m) ou uma ação padrão para fazê-los causar dano a criaturas adjacentes (1d6–1 pontos de dano de perfuração cada). Os kobolds têm For 8, Des 14, 1 PV, não têm valor de Defesa ou testes de resistência e falham automaticamente em qualquer teste oposto."
+      },
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "1º — Comando, Compreensão, Curar Ferimentos, Infligir Ferimentos, Escudo da Fé (já contabilizado); 2º — Augúrio. CD 16."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 6,
+      "con": 16,
+      "int": 14,
+      "sab": 17,
+      "car": 12
+    },
+    "pericias": "Conhecimento +9, Cura +10, Misticismo +9, Religião +10",
+    "equipamento": "Brunea reforçada, machado anão, símbolo sagrado",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Blog Jambô - O Templo do Deus Dragão",
+    "paginaPdf": 6,
+    "nivel": 4
+  }
+]

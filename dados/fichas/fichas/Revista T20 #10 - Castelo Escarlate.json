@@ -1,0 +1,262 @@
+[
+  {
+    "nome": "Clériga de kallyadranoch",
+    "nd": "8",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 20,
+    "iniciativa": 9,
+    "percepcao": 14,
+    "sentidos": "",
+    "defesa": 29,
+    "fort": 15,
+    "ref": 8,
+    "von": 21,
+    "defesas": "",
+    "pv": 224,
+    "pvTexto": "224",
+    "pm": 51,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Maça x2 +24 (1d8+17).",
+    "aDistancia": "Azagaia +24 (1d6+17).",
+    "habilidades": [
+      {
+        "nome": "Aura de Medo",
+        "acao": "Livre, 2 PM",
+        "texto": "A clériga de Kallyadranoch gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrarem na aura ficam abalados até o fim da cena (Von CD 28 evita e a criatura fica imune a esta habilidade por um dia). e"
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, a clériga muda a execução dela para livre."
+      },
+      {
+        "nome": "Servos do Dragão",
+        "acao": "Completa, 2 PM",
+        "texto": "A clériga invoca 2d4+1 kobolds em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada da clériga, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6–1 pontos de dano de corte em uma criatura adjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena. e Magias Como um clérigo de Kallyadranoch de 9º nível (CD 28). • Coluna de Chamas (Padrão, 9 PM) Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 9d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área. • Comando (Padrão, 4 PM) No início do seu próximo turno, duas criaturas em alcance curto ficam caídas e não podem levantar-se até o início do seu turno seguinte (Von evita). • Controlar Fogo (Padrão, 3 PM) O clérigo chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas causam +1d6 pontos de dano de fogo. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno. • Oração (Padrão, 7 PM, sustentada) O clérigo e seus aliados em alcance curto recebem +3 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto sofrem –3 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias. • Proteção Divina (Reação, 3 PM) Por uma rodada, uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 1,
+      "con": 3,
+      "int": 1,
+      "sab": 6,
+      "car": 4
+    },
+    "pericias": "Intimidação +12, Misticismo +9, Religião +16",
+    "equipamento": "Azagaia x2, couraça, maça, símbolo sagrado de Kallyadranoch",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #10 - Castelo Escarlate",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Duplo Cultista",
+    "nd": "10",
+    "tipo": "Humanoide (duplo) Médio",
+    "pagina": 22,
+    "iniciativa": 9,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 34,
+    "fort": 10,
+    "ref": 22,
+    "von": 16,
+    "defesas": "cura acelerada 10, redução de fogo 20, imunidade a adivinhação e efeitos mentais",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Garra x2 +27 (3d6+8 e 3d6 de fogo)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+6d6"
+      },
+      {
+        "nome": "Detectar Pensamentos",
+        "acao": null,
+        "texto": "O duplo detecta constantemente os pensamentos superficiais de todas as criaturas inteli- gentes em alcance curto. Ele não pode ser surpreendido por criaturas cujos pensamentos esteja detectando dessa forma, e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 32). Se passar, esconde seus pensamentos até o fim da cena. e"
+      },
+      {
+        "nome": "Mudar Forma",
+        "acao": "Padrão",
+        "texto": "O duplo assume a forma de qualquer humanoide de tamanho Pequeno a Grande, como no efeito da magia Metamorfose. Ele pode permanecer na forma escolhida por tempo indeterminado, mas, se morrer, reverte à forma natural. e"
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 5,
+      "con": 2,
+      "int": 2,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Enganação +14, Furtividade +11, Intuição +10",
+    "equipamento": "Escudo pesado, espada longa, meia armadura (descartados ao começar o combate)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #10 - Castelo Escarlate",
+    "paginaPdf": 22,
+    "nivel": 1
+  },
+  {
+    "nome": "Kallyagrai do Fogo Inferior",
+    "nd": "3",
+    "tipo": "Espírito Médio",
+    "pagina": 22,
+    "iniciativa": 6,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 21,
+    "fort": 9,
+    "ref": 3,
+    "von": 15,
+    "defesas": "imunidade a fogo",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Chicote de chamas x2 +14 (2d6 fogo), alcance 4,5m ou garras +14 (1d6+4)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Ardente",
+        "acao": null,
+        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai do fogo inferior sofrem 2d6 pontos de dano de fogo (Ref CD 17 reduz o dano à metade)."
+      },
+      {
+        "nome": "Chicote de Chamas",
+        "acao": null,
+        "texto": "O kallyagrai pode usar seu chicote para derrubar ou agarrar seus inimigos (bônus +16). Se o kallyagrai tiver um oponente agarrado pelo chicote, pode usar uma ação de movimento para arrastá-lo até 1,5m de si. Um oponente agarrado pelo chicote sofre 1d6 pontos O Último Sorriso de dano de fogo no começo de cada turno do kallyagrai. O kallyagrai só pode agarrar um oponente por vez e, enquanto tem um oponente agarrado, não pode atacar com seu chicote."
+      },
+      {
+        "nome": "Sopro de Chamas",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em cone de 9m a partir do kallyagrai sofrem 6d6 pontos de dano de fogo (Ref CD 17 reduz o dano à metade). Recarga (devorar o coração de um humanoide)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 4,
+      "int": 0,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Atletismo +9, Intimidação +10",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #10 - Castelo Escarlate",
+    "paginaPdf": 22,
+    "nivel": 1
+  },
+  {
+    "nome": "Kann’drazu",
+    "nd": "10",
+    "tipo": "Morto-vivo Enorme",
+    "pagina": 24,
+    "iniciativa": 12,
+    "percepcao": 15,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 36,
+    "fort": 22,
+    "ref": 10,
+    "von": 16,
+    "defesas": "incorpóreo, imunidade a trevas e fogo, redução de dano 10, resistência a magia +3, vulnerabilidade a luz",
+    "pv": 500,
+    "pvTexto": "500",
+    "pm": 0,
+    "deslocamento": "voo 12m (8q)",
+    "corpoACorpo": "Mordida espectral +30 (4d12 trevas, x3) e duas garras espectrais +30 (4d10+8 trevas, 18)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 30 evita."
+      },
+      {
+        "nome": "Olhar Fantasmagórico",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, depois de fazer uma ação agredir, Kann’drazu pode focar seu olhar em uma criatura em alcance curto que não tenha sido alvo de seus ataques. A criatura sofre 3d6 pontos de dano de fogo, 3d10 pontos de dano psíquico e fica abalada por 1d4 rodadas (Von CD 30 reduz à metade e evita a condição). Medo."
+      },
+      {
+        "nome": "Sopro Espectral",
+        "acao": "Padrão",
+        "texto": "Criaturas em uma linha de 18m sofrem 6d6 pontos de dano de fogo, 3d12 pontos de dano de trevas e ficam abaladas por 1d4 rodadas (Ref CD 30 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": null,
+      "des": 3,
+      "con": 8,
+      "int": 4,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "Intimidação +13, Misticismo +13",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Revista T20 #10 - Castelo Escarlate",
+    "paginaPdf": 24,
+    "nivel": 1
+  },
+  {
+    "nome": "Sorriso",
+    "nd": "4",
+    "tipo": "Humanoide (hynne) Pequeno",
+    "pagina": 25,
+    "iniciativa": 5,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 22,
+    "fort": 5,
+    "ref": 15,
+    "von": 10,
+    "defesas": "resistência a medo +5, redução de psíquico 20.",
+    "pv": 28,
+    "pvTexto": "28",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Adaga +17 (1d4+10, 19)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Despedindo-se de dame Lia",
+        "acao": null,
+        "texto": "Você pode estar se perguntando: “Mari Labareda não troca uma fala com a dame Lia nessa aventura inteira?”. A verdade é que chegou o momento de se despedir da medusa favorita de Arton — a menos que o grupo consiga convencê-la a continuar acompanhando-o durante as aventuras. Mari vai seguir com os aventureiros até Sckharshantallas, e tanto mestres quanto jogadores poderão conhecê-la melhor pelo caminho. Dame Lia, por outro lado, esteve com o grupo desde Villent, vivendo as mais variadas aventuras. Você sabe quem ela é, mas existe a chance dela continuar como parceira mesmo depois que essa aventura terminar. Como os acontecimentos descritos nas próximas aventuras vão considerar que ela já não está mais acompanhando os personagens, o mestre pode usar as diretrizes do parágrafo abaixo como um guia para interpretá-la a partir daqui. Elas também podem ser usadas durante esta aventura, principalmente em conversas com NPCs importantes, como Mari, Gio ou o falso barão Zarlach Fariell. Lia é uma cavaleira cerúlea e sempre vai agir como tal. Não tolera injustiças, atos criminosos ou qualquer forma de tirar proveito de alguém. Ela segue o Código de Honra (Tormenta20, p. 53) dos cavaleiros, mas sabe flexibilizá-lo quando necessário, vendo os dois lados antes de tomar decisões precipitadas. A cavaleira prefere ajudar devotos de divindades benignas e costuma ranger os dentes ou se recusar a prestar ajuda a devotos de divindades malignas caso acredite que suas intenções são ruins. Veja sua ficha na p. 21 para saber mais."
+      },
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+6d6"
+      },
+      {
+        "nome": "Sorte Salvadora",
+        "acao": null,
+        "texto": "Quando faz um teste de resistência, Sorriso pode rolar este teste novamente. Recarga (fazer um acerto crítico)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 2,
+      "int": 0,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Acrobacia +6, Atletismo +6, Furtividade +6",
+    "equipamento": "Armadura de couro, adaga",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #10 - Castelo Escarlate",
+    "paginaPdf": 25,
+    "nivel": 1
+  }
+]

@@ -1,0 +1,180 @@
+[
+  {
+    "nome": "Lursh-Lyin Predador",
+    "nd": "1",
+    "tipo": "Monstro Médio",
+    "pagina": 68,
+    "iniciativa": 5,
+    "percepcao": 3,
+    "sentidos": "percepção às cegas (apenas dentro d’água), visão no escuro",
+    "defesa": 15,
+    "fort": 6,
+    "ref": 6,
+    "von": 4,
+    "defesas": "",
+    "pv": 16,
+    "pvTexto": "16",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 12m (8q)",
+    "corpoACorpo": "Mordida +11 (1d6+3) e duas garras +11 (1d4+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Frenesi Sangrento",
+        "acao": null,
+        "texto": "Sempre que causa dano com sua mordida, o lursh-lyin recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 1,
+      "int": -1,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +7, Furtividade +4 (+9 dentro d’água)",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #210",
+    "paginaPdf": 68,
+    "nivel": 2
+  },
+  {
+    "nome": "Abraçador",
+    "nd": "3",
+    "tipo": "Monstro Minúsculo",
+    "pagina": 92,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "percepção às cegas",
+    "defesa": 20,
+    "fort": 9,
+    "ref": 14,
+    "von": 4,
+    "defesas": "imunidade a ácido e veneno, vulnerabilidade a fogo.",
+    "pv": 21,
+    "pvTexto": "21",
+    "pm": 0,
+    "deslocamento": "6m (4q), escalar 6m",
+    "corpoACorpo": "Pancada +16 (1d6+4 impacto).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Abraçar Rosto",
+        "acao": null,
+        "texto": "Quando acerta uma criatura desprevenida com seu ataque de pancada, o abraçador faz uma manobra agarrar como ação livre (+18). Enquanto estiver agarrada, a vítima também fica cega e começa a sufocar (Tormenta20, p. 325). No começo de cada um de seus turnos, o abraçador secreta anestésicos venenosos; a vítima fica atordoada e perde 1d12 PV (Fort CD 17 evita condição e perda de vida). Se falhar três vezes, o abraçador consegue inocular a vítima com um estoura-peitos, mas continua agarrando para matá-la. A vítima pode tentar se soltar da manobra agarrar, interrompendo o abraço. Metabolismo."
+      },
+      {
+        "nome": "Sangue Ácido",
+        "acao": null,
+        "texto": "Quando o abraçador sofre dano, criaturas a até 1,5m dele sofrem 3d6 pontos de dano ácido (Ref CD 17 reduz à metade). Uma vítima abraçada sofre –5 nesse teste."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 3,
+      "con": 2,
+      "int": -4,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "Furtividade +11",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #210",
+    "paginaPdf": 92,
+    "nivel": 2
+  },
+  {
+    "nome": "Estoura-peitos",
+    "nd": "3",
+    "tipo": "Monstro Minúsculo",
+    "pagina": 93,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "percepção às cegas",
+    "defesa": 20,
+    "fort": 9,
+    "ref": 14,
+    "von": 4,
+    "defesas": "imunidade a ácido e veneno, vulnerabilidade a fogo.",
+    "pv": 21,
+    "pvTexto": "21",
+    "pm": 0,
+    "deslocamento": "6m (4q), escalar 6m",
+    "corpoACorpo": "Mordida +16 (1d6+4 mais 2d6 ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Sangue Ácido",
+        "acao": null,
+        "texto": "Quando o estoura-peitos sofre dano, criaturas a até 1,5m dele sofrem 3d6 pontos de dano ácido (Ref CD 17 reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 4,
+      "con": 2,
+      "int": -3,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "Furtividade +11",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #210",
+    "paginaPdf": 93,
+    "nivel": 2
+  },
+  {
+    "nome": "Zangão",
+    "nd": "5",
+    "tipo": "Monstro Minúsculo",
+    "pagina": 94,
+    "iniciativa": 9,
+    "percepcao": 6,
+    "sentidos": "percepção às cegas",
+    "defesa": 25,
+    "fort": 12,
+    "ref": 16,
+    "von": 5,
+    "defesas": "imunidade a ácido e veneno, resistência a efeitos de metabolismo +2, vulnerabilidade a fogo.",
+    "pv": 220,
+    "pvTexto": "220",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalar 12m",
+    "corpoACorpo": "Duas garras +17 (1d10+5) e mordida +17 (2d6+5 mais 3d6 ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Sangue Ácido",
+        "acao": null,
+        "texto": "Quando o zangão sofre dano, criaturas a até 1,5m dele sofrem 4d6 pontos de dano ácido (Ref CD 20 reduz à metade)."
+      },
+      {
+        "nome": "Segunda Mandíbula",
+        "acao": null,
+        "texto": "Quando acerta com um ataque de mordida, o zangão faz um acerto crítico. Recarga (perder 100 pontos de vida)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 5,
+      "con": 5,
+      "int": -3,
+      "sab": 2,
+      "car": -4
+    },
+    "pericias": "Furtividade +14",
+    "equipamento": "",
+    "tesouro": "Uma peça de casco de monstro (CD 20 para extrair). ■",
+    "avisos": [],
+    "fonte": "Dragão Brasil #210",
+    "paginaPdf": 94,
+    "nivel": 2
+  }
+]

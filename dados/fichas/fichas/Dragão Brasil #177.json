@@ -1,0 +1,152 @@
+[
+  {
+    "nome": "Guardião de Portal",
+    "nd": "2",
+    "tipo": "Construto Grande",
+    "pagina": 30,
+    "iniciativa": 0,
+    "percepcao": 4,
+    "sentidos": "visão no escuro.",
+    "defesa": 20,
+    "fort": 10,
+    "ref": 1,
+    "von": 3,
+    "defesas": "imunidade a condições mentais e de medo, resistência a dano 5.",
+    "pv": 50,
+    "pvTexto": "50.",
+    "pm": 0,
+    "deslocamento": "3m (2q), escalada 3m (2q).",
+    "corpoACorpo": "2 pancadas +11 (1d8+6). Base sólida. Um guardião de portal recebe +5 em testes para resistir a efeitos, como magias ou manobras, que tentem movê-lo ou derrubá-lo. Golpe Atordoante. Uma criatura que sofra dano da pancada do guardião de portal fica atordoada por uma rodada (Fortitude CD 20 evita).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 22,
+      "des": 6,
+      "con": 20,
+      "int": null,
+      "sab": 10,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #177",
+    "paginaPdf": 30,
+    "nivel": 4
+  },
+  {
+    "nome": "Celene",
+    "nd": "5",
+    "tipo": "Humanoide Médio",
+    "pagina": 42,
+    "iniciativa": 5,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 25,
+    "fort": 5,
+    "ref": 10,
+    "von": 16,
+    "defesas": "",
+    "pv": 175,
+    "pvTexto": "175",
+    "pm": 33,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "espada curta +3 (1d6)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Armadura do Devorador",
+        "acao": null,
+        "texto": "Celene possui um sim- bionte lefeu que cobre seu corpo com uma armadura completa feita de matéria vermelha. Qualquer ataque contra ela tem 25% de chance de erro."
+      },
+      {
+        "nome": "Compreensão Divina",
+        "acao": null,
+        "texto": "Celene recebe +5 em testes de resistência contra magias divinas."
+      },
+      {
+        "nome": "Magias Celene",
+        "acao": null,
+        "texto": "lança magias como uma conjuradora divina de 7º nível (CD 18). Benção (Padrão, 3 PM) Celene abençoa todas as criaturas escolhidas em alcance curto com a graça de Aharadak. Todos os escolhidos recebem +3 em testes de ataque e rolagens de dano até o final da cena. Curar Ferimentos (Padrão, 7 PM) Celene cura 8d8+8 pontos de vida em um alvo adjacente ou 3d8+3 pontos de vida em todas as criaturas escolhidas em alcance curto. Despedaçar (Padrão, 1 ou 7 PM) Gastando 1 PM, Celene destrói um objeto mundano Pequeno ou menor (Reflexos anula, caso uma criatura o esteja portando). Gastando 7 PM, Celene aflige uma criatura com a fúria sônica de Aharadak, causando 7d8+14 pontos de dano por impacto, ou o dobro desse dano em construtos (Fortitude reduz à metade). Escudo da Fé (Reação, 7 PM) Celene ou uma criatura a sua escolha em alcance curto recebe +5 na Defesa até o final do turno. Oração (Padrão, 3 PM, Sustentável) Todos os aliados de Celene em alcance curto recebem +3 em testes de perícia e C H E F E D E F A S E Magias Conhecidas: Área de Cura Mágica, Aumento de Dano, Aura Divina, Cura Mágica Superior, Enxame de Trovões, Marcha da Coragem. Equipamento: armadura do devorador (+1 em testes de Resistência, A+2)."
+      },
+      {
+        "nome": "Daeniel",
+        "acao": null,
+        "texto": "Daeniel by by Ariel Nora Ariel Nora rolagens de dano, e todos os seus inimigos em alcance curto sofrem –2 em testes de perícia e rolagens de dano. Esses modificadores são cumulativos com outras magias."
+      },
+      {
+        "nome": "Outras Magias",
+        "acao": null,
+        "texto": "1º — Suporte Ambiental, Resistência a Energia."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 14,
+      "con": 16,
+      "int": 12,
+      "sab": 20,
+      "car": 8
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #177",
+    "paginaPdf": 42,
+    "nivel": 4
+  },
+  {
+    "nome": "Daeniel",
+    "nd": "5",
+    "tipo": "Humanoide Médio",
+    "pagina": 43,
+    "iniciativa": 4,
+    "percepcao": 9,
+    "sentidos": "visão na penumbra.",
+    "defesa": 18,
+    "fort": 3,
+    "ref": 9,
+    "von": 15,
+    "defesas": "",
+    "pv": 100,
+    "pvTexto": "100",
+    "pm": 52,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Adaga +2 (1d4-1)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Contramágica Aprimorada",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, Daeniel pode fazer uma contramágica, pagando seu custo normal em PM."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Daeniel lança magias como uma conjuradora divina de 7º nível (CD 18, 20 contra necromancia, marcadas com *). Armadura Arcana (Reação, 1 PM) Daeniel cria um escudo mágico que fornece +6 na Defesa dela contra o próximo ataque que sofrer até o fim do turno atual. Bola de Fogo (Padrão, 7 PM) Daeniel cria uma poderosa explosão, causando 11d6+6 pontos de dano de fogo (Reflexos reduz à metade) em todas as criaturas e objetos livres em uma esfera com 6m de raio. Campo de Força (Reação, 1 PM) Daeniel cria um campo de força que lhe concede resistência 30 contra o próximo dano sofrido até o fim do turno atual."
+      },
+      {
+        "nome": "Outras Magias",
+        "acao": null,
+        "texto": "1º — Amedrontar, Aviso, Escuridão, Crânio Voador de Vladislav* (Padrão, 7 PM) Daniel dispara um crânio humano envolto em energia negativa contra um alvo em alcance médio, que sofre 9d8+14 pontos de dano de trevas. Alvos que já estiverem abalados e falharem no teste ficam apavorados por 1d4 rodadas. Lanças Infalíveis de Daeniel (Padrão, 5 PM) Daeniel cria três lanças de trevas que surgem e caem dos céus, trespassando os inimigos. Cada uma acerta automaticamente e causa 1d8+1 pontos de dano. Daeniel escolhe uma das lanças para causar 1d8+6 pontos de dano adicional. Raio do Enfraquecimento, Vitalidade Fantasma; 2º — Conjurar Mortos-Vivos, Dissipar Magia."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 12,
+      "con": 10,
+      "int": 22,
+      "sab": 14,
+      "car": 12
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #177",
+    "paginaPdf": 43,
+    "nivel": 4
+  }
+]

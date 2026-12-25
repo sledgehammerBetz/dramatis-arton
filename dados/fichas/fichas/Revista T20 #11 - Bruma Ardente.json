@@ -1,0 +1,329 @@
+[
+  {
+    "nome": "Ginete de Serpe",
+    "nd": "9",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 21,
+    "iniciativa": 13,
+    "percepcao": 9,
+    "sentidos": "",
+    "defesa": 33,
+    "fort": 20,
+    "ref": 15,
+    "von": 10,
+    "defesas": "",
+    "pv": 72,
+    "pvTexto": "72",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Mangual x2 +29 (2d10+20, 19, mais 1d12 perfurante).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ESCUDO DE ESCAMAS",
+        "acao": "REAÇÃO",
+        "texto": "Uma vez por rodada, quando é afetado por um ataque ou efeito, o ginete de serpe faz com que uma revoada de serpes em alcance curto sofra todos os efeitos em seu lugar."
+      },
+      {
+        "nome": "MONTARIA FEROZ",
+        "acao": null,
+        "texto": "O ginete monta uma serpe (Tormenta20, p. 293), um parceiro montaria Grande. Enquanto estiver montado, seu deslocamento muda para 9m e ele recebe deslocamento de voo 18m e +1d12 em rolagens de dano corpo a corpo (já contabilizado)."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 2,
+      "con": 6,
+      "int": 0,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Cavalgar +13, Intimidação +13",
+    "equipamento": "Cota de malha, escudo pesado, mangual certeiro",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #11 - Bruma Ardente",
+    "paginaPdf": 21,
+    "nivel": 1
+  },
+  {
+    "nome": "Revoada de Serpes",
+    "nd": "9",
+    "tipo": "Monstro Enorme",
+    "pagina": 21,
+    "iniciativa": 7,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 34,
+    "fort": 15,
+    "ref": 21,
+    "von": 9,
+    "defesas": "imunidade a paralisia",
+    "pv": 1000,
+    "pvTexto": "1.000",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "[BANDO] Mordida +27 (4d6+24) e ferrão +27 (2d8+24 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "AGARRAR APRIMORADO",
+        "acao": "LIVRE",
+        "texto": "Mordida (teste +32)."
+      },
+      {
+        "nome": "VENENO",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fortitude CD 20 reduz a duração para uma rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 1,
+      "con": 6,
+      "int": -2,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "8d4 doses de peçonha concentrada (CD 24 para extrair)",
+    "avisos": [],
+    "fonte": "Revista T20 #11 - Bruma Ardente",
+    "paginaPdf": 21,
+    "nivel": 1
+  },
+  {
+    "nome": "Bando de Rebeldes",
+    "nd": "7",
+    "tipo": "Humanoide (humano) Grande",
+    "pagina": 22,
+    "iniciativa": 12,
+    "percepcao": 10,
+    "sentidos": "visão na penumbra",
+    "defesa": 30,
+    "fort": 9,
+    "ref": 19,
+    "von": 13,
+    "defesas": ".",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "[BANDO] Katar x2 +26 (3d6+13, 19).",
+    "aDistancia": "Besta leve x2 +26 (3d8, 19).",
+    "habilidades": [
+      {
+        "nome": "ATAQUE FURTIVO",
+        "acao": null,
+        "texto": "Uma vez por rodada, o bando de rebeldes causa +3d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+      },
+      {
+        "nome": "BOMBA DE FUMAÇA",
+        "acao": "MOVIMENTO",
+        "texto": "O bando prepara e arremessa uma bomba de fumaça em um ponto em alcance curto. A bomba libera uma fumaça espessa em um raio de 6m a partir do impacto; a fumaça obscurece toda a visão, fornece camuflagem para criaturas a até 1,5m e camuflagem total para criaturas a partir de 3m e dura até o fim da cena."
+      },
+      {
+        "nome": "OLHOS TREINADOS",
+        "acao": null,
+        "texto": "O bando de rebeldes ignora camuflagem leve por nuvens de fumaça."
+      },
+      {
+        "nome": "SAQUE RÁPIDO",
+        "acao": null,
+        "texto": "O bando de rebeldes pode sacar ou guardar itens e recarregar sua besta leve como uma ação livre."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 3,
+      "con": 1,
+      "int": 0,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Acrobacia +12, Enganação +10, Furtividade +13",
+    "equipamento": "Armadura de couro x10, besta leve x10, bomba de fumaça x30, Katar x20, virotes x200",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #11 - Bruma Ardente",
+    "paginaPdf": 22,
+    "nivel": 1
+  },
+  {
+    "nome": "Rebelde da Bruma",
+    "nd": "3",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 22,
+    "iniciativa": 10,
+    "percepcao": 7,
+    "sentidos": "visão na penumbra",
+    "defesa": 20,
+    "fort": 5,
+    "ref": 14,
+    "von": 8,
+    "defesas": ".",
+    "pv": 25,
+    "pvTexto": "25",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Katar x2 +16 (1d6+6, 19).",
+    "aDistancia": "Besta leve x2 +16 (1d8, 19).",
+    "habilidades": [
+      {
+        "nome": "ATAQUE FURTIVO",
+        "acao": null,
+        "texto": "Uma vez por rodada, o rebelde causa +3d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+      },
+      {
+        "nome": "BOMBA DE FUMAÇA",
+        "acao": "MOVIMENTO",
+        "texto": "O rebelde prepara e arremessa uma bomba de fumaça em um ponto em alcance curto. A bomba libera uma fumaça espessa em um raio de 6m a partir do impacto; a fumaça obscurece toda a visão, fornece camuflagem para criaturas a até 1,5m e camuflagem total para criaturas a partir de 3m e dura até o fim da cena."
+      },
+      {
+        "nome": "OLHOS TREINADOS",
+        "acao": null,
+        "texto": "O rebelde ignora camuflagem leve por nuvens de fumaça."
+      },
+      {
+        "nome": "SAQUE RÁPIDO",
+        "acao": null,
+        "texto": "O rebelde pode sacar ou guardar itens e recarregar sua besta leve como uma ação livre."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 3,
+      "con": 1,
+      "int": 0,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Acrobacia +7, Enganação +7, Furtividade +10",
+    "equipamento": "Armadura de couro, besta leve, bomba de fumaça x3 (p. 27), katar x2, virotes x20",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #11 - Bruma Ardente",
+    "paginaPdf": 22,
+    "nivel": 1
+  },
+  {
+    "nome": "Kallyanach ceifador",
+    "nd": "9",
+    "tipo": "Monstro (kallyanach) Médio",
+    "pagina": 23,
+    "iniciativa": 14,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 32,
+    "fort": 9,
+    "ref": 21,
+    "von": 15,
+    "defesas": "evasão, redução de fogo 10",
+    "pv": 340,
+    "pvTexto": "340",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 9m (6q)",
+    "corpoACorpo": "Gadanho x2 +27 (2d4+20, x4) e mordida +27 (1d6+20).",
+    "aDistancia": "em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.",
+    "habilidades": [
+      {
+        "nome": "ATAQUE FURTIVO",
+        "acao": null,
+        "texto": "Uma vez por rodada, o kallyanach ceifador causa +4d6 pontos de dano com ataques corpo a corpo, ou"
+      },
+      {
+        "nome": "FINTA APRIMORADA",
+        "acao": null,
+        "texto": "O kallyanach ceifador pode fintar como uma ação de movimento."
+      },
+      {
+        "nome": "SOPRO DE DRAGÃO",
+        "acao": "PADRÃO",
+        "texto": "Criaturas em um cone de 6m sofrem 3d12 pontos de dano de fogo, ficam em chamas e, se estiverem surpreendidas, sofrem dano adicional de ataque furtivo (Ref CD 28 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 4,
+      "con": 3,
+      "int": 1,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Acrobacia +12, Atletismo +9, Enganação +11, Furtividade +14, Intimidação +9, Ladinagem +12",
+    "equipamento": "Couro batido ajustado, gadanho, gazua",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #11 - Bruma Ardente",
+    "paginaPdf": 23,
+    "nivel": 1
+  },
+  {
+    "nome": "Trishantyr",
+    "nd": "9",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 27,
+    "iniciativa": 15,
+    "percepcao": 11,
+    "sentidos": "visão na penumbra",
+    "defesa": 34,
+    "fort": 9,
+    "ref": 22,
+    "von": 14,
+    "defesas": "evasão",
+    "pv": 365,
+    "pvTexto": "365",
+    "pm": 0,
+    "deslocamento": "15m (10q), escalada 9m (6q)",
+    "corpoACorpo": "Katar certeiro guarda tesoura x2 +27 (3d6+18 mais veneno, x4).",
+    "aDistancia": "Adaga x2 +27 (3d4+18 mais veneno, 19).",
+    "habilidades": [
+      {
+        "nome": "ATAQUE FURTIVO",
+        "acao": null,
+        "texto": "Uma vez por rodada, Trishantyr causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+      },
+      {
+        "nome": "BOMBA DE FUMAÇA",
+        "acao": "MOVIMENTO",
+        "texto": "Trishantyr prepara e arremessa uma bomba de fumaça em um ponto em alcance curto. A bomba libera uma fumaça espessa em um raio de 6m a partir do impacto; a fumaça obscurece toda a visão, fornece camuflagem para criaturas a até 1,5m e camuflagem total para criaturas a partir de 3m e dura até o fim da cena."
+      },
+      {
+        "nome": "ESCORREGADIO",
+        "acao": null,
+        "texto": "Trishantyr pode se mover 6m (4q) como uma ação livre depois de acertar um ataque corpo a corpo."
+      },
+      {
+        "nome": "MESTRE DA BRUMA",
+        "acao": null,
+        "texto": "Trishantyr ignora camuflagem leve."
+      },
+      {
+        "nome": "SAQUE RÁPIDO",
+        "acao": null,
+        "texto": "Trishantyr pode sacar ou guardar itens como uma ação livre."
+      },
+      {
+        "nome": "VENENO",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 28 reduz a duração para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 5,
+      "con": 2,
+      "int": 2,
+      "sab": 2,
+      "car": 3
+    },
+    "pericias": "Acrobacia +15, Enganação +16, Furtividade +18, Ladinagem +15",
+    "equipamento": "Katar injeção alquímica guarda tesoura x2 (ver a seguir), couro batido reforçado sob medida, adaga x4, bomba de fumaça x3 (ver a seguir), peçonha concentrada x10",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #11 - Bruma Ardente",
+    "paginaPdf": 27,
+    "nivel": 1
+  }
+]

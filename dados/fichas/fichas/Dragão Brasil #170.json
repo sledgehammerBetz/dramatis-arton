@@ -1,0 +1,121 @@
+[
+  {
+    "nome": "Servo da Noite",
+    "nd": "1",
+    "tipo": "Humano 5, Médio",
+    "pagina": 23,
+    "iniciativa": 1,
+    "percepcao": 4,
+    "sentidos": "visão no escuro (incluindo a magia Escuridão).",
+    "defesa": 15,
+    "fort": 3,
+    "ref": 1,
+    "von": 6,
+    "defesas": "",
+    "pv": 15,
+    "pvTexto": "15",
+    "pm": 10,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +4 (1d6+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Abençoar Arma",
+        "acao": "Movimento, 3 PM",
+        "texto": "Até o final da cena, a adaga do servo da noite emite luz púrpura (como uma tocha) e ele pode usar seu modificador de Sabedoria em testes de ataque e rolagens de dano com ela (em vez do modificador padrão, já aplicado). Além disso, o dano da arma aumenta em um passo e ela é considerada mágica para propósitos de resistência a dano."
+      },
+      {
+        "nome": "Carícia Sombria",
+        "acao": "Padrão, 1PM",
+        "texto": "O servo da noite cobre sua mão com energia negativa e toca uma criatura em alcance corpo a corpo. A criatura sofre 2d6 pontos de dano de trevas (Fortitude CD 14 reduz à metade) e ele recupera PV iguais à metade do dano causado."
+      },
+      {
+        "nome": "Manto da Penumbra",
+        "acao": null,
+        "texto": "O servo da noite pode lançar a magia Escuridão. 42 42"
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 9,
+      "con": 12,
+      "int": 12,
+      "sab": 15,
+      "car": 13
+    },
+    "pericias": "Misticismo +5, Religião +6",
+    "equipamento": "Adaga, brunea, símbolo sagrado",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #170",
+    "paginaPdf": 23,
+    "nivel": 4
+  },
+  {
+    "nome": "Esqueleto (Mestre do Universo)",
+    "nd": "15",
+    "tipo": "Espírito 20, Médio",
+    "pagina": 45,
+    "iniciativa": 14,
+    "percepcao": 9,
+    "sentidos": "",
+    "defesa": 35,
+    "fort": 22,
+    "ref": 19,
+    "von": 15,
+    "defesas": "",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 120,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Corpo-a-corpo",
+        "acao": null,
+        "texto": "cajado da destruição +25 (1d6+9 contundente)."
+      },
+      {
+        "nome": "Raio Arcano",
+        "acao": "padrão",
+        "texto": "Esqueleto pode usar seu caja do da destruição para disparar um raio arcano contra um oponente no alcance médio. A vítima sofre 6d8+10 pontos de dano de essência (Reflexos metade CD 32). Esqueleto pode gastar 2 PM para disparar dois raios, mirando em dois alvos diferentes."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "livre, 4 PM",
+        "texto": "Quando lança uma magia com execução de ação completa ou menor, Es queleto muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada."
+      },
+      {
+        "nome": "Contramágica",
+        "acao": "reação, 3 PM",
+        "texto": "Esqueleto pode fa zer uma contramágica (Tormenta20, página 164) con C H E F E D E F A S E jurando dissipar magia como uma reação. Ele recebe um bônus de +10 em testes de Misticismo para anular magias, para um total de +30. Essa reação só pode ser usada uma vez por rodada."
+      },
+      {
+        "nome": "Conjuração",
+        "acao": null,
+        "texto": "Esqueleto lança magias arcanas usando Carisma como atributo de conjuração."
+      },
+      {
+        "nome": "Magias Conhecidas",
+        "acao": null,
+        "texto": "1– armadura arcana, concentração de combate, enfeitiçar, hipnotismo, leque cromático; 2 – amarras etéreas, dissipar magia, relâmpago, salto dimensional; 3 – telecinesia, teletransporte, vidência; 4 – desintegrar, sonho; 5 – deflagração de mana."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 16,
+      "con": 22,
+      "int": 18,
+      "sab": 8,
+      "car": 30
+    },
+    "pericias": "Enganação +26, Misticismo +20, Ofício (alquimista) +20, Ofício (engenhoqueiro) +20",
+    "equipamento": "cajado da destruição",
+    "tesouro": "dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #170",
+    "paginaPdf": 45,
+    "nivel": 4
+  }
+]

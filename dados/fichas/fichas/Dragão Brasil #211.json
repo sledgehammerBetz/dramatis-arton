@@ -1,0 +1,419 @@
+[
+  {
+    "nome": "Claudius",
+    "nd": "1/2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 64,
+    "iniciativa": 0,
+    "percepcao": 0,
+    "sentidos": "faro",
+    "defesa": 16,
+    "fort": 5,
+    "ref": 0,
+    "von": 0,
+    "defesas": "",
+    "pv": 23,
+    "pvTexto": "23",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de batalha +6 (1d8+4) e chifres +6 (1d6+4).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": 1,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Couro batido, escudo leve, machado de batalha",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #211",
+    "paginaPdf": 64,
+    "nivel": 2
+  },
+  {
+    "nome": "Dortharamm",
+    "nd": "1/2",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 64,
+    "iniciativa": -1,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 15,
+    "fort": 5,
+    "ref": 0,
+    "von": 7,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 9,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Maça +4 (1d8+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "Como um clérigo de Khalmyr de 1º nível (CD 14). • Benção (Padrão, 1PM) Seus aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano. • Curar Ferimentos (Padrão, 1 PM) Uma criatura adjacente recupera 2d8+2 PV."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": -1,
+      "con": 2,
+      "int": 0,
+      "sab": 4,
+      "car": 2
+    },
+    "pericias": "Religião +6",
+    "equipamento": "Brunea, escudo leve, maça, símbolo sagrado de Khalmyr",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #211",
+    "paginaPdf": 64,
+    "nivel": 2
+  },
+  {
+    "nome": "Jirp",
+    "nd": "1/2",
+    "tipo": "Humanoide (goblin) Pequeno",
+    "pagina": 64,
+    "iniciativa": 6,
+    "percepcao": -1,
+    "sentidos": "visão no escuro",
+    "defesa": 16,
+    "fort": 4,
+    "ref": 4,
+    "von": -1,
+    "defesas": "",
+    "pv": 14,
+    "pvTexto": "14",
+    "pm": 0,
+    "deslocamento": "9m (6q), escalada 9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "Besta leve +4 (1d8, 19).",
+    "habilidades": [
+      {
+        "nome": "SAQUE RÁPIDO",
+        "acao": null,
+        "texto": "Jirp pode sacar ou guardar itens ou recarregar sua besta leve como uma ação livre."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 4,
+      "con": 2,
+      "int": 5,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Ofício (alquimia) +7",
+    "equipamento": "Armadura de couro, ácido x5, besta leve, fogo alquímico x5, virotes x20",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #211",
+    "paginaPdf": 64,
+    "nivel": 2
+  },
+  {
+    "nome": "Symelle",
+    "nd": "1/2",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 65,
+    "iniciativa": 6,
+    "percepcao": 0,
+    "sentidos": "visão na penumbra",
+    "defesa": 14,
+    "fort": 0,
+    "ref": 6,
+    "von": 2,
+    "defesas": "",
+    "pv": 8,
+    "pvTexto": "8",
+    "pm": 12,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "",
+    "aDistancia": "Arco longo +6 (1d8+4, x3).",
+    "habilidades": [
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "Como uma maga de 1º nível (CD 15). • Área escorregadia (Padrão, 1 PM) Até o fim da cena, criaturas em um quadrado de 3m de lado em alcance curto ficam caídas (Ref evita). Criaturas que se movimentem na área ficam caídas (Acrobacia CD 10 evita). • Seta Infalível de Talude (Padrão, 1 PM) Projeta duas setas de energia distribuídas em até duas criaturas em alcance médio. Cada seta causa 1d4+1 pontos de dano de essência."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 4,
+      "con": 0,
+      "int": 5,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "Misticismo +7",
+    "equipamento": "Arco longo, flechas x20, grimório",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #211",
+    "paginaPdf": 65,
+    "nivel": 2
+  },
+  {
+    "nome": "Felken",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 65,
+    "iniciativa": 4,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 17,
+    "fort": 6,
+    "ref": 3,
+    "von": 0,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda +8 (1d8+5, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "GRITAR ORDENS",
+        "acao": "PADRÃO",
+        "texto": "Felken grita ordens para seus aliados em alcance curto. Eles recebem +1 em testes de perícia até o fim da cena."
+      },
+      {
+        "nome": "ÓDIO PURO",
+        "acao": null,
+        "texto": "Como um purista, Felken recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "Enganação +4, Guerra +2",
+    "equipamento": "Cota de malha, escudo leve, espada bastarda",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #211",
+    "paginaPdf": 65,
+    "nivel": 2
+  },
+  {
+    "nome": "Reinner",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 66,
+    "iniciativa": 2,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 3,
+    "ref": -1,
+    "von": 6,
+    "defesas": "imunidade a medo",
+    "pv": 15,
+    "pvTexto": "15",
+    "pm": 8,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Martelo de guerra +5 (1d8+5, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "Como um clérigo de Arsenal de 1º nível (CD 13). • Arma Mágica (Padrão, 1 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +1 nos testes de ataque e rolagens de dano. • Benção (Padrão, 1PM) Aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 3,
+      "int": 1,
+      "sab": 3,
+      "car": -1
+    },
+    "pericias": "Misticismo +3, Religião +5",
+    "equipamento": "Brunea, escudo leve, martelo de guerra, símbolo sagrado de Arsenal",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #211",
+    "paginaPdf": 66,
+    "nivel": 2
+  },
+  {
+    "nome": "Trorokya",
+    "nd": "1/2",
+    "tipo": "Monstro (finntroll) Médio",
+    "pagina": 66,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 12,
+    "fort": 0,
+    "ref": 3,
+    "von": 6,
+    "defesas": "cura acelerada 5/ácido ou fogo, resistência a magia +2.",
+    "pv": 11,
+    "pvTexto": "11",
+    "pm": 11,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "NATUREZA VEGETAL",
+        "acao": null,
+        "texto": "Trorokya é imune a atordoamento e metamorfose, mas é afetada por efeitos que afetem plantas monstruosas. No caso de magias sem teste de resistência, ela tem direito a um teste de Fortitude (CD da magia) para evitar o efeito."
+      },
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "Como uma bruxa de 1º nível (CD 15). Seu foco arcano é uma varinha. • Adaga Mental (Padrão, 1 PM) Uma criatura em alcance curto sofre 2d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Raio do Enfraquecimento (Padrão, 1 PM) Uma criatura escolhida em alcance curto fica fatigado (Fort muda para vulnerável)."
+      },
+      {
+        "nome": "SENSIBILIDADE A LUZ",
+        "acao": null,
+        "texto": "Quando Trorokya exposta à luz do sol ou similar, ela fica ofuscada."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 1,
+      "con": 1,
+      "int": 5,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Varinha",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #211",
+    "paginaPdf": 66,
+    "nivel": 2
+  },
+  {
+    "nome": "Frenesi Rubro",
+    "nd": "1",
+    "tipo": "Monstro (lefou) Médio",
+    "pagina": 66,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 10,
+    "ref": 5,
+    "von": 1,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Mordida +13 (1d6+11, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "FRENESI INSANO",
+        "acao": null,
+        "texto": "Quando causa ou sofre dano, Frenesi Rubro recebe um bônus cumulativo de +1 em testes de ataque e rolagens de dano até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 1,
+      "int": -1,
+      "sab": -1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #211",
+    "paginaPdf": 66,
+    "nivel": 2
+  },
+  {
+    "nome": "Nosferatu",
+    "nd": "15",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 82,
+    "iniciativa": 19,
+    "percepcao": 15,
+    "sentidos": "visão no escuro",
+    "defesa": 50,
+    "fort": 15,
+    "ref": 28,
+    "von": 22,
+    "defesas": "cura acelerada 20, imunidade a frio e metamorfose, redução de dano 20/luz, resistência a magia +5",
+    "pv": 750,
+    "pvTexto": "750",
+    "pm": 0,
+    "deslocamento": "18m (12q), escalar 18m (12q)",
+    "corpoACorpo": "Garras x4 +43 (2d8+18, mais 2d10 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "DOMINAÇÃO VAMPÍRICA",
+        "acao": "PADRÃO",
+        "texto": "Nosferatu sussurra palavras de controle para um humanoide ou morto-vivo em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha do vampiro (Von CD 40 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. e"
+      },
+      {
+        "nome": "DRENAR PESTILENTO",
+        "acao": "PADRÃO",
+        "texto": "Nosferatu drena sangue de uma criatura viva que esteja agarrando; ele causa 10d6 pontos de dano de perfuração, recupera a mesma quantidade de PV e a criatura que sofreu o dano é exposta a doença infecção do esgoto (Tormenta20, p. 318). Uma criatura morta por Nosferatu desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Nosferatu ou ficará sob o controle dele até que ele a liberte ou seja destruído."
+      },
+      {
+        "nome": "ESPECTRO DA NOITE",
+        "acao": "PADRÃO",
+        "texto": "À noite, Nosferatu fica invisível até o fim da cena ou até realizar uma ação hostil. Ele recebe camuflagem total e +10 em testes de Furtividade contra ouvir. Criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Recarga (movimento)."
+      },
+      {
+        "nome": "PRESENÇA DESESPERADORA",
+        "acao": null,
+        "texto": "Uma criatura que comece seu turno em alcance curto e vendo Nosferatu fica apavorada (Von CD 40 evita e deixa imune a esta habilidade até o fim da cena)."
+      },
+      {
+        "nome": "REI DOS RATOS",
+        "acao": null,
+        "texto": "Nosferatu controla mentalmente todos os ratos em alcance longo, e pode ouvir e ver tudo que essas criaturas percebem."
+      },
+      {
+        "nome": "SENSIBILIDADE AO SOL",
+        "acao": null,
+        "texto": "Quando exposto à luz solar direta, Nosferatu fica ofuscado e perde 10d6 PV por rodada."
+      },
+      {
+        "nome": "SOLO ANCESTRAL",
+        "acao": null,
+        "texto": "Nosferatu precisa passar oito horas descansando sob a terra de sua propriedade para recuperar seus PV. Caso contrário, fica fraco na primeira noite e então debilitado. Ele se recupera da condição após um dia descansando sob a terra."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 6,
+      "con": 4,
+      "int": 3,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "Conhecimento +22, Diplomacia +16, Furtividade +27, Guerra +22, Intuição +21, Misticismo +22",
+    "equipamento": "Nenhum",
+    "tesouro": "Dobro. ■",
+    "avisos": [],
+    "fonte": "Dragão Brasil #211",
+    "paginaPdf": 82,
+    "nivel": 2
+  }
+]

@@ -1,0 +1,421 @@
+[
+  {
+    "nome": "Kallyagrai do veneno superior",
+    "nd": "6",
+    "tipo": "Espírito Médio",
+    "pagina": 18,
+    "iniciativa": 12,
+    "percepcao": 6,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 28,
+    "fort": 12,
+    "ref": 18,
+    "von": 6,
+    "defesas": "; imunidade a veneno A Casa Oculta",
+    "pv": 220,
+    "pvTexto": "220",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 6m (4q), natação 6m (4q)",
+    "corpoACorpo": "Garras x2 +20 (2d8+7) ou cauda +20 (4d8+7).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Venenosa",
+        "acao": null,
+        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai perdem 4d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz à metade e evita a condição)."
+      },
+      {
+        "nome": "Cuspe Pegajoso",
+        "acao": "Padrão",
+        "texto": "Uma criatura em alcance curto fica enredada por 1d4 rodadas (Ref CD 22 evita)."
+      },
+      {
+        "nome": "Explosão de Esporos",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas no alcance curto do kallyagrai perdem 6d12 pontos de vida por veneno e ficam fracas (Fort CD 22 reduz à metade e evita a condição). Recarga (devorar o coração de um humanoide)."
+      },
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Se o kallyagrai acerta um ataque de cauda, pode usar a manobra derrubar (teste +23)."
+      },
+      {
+        "nome": "Fim Tóxico",
+        "acao": null,
+        "texto": "Quando um kallyagrai do veneno é reduzido a 0 pontos de vida, seu corpo explode em uma nuvem venenosa. Criaturas em um raio de 9m ao redor dele perdem 8d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz à metade e evita a condição)."
+      },
+      {
+        "nome": "Traiçoeiro",
+        "acao": null,
+        "texto": "O kallyagrai recebe +5 em testes de manobra com sua cauda contra criaturas envenenadas e não sofre redução em seu deslocamento por manter uma criatura agarrada com a cauda."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 7,
+      "con": 5,
+      "int": 2,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Furtividade +12",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #12 - A Casa Oculta",
+    "paginaPdf": 18,
+    "nivel": 1
+  },
+  {
+    "nome": "Kallyagrai do fogo superior",
+    "nd": "7",
+    "tipo": "Espírito Grande",
+    "pagina": 18,
+    "iniciativa": 10,
+    "percepcao": 12,
+    "sentidos": "visão no escuro",
+    "defesa": 31,
+    "fort": 14,
+    "ref": 7,
+    "von": 20,
+    "defesas": "imunidade a fogo",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Chicote de chamas x2 +24 (4d6+2 fogo), alcance 6m ou garras +14 (2d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Ardente",
+        "acao": null,
+        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai do fogo superior sofrem 4d6 pontos de dano por fogo (Ref CD 24 reduz à metade)."
+      },
+      {
+        "nome": "Chicote de Chamas",
+        "acao": null,
+        "texto": "O kallyagrai pode usar seu chicote para derrubar ou agarrar seus inimigos (bônus +27). Se o kallyagrai tiver um oponente agarrado pelo chicote, pode usar uma ação de movimento para arrastá-lo até 1,5m de si. Um oponente agarrado pelo chicote sofre 2d6 pontos de dano por fogo no começo de cada turno do kallyagrai. O kallyagrai só pode agarrar um oponente por vez e, enquanto tem um oponente agarrado, não pode atacar com seu chicote."
+      },
+      {
+        "nome": "Sopro de Chamas",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 9m a partir do kallyagrai sofrem 12d6 pontos de dano de fogo (Ref CD 24 reduz à metade). Recarga (devorar o coração de um humanoide)."
+      },
+      {
+        "nome": "Urro de Comando",
+        "acao": null,
+        "texto": "Todos os aliados do kallyagrai em alcance curto que possam ouvi-lo ganham uma ação de movimento. Recarga (fazer um acerto crítico)."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 0,
+      "con": 6,
+      "int": 0,
+      "sab": 2,
+      "car": 2
+    },
+    "pericias": "Atletismo +16, Intimidação +12",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #12 - A Casa Oculta",
+    "paginaPdf": 18,
+    "nivel": 1
+  },
+  {
+    "nome": "Açucena de Allihanna",
+    "nd": "5",
+    "tipo": "Humanoide (dahllan) Médio",
+    "pagina": 16,
+    "iniciativa": 10,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 22,
+    "fort": 5,
+    "ref": 11,
+    "von": 17,
+    "defesas": "evasão",
+    "pv": 147,
+    "pvTexto": "147",
+    "pm": 24,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas foices +15 (1d6+14, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, Açucena causa +3d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando."
+      },
+      {
+        "nome": "Finta Aprimorada",
+        "acao": null,
+        "texto": "Açucena pode fintar como uma ação de movimento."
+      },
+      {
+        "nome": "Gestos Marciais",
+        "acao": null,
+        "texto": "Açucena pode lançar magias mesmo com as mãos ocupadas, desde que esteja empunhando armas. Além disso, uma vez por rodada, quando faz um acerto crítico com um ataque corpo a corpo, ela pode lançar uma magia como uma ação livre."
+      },
+      {
+        "nome": "Velocidade Ladina",
+        "acao": "2 PM",
+        "texto": "Uma vez por rodada, Açucena faz uma ação de movimento adicional."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma druida de Allihanna de 5º nível (CD 22). • Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Raio Solar (Padrão, 5 PM) Criaturas em uma linha de 30m sofrem 5d8 pontos de dano de luz (ou 5d12, se forem mortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz à metade e evita a condição)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 4,
+      "con": 2,
+      "int": 0,
+      "sab": 4,
+      "car": 2
+    },
+    "pericias": "Acrobacia +10, Cura +10, Enganação +8, Furtividade +10, Sobrevivência +10",
+    "equipamento": "Foice precisa x2, armadura de couro, farrapos de ermitão",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #12 - A Casa Oculta",
+    "paginaPdf": 16,
+    "nivel": 1
+  },
+  {
+    "nome": "Açucena de kallyadranoch",
+    "nd": "12",
+    "tipo": "Monstro (kallyanach) Médio",
+    "pagina": 17,
+    "iniciativa": 16,
+    "percepcao": 14,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 40,
+    "fort": 13,
+    "ref": 26,
+    "von": 20,
+    "defesas": "evasão, redução de ácido 20",
+    "pv": 607,
+    "pvTexto": "607",
+    "pm": 0,
+    "deslocamento": "12m (6q), voo 9m (4q)",
+    "corpoACorpo": "Duas foices +36 (2d6+23 corte mais 2d8 ácido, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, Açucena causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando."
+      },
+      {
+        "nome": "Finta Aprimorada",
+        "acao": null,
+        "texto": "Açucena pode fintar como uma ação de movimento."
+      },
+      {
+        "nome": "Oportunista",
+        "acao": null,
+        "texto": "Açucena recebe +10 em rolagens de dano contra inimigos que tenham sofrido dano nesta rodada."
+      },
+      {
+        "nome": "Passo do Pântano",
+        "acao": null,
+        "texto": "Açucena ignora terreno difícil em pântanos."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão, 4 PM",
+        "texto": "Criaturas em uma linha de 9m sofrem 12d12 pontos de dano de ácido e ficam desprevenidas por 1d4 rodadas (Ref CD 33 reduz à metade e evita a condição). Se acertar seus dois ataques de foice no mesmo turno, Açucena pode usar seu sopro como ação livre. Recarga (movimento)."
+      },
+      {
+        "nome": "Velocidade Ladina",
+        "acao": "2 PM",
+        "texto": "Uma vez por rodada, Açucena faz uma ação de movimento adicional."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 6,
+      "con": 4,
+      "int": 1,
+      "sab": 4,
+      "car": 4
+    },
+    "pericias": "Acrobacia +18, Cura +16, Enganação +20, Furtividade +20, Sobrevivência +16",
+    "equipamento": "Foice precisa x2, armadura de couro, farrapos de ermitão",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #12 - A Casa Oculta",
+    "paginaPdf": 17,
+    "nivel": 1
+  },
+  {
+    "nome": "Kallyagrai do ácido superior",
+    "nd": "6",
+    "tipo": "Espírito Pequeno",
+    "pagina": 18,
+    "iniciativa": 11,
+    "percepcao": 5,
+    "sentidos": "visão no escuro, percepção às cegas",
+    "defesa": 25,
+    "fort": 18,
+    "ref": 12,
+    "von": 6,
+    "defesas": "; imunidade a ácido",
+    "pv": 170,
+    "pvTexto": "170",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 9m (6q)",
+    "corpoACorpo": "Pancada x2 +18 (2d6+5 e 2d6 ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Adesivo Ácido",
+        "acao": null,
+        "texto": "Quando testes de ataque feitos com armas empunhadas contra o kallyagrai tem resultado 1, a arma fica grudada no kallyagrai e perde 1d6 PV por rodada. Enquanto não soltar a arma, o portador é considerado agarrado. Remover itens presos no kallyagrai requer uma ação padrão e um teste de Luta (CD 24)."
+      },
+      {
+        "nome": "Mão Grande",
+        "acao": "Livre",
+        "texto": "Se o kallyagrai acertar dois ataques de pancada em uma mesma criatura, pode usar a manobra desarmar (teste +21). Se vencer, a arma fica grudada no kallyagrai."
+      },
+      {
+        "nome": "Sopro Cáustico",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em uma linha de 9m a partir do kallyagrai sofrem 8d8 pontos de dano de ácido e, se estiverem usando armadura e/ou escudo, um dos itens também sofre dano (Ref CD 24 reduz à metade). Recarga (devorar o coração de um humanoide)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 5,
+      "con": 3,
+      "int": 0,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "Furtividade +12",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #12 - A Casa Oculta",
+    "paginaPdf": 18,
+    "nivel": 1
+  },
+  {
+    "nome": "Violeta",
+    "nd": "10",
+    "tipo": "Humanoide (dahllan) Médio",
+    "pagina": 20,
+    "iniciativa": 17,
+    "percepcao": 20,
+    "sentidos": "",
+    "defesa": 34,
+    "fort": 10,
+    "ref": 16,
+    "von": 22,
+    "defesas": "redução de frio 5",
+    "pv": 286,
+    "pvTexto": "286",
+    "pm": 46,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Foice x2 +27 (1d8+20, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arma Tradicional",
+        "acao": "Livre",
+        "texto": "Quando ataca com uma foice, Violeta pode gastar +2 PM para lançar Dardo Gélido ou Sopro das Uivantes."
+      },
+      {
+        "nome": "Aspecto do Inverno",
+        "acao": null,
+        "texto": "Violeta tem redução de frio 5 e suas magias que causam dano de frio causam +1 ponto de dano por dado (já contabilizado)."
+      },
+      {
+        "nome": "Conjuradora com Foice",
+        "acao": null,
+        "texto": "Violeta pode lançar magias mesmo com as mãos ocupadas, desde que esteja empunhando as suas foices."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um druida de Allihanna de 10º nível (CD 32). • Concentração de Combate (Padrão, 8 PM) Até o fim da cena, quando faz um ataque, Violeta rola dois dados e usa o melhor resultado, e quando um oponente a ataca, rola dois dados e usa o pior resultado. • Controlar Água (Padrão, 6 PM) Até o fim da cena, Violeta controla a água em uma esfera de 30m em alcance longo (veja Tormenta20, p. 186). • Curar Ferimentos (Padrão, 9 PM) Uma criatura em alcance curto cura 10d8+10 pontos de vida. • Dardo Gélido (Padrão, 3 PM) Uma criatura em alcance curto sofre 4d6+4 pontos de dano de frio e fica lento por 1 rodada. (Ref reduz à metade e evita a condição). Veja Ameaças de Arton, p. 404, para saber mais sobre a magia. • Oração (Padrão, 7 PM, sustentada) Violeta e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos os inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano. • Sopro das Uivantes (Padrão, 8 PM) Criaturas em um cone de 9m sofrem 10d6+10 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Vidência (Completa, 6 PM, sustentada) Violeta pode ver e ouvir uma criatura a sua escolha e seus arredores em alcance ilimitado (Von evita). O teste de resistência é modificado de acordo com a familiaridade do druida com o alvo da magia (veja Tormenta20, p. 211)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 2,
+      "int": 0,
+      "sab": 6,
+      "car": 3
+    },
+    "pericias": "Acrobacia +14, Adestramento +14, Atletismo +21 (+26 para saltar se estiver montada em Opala), Cavalgar +13, Cura +15, Diplomacia +6, Religião +15, Sobrevivência +20",
+    "equipamento": "Escudo grande sob medida, foice atroz de mitral, farrapos de ermitão, incensos para Oração (T$ 700), sapatos de camurça aprimorados",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #12 - A Casa Oculta",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Opala",
+    "nd": "4",
+    "tipo": "Monstro Grande",
+    "pagina": 20,
+    "iniciativa": 7,
+    "percepcao": 4,
+    "sentidos": "visão na penumbra",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 10,
+    "von": 4,
+    "defesas": "",
+    "pv": 143,
+    "pvTexto": "143",
+    "pm": 0,
+    "deslocamento": "12m (8q), natação 9m (6q)",
+    "corpoACorpo": "Língua +16 (2d6+6 impacto mais veneno, alcance 3m).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando Opala acerta um ataque de língua, pode usar a manobra agarrar (teste +21)."
+      },
+      {
+        "nome": "Boca de Sapo",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, o sapo atroz causa 3d6+8 pontos de dano de impacto, mais veneno, em cada criatura que estiver agarrando."
+      },
+      {
+        "nome": "Salto Esmagador",
+        "acao": "Padrão",
+        "texto": "O sapo pula e cai sobre um oponente menor que ele em alcance curto. O alvo sofre 3d6+12 pontos de dano de impacto e fica caído (Ref CD 22 reduz à metade e evita a condição)."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Perde 1d12 PV e fica paralisado por 1 rodada (Fort CD 18 evita a paralisia e reduz a perda de vida para 1d6)."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 1,
+      "con": 3,
+      "int": -2,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +11 (+21 para saltar), Furtividade +8",
+    "equipamento": "",
+    "tesouro": "1d4 doses de veneno batráquio (CD 18 para extrair)",
+    "avisos": [],
+    "fonte": "Revista T20 #12 - A Casa Oculta",
+    "paginaPdf": 20,
+    "nivel": 1
+  }
+]

@@ -1,0 +1,183 @@
+[
+  {
+    "nome": "Vorgorr",
+    "nd": "16",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 24,
+    "iniciativa": 16,
+    "percepcao": 16,
+    "sentidos": "(+18 no subterrâneo), visão no escuro",
+    "defesa": 53,
+    "fort": 30,
+    "ref": 16,
+    "von": 24,
+    "defesas": "cura acelerada 5, fortificação 50%, redução de dano 10",
+    "pv": 800,
+    "pvTexto": "800",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado táurico maciço de adamante x3 +46 (3d8+60, x4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Durão",
+        "acao": "Reação",
+        "texto": "Quando sofre dano, Vorgorr reduz o dano à metade. Recarga (fazer um acerto crítico)."
+      },
+      {
+        "nome": "Ginete de Serpe",
+        "acao": null,
+        "texto": "Vorgorr cavalga uma serpe do fogo. Enquanto está montado, seu deslocamento muda para 12m (voo 36m) e recebe também uma ação de movimento extra por turno (apenas para se deslocar). Além disso, quando sofre dano por um ataque corpo a corpo adjacente, o atacante sofre 10 pontos de dano de fogo."
+      },
+      {
+        "nome": "Investida Aérea",
+        "acao": null,
+        "texto": "Quando faz uma investida montada, Vorgorr causa +12d8 pontos de dano e pode continuar se movendo após o ataque, até o limite de seu deslocamento."
+      },
+      {
+        "nome": "Mestre do Céu",
+        "acao": null,
+        "texto": "Vorgorr não gasta o dobro do movimento para subir (Tormenta20, p. 238). Além disso, caso caia de qualquer altura enquanto pode realizar ações, pode invocar um efeito de Queda Suave como uma reação. Essa habilidade não é mágica, advindo de sua grande experiência com quedas… e cabeça extremamente dura."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 4,
+      "int": 0,
+      "sab": 2,
+      "car": 1
+    },
+    "pericias": "Cavalgar +22, Nobreza +14",
+    "equipamento": "Armadura completa reforçada de aço-rubi, machado táurico maciço de adamante, Anel da Regeneração",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Revista T20 #16 - Coroa de Fogo",
+    "paginaPdf": 24,
+    "nivel": 1
+  },
+  {
+    "nome": "Bando de mestres assassinos",
+    "nd": "14",
+    "tipo": "Humanoide (elfo) Grande",
+    "pagina": 25,
+    "iniciativa": 16,
+    "percepcao": 11,
+    "sentidos": "visão na penumbra",
+    "defesa": 44,
+    "fort": 22,
+    "ref": 28,
+    "von": 14,
+    "defesas": "evasão aprimorada",
+    "pv": 490,
+    "pvTexto": "490",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "[Bando] Duas cimitarras +37 (4d6+24, 17, mais veneno).",
+    "aDistancia": "[Bando] Besta pesada +37 (6d6+18, 19, mais veneno).",
+    "habilidades": [
+      {
+        "nome": "Assassinar",
+        "acao": "Movimento",
+        "texto": "O bando de mestres assassinos analisa uma criatura em alcance curto. Até o fim de seu próximo turno, ele dobra os dados de dano extras por Ataque Furtivo em seu primeiro Ataque Furtivo que causar dano contra essa criatura."
+      },
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, o bando de mestres assassinos causa +9d8 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+      },
+      {
+        "nome": "Dança da Morte",
+        "acao": "Movimento",
+        "texto": "Uma vez por cena, o bando de mestres assassinos se dissipa e se movimenta com tanta velocidade que desaparece da visão antes de se reagrupar. Fica invisível por 1d4+1 rodadas."
+      },
+      {
+        "nome": "Mão na Boca",
+        "acao": null,
+        "texto": "O bando de mestres assassinos recebe +2 em testes de agarrar (modificador total +39). Quando faz um ataque furtivo contra uma criatura desprevenida, ele pode fazer um teste de agarrar como uma ação livre. A criatura não poderá falar enquanto estiver agarrada desta forma."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 40 reduz a duração para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 6,
+      "con": 3,
+      "int": 4,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Acrobacia +18, Atletismo +12, Enganação +12, Furtividade +17, Ladinagem +18",
+    "equipamento": "Besta pesada certeira com mira telescópica x12, cimitarra certeira x24, couraça sob medida x12, gazua aprimorada x12, virote de adamante x240",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #16 - Coroa de Fogo",
+    "paginaPdf": 25,
+    "nivel": 1
+  },
+  {
+    "nome": "Zannis",
+    "nd": "15",
+    "tipo": "Humanoide (elfa) Média",
+    "pagina": 25,
+    "iniciativa": 15,
+    "percepcao": 13,
+    "sentidos": "visão na penumbra",
+    "defesa": 48,
+    "fort": 15,
+    "ref": 28,
+    "von": 22,
+    "defesas": "evasão aprimorada",
+    "pv": 525,
+    "pvTexto": "525",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Florete certeiro cruel congelante x2 +41 (3d6+30 e 3d6+30 frio, 19).",
+    "aDistancia": "Arco longo preciso x2 +41 (2d10+30 e veneno, 19, x4).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, Zannis causa +10d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+      },
+      {
+        "nome": "Letargia Gelada",
+        "acao": null,
+        "texto": "Se uma criatura lenta é atingida por dois golpes do florete de Zannis no mesmo turno, fica paralisada por 1 rodada (Fort CD 42 evita a condição)."
+      },
+      {
+        "nome": "Névoa da Violência",
+        "acao": null,
+        "texto": "Quando reduz uma criatura a 0 pontos de vida, Zannis fica invisível. e"
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 9m sofrem 10d6+20 pontos de dano de frio e ficam lentas (Ref CD 42 reduz à metade e evita a condição). Recarga (movimento). e"
+      },
+      {
+        "nome": "Valsa do Inverno",
+        "acao": "Movimento",
+        "texto": "Uma vez por cena, Zannis escolhe um espaço dentro de alcance curto e se teleporta para lá. Criaturas à escolha dela a até 9m desse ponto sofrem dano por um ataque de florete e ficam lentas até o final da cena (Ref CD 42 reduz à metade e evita a condição). e Veneno Peçonha potente (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 42 reduz a duração para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 6,
+      "con": 2,
+      "int": 2,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Acrobacia +19, Atletismo +13, Enganação +17, Furtividade +19, Ladinagem +19",
+    "equipamento": "Armadura de couro batido reforçada sob medida defensora, florete certeiro cruel congelante, arco longo preciso, flechas de adamante maciças x20, 20 doses de peçonha potente",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Revista T20 #16 - Coroa de Fogo",
+    "paginaPdf": 25,
+    "nivel": 1
+  }
+]

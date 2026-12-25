@@ -1,0 +1,163 @@
+[
+  {
+    "nome": "Cavaleiro Outonal",
+    "nd": "3",
+    "tipo": "Espírito Médio",
+    "pagina": 32,
+    "iniciativa": 4,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 9,
+    "ref": 9,
+    "von": 14,
+    "defesas": "imunidade a medo e sangramento",
+    "pv": 85,
+    "pvTexto": "85 61 61",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Montante +14 (2d6+13, 19)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Inimigo da Covardia",
+        "acao": null,
+        "texto": "O cavaleiro outonal recebe RD 5 e +2 em testes de ataque e rolagens de dano contra oponentes sob efeito de alguma condição de medo."
+      },
+      {
+        "nome": "Testar Bravura",
+        "acao": "Padrão",
+        "texto": "O cavaleiro outonal emite um brado assustador que dura até o fim da cena. Qualquer criatura que entre em alcance curto do cavaleiro outonal, ou inicie seu turno neste alcance, fica apavorada por 1d4 rodadas e depois abalada até o fim da cena (Vontade CD 17 reduz o efeito para abalado por 1d4 rodadas e faz com que a criatura não possa mais ser afetada por esta habilidade até o fim da cena)."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando o cavaleiro outonal faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+      }
+    ],
+    "atributos": {
+      "for": 22,
+      "des": 12,
+      "con": 20,
+      "int": 10,
+      "sab": 13,
+      "car": 14
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #179",
+    "paginaPdf": 32,
+    "nivel": 4
+  },
+  {
+    "nome": "Feo-Wila",
+    "nd": "3",
+    "tipo": "Sílfide Minúscula",
+    "pagina": 33,
+    "iniciativa": 6,
+    "percepcao": 11,
+    "sentidos": "visão na penumbra",
+    "defesa": 14,
+    "fort": 4,
+    "ref": 5,
+    "von": 15,
+    "defesas": "",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 41,
+    "deslocamento": "9m (6q), voo 12m (8q)",
+    "corpoACorpo": "Adaga +5 (1d3+2, 19)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Animar Decoração",
+        "acao": "Completa, 3 PM",
+        "texto": "Feo-Wila anima dois objetos que funcionam como aliados iniciantes, cada um de um tipo diferente a escolha dela, entre fortão, guardião ou montaria (cavalo). A combinação mais comum é um guardião (+2 em Defesa) e um fortão (+1d8 em rolagens de dano corpo a corpo). Os objetos animados permanecem até o fim da cena ou até serem sacrificados. 62 62"
+      },
+      {
+        "nome": "Sacrificar Servo",
+        "acao": "Reação",
+        "texto": "Quando sofre dano, a fada pode sacrificar um de seus objetos animados pela habilidade Animar Decoração para reduzir esse dano a 0."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Feo-Wila lança magias como um conjurador arcano de 5º nível (CD 17, 19 para encantamento e ilusão*). Adaga Mental* (Padrão, 5 PM). Uma criatura em alcance curto sofre 4d6 pontos de dano mental e fica pasma por uma rodada (Von CD 19 reduz o dano à metade e evita a condição pasmo e a criatura não pode mais ficar pasma por esta magia até o fim da cena). Imagem Espelhada (Livre, 5 PM). Feo-Wila cria três cópias ilusórias e recebe +6 na Defesa, mas cada vez que um ataque contra ela erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Sono* (Padrão, 5 PM). Criaturas de 5º nível ou menos em um quadrado com 3m de lado à distância curta ficam inconscientes e caídas (Von CD 19 muda para fatigadas por uma rodada). Outras Magias 1º — Conjurar Monstro, Criar Ilusão*, Disfarce Ilusório*, Hipnotismo*; 2º — Marca da Obediência*."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 14,
+      "con": 12,
+      "int": 10,
+      "sab": 10,
+      "car": 20
+    },
+    "pericias": "Conhecimento +3, Enganação +11, Misticismo +11",
+    "equipamento": "Adaga banhada a ouro e cravejada de gemas, essência de mana",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #179",
+    "paginaPdf": 33,
+    "nivel": 4
+  },
+  {
+    "nome": "Cavaleiro da Lua",
+    "nd": "7",
+    "tipo": "Humanoide Médio",
+    "pagina": 43,
+    "iniciativa": 15,
+    "percepcao": 11,
+    "sentidos": "",
+    "defesa": 26,
+    "fort": 14,
+    "ref": 20,
+    "von": 14,
+    "defesas": "",
+    "pv": 310,
+    "pvTexto": "310",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "Três lâminas de arremesso +24 (1d6+11, crit 19).",
+    "habilidades": [
+      {
+        "nome": "Favor de Khonshu",
+        "acao": null,
+        "texto": "Quando o Cavaleiro da Lua começar um turno morto ou com 0 PV, jogue um d10 para cada PM remanescente. Cada resultado 10 indica que ele obteve auxílio de Khonshu e ressuscita, recuperando 20 PV."
+      },
+      {
+        "nome": "Fúria da Lua",
+        "acao": "Padrão, 3 PM",
+        "texto": "O Cavaleiro da Lua faz quatro ataques corpo a corpo contra quaisquer alvos dentro do alcance. Cada ataque causa 1d10 pontos de dano adicionais."
+      },
+      {
+        "nome": "Movimentação Defensiva",
+        "acao": "Movimento, 2 PM",
+        "texto": "O Cavaleiro da Lua se move o seu deslocamento e ignora qualquer terreno difícil. Se terminar esse movimento sem inimigos a até 1,5m dele, pode atacar com uma lâmina de arremesso como ação livre e recebe +5 na Defesa até o começo do seu próximo turno."
+      },
+      {
+        "nome": "Vingança dos Viajantes",
+        "acao": "Reação, 1 PM",
+        "texto": "Sempre que um ataque corpo-a-corpo contra o Cavaleiro da Lua erra, ele pode gastar 1 PM e uma reação para fazer um ataque desarmado contra o alvo."
+      }
+    ],
+    "atributos": {
+      "for": 22,
+      "des": 22,
+      "con": 22,
+      "int": 14,
+      "sab": 14,
+      "car": 14
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Dragão Brasil #179",
+    "paginaPdf": 43,
+    "nivel": 4
+  }
+]

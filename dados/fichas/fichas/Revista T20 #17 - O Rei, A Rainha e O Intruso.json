@@ -1,0 +1,421 @@
+[
+  {
+    "nome": "Alto Clérigo de Kallyadranoch",
+    "nd": "13",
+    "tipo": "Monstro (kallyanach) Médio",
+    "pagina": 18,
+    "iniciativa": 10,
+    "percepcao": 17,
+    "sentidos": "",
+    "defesa": 40,
+    "fort": 20,
+    "ref": 13,
+    "von": 26,
+    "defesas": "",
+    "pv": 455,
+    "pvTexto": "455",
+    "pm": 72,
+    "deslocamento": "6m (4q), voo 6m (4q)",
+    "corpoACorpo": "Lança x2 +35 (1d6+23, 19, mais 1d6 fogo).",
+    "aDistancia": "Lança +35 (1d6+23, 19, mais 1d6 fogo).",
+    "habilidades": [
+      {
+        "nome": "Aura de Medo",
+        "acao": "Livre, 2 PM",
+        "texto": "O alto clérigo de Kally gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos na aura ficam abalados até o fim da cena (Von CD 37 evita e a criatura fica imune a esta habilidade por um dia). e"
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, o alto clérigo muda sua execução para livre."
+      },
+      {
+        "nome": "Poder Ilimitado!",
+        "acao": "Livre, 3 PM",
+        "texto": "Quando lança uma magia sustentada, o alto clérigo muda sua duração para cena."
+      },
+      {
+        "nome": "Servos do Dragão",
+        "acao": "Completa, 2 PM",
+        "texto": "O alto clérigo invoca 2d6+2 kobolds em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada do acólito, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6-1 pontos de dano de corte em uma criatura adjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortos, ou ao fim da cena. e Magias Como um clérigo de Kallyadranoch de 13º nível (CD 37). • Coluna de Chamas (Padrão, 13 PM) Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 13d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área (Ref reduz à metade). • Comando (Padrão, 8 PM) No início de seu próximo turno, quatro criaturas em alcance curto ficam caídas e não podem se levantar até o início do seu turno seguinte (Von evita). • Controlar Fogo (Padrão, 3 PM) O alto clérigo chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas e ataques causam +1d6 pontos de dano de fogo. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, recebe +2 na Defesa por 1 turno. • Manto do Cruzado (Padrão, 10 PM, sustentada) Criaturas escolhidas em alcance curto sofrem 4d8 pontos de dano de trevas no início de cada um de seus turnos. O alto clérigo cura metade de todo dano causado pela magia. • Oração (Padrão, 11 PM, sustentada) O alto clérigo e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano. Este efeito é cumulativo com outras magias. • Potência Divina (Padrão, 6 PM, sustentada) O tamanho do alto clérigo aumenta uma categoria e ele recebe Força +4 e RD 10. Ele não pode lançar magias enquanto estiver sob efeito de Potência Divina. • Proteção Divina (Reação, 3 PM) Uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 3,
+      "int": 1,
+      "sab": 7,
+      "car": 3
+    },
+    "pericias": "Intimidação +15, Intuição + 17, Misticismo +11, Religião +19",
+    "equipamento": "Lança de arremesso, meia armadura, símbolo sagrado de Kallyadranoch",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #17 - O Rei, A Rainha e O Intruso",
+    "paginaPdf": 18,
+    "nivel": 1
+  },
+  {
+    "nome": "Dragão Venerável do Gelo",
+    "nd": "15",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 19,
+    "iniciativa": 17,
+    "percepcao": 24,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 52,
+    "fort": 28,
+    "ref": 15,
+    "von": 22,
+    "defesas": "imunidade a dano de frio, redução de dano 15, resistência a magia +4, vulnerabilidade a fogo",
+    "pv": 820,
+    "pvTexto": "820",
+    "pm": 95,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +44 (4d12+40, 17) e duas garras +44 (3d12+40, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Alimentar-se do Pavor",
+        "acao": null,
+        "texto": "Quando uma criatura em alcance curto sob efeito de uma condição de medo morre, o dragão recebe 30 pontos de vida temporários, que duram até o fim da cena."
+      },
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 40 evita."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, o dragão muda a execução dela para livre."
+      },
+      {
+        "nome": "Presença Congelante",
+        "acao": null,
+        "texto": "Quando uma criatura começa seu turno em alcance curto, sofre 10d6 pontos de dano de frio e fica lenta (Fort CD 40 reduz à metade e evita a condição). Se uma criatura lenta ficar lenta novamente devido a este efeito, fica petrificada (congelada) por 1d4 rodadas. Essa petrificação pode ser desfeita causando pelo menos 30 pontos de dano de fogo à criatura congelada."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 15m sofrem 16d12 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento)."
+      },
+      {
+        "nome": "O Rei, A Rainha e O Intruso Magias",
+        "acao": null,
+        "texto": "O dragão venerável lança magias como um conjurador arcano de 15º nível (CD 40). • Campo de Força (Reação, 7 PM) Quando sofre dano, o dragão recebe redução de dano 50 contra esse dano. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV. • Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas pela cena (Von reduz para 1 rodada). • Dissipar Magia (Padrão, 3 PM) O dragão venerável do gelo escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Globo de Invulnerabilidade (Padrão, 10 PM, sustentada) O dragão é envolto por uma esfera mágica de 3m que detém qualquer magia de 3º círculo ou menor. • Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim. • Velocidade (Padrão, 10 PM, sustentada) O dragão pode executar uma ação padrão adicional por turno."
+      }
+    ],
+    "atributos": {
+      "for": 13,
+      "des": 2,
+      "con": 11,
+      "int": 4,
+      "sab": 8,
+      "car": 4
+    },
+    "pericias": "Intimidação +20, Intuição +24, Misticismo +20, Religião +20",
+    "equipamento": "",
+    "tesouro": "Dobro e 4 peças de couro de dragão (CD 30 para extrair)",
+    "avisos": [],
+    "fonte": "Revista T20 #17 - O Rei, A Rainha e O Intruso",
+    "paginaPdf": 19,
+    "nivel": 1
+  },
+  {
+    "nome": "Simulacro de Edauros",
+    "nd": "17",
+    "tipo": "Construto Médio",
+    "pagina": 22,
+    "iniciativa": 24,
+    "percepcao": 14,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 54,
+    "fort": 24,
+    "ref": 30,
+    "von": 17,
+    "defesas": "imunidade a fogo, redução de dano 15, resistência a magia +4, vulnerabilidade a frio",
+    "pv": 1020,
+    "pvTexto": "1.020",
+    "pm": 118,
+    "deslocamento": "12m (8q), voo 12m (8q)",
+    "corpoACorpo": "Espada curta precisa ameaçadora x2 +47 (4d6+56, 16) e garra +47 (3d8+56).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aparar Magia",
+        "acao": "Reação, 2 PM",
+        "texto": "Uma vez por rodada, quando falha em um teste de resistência contra uma habilidade mágica, Edauros pode fazer um teste de ataque e usar seu resultado como seu teste de resistência. Se passar por 10 ou mais, em vez disso, evita totalmente o efeito da habilidade e reflete contra sua fonte, que passa a ser afetada em seu lugar. e"
+      },
+      {
+        "nome": "Aura de Pavor",
+        "acao": "Livre, 2 PM",
+        "texto": "Edauros gera uma aura de medo com 9m de raio que dura até o fim da cena. Todos os inimigos na aura ficam apavorados até o fim da cena (Von CD 44 reduz para abalado). e Autoridade Divina Sempre que aplica uma condição de medo a um inimigo, Edauros recupera 1d4 PM."
+      },
+      {
+        "nome": "Contramágica Dracônica",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando vê uma magia ser conjurada, Edauros faz uma contramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "Dançarino Marcial",
+        "acao": null,
+        "texto": "Edauros pode executar gestos para lançar magias mesmo empunhando armas."
+      },
+      {
+        "nome": "Preparação Veloz",
+        "acao": "Livre",
+        "texto": "Na primeira rodada de combate, Edauros pode lançar uma magia com alcance pessoal (normalmente Arma Espiritual ou Concentração de Combate) como uma ação livre."
+      },
+      {
+        "nome": "Proteção Divina",
+        "acao": null,
+        "texto": "Edauros passa automaticamente em testes de resistência contra magias divinas lançadas por devotos de Kalladranoch."
+      },
+      {
+        "nome": "Golpes Arcanos",
+        "acao": null,
+        "texto": "Edauros pode lançar uma de suas magias como parte de uma ação agredir. Ele tem predileção por Flecha Ácida e Muralha Elemental. e Magias Como um feiticeiro de 17º nível (CD 44, limite de PM 23). • Amedrontar (Padrão, 9 PM) Criaturas à escolha de Edauros em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas). • Arma Espiritual (Padrão, 10 PM) Até o fim da cena, duas vezes por rodada, quando sofre um ataque corpo a corpo, Edauros pode usar uma reação para causar 4d6+6 pontos de dano de perfuração no atacante. • Bola de Fogo (Padrão, 11 PM) Edauros causa 15d6+6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 11 PM) Quando sofre dano, Edauros recebe RD 70 contra esse dano. • Concentração de Combate (Padrão, 8 PM) Até o fim da cena, quando faz um ataque, Edauros rola dois dados e usa o melhor resultado, e quando um oponente o ataca, rola dois dados e usa o pior resultado. • Dissipar Magia (Padrão, 3 PM) Edauros escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias neste alvo com CD igual ou menor que o resultado do teste são dissipadas. • Flecha Ácida (Padrão, 10 PM) Uma flecha ácida causa 4d6+6 pontos de dano de ácido em uma criatura em alcance médio e deixa o alvo coberto por um muco corrosivo, causando mais 2d6 de dano de ácido no início de seus dois próximos turnos. Se o alvo usa armadura ou escudo, o item é corroído, diminuindo sua Defesa em 4 pontos permanentemente (Ref reduz à metade e evita o muco). • Muralha Elemental (Padrão, 9 PM) Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos de Edauros. Atravessar a muralha causa 12d8 pontos de dano de fogo. • Relâmpago (Padrão, 7 PM) Edauros lança um relâmpago em cada criatura escolhida em alcance médio, causando 8d8+6 pontos de dano de eletricidade (Ref reduz à metade). • Sopro das Uivantes (Padrão, 6 PM) Criaturas em um cone de 9m sofrem 8d8 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Talho Invisível de Edauros (Padrão, 10 PM) Criaturas em um cone de 9m sofrem 10d8+6 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 5,
+      "con": 7,
+      "int": 2,
+      "sab": 0,
+      "car": 6
+    },
+    "pericias": "Conhecimento +21, Enganação +25, Intimidação +30, Misticismo +21",
+    "equipamento": "Amuleto da robustez, braceletes de ouro, espada curta precisa ameaçadora, manto da resistência",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #17 - O Rei, A Rainha e O Intruso",
+    "paginaPdf": 22,
+    "nivel": 1
+  },
+  {
+    "nome": "Pelotão de Gigantes do Gelo",
+    "nd": "17",
+    "tipo": "Humanoide (gigante) Colossal",
+    "pagina": 23,
+    "iniciativa": 6,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 54,
+    "fort": 30,
+    "ref": 17,
+    "von": 23,
+    "defesas": "imunidade a frio, redução de dano 15",
+    "pv": 1040,
+    "pvTexto": "1.040",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "[Bando] Machado de batalha x4 +46 (8d12+16, x3, mais 2d6 gelo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arremessar Geleira",
+        "acao": "Completa",
+        "texto": "O pelotão arremessa um pedaço de geleira em um quadrado de 4,5m em alcance curto. Criaturas na área sofrem 32d12 pontos de dano de frio e ficam lentas (Ref CD 44 reduz à metade e evita a condição)."
+      },
+      {
+        "nome": "Barril Gigante de Vinho",
+        "acao": "Completa",
+        "texto": "O pelotão usa uma dose da bebida de seu barril gigante e recebe Cura Acelerada 5, mas sofre –5 em Vontade, até o final da cena."
+      },
+      {
+        "nome": "Fúria Gélida",
+        "acao": null,
+        "texto": "Enquanto está sob efeito de Pavio Curto, o pelotão emana uma aura de 9m de frio e ventos fortes. Recebe camuflagem leve contra ataques à distância feitos fora da aura e, no início dos seus turnos, criaturas na aura sofrem 16d6 pontos de dano de frio (Fort CD 44 reduz à metade). e"
+      },
+      {
+        "nome": "Pavio Curto",
+        "acao": "Reação",
+        "texto": "Quando é ofendido ou sofre dano de um inimigo, o pelotão entra em fúria. Recebe +3 em testes de ataque e rolagens de dano, e seus ataques deixam as vítimas sangrando, mas ele deve sempre deve atacar a criatura mais próxima. A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil."
+      },
+      {
+        "nome": "Só Uma Bicadinha",
+        "acao": "Movimento",
+        "texto": "Alguns gigantes do pelotão tomam vinho (1d4 doses). Para cada dose consumida, o pelotão recupera 2d8+2 PV."
+      }
+    ],
+    "atributos": {
+      "for": 11,
+      "des": -1,
+      "con": 4,
+      "int": 1,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "Atletismo +27, Intuição +13, Oficio (cozinheiro) +17, Sobrevivência +13",
+    "equipamento": "Barril gigante (vinte doses de vinho), gibão de peles x20, machado de batalha aumentado de gelo eterno x20",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #17 - O Rei, A Rainha e O Intruso",
+    "paginaPdf": 23,
+    "nivel": 1
+  },
+  {
+    "nome": "Manada de Minotauros",
+    "nd": "13",
+    "tipo": "Humanoide (minotauro) Colossal",
+    "pagina": 24,
+    "iniciativa": 8,
+    "percepcao": 9,
+    "sentidos": "faro",
+    "defesa": 43,
+    "fort": 24,
+    "ref": 19,
+    "von": 14,
+    "defesas": "",
+    "pv": 132,
+    "pvTexto": "132",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "[Bando] Machado de batalha +38 (8d8+20, x3) e chifres +38 (4d6+20).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Capturar",
+        "acao": null,
+        "texto": "A manada recebe +2 em testes de agarrar (total +50) e pode se deslocar normalmente enquanto arrasta uma criatura. Uma criatura arrastada desta forma sofre 4d4 pontos de dano de impacto para cada 3m que for arrastada."
+      },
+      {
+        "nome": "Ver Vermelho",
+        "acao": null,
+        "texto": "Se tiver sido alvo de um efeito hostil (ataque, habilidade, magia…) desde o fim de seu último turno, a manada recebe +2 em testes de perícia."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Atletismo +15, Intimidação +14",
+    "equipamento": "Gibão de peles x100, machado de batalha x100",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #17 - O Rei, A Rainha e O Intruso",
+    "paginaPdf": 24,
+    "nivel": 1
+  },
+  {
+    "nome": "Vitrúvio",
+    "nd": "11",
+    "tipo": "Construto Grande",
+    "pagina": 26,
+    "iniciativa": 11,
+    "percepcao": 10,
+    "sentidos": "visão no escuro",
+    "defesa": 43,
+    "fort": 11,
+    "ref": 18,
+    "von": 24,
+    "defesas": "redução de fogo 20",
+    "pv": 550,
+    "pvTexto": "550",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas espadas +34 (3d10+50, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Afiadíssimo",
+        "acao": null,
+        "texto": "Quando Vitrúvio faz um acerto crítico com suas espadas, a vítima fica sangrando."
+      },
+      {
+        "nome": "Fintar Aprimorado",
+        "acao": null,
+        "texto": "Vitrúvio pode fintar como uma ação de movimento."
+      },
+      {
+        "nome": "Mãos de Vidro",
+        "acao": null,
+        "texto": "Vitrúvio pode transformar suas mãos em instrumentos para usar a perícia Ofício (vidreiro), sem precisar de uma oficina ou um kit de ofícios. Além disso, pode transformá-las em espadas para lutas. Quando usa Ofício (vidreiro) para fazer itens de vidro selentino, Vitrúvio pode fazer todas as categorias de itens, com até quatro melhorias."
+      },
+      {
+        "nome": "Imunidade a Magia",
+        "acao": null,
+        "texto": "Vitrúvio é imune a efeitos mágicos, com a seguinte exceção. A magia Despedaçar causa 50% a mais de dano nele."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 5,
+      "int": 3,
+      "sab": 1,
+      "car": 3
+    },
+    "pericias": "Diplomacia +14, Enganação +12 (+17 para fintar), Ofício (vidreiro) +22",
+    "equipamento": "Tabardo aprimorado",
+    "tesouro": "4 peças de vidro selentino (CD 26 para extrair)",
+    "avisos": [],
+    "fonte": "Revista T20 #17 - O Rei, A Rainha e O Intruso",
+    "paginaPdf": 26,
+    "nivel": 1
+  },
+  {
+    "nome": "Tannara",
+    "nd": "12",
+    "tipo": "Monstro (kallyanach) Média",
+    "pagina": 27,
+    "iniciativa": 15,
+    "percepcao": 13,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 43,
+    "fort": 23,
+    "ref": 20,
+    "von": 15,
+    "defesas": "imunidade a atordoamento, cansaço, frio, metamorfose e paralisia, redução de dano 5, resistência a magia +1",
+    "pv": 590,
+    "pvTexto": "590",
+    "pm": 0,
+    "deslocamento": "9m (6q), ignora terreno difícil natural",
+    "corpoACorpo": "Arpão x2 +36 (2d10+50, x4, mais 2 frio).",
+    "aDistancia": "Arco longo x2 +36 (2d8+50, 19/x3, mais 2 frio).",
+    "habilidades": [
+      {
+        "nome": "Emboscar",
+        "acao": "Livre",
+        "texto": "Tannara executa uma ação padrão adicional em seu turno. Ela só pode usar esta habilidade na primeira rodada de um combate."
+      },
+      {
+        "nome": "Filha do Gelo",
+        "acao": null,
+        "texto": "Enquanto está em terreno ártico, Tannara recebe +6 na Defesa e testes de Acrobacia, Atletismo, Furtividade, Percepção e Sobrevivência, e seus ataques corpo a corpo causam +2d6 pontos de dano de frio."
+      },
+      {
+        "nome": "Katja",
+        "acao": null,
+        "texto": "Tannara cavalga Katja, uma égua glacial veterana (Ameaças de Arton, p. 213). Enquanto Tannara está montada, recebe deslocamento de natação 12m e, uma vez por rodada, +2d8 em uma rolagem de dano corpo a corpo."
+      },
+      {
+        "nome": "Marca da Presa",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Tannara analisa uma criatura em alcance longo. Até o fim da cena, recebe +3 em testes de perícia e +1d12 em rolagens de dano contra essa criatura (o bônus em dano é dobrado contra criaturas não nativas das Uivantes)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 5,
+      "con": 3,
+      "int": 0,
+      "sab": 3,
+      "car": 2
+    },
+    "pericias": "Acrobacia +15, Adestramento +12, Atletismo +16, Furtividade +17 (+19 em ártico), Guerra +10, Intimidação +12, Sobrevivência +15",
+    "equipamento": "Arco longo preciso, arpão cruel maciço de gelo eterno, flechas de gelo eterno x20, gibão de peles delicado, manto camuflado (ártico)",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #17 - O Rei, A Rainha e O Intruso",
+    "paginaPdf": 27,
+    "nivel": 1
+  }
+]

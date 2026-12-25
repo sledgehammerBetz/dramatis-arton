@@ -1,0 +1,450 @@
+[
+  {
+    "nome": "Nahobino",
+    "nd": "8",
+    "tipo": "Espírito (sulfure) Médio",
+    "pagina": 35,
+    "iniciativa": 12,
+    "percepcao": 15,
+    "sentidos": "visão no escuro",
+    "defesa": 34,
+    "fort": 9,
+    "ref": 22,
+    "von": 15,
+    "defesas": "redução de dano 5",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Duas lâminas de essência +29 (2d6+13 essência, 18/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Barganha Compreensiva",
+        "acao": "Completa",
+        "texto": "De forma misteriosa, o nahobino sabe reconhecer as necessidades, desejos e ambições das criaturas. Ele pode analisar uma criatura em alcance médio para reconhecer suas vontades. O alvo pode fazer um teste de Vontade (CD 26). Se passar, evita a análise e não pode mais ser afetado por este poder por um dia. Caso contrário, o nahobino recebe +20 em testes de perícia baseadas em Carisma feitos com o alvo."
+      },
+      {
+        "nome": "Escuridão",
+        "acao": "Padrão",
+        "texto": "Uma vez por dia o nahobino pode lançar Escuridão(como uma magia divina (CD 26 para resistir)."
+      },
+      {
+        "nome": "Múltiplos Cortes",
+        "acao": "Completa",
+        "texto": "O nahobino faz quatro ataques de lâminas de essência, que podem atingir alvos a até 9m."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 4,
+      "con": 1,
+      "int": 2,
+      "sab": 2,
+      "car": 3
+    },
+    "pericias": "",
+    "equipamento": "Lâmina de essência x2",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #205",
+    "paginaPdf": 35,
+    "nivel": 2
+  },
+  {
+    "nome": "Yoko Hiromine",
+    "nd": "9",
+    "tipo": "Espírito (demônio) Médio",
+    "pagina": 36,
+    "iniciativa": 16,
+    "percepcao": 14,
+    "sentidos": "visão no escuro",
+    "defesa": 35,
+    "fort": 21,
+    "ref": 16,
+    "von": 9,
+    "defesas": "redução de dano 10",
+    "pv": 300,
+    "pvTexto": "300",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Golpes x4 +28 (2d8+13 impacto, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Golpe Elemental",
+        "acao": null,
+        "texto": "Quando usa a ação agredir, Yoko pode trocar dois de seus golpes normais por um golpe elemental, mudando seu tipo de dano para outro a sua escolha entre ácido, eletricidade, fogo, frio, luz ou trevas. Se acertar um golpe elemental, ela deixa o alvo com vulnerabilidade ao tipo de dano do golpe até o fim da cena."
+      },
+      {
+        "nome": "Devastação Elemental",
+        "acao": "Completa",
+        "texto": "Yoko causa 6d8+30 pontos de dano de um elemento a sua escolha entre ácido, eletricidade, fogo, frio, luz ou trevas em todos os alvos em uma linha de 30m (Ref CD 28 reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 3,
+      "con": 3,
+      "int": 5,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #205",
+    "paginaPdf": 36,
+    "nivel": 2
+  },
+  {
+    "nome": "Aogami",
+    "nd": "6",
+    "tipo": "Espírito (demônio) Médio",
+    "pagina": 37,
+    "iniciativa": 5,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 27,
+    "fort": 6,
+    "ref": 12,
+    "von": 18,
+    "defesas": "redução de dano 5",
+    "pv": 142,
+    "pvTexto": "142",
+    "pm": 41,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Mordida cortante x2 +24 (3d6+20 corte, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Fusão Demoníaca",
+        "acao": "Completa",
+        "texto": "Aogami é capaz de se unir a outra criatura voluntária em uma fusão macabra. Se fizer isso, a criatura ganha acesso a todas as habilidades, magias e pontos de mana de Aogami até o demônio decidir interromper a fusão."
+      },
+      {
+        "nome": "Raio Arcano",
+        "acao": "Padrão, 1 PM",
+        "texto": "Uma criatura em alcance médio sofre 2d12 pontos de dano de trevas e não pode curar PV por 1 rodada (Ref CD 24 reduz à metade e evita a restrição de cura). e Magias Como um bruxo de 6º nível (CD 24). Seu foco é seu proto-traje. • Névoa (Padrão, 3 PM) Forma uma nuvem que ocupa um cubo de 6m em alcance curto e dura até o fim da cena. Criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total. Um vento forte dispersa a névoa em 4 rodadas e um vendaval a dispersa em 1 rodada. No início dos seus turnos, criaturas dentro da nuvem e criaturas com faro em alcance curto ficam enjoadas por 1 rodada (Fort evita). • Raio do Enfraquecimento (Padrão, 3 PM) Uma criatura em alcance curto fica exausta (Fort reduz para fatigada). • Sussurros Insanos (Padrão, 5 PM) Até 2 humanoides em alcance curto ficam confusos (Von evita). • Velocidade (Padrão, 3 PM) Até o fim da cena, Aogami pode executar uma ação de movimento adicional por turno, que não pode ser usada para lançar magias."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 2,
+      "con": 2,
+      "int": 5,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Conhecimento +12, Misticismo +15",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #205",
+    "paginaPdf": 37,
+    "nivel": 2
+  },
+  {
+    "nome": "Leanan Sidhe",
+    "nd": "7",
+    "tipo": "Espírito (demônio) Médio",
+    "pagina": 38,
+    "iniciativa": 4,
+    "percepcao": 13,
+    "sentidos": "visão no escuro",
+    "defesa": 29,
+    "fort": 14,
+    "ref": 7,
+    "von": 20,
+    "defesas": "redução de dano 5",
+    "pv": 196,
+    "pvTexto": "196",
+    "pm": 41,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "nesta rodada, ele pode usar uma reação para causar este dano ao atacante. • Despedaçar (Padrão, 7 PM) Um alvo em alcance curto sofre 4d8+8 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoada (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena. • Físico Divino (Padrão, 3 PM) Uma criatura adjacente recebe +2 em Força, Destreza ou Constituição até o fim da cena. Esse aumento não fornece PV ou PM adicionais. • Soco de Arsenal (Padrão, 7 PM) Uma criatura em alcance médio sofre 6d6+3 pontos de dano de impacto e é empurrada 3m na direção oposta a ela (Fort reduz à metade e evita o empurrão).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Nunca Estou Errada!",
+        "acao": "Reação, 2 PM",
+        "texto": "Uma vez por rodada, Leanan pode passar automaticamente em um teste de resistência."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma clériga de Tenebra de 7º nível (CD 26). • Arma Espiritual (Padrão, 5 PM sustentada) Uma vez por rodada, como uma ação livre, Leanan causa 3d6 pontos de dano de impacto automaticamente a uma criatura adjacente. Se não fizer isso e sofrer um"
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": 1,
+      "sab": 6,
+      "car": 1
+    },
+    "pericias": "Intimidação +9, Religião +13",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #205",
+    "paginaPdf": 38,
+    "nivel": 2
+  },
+  {
+    "nome": "Lilith",
+    "nd": "13",
+    "tipo": "Espírito (demônio) Médio",
+    "pagina": 39,
+    "iniciativa": 10,
+    "percepcao": 17,
+    "sentidos": "visão no escuro",
+    "defesa": 40,
+    "fort": 20,
+    "ref": 13,
+    "von": 26,
+    "defesas": "redução de dano 10",
+    "pv": 455,
+    "pvTexto": "455",
+    "pm": 72,
+    "deslocamento": "9m (6q), voo 15m (10q)",
+    "corpoACorpo": "Garras x2 +35 (1d6+23 corte, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Detectar Pensamentos",
+        "acao": null,
+        "texto": "Lilith detecta constantemente os pensamentos superficiais de todas as criaturas inteligentes em alcance curto. Ela não pode ser surpreendida por criaturas cujos pensamentos esteja detectando dessa forma e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 37). Se passar, esconde seus pensamentos até o fim da cena. e"
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Lilith muda a execução dela para livre."
+      },
+      {
+        "nome": "Mudar Forma",
+        "acao": "Padrão",
+        "texto": "Lilith assume a forma de qualquer humanoide de tamanho Pequeno a Grande, como no efeito da magia Metamorfose. Ela pode permanecer na forma escolhida por tempo indeterminado, mas, se morrer, reverte à forma natural. e"
+      },
+      {
+        "nome": "Poder Ilimitado!",
+        "acao": "Livre, 3 PM",
+        "texto": "Quando lança uma magia sustentada, Lilith muda a duração dela para cena."
+      },
+      {
+        "nome": "Servos da Serpente",
+        "acao": "Completa, 2 PM",
+        "texto": "Lilith invoca 2d6+2 serpentes venenosas em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada de Lilith, têm deslocamento 9m e podem gastar uma ação padrão para fazer o alvo perder 1d6 pontos de vida por veneno. As serpentes têm For –1, Des 4, Defesa 12 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena. e Magias Como uma clériga de Tenebra de 13º nível (CD 37). • Coluna de Chamas Sombrias (Padrão, 13 PM) Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 13d6 pontos de dano de fogo mais 6d6 pontos de dano de trevas nas criaturas e objetos livres na área (Ref reduz à metade). • Comando (Padrão, 8 PM) No início do seu próximo turno, quatro criaturas em alcance curto ficam caídas e não podem se levantar até o início do seu turno seguinte (Von evita). • Controlar Fogo (Padrão, 3 PM) Lilith chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas e ataques causam +1d6 pontos de dano de fogo. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno. • Manto do Cruzado (Padrão, 10 PM, sustentada) Criaturas escolhidas em alcance curto sofrem 4d8 pontos de dano de trevas no início de cada um de seus turnos. Lilith cura metade de todo dano causado pela magia. • Oração (Padrão, 11 PM, sustentada) Lilith e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias. • Potência Divina (Padrão, 6 PM, sustentada) O tamanho de Lilith aumenta uma categoria e ela recebe Força +4 e RD 10. Ela não pode lançar magias enquanto estiver sob efeito de Potência Divina. • Proteção Divina (Reação, 3 PM) Uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 3,
+      "int": 3,
+      "sab": 7,
+      "car": 5
+    },
+    "pericias": "Diplomacia +20, Enganação +20, Intimidação +20, Intuição +20, Misticismo +17, Religião +20",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #205",
+    "paginaPdf": 39,
+    "nivel": 2
+  },
+  {
+    "nome": "Ishtar",
+    "nd": "7",
+    "tipo": "Espírito (demônio) Médio",
+    "pagina": 41,
+    "iniciativa": 11,
+    "percepcao": 12,
+    "sentidos": "visão no escuro",
+    "defesa": 29,
+    "fort": 7,
+    "ref": 14,
+    "von": 20,
+    "defesas": "redução de dano 5",
+    "pv": 160,
+    "pvTexto": "160",
+    "pm": 40,
+    "deslocamento": "9m (6q), voo 9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura de Paz",
+        "acao": "Livre, 2 PM",
+        "texto": "Ishtar gera uma aura de paz com 9m de raio e duração cena. Qualquer inimigo dentro da aura que tente fazer uma ação hostil (qualquer ação que envolva ferir ou prejudicar alguém) deve passar em um teste de Vontade (CD 26) ou perde a ação. Se passar, fica imune a esta habilidade por um dia. Ishtar só pode manter uma aura ativa. e"
+      },
+      {
+        "nome": "Aura de Guerra",
+        "acao": "Livre, 2 PM",
+        "texto": "Ishtar gera uma aura de guerra com 9m de raio e duração cena. Qualquer inimigo dentro da aura que tente não fazer uma ação hostil (qualquer ação que não envolva ferir ou prejudicar alguém) deve passar em um teste de Vontade (CD 26) ou perde a ação. Se passar, fica imune a esta habilidade por um dia. Ishtar só pode manter uma aura ativa. e"
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Ishtar muda a execução dela para livre."
+      },
+      {
+        "nome": "Poder Ilimitado!",
+        "acao": "Livre, 3 PM",
+        "texto": "Quando lança uma magia sustentada, Ishtar muda a duração dela para cena."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma clériga de Arsenal e Marah de 7º nível (CD 26). • Arma Mágica (Padrão, 5 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano e +1d6 pontos de dano de fogo. Ishtar usa Sabedoria em vez de Força nos testes de ataque com ela (ataque total +28). • Comando (Padrão, 6 PM) No início do seu próximo turno, três criaturas em alcance curto ficam pasmas por 1 rodada (Von evita). Este efeito só pode ser usado uma vez por cena contra uma mesma criatura. • Curar Ferimentos (Padrão, 7 PM) Uma criatura em alcance curto cura 6d8+6 PV. • Escuridão (Padrão, 5 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 6m, bloqueando a visão na área e através dela. • Enxame de Pestes (Completa, 7 PM, sustentada) Um enxame de pequenos animais surge em alcance médio e ocupa um quadrado de 1,5m. No fim de cada um dos turnos de Ishtar, o enxame causa 4d12 pontos de dano de corte a qualquer criatura em seu espaço (Fort reduz à metade). Ela pode gastar uma ação de movimento para mover o enxame 12m. • Miasma Mefítico (Padrão, 7 PM) Cria uma nuvem com 6m de raio; criaturas na área sofrem 7d6 pontos de dano de ácido e ficam enjoadas por 1 rodada (Fort reduz à metade e evita a condição). • Purificação (Padrão, 3 PM) Remove uma condição entre abalado, apavorado, alquebrado, atordoado, cego, confuso, debilitado, enjoado, envenenado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, ofuscado, paralisado, pasmo ou surdo de uma criatura adjacente. • Soco de Arsenal (Padrão, 7 PM) Uma criatura em alcance médio sofre 6d6+3 pontos de dano de impacto e é empurrada 3m na direção oposta a Ishtar (Fort reduz à metade e evita o empurrão)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 0,
+      "int": 4,
+      "sab": 5,
+      "car": 5
+    },
+    "pericias": "Diplomacia +20, Intuição +20, Religião +17",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #205",
+    "paginaPdf": 41,
+    "nivel": 2
+  },
+  {
+    "nome": "Lobo Solitário",
+    "nd": "1",
+    "tipo": "Animal Médio",
+    "pagina": 71,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 15,
+    "fort": 11,
+    "ref": 6,
+    "von": 2,
+    "defesas": "",
+    "pv": 43,
+    "pvTexto": "43",
+    "pm": 0,
+    "deslocamento": "",
+    "corpoACorpo": "Mordida +7 (2d6+8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Mordida (teste +9)."
+      },
+      {
+        "nome": "Escaramuça Lupina",
+        "acao": null,
+        "texto": "Quando se move 6m ou mais, o lobo recebe +2 na Defesa e +1d6 nas rolagens de dano de ataques corpo a corpo até o fim do próximo turno dele."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 3,
+      "con": 3,
+      "int": -4,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "Sobrevivência +4",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #205",
+    "paginaPdf": 71,
+    "nivel": 2
+  },
+  {
+    "nome": "Bandido Atormentado",
+    "nd": "1/4",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 71,
+    "iniciativa": 4,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 15,
+    "fort": 1,
+    "ref": 3,
+    "von": -1,
+    "defesas": "imunidade a acertos críticos e flanquear",
+    "pv": 5,
+    "pvTexto": "5",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Clava +5 (1d6+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Desapego à Vida",
+        "acao": null,
+        "texto": "O bandido atormentado não fica inconsciente quando é reduzido a 0 PV ou menos, e só morre quando é reduzido a –10 PV."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 1,
+      "int": -1,
+      "sab": -1,
+      "car": -2
+    },
+    "pericias": "Furtividade +6",
+    "equipamento": "Clava",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #205",
+    "paginaPdf": 71,
+    "nivel": 2
+  },
+  {
+    "nome": "Kashtrrak, acólito de Aharadak",
+    "nd": "2",
+    "tipo": "Monstro (lefou) Médio",
+    "pagina": 72,
+    "iniciativa": 5,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 16,
+    "fort": 7,
+    "ref": 2,
+    "von": 13,
+    "defesas": "imunidade a efeitos mentais e de medo, resistência à magia divina +5",
+    "pv": 49,
+    "pvTexto": "49",
+    "pm": 12,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cutelo de Aharadak +10 (1d6+2, mais 1d6 de matéria vermelha e sangramento) . Veja box mais a frente.",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Aharadak de 2º nível (CD 18). • Arma Espiritual (Padrão, 2 PM) Até o fim da cena, Kashtrrak recebe +1 na Defesa e, uma vez por rodada, quando sofre um ataque corpo a corpo, causa 2d6 pontos de dano de corte no atacante como uma reação. • Infligir Ferimentos (Padrão, 2 PM) Uma criatura adjacente sofre 2d8+2 pontos de dano de trevas e fica fraca (Fort reduz à metade e evita a condição). • Perdição (Padrão, 1 PM) Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 2,
+      "con": 2,
+      "int": -2,
+      "sab": 2,
+      "car": -3
+    },
+    "pericias": "Intimidação +5, Religião +5, Sobrevivência +5",
+    "equipamento": "Armadura de couro, símbolo sagrado de Aharadak e Cutelo de Aharadak*",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #205",
+    "paginaPdf": 72,
+    "nivel": 2
+  }
+]

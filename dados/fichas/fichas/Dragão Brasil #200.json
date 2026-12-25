@@ -1,0 +1,143 @@
+[
+  {
+    "nome": "Killia",
+    "nd": "2",
+    "tipo": "Humanóide (humano) Médio (especialista)",
+    "pagina": 96,
+    "iniciativa": 3,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 18,
+    "fort": 13,
+    "ref": 2,
+    "von": 7,
+    "defesas": "",
+    "pv": 55,
+    "pvTexto": "55",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Montante +15 (2d8+11, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "“De Pé, Preguiçoso!”",
+        "acao": "Movimento",
+        "texto": "Killia reanima um aliado vivo com 0 ou menos PV em alcance curto. O aliado acorda estável e com 2d6 PV. Uma criatura só pode ser reanimada por esta habilidade uma vez por cena."
+      },
+      {
+        "nome": "“Lutem, Infelizes!”",
+        "acao": "Movimento",
+        "texto": "Killia grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de ataque e rolagens de dano até o fim da cena."
+      },
+      {
+        "nome": "“Mexam-se!”",
+        "acao": "Movimento",
+        "texto": "Killia aumenta em +6m o deslocamento de seus aliados em alcance curto até o início de seu próximo turno."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": 0,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "Intimidação +7, Guerra +3, Jogatina +5",
+    "equipamento": "Meia armadura, montante",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #200",
+    "paginaPdf": 96,
+    "nivel": 2
+  },
+  {
+    "nome": "Mercenário Bêbado",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio (lacaio)",
+    "pagina": 97,
+    "iniciativa": 2,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 5,
+    "ref": 3,
+    "von": 0,
+    "defesas": "",
+    "pv": 8,
+    "pvTexto": "8",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa +9 (1d8+7, 19).",
+    "aDistancia": "Arco Longo +9 (1d8, x3).",
+    "habilidades": [
+      {
+        "nome": "Estupor Alcoólico",
+        "acao": null,
+        "texto": "Devido à noite de gandaia, sempre que fizer um teste o mercenário rola dois dados e usa o pior. Se ele gastar uma ação completa, passa a rolar um dado normalmente."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 2,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Atletismo +4",
+    "equipamento": "Arco longo, cota de malha, espada longa, flechas x20",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #200",
+    "paginaPdf": 97,
+    "nivel": 2
+  },
+  {
+    "nome": "Rokshmi",
+    "nd": "4",
+    "tipo": "Humanoide (humano) Médio (especialista)",
+    "pagina": 97,
+    "iniciativa": 6,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 4,
+    "ref": 10,
+    "von": 16,
+    "defesas": "",
+    "pv": 95,
+    "pvTexto": "95",
+    "pm": 28,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Metamorfose Dracônica",
+        "acao": null,
+        "texto": "No início de cada rodada ímpar após a primeira, Rokshmi ganha uma das características a seguir: 3ª rodada – RD 5, e imunidade a fogo; 5ª rodada – deslocamento de voo 9m; 7ª rodada – a habilidade “Sopro (Padrão) Criaturas em um cone de 6m sofrem 4d6+4 pontos de dano de fogo (Ref CD 20 reduz à metade). Recarga (movimento)”."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 4º nível (CD 20). • Campo de Força (Reação, 4 PM) Quando sofre dano, Rokshmi recebe redução de dano 30 contra este dano. • Conjurar Monstro (Padrão 4 PM) Rokshmi conjura um monstro Médio em um espaço desocupado em alcance curto. Ele tem Defesa 22, imunidade a efeitos que peçam um teste de Fortitude ou Vontade, resistência a fogo 5, For 4, Des 3, 45 PV, deslocamento 12m e pode causar 2d6+5 pontos de dano a uma criatura adjacente se Rokshmi usar uma ação de movimento para dar essa ordem. • Explosão de Chamas (Padrão, 4 PM) Rokshmi causa 5d6+6 pontos de dano de fogo a criaturas em um cone de 6m (Ref reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": 1,
+      "int": 4,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #200",
+    "paginaPdf": 97,
+    "nivel": 2
+  }
+]

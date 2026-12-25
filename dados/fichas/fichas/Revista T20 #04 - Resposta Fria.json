@@ -1,0 +1,257 @@
+[
+  {
+    "nome": "Borr",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 14,
+    "iniciativa": 0,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 6,
+    "ref": 3,
+    "von": -1,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Ataque desarmado x2 (1d6+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dá Uma Cabeçada Nele",
+        "acao": null,
+        "texto": "Quando Borr faz um acerto crítico, seus compatriotas gritam para que ele dê uma cabeçada em seus inimigos. Ele faz um ataque desarmado como uma ação livre e, caso acerte, a vítima fica atordoada por 1 rodada (Fort CD 14 evita a condição)."
+      },
+      {
+        "nome": "Vaidoso",
+        "acao": null,
+        "texto": "Se alguma criatura em alcance curto de Borr tiver ofendido sua aparência, principalmente falando de sua calvície, ele escolhe essa criatura como alvo de seus ataques e recebe +2 nos testes de ataque e nas rolagens de dano contra ela."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "Atletismo +6, Intimidação +4, Sobrevivência +3",
+    "equipamento": "Gibão de peles, machado de batalha",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #04 - Resposta Fria",
+    "paginaPdf": 14,
+    "nivel": 1
+  },
+  {
+    "nome": "Minotauro da Manada Adulto",
+    "nd": "2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 15,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "faro",
+    "defesa": 18,
+    "fort": 12,
+    "ref": 7,
+    "von": 3,
+    "defesas": "redução de frio 5",
+    "pv": 16,
+    "pvTexto": "16",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de batalha +14 (2d8+5, x3) e chifres +12 (1d6+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Capturar",
+        "acao": null,
+        "texto": "O minotauro da Manada recebe +2 em testes de agarrar e pode se deslocar normalmente enquanto arrasta uma criatura. Uma criatura arrastada desta forma sofre 1d4 pontos de dano de impacto para cada 3m que foi arrastada."
+      },
+      {
+        "nome": "Ver Vermelho",
+        "acao": null,
+        "texto": "Se não tiver sido alvo de um efeito hostil (ataque, habilidade, magia...) desde o fim de seu último turno, o minotauro sofre –2 em testes de perícia."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Atletismo +9, Intimidação +7",
+    "equipamento": "Gibão de peles, machado de batalha",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #04 - Resposta Fria",
+    "paginaPdf": 15,
+    "nivel": 1
+  },
+  {
+    "nome": "Minotauro da Manada Adolescente",
+    "nd": "1/2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 15,
+    "iniciativa": 10,
+    "percepcao": 8,
+    "sentidos": "faro",
+    "defesa": 13,
+    "fort": 5,
+    "ref": 0,
+    "von": 0,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Clava +9 (1d8+3) e chifres +9 (1d4+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Paus e Pedras",
+        "acao": null,
+        "texto": "O minotauro adolescente pode empunhar clavas com as duas mãos, como se fosse uma arma versátil, aumentando seu dano em um passo (já incluso). Além disso, o minotauro adolescente pode arremessar pedras em alcance curto, usando as duas mãos. Um alvo atingido por uma pedra deve fazer um teste de Reflexos (CD 13) ou fica caído."
+      },
+      {
+        "nome": "Furor da Juventude",
+        "acao": "Reação",
+        "texto": "Quando reduz um inimigo a zero pontos de vida ou faz um acerto crítico, um minotauro da manada adolescente pode se mover metade do seu deslocamento."
+      },
+      {
+        "nome": "Valentão",
+        "acao": null,
+        "texto": "O minotauro recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 1,
+      "int": -2,
+      "sab": -2,
+      "car": -2
+    },
+    "pericias": "Atletismo +9, Intimidação +7",
+    "equipamento": "Clava, gibão de peles",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #04 - Resposta Fria",
+    "paginaPdf": 15,
+    "nivel": 1
+  },
+  {
+    "nome": "Frisiano",
+    "nd": "1",
+    "tipo": "Humanoide (minauro) Médio",
+    "pagina": 15,
+    "iniciativa": 6,
+    "percepcao": 2,
+    "sentidos": "faro",
+    "defesa": 14,
+    "fort": 0,
+    "ref": 11,
+    "von": 5,
+    "defesas": "",
+    "pv": 25,
+    "pvTexto": "25",
+    "pm": 12,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +7 (1d4+2, 19) e chifres +7 (1d6+2).",
+    "aDistancia": "Adaga +10 (1d4+2, 19).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+2d6."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um bardo de 3º nível (CD 16). • Adaga Mental (Padrão, 3 PM) Uma criatura em alcance curto sofre 3d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena."
+      },
+      {
+        "nome": "Resposta Fria Frisiano: Todo dia, um",
+        "acao": null,
+        "texto": "Frisiano: Todo dia, um malandro e um otário malandro e um otário saem nas Uivantes saem nas Uivantes sivas que suas primas de climas mais temperados, e seu veneno gela o sangue nas veias. • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Invisibilidade (Padrão, 3 PM) Frisiano fica invisível por 1 rodada ou até realizar uma ação hostil. Ele recebe camuflagem total e +10 em testes de Furtividade contra ouvir, e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. • Leque Cromático (Padrão, 3 PM) Animais e humanoides em um cone de 4,5m ficam atordoados por 1 rodada (apenas uma vez por cena, Von evita), ofuscadas e vulneráveis."
+      },
+      {
+        "nome": "Velocidade Ladina",
+        "acao": "2 PM",
+        "texto": "Uma vez por rodada, Frisiano executa uma ação de movimento adicional em seu turno."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 2,
+      "int": 2,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Enganação +4, Furtividade +4, Ladinagem +4",
+    "equipamento": "Adaga x2, armadura de couro",
+    "tesouro": "Nenhum (veja a descrição do encontro)",
+    "avisos": [],
+    "fonte": "Revista T20 #04 - Resposta Fria",
+    "paginaPdf": 15,
+    "nivel": 1
+  },
+  {
+    "nome": "Serpe Branca",
+    "nd": "4",
+    "tipo": "Monstro Grande",
+    "pagina": 16,
+    "iniciativa": 6,
+    "percepcao": 5,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 10,
+    "von": 4,
+    "defesas": "imunidade a paralisia, redução de frio 20, vulnerabilidade a fogo",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Mordida +14 (2d6+10) e ferrão +14 (1d8+5 e veneno)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se a serpe branca acertar um ataque de mordida, pode fazer a manobra agarrar (teste +16)."
+      },
+      {
+        "nome": "Aperto Gelado",
+        "acao": null,
+        "texto": "Uma vítima agarrada pela serpe branca fica lenta por uma rodada (Fort CD 18 evita)."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 20 reduz a duração para uma rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 5,
+      "int": -2,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d4 doses de peçonha concentrada (CD 20 para extrair)",
+    "avisos": [],
+    "fonte": "Revista T20 #04 - Resposta Fria",
+    "paginaPdf": 16,
+    "nivel": 1
+  }
+]

@@ -1,0 +1,312 @@
+[
+  {
+    "nome": "Soldado Devotado",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 69,
+    "iniciativa": 3,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 10,
+    "ref": 5,
+    "von": 1,
+    "defesas": "imunidade a medo",
+    "pv": 9,
+    "pvTexto": "9",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa +11 (1d8+12, 19).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Atletismo +5",
+    "equipamento": "Brunea, espada longa",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #206",
+    "paginaPdf": 69,
+    "nivel": 2
+  },
+  {
+    "nome": "Sargak de Arsenal",
+    "nd": "2",
+    "tipo": "Humanoide (hobgoblin) Médio",
+    "pagina": 69,
+    "iniciativa": 5,
+    "percepcao": 3,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 12,
+    "ref": 7,
+    "von": 3,
+    "defesas": "imunidade a medo",
+    "pv": 18,
+    "pvTexto": "18",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa +15 (1d8+15, 19).",
+    "aDistancia": "Arco longo +11 (1d8+6, x3).",
+    "habilidades": [],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 1,
+      "int": 0,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Ofício (armeiro) +3, Religião +3",
+    "equipamento": "Arco longo, cota de malha, escudo pesado, espada longa, flechas x20",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #206",
+    "paginaPdf": 69,
+    "nivel": 2
+  },
+  {
+    "nome": "Martio, coletor iniciado",
+    "nd": "4",
+    "tipo": "Humanoide (qareen) Médio",
+    "pagina": 69,
+    "iniciativa": 5,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 22,
+    "ref": 10,
+    "von": 18,
+    "defesas": "imunidade a medo, redução de fogo 10",
+    "pv": 98,
+    "pvTexto": "98",
+    "pm": 23,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Martelo de guerra +14 (2d8+15, x4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Desejos",
+        "acao": null,
+        "texto": "Se Martio lançar uma magia que alguém tenha pedido desde seu último turno, o custo da magia diminui em –1 PM."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Arsenal de 5º nível (CD 20). • Arma Espiritual (Padrão, 3 PM) Até o fim da cena, uma vez por rodada, quando sofre um ataque corpo a corpo, Martio pode usar uma reação para causar 3d6 pontos de dano de impacto no atacante. • Curar Ferimentos (Padrão, 4 PM) Uma criatura em alcance curto cura 3d8+3 PV. • Soco de Arsenal (Padrão, 3 PM) Martio causa 4d6+3 pontos de dano de impacto em uma criatura em alcance médio, que é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão). • Visão Mística (Padrão, 4 PM) Durante 1 dia, Martio recebe visão no escuro e detecta todas as auras mágicas em alcance médio e recebe todas as informações sobre elas sem gastar ações. Além disso, ele pode gastar uma ação de movimento para descobrir se uma criatura que possa perceber em alcance médio é capaz de lançar magias e qual a aura gerada pelas magias de círculo mais alto que ela pode lançar."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": 1,
+      "sab": 3,
+      "car": 2
+    },
+    "pericias": "Guerra +7, Misticismo +5, Religião +9",
+    "equipamento": "Armadura completa, martelo de guerra maciço, símbolo sagrado de Arsenal",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #206",
+    "paginaPdf": 69,
+    "nivel": 2
+  },
+  {
+    "nome": "Theo",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 86,
+    "iniciativa": 0,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 12,
+    "fort": 0,
+    "ref": 2,
+    "von": 6,
+    "defesas": "",
+    "pv": 13,
+    "pvTexto": "13",
+    "pm": 12,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +5 (1d4+7, 19).",
+    "aDistancia": "Adaga +5 (1d4+7, 19).",
+    "habilidades": [],
+    "atributos": {
+      "for": -1,
+      "des": 0,
+      "con": 2,
+      "int": 3,
+      "sab": 1,
+      "car": 3
+    },
+    "pericias": "Conhecimento +5, Investigação +5, Misticismo +5, Religião +3, Vontade +5",
+    "equipamento": "Adaga x4, armadura de couro, O Dado (atributo-chave Inteligência)",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #206",
+    "paginaPdf": 86,
+    "nivel": 2
+  },
+  {
+    "nome": "Hit",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 86,
+    "iniciativa": 2,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 17,
+    "fort": 7,
+    "ref": 2,
+    "von": 13,
+    "defesas": "",
+    "pv": null,
+    "pvTexto": "",
+    "pm": 14,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Maça +10 (1d6+15).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Poder Oculto",
+        "acao": "Movimento, 2 PM",
+        "texto": "Hit invoca a força, a rapidez ou o vigor dos loucos. Role 1d6; ela recebe +2 em Força (1 ou 2), Destreza (3 ou 4) ou Constituição (5 ou 6) até o fim da cena. Hit pode usar este poder várias vezes, mas bônus no mesmo atributo não são cumulativos."
+      },
+      {
+        "nome": "Sorte dos Loucos",
+        "acao": "Reação, 1 PM",
+        "texto": "Hit rola novamente um teste recém-realizado. Se ainda assim falhar no teste, ela perde 1d6 PM."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma clériga de Nimb de 2º nível (CD 18). • Acalmar Animal (1 PM) Um animal em alcance curto fica prestativo em relação a Hit. Ela recebe +10 nos testes de Adestramento e Diplomacia que fizer contra o animal. Se Hit ou seus aliados tomarem qualquer ação hostil contra o alvo, a magia é dissipada e ele retorna à atitude que tinha antes (ou pior). • Curar Ferimentos (Padrão, 2 PM) Uma criatura adjacente cura 3d8+3 PV. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa até seu próximo turno. • Luz (Padrão, 1 PM) Uma criatura fica ofuscada (Von anula)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": 4,
+      "car": 1
+    },
+    "pericias": "Diplomacia +6, Religião +7, Vontade +7",
+    "equipamento": "Escudo leve, maça, vestido colorido",
+    "tesouro": "Metade",
+    "avisos": [
+      "sem PV"
+    ],
+    "fonte": "Dragão Brasil #206",
+    "paginaPdf": 86,
+    "nivel": 2
+  },
+  {
+    "nome": "Brys",
+    "nd": "2",
+    "tipo": "Espírito (sulfure) Médio",
+    "pagina": 87,
+    "iniciativa": 7,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 7,
+    "ref": 19,
+    "von": 13,
+    "defesas": "",
+    "pv": null,
+    "pvTexto": "",
+    "pm": 8,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada curta +12 (1d6+11, 19).",
+    "aDistancia": "Arco longo +12 (1d8+11, x3).",
+    "habilidades": [
+      {
+        "nome": "Armadilha Arataca",
+        "acao": "Completa, 3 PM",
+        "texto": "Brys coloca uma armadilha em uma área de 3m. Uma criatura que não a veja colocando a armadilha pode encontrá-la com um teste de Investigação (CD 16). A primeira criatura a entrar na área de armadilha sofre 2d6 pontos de dano de perfuração e fica agarrada. Uma criatura agarrada pode escapar com uma ação padrão e um teste de Força ou Acrobacia (CD 16)."
+      },
+      {
+        "nome": "Marca da Presa",
+        "acao": "Movimento, 1 PM",
+        "texto": ""
+      },
+      {
+        "nome": "Brys",
+        "acao": null,
+        "texto": "analisa uma criatura em alcance médio. Até o fim da cena, ela recebe +1d4 em rolagens de dano contra essa criatura."
+      },
+      {
+        "nome": "Escuridão",
+        "acao": "Padrão, 1 PM",
+        "texto": "Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 6m, bloqueando a visão na área e através dela. e"
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 4,
+      "con": 2,
+      "int": 0,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "Cura +5, Enganação +2, Furtividade +9, Sobrevivência +7",
+    "equipamento": "Arco longo, armadura de couro, espada curta , flechas x20",
+    "tesouro": "Metade",
+    "avisos": [
+      "sem PV"
+    ],
+    "fonte": "Dragão Brasil #206",
+    "paginaPdf": 87,
+    "nivel": 2
+  },
+  {
+    "nome": "Jagualle",
+    "nd": "2",
+    "tipo": "Animal Médio",
+    "pagina": 88,
+    "iniciativa": 7,
+    "percepcao": 4,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 15,
+    "fort": 5,
+    "ref": 11,
+    "von": 0,
+    "defesas": "",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "18m (12q), escalada 9m (6q)",
+    "corpoACorpo": "Chifre+12 (1d8+4), mordida +12 (1d6+4) e garras +12 (1d6+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cabeçada",
+        "acao": "Completa",
+        "texto": "Quando Jagualle faz uma investida com seus chifres, causa +1d8 pontos de dano. Caso acerte, faz uma manobra derru bar ou empurrar (teste +14) como ação livre."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 6,
+      "con": 3,
+      "int": -3,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Atletismo +7, Furtividade +11",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #206",
+    "paginaPdf": 88,
+    "nivel": 2
+  }
+]

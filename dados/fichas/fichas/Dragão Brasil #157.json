@@ -1,0 +1,313 @@
+[
+  {
+    "nome": "Soldado Mercenário",
+    "nd": "1",
+    "tipo": "Humano 4, Médio",
+    "pagina": 80,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 7,
+    "ref": 5,
+    "von": 1,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Alabarda +8 (1d10+9, x3)",
+    "aDistancia": "Arco longo +5 (1d8+4, x3)",
+    "habilidades": [],
+    "atributos": {
+      "for": 18,
+      "des": 12,
+      "con": 16,
+      "int": 8,
+      "sab": 9,
+      "car": 8
+    },
+    "pericias": "",
+    "equipamento": "Alabarda, arco longo, cota de malha, flechas x10",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #157",
+    "paginaPdf": 83,
+    "nivel": 4
+  },
+  {
+    "nome": "Sargento Mercenário",
+    "nd": "3",
+    "tipo": "Anão 10, Médio",
+    "pagina": 81,
+    "iniciativa": 9,
+    "percepcao": 7,
+    "sentidos": "(+9 no subterrâneo), visão no escuro",
+    "defesa": 21,
+    "fort": 15,
+    "ref": 5,
+    "von": 7,
+    "defesas": "",
+    "pv": 92,
+    "pvTexto": "92",
+    "pm": 10,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machado anão +14 (1d10+9, x3)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "“De pé, seu preguiçoso!”",
+        "acao": "movimento, 1 PM",
+        "texto": "O sargento mercenário reanima um aliado vivo com 0 ou menos PV em alcance curto. O aliado acorda estável e com um total de 2d6 PV"
+      },
+      {
+        "nome": "“Lutem, infelizes!”",
+        "acao": "movimento, 1 PM",
+        "texto": "O sargento mercenário concede +1 em testes de ataque e rolagens de dano para todos os aliados em alcance médio até o fim da cena"
+      },
+      {
+        "nome": "“Mexam-se!”",
+        "acao": "movimento, 1 PM",
+        "texto": "O sargento mercenário aumenta em 6m o deslocamento de todos os aliados em alcance médio por 1 rodada"
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 10,
+      "con": 22,
+      "int": 10,
+      "sab": 14,
+      "car": 10
+    },
+    "pericias": "Intimidação +9, Sobrevivência +7 (+9 em subterrâneos)",
+    "equipamento": "Escudo pesado, machado anão, meia armadura reforçada",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #157",
+    "paginaPdf": 84,
+    "nivel": 4
+  },
+  {
+    "nome": "Carcereiro Mercenário",
+    "nd": "5",
+    "tipo": "Osteon 11, Médio",
+    "pagina": 82,
+    "iniciativa": 9,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 8,
+    "ref": 11,
+    "von": 10,
+    "defesas": "imunidade a doenças, fadiga, sangramento e venenos, resistência a corte, frio e perfuração 5",
+    "pv": 55,
+    "pvTexto": "55",
+    "pm": 11,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Ferro em brasa +13 (1d6+4 mais 1d6 fogo) e gancho de carne +13 (1d6+4, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bater Onde Machuca",
+        "acao": null,
+        "texto": "A margem de ameaça dos ataques do carcereiro mercenário contra criaturas vivas aumenta em +2."
+      },
+      {
+        "nome": "Essência do Medo",
+        "acao": "padrão, 1+ PM",
+        "texto": "O carcereiro mercenário lança Amedrontar (CD 18)."
+      },
+      {
+        "nome": "Saborear o Tormento",
+        "acao": null,
+        "texto": "O carcereiro mercenário recebe +2 nos testes de ataque e nas rolagens de dano contra criaturas sob efeito de uma condição de medo."
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 18,
+      "con": 16,
+      "int": 10,
+      "sab": 12,
+      "car": 16
+    },
+    "pericias": "Intimidação +12, Medicina +10",
+    "equipamento": "Couraça reforçada, ferro em brasa (equivalente a uma clava), gancho de carne (equivalente a uma foice)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #157",
+    "paginaPdf": 85,
+    "nivel": 4
+  },
+  {
+    "nome": "Espião Mercenário",
+    "nd": "2",
+    "tipo": "Homem-rato 9, Médio",
+    "pagina": 82,
+    "iniciativa": 14,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 20,
+    "fort": 15,
+    "ref": 14,
+    "von": 5,
+    "defesas": "esquiva sobrenatural, evasão, imunidade a doenças, redução de dano 10/prata",
+    "pv": 72,
+    "pvTexto": "72",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 12m (8q)",
+    "corpoACorpo": "Espada curta +14 (1d6+6, 19) e mordida +14 (1d6+6 mais doença)",
+    "aDistancia": "Besta leve +14 (1d8, 19)",
+    "habilidades": [
+      {
+        "nome": "Poderes",
+        "acao": null,
+        "texto": "Vitalidade Ataque Furtivo O espião mercenário causa +2d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que esteja flanqueando."
+      },
+      {
+        "nome": "Covardia",
+        "acao": null,
+        "texto": "Sempre que o espião mercenário chegar à metade dos seus PV, tentará fugir dos inimigos e se esconder. Se for encurralado e não tiver mais como fugir, lutará, recebendo +2 em testes de resistência e de ataque, em rolagens de dano e na Defesa."
+      },
+      {
+        "nome": "Mordida Infecciosa",
+        "acao": null,
+        "texto": "Uma criatura atingida pela mordida do espião mercenário contrai a doença febre do esgoto (Fortitude CD 19 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": 23,
+      "con": 20,
+      "int": 8,
+      "sab": 13,
+      "car": 6
+    },
+    "pericias": "Furtividade +14 (+19 em esgotos e outros terrenos urbanos sujos)",
+    "equipamento": "Armadura de couro, besta leve, espada curta, virotes (10)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #157",
+    "paginaPdf": 85,
+    "nivel": 4
+  },
+  {
+    "nome": "Vidente Mercenário",
+    "nd": "5",
+    "tipo": "Sulfure 12, Médio",
+    "pagina": 83,
+    "iniciativa": 14,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 9,
+    "ref": 10,
+    "von": 11,
+    "defesas": "",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 41,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +14 (1d4, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Poder",
+        "acao": null,
+        "texto": "Mágico x2"
+      },
+      {
+        "nome": "Diabretes Sombrios",
+        "acao": "padrão, 2 PM",
+        "texto": "o vidente evoca 1d4+1 diabretes feitos de sombras que aparecem em espaços desocupados em alcance curto. No início do turno do vidente, cada diabrete ataca um inimigo adjacente. Se não for possível, o diabrete se move (eles têm deslocamento 9m) até o inimigo mais próximo. Cada diabrete causa 1d6+1 pontos de dano de trevas. Eles têm For 14, Des 14, 6 PV e não têm valor de Defesa ou testes de resistência (qualquer efeito os acerta automaticamente). Eles desaparecem quando morrem ou no fim da cena."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "livre, 4 PM",
+        "texto": "Quando lança uma magia com execução de ação completa ou menor, o vidente mercenário muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada."
+      },
+      {
+        "nome": "Sombras Profanas",
+        "acao": null,
+        "texto": "O custo da magia Escuridão do vidente mercenário é reduzido em −1 PM. Magias 1º - Armadura Arcana, Aviso, Escuridão, Imagem Espelhada, Seta Infalível de Talude; 2º - Relâmpago, Runa de Proteção, Toque Vampírico; CD 21."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 18,
+      "con": 16,
+      "int": 20,
+      "sab": 12,
+      "car": 12
+    },
+    "pericias": "Enganação +13, Furtividade +16, Misticismo +15",
+    "equipamento": "Adaga, essência de mana",
+    "tesouro": "Padrão Gorlogg",
+    "avisos": [],
+    "fonte": "Dragão Brasil #157",
+    "paginaPdf": 86,
+    "nivel": 4
+  },
+  {
+    "nome": "Capitão Mercenário",
+    "nd": "8",
+    "tipo": "Gigante de pedra 14, Grande",
+    "pagina": 83,
+    "iniciativa": 9,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 26,
+    "fort": 20,
+    "ref": 9,
+    "von": 13,
+    "defesas": "",
+    "pv": 156,
+    "pvTexto": "156",
+    "pm": 14,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de guerra +22 (3d6+21, x3).",
+    "aDistancia": "Rocha +13 (2d6+10, alcance médio).",
+    "habilidades": [
+      {
+        "nome": "Poderes",
+        "acao": null,
+        "texto": "Ataque Poderoso (já contabilizado), Estilo de Duas Mãos, Foco em Arma (machado de guerra)"
+      },
+      {
+        "nome": "Comandar",
+        "acao": "movimento, 1 PM",
+        "texto": "O capitão mercenário grita ordens para seus aliados em alcance médio, concedendo a eles +1 em testes de perícia até o final da cena."
+      },
+      {
+        "nome": "Durão",
+        "acao": "reação, 2 PM",
+        "texto": "O capitão mercenário reduz à metade um dano que tenha sofrido."
+      },
+      {
+        "nome": "Tornado de Dor",
+        "acao": "padrão, 2 PM",
+        "texto": "O capitão mercenário desfere uma série de golpes giratórios. Ele faz um ataque e compara o resultado contra a Defesa de cada inimigo adjacente; se acertar alguém, faz uma única rolagem de dano com um bônus cumulativo de +2 para cada acerto e a aplica em cada inimigo atingido."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "livre",
+        "texto": "Uma vez por rodada, quando o capitão mercenário derruba uma criatura com um ataque de tacape (reduzindo seus PV para 0 ou menos), ele pode realizar um ataque adicional contra outra criatura em seu alcance. Esse ataque usa os mesmos bônus de ataque e dano, mas os dados devem ser rolados novamente."
+      }
+    ],
+    "atributos": {
+      "for": 31,
+      "des": 15,
+      "con": 29,
+      "int": 12,
+      "sab": 14,
+      "car": 12
+    },
+    "pericias": "Atletismo +11, Guerra +12",
+    "equipamento": "Armadura completa, machado de guerra aumentado certeiro e cruel",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #157",
+    "paginaPdf": 86,
+    "nivel": 4
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "nome": "A Cavaleira Esquecida",
+    "nd": "2",
+    "tipo": "Morto-vivo, 8, Grande",
+    "pagina": 5,
+    "iniciativa": 10,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 5,
+    "ref": 6,
+    "von": 8,
+    "defesas": "resistência a corte, frio e perfuração 5",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "18m (12q), voo 24m (16q)",
+    "corpoACorpo": "Espada longa +14 (1d8+5, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ATAQUE EM MOVIMENTO",
+        "acao": null,
+        "texto": "A cavaleira esquecida pode se mover antes e depois de um ataque, desde que a distância total percorrida não seja maior que seu deslocamento."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 14,
+      "con": 12,
+      "int": 6,
+      "sab": 10,
+      "car": 6
+    },
+    "pericias": "",
+    "equipamento": "Meia armadura reforçada, espada longa precisa, escudo pesado",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Blog Jambô - A Cripta da Cavaleira Esquecida",
+    "paginaPdf": 5,
+    "nivel": 4
+  }
+]

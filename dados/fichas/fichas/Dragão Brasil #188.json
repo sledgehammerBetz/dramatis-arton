@@ -1,0 +1,444 @@
+[
+  {
+    "nome": "Bomba",
+    "nd": "1",
+    "tipo": "Espírito Médio",
+    "pagina": 17,
+    "iniciativa": 4,
+    "percepcao": -1,
+    "sentidos": "visão no escuro",
+    "defesa": 15,
+    "fort": 5,
+    "ref": 10,
+    "von": 1,
+    "defesas": "imunidade a fogo, vulnerabilidade a frio",
+    "pv": 14,
+    "pvTexto": "14",
+    "pm": 0,
+    "deslocamento": "Voo 6m (4q)",
+    "corpoACorpo": "Mordida +11 (1d6+2 mais 1d6 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Autodestruição",
+        "acao": "Completa",
+        "texto": "A bomba explode em chamas que afetam um raio de 9m, destruindo-se no processo. Criaturas na área sofrem dano de fogo igual a 6d6 + os PV rque a bomba tinha ao explodir (Reflexos CD 15 reduz à metade)."
+      },
+      {
+        "nome": "Inflar",
+        "acao": "Reação",
+        "texto": "Quando sofre dano (exceto de frio), a bomba infla, recebendo +2 em testes de ataque e +1d6 em suas rolagens de dano. Ela só pode usar esta habilidade uma vez por rodada, a menos que o dano tenha sido de fogo. Após inflar três vezes, a bomba se torna Grande e, no final de seu próximo turno, usa sua Autodestruição como uma ação livre."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 6m sofrem 2d12 pontos de dano de fogo e ficam em chamas (Reflexos CD 14 reduz o dano à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 1,
+      "int": -2,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Metade mais 1d4 fragmentos de bomba, ou 2d4 se a bomba se autodestruiu",
+    "avisos": [],
+    "fonte": "Dragão Brasil #188",
+    "paginaPdf": 17,
+    "nivel": 2
+  },
+  {
+    "nome": "Cactuar",
+    "nd": "5",
+    "tipo": "Monstro Pequeno",
+    "pagina": 18,
+    "iniciativa": 11,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 26,
+    "fort": 6,
+    "ref": 16,
+    "von": 11,
+    "defesas": "vulnerabilidade a fogo",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Pancada x2 +20 (4d8+7).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Fugir",
+        "acao": "Reação",
+        "texto": "Quando é reduzido a 15 PV ou menos, o cactuar foge, correndo pelo caminho mais próximo para fora do combate. Um personagem no caminho do cactuar pode tentar impedir a fuga com um teste de Reflexos (CD 20). Se começar um turno a mais de 12m do oponente mais próximo, o cactuar foge do combate e não é considerado derrotado."
+      },
+      {
+        "nome": "Hiperativo",
+        "acao": null,
+        "texto": "O cactuar tem dois turnos em cada rodada, um em seu valor de iniciativa normal e outro na metade deste valor."
+      },
+      {
+        "nome": "Mil Espinhos",
+        "acao": "Padrão",
+        "texto": "Uma vez por rodada, o cactuar lança uma chuva de espinhos em um cone de 6m. Criaturas nessa área sofrem 6d10 pontos de dano de perfuração (Reflexos CD 20 reduz à metade). Esse dano ignora 5 pontos de RD dos alvos, a menos que a RD seja específica contra perfuração. Recarga (sofrer um ataque)."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 5,
+      "con": 1,
+      "int": 0,
+      "sab": 3,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Dobro mais 1d6 espinhos (CD 20 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #188",
+    "paginaPdf": 18,
+    "nivel": 2
+  },
+  {
+    "nome": "Gigantuar",
+    "nd": "10",
+    "tipo": "Monstro Grande",
+    "pagina": 18,
+    "iniciativa": 22,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 36,
+    "fort": 11,
+    "ref": 22,
+    "von": 16,
+    "defesas": "vulnerabilidade a fogo",
+    "pv": 400,
+    "pvTexto": "400",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pancada x2 +29 (4d12+11).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Dez Mil Espinhos",
+        "acao": "Padrão",
+        "texto": "Uma vez por rodada, o gigantuar lança uma chuva de espinhos em um cone de 6m. Criaturas nessa área sofrem 14d10 pontos de dano de perfuração (Reflexos CD 30 reduz à metade). Esse dano ignora até 5 pontos de RD dos alvos, a menos que a RD seja específica contra perfuração. Recarga (sofrer um ataque)."
+      },
+      {
+        "nome": "Hiperativo",
+        "acao": null,
+        "texto": "O gigantuar tem dois turnos em cada rodada, um em seu valor de iniciativa normal e outro na metade deste valor."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 5,
+      "con": 4,
+      "int": 1,
+      "sab": 3,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão mais 2d10 espinhos de cactuar (CD 25 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #188",
+    "paginaPdf": 18,
+    "nivel": 2
+  },
+  {
+    "nome": "Malboro",
+    "nd": "13",
+    "tipo": "Monstro Grande",
+    "pagina": 20,
+    "iniciativa": 7,
+    "percepcao": 14,
+    "sentidos": "visão no escuro",
+    "defesa": 44,
+    "fort": 26,
+    "ref": 13,
+    "von": 20,
+    "defesas": "vulnerabilidade a fogo",
+    "pv": 650,
+    "pvTexto": "650",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Dois tentáculos +37 (4d10+20, alcance 4,5m) e mordida +37 (8d12+20, x3).",
+    "aDistancia": "Suco gástrico +37 (7d6+30 ácido, 18, alcance médio).",
+    "habilidades": [
+      {
+        "nome": "Acidez Estomacal",
+        "acao": null,
+        "texto": "Uma criatura atingida por um ataque de suco gástrico perde 5 pontos de sua RD (ou fica vulne rável se não tiver RD) até o fim da cena (Reflexos CD 35 reduz para uma rodada)."
+      },
+      {
+        "nome": "Emboscada Malcheirosa",
+        "acao": null,
+        "texto": "Na primeira rodada de combate, todas as criaturas em alcance longo ficam surpreendidas por 1 rodada (Percepção CD 35 evita)."
+      },
+      {
+        "nome": "Mau Hálito",
+        "acao": "Padrão",
+        "texto": "O malboro sopra gases tóxicos em um cone de 12m. Criaturas nessa área perdem 2d12 pontos de vida e ficam apavoradas, alquebradas, cegas, confusas, enjoadas, esmorecidas e exaustas por uma rodada (Refle xos CD 35 reduz a perda de vida à metade, evita a condição confuso e reduz as condições apavorado, esmorecido e exausto respectivamente para abalado, frustrado e fati gado; se passar por 5 ou mais, evita essas condições e se passar por 10 ou mais, evita todas as condições). Recarga (sofrer dano de fogo ou um acerto crítico). Tentáculo de Malboro: Longos e resistentes, tentáculos de malboro são empregados em armas com partes flexíveis, como chicotes, manguais e mesmo arcos. Um tentáculo de malboro vale T$ 1.000 como matéria-prima para fabricar uma dessas armas superiores. Se usado para fabricar uma arma equilibrada, a CD do teste de Ofício é reduzida em –5."
+      },
+      {
+        "nome": "Mordida Poderosa",
+        "acao": "Completa",
+        "texto": "O malboro faz uma investida com sua mordida. Se acertar o ataque, ele causa +5d12 pontos de dano."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": -3,
+      "con": 10,
+      "int": -1,
+      "sab": 4,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão, mais dois tentáculos de malboro (CD 28 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #188",
+    "paginaPdf": 20,
+    "nivel": 2
+  },
+  {
+    "nome": "Ameaça Malboro",
+    "nd": "18",
+    "tipo": "Monstro Enorme",
+    "pagina": 20,
+    "iniciativa": 12,
+    "percepcao": 19,
+    "sentidos": "visão no escuro",
+    "defesa": 56,
+    "fort": 26,
+    "ref": 13,
+    "von": 20,
+    "defesas": "resistência a dano 10/fogo",
+    "pv": 1100,
+    "pvTexto": "1100",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Dois tentáculos +49 (4d10+50, alcance 9m/6q) e mordida +49 (6d12+60, 19/x4).",
+    "aDistancia": "Suco gástrico +49 (10d6+30, 17, alcance longo).",
+    "habilidades": [
+      {
+        "nome": "Acidez Estomacal",
+        "acao": null,
+        "texto": "Uma criatura atingida por um ataque de suco gástrico perde 10 pontos de sua RD (ou fica vulne rável se não tiver RD) até o fim da cena (Reflexos CD 47 reduz para uma rodada)."
+      },
+      {
+        "nome": "Emboscada Malcheirosa",
+        "acao": null,
+        "texto": "Na primeira rodada de comba te, todas as criaturas em alcance longo ficam surpreendidas por 1 rodada (Percepção CD 47 evita)."
+      },
+      {
+        "nome": "Mau Hálito",
+        "acao": "Padrão",
+        "texto": "O malboro sopra gases tóxicos em um cone de 12m. Criaturas nessa área perdem 4d12 pontos de vida e ficam apa voradas, alquebradas, cegas, confusas, enjoadas, esmorecidas e exaustas por uma rodada (Reflexos CD 47 reduz a perda de vida à metade, evita a con dição confuso e reduz as condições apavorado, esmorecido e exausto respectivamente para abalado, frustrado e fatigado; se passar por 5 ou mais, evita essas condições e se passar por 10 ou mais, evita todas as condições). Recarga (sofrer dano de fogo ou um acerto crítico)."
+      }
+    ],
+    "atributos": {
+      "for": 9,
+      "des": -3,
+      "con": 11,
+      "int": -1,
+      "sab": 4,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão mais dois tentáculos de malboro (CD 33 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #188",
+    "paginaPdf": 20,
+    "nivel": 2
+  },
+  {
+    "nome": "Broto de Malboro",
+    "nd": "4",
+    "tipo": "Monstro Médio",
+    "pagina": 20,
+    "iniciativa": 3,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 16,
+    "ref": 5,
+    "von": 10,
+    "defesas": "vulnerabilidade a fogo",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Mordida +20 (5d10+10).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 2,
+      "des": -1,
+      "con": 2,
+      "int": -2,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #188",
+    "paginaPdf": 20,
+    "nivel": 2
+  },
+  {
+    "nome": "Bando de Brotos de Malboro",
+    "nd": "8",
+    "tipo": "Monstro Grande A D A P T A Ç Ã O",
+    "pagina": 20,
+    "iniciativa": 5,
+    "percepcao": 7,
+    "sentidos": "visão no escuro.",
+    "defesa": 22,
+    "fort": 18,
+    "ref": 7,
+    "von": 12,
+    "defesas": "vulnerabilidade a fogo.",
+    "pv": 100,
+    "pvTexto": "100",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Mordida +30 (10d10+20).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque do bando de bro tos de malboro exceder a Defesa do inimigo por 10 ou mais, ela causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano."
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como Bola de Fogo. Um personagem com o poder Trespas sar que acerte o bando pode usá-lo para fazer um ataque adicional contra ele (mas apenas uma vez por turno)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": -1,
+      "con": 2,
+      "int": -2,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #188",
+    "paginaPdf": 20,
+    "nivel": 2
+  },
+  {
+    "nome": "Íris, Duelista Mercenária",
+    "nd": "4",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 35,
+    "iniciativa": 10,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 3,
+    "ref": 15,
+    "von": 8,
+    "defesas": "redução de fogo 10",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Florete x2 +12 (1d6+7, 18).",
+    "aDistancia": "Adaga +9 (1d4+5, 19).",
+    "habilidades": [
+      {
+        "nome": "Esgrimista Exímia",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Íris pode fazer um teste de ataque oposto ao teste de Luta do atacante. Se vencer, evita o dano e pode fazer um ataque corpo a corpo contra o atacante."
+      },
+      {
+        "nome": "Evasão",
+        "acao": null,
+        "texto": "Quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, Íris não sofre dano algum se passar. Esta habilidade exige liberdade de movimentos; e ela não pode usá-la se estiver com a condição imóvel."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 4,
+      "con": 2,
+      "int": 1,
+      "sab": -1,
+      "car": 3
+    },
+    "pericias": "Acrobacia +10, Enganação +8",
+    "equipamento": "Adaga x5, capa esvoaçante aprimorada, couraça ajustada, florete",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #188",
+    "paginaPdf": 35,
+    "nivel": 2
+  },
+  {
+    "nome": "Kelupaan",
+    "nd": "3",
+    "tipo": "Espírito Médio",
+    "pagina": 36,
+    "iniciativa": 2,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 3,
+    "ref": 9,
+    "von": 15,
+    "defesas": "incorpóreo",
+    "pv": 94,
+    "pvTexto": "94",
+    "pm": 0,
+    "deslocamento": "voo 9m (6q)",
+    "corpoACorpo": "Golpear sombra +14 (4d10 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Consumir Sombra",
+        "acao": "padrão",
+        "texto": "O kelupaan consome a sombra de uma criatura que ele tenha reduzido a 0 PV. Quando faz isso, ele se transforma numa cópia perfeita da vítima, usando a melhor combinação entre as estatísticas dela ou as suas próprias. Nessa forma o kelupaan não projeta uma sombra; o que pode ser notado com um teste de Percepção (CD 19)."
+      },
+      {
+        "nome": "Gosto por Sombras",
+        "acao": null,
+        "texto": "O kelupaan sempre sabe a posição, localização e distância de uma criatura na qual tenha usado sua Maldição do Esquecimento."
+      },
+      {
+        "nome": "Maldição do Esquecimento",
+        "acao": null,
+        "texto": "Quando causa dano a uma criatura, o kelupaan consome uma parte de sua sombra e de suas memórias. A criatura perde uma habilidade a escolha do mestre (cada magia conta como uma habilidade), geralmente a última utilizada (Vontade CD 19 evita). A vítima só recupera essas habilidades após recuperar seus pontos de vida."
+      }
+    ],
+    "atributos": {
+      "for": null,
+      "des": 2,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "Diplomacia +5, Enganação +10, Intuição +5",
+    "equipamento": "",
+    "tesouro": "Normal",
+    "avisos": [],
+    "fonte": "Dragão Brasil #188",
+    "paginaPdf": 36,
+    "nivel": 2
+  }
+]

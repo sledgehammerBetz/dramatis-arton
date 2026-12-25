@@ -1,0 +1,3744 @@
+[
+  {
+    "nome": "Capanga sszzaazita",
+    "nd": "1/4",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 21,
+    "iniciativa": 4,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 10,
+    "fort": -1,
+    "ref": 2,
+    "von": 0,
+    "defesas": "resistência a veneno +5",
+    "pv": 4,
+    "pvTexto": "4",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +7 (1d4+2, 19, mais veneno).",
+    "aDistancia": "Adaga +7 (1d4+2, 19, mais veneno).",
+    "habilidades": [
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha comum (Perde 1d12 pontos de vida, Fortitude CD 12 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 0,
+      "int": 1,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Enganação +4",
+    "equipamento": "Adaga, armadura de couro, peçonha comum x1d4",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 25,
+    "nivel": 1
+  },
+  {
+    "nome": "Viperdiss",
+    "nd": "1",
+    "tipo": "Monstro (Kallyanach) Médio",
+    "pagina": 22,
+    "iniciativa": 4,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 5,
+    "ref": 0,
+    "von": 11,
+    "defesas": "redução de dano 5, resistência a veneno +5",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 22,
+    "deslocamento": "9m (6q), voo 9m (6q)",
+    "corpoACorpo": "Adaga +7 (1d4+4, 19, mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Servos da Serpente",
+        "acao": "Movimento",
+        "texto": "Uma vez por cena, Viperdiss invoca 2d4 serpentes em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada de Viperdiss, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6 pontos de dano de perfuração em uma criatura adjacente. As serpentes têm For –1, Des 2, Defesa nula (são acertadas automaticamente) e 1 PV. Falham automaticamente em qualquer teste oposto e desaparecem quando mortas ou ao fim da cena."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Criaturas em um cone de 6m sofrem 1d12 pontos de dano de ácido (Ref CD 16 reduz à metade)."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha comum (Perde 1d12 pontos de vida, Fortitude CD 15 evita)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um feiticeiro dracônico de ácido de 3º nível (CD 16, limite de PM 3). • Armadura Arcana (Reação, 2 PM) Quando sofre um ataque, Viperdiss recebe +5 na Defesa contra esse ataque. • Jato Corrosivo (Padrão, 2 PM) Viperdiss projeta uma linha corrosiva de 9m. Criaturas nessa área sofrem 4d6 pontos de dano de ácido, enquanto construtos e objetos soltos sofrem 4d6+4 pontos de dano (Ref reduz à metade). • Primor Atlético (Movimento, 2 PM) Viperdiss salta e pousa em alcance corpo a corpo de uma criatura em alcance curto. Se fizer um ataque corpo a corpo contra essa criatura neste turno, recebe os benefícios e penalidades de uma investida e causa um dado extra de dano do mesmo tipo com este ataque. • Raio do Enfraquecimento (Padrão, 1 PM) Uma criatura em alcance curto fica fatigada (Fort reduz para vulnerável)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 1,
+      "int": 4,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Enganação +6, Misticismo +6, Religião +3",
+    "equipamento": "Adaga, essência de mana, peçonha comum x1d4",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 26,
+    "nivel": 1
+  },
+  {
+    "nome": "Hennd Kalamar",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 22,
+    "iniciativa": 3,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 17,
+    "fort": 7,
+    "ref": 2,
+    "von": 13,
+    "defesas": "imunidade a medo",
+    "pv": 44,
+    "pvTexto": "44",
+    "pm": 18,
+    "deslocamento": "7,5m (5q)",
+    "corpoACorpo": "Maça +10 (1d6+1).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Almejar o Impossível",
+        "acao": null,
+        "texto": "Quando Hennd Kalamar faz um teste de perícia, um resultado 19 ou 20 no dado é sempre um sucesso, não importando o valor a ser alcançado."
+      },
+      {
+        "nome": "Ferimento Permanente",
+        "acao": null,
+        "texto": "Durante seu aprisionamento por cultistas de Sszzaas, Hennd teve sua perna lesionada, fazendo-o mancar. Ele não pode correr ou fazer investidas, e seu deslocamento é reduzido em –1,5m (já contabilizado)."
+      },
+      {
+        "nome": "Introdução Proteção Divina",
+        "acao": null,
+        "texto": "Como sumo-sacerdote, Hennd passa automaticamente em testes de resistência contra magias divinas lançadas por devotos de Valkaria."
+      },
+      {
+        "nome": "Punição Divina",
+        "acao": "Padrão",
+        "texto": "Hennd cancela magias divinas e poderes concedidos de um devoto de sua divindade em sua linha de visão (Von CD 19 evita, e o devoto não pode mais ser punido por 24 horas). A punição pode ser revertida com uma ação padrão de Hennd ou uma missão sagrada realizada como parte de um rito (veja Religião em Tormenta20, p. 122)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de 3º nível (CD 19, limite de PM 3). • Bênção (Padrão, 1 PM) Aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano até o fim da cena. • Curar Ferimentos (Padrão, 3 PM) Uma criatura adjacente cura 4d8+4 PV. • Escudo da Fé (Reação, 1 PM) Uma criatura em alcance curto recebe +2 na Defesa por 1 turno. • Orientação (Padrão, 1 PM) Em seu próximo teste de perícia em até 1 rodada, uma criatura em alcance curto pode rolar dois dados e ficar com o melhor resultado. • Proteção Divina (Padrão, 1 PM) Uma criatura adjacente recebe +2 em testes de resistência até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 1,
+      "con": 2,
+      "int": 1,
+      "sab": 3,
+      "car": 3
+    },
+    "pericias": "Diplomacia +7, Misticismo +5, Religião +7",
+    "equipamento": "Maça certeira, mochila de aventureiro, símbolo sagrado de Valkaria, traje de viajante",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 26,
+    "nivel": 1
+  },
+  {
+    "nome": "Fallandi",
+    "nd": "2",
+    "tipo": "Humanoide (dahllan) Médio",
+    "pagina": 56,
+    "iniciativa": 5,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 5,
+    "ref": 6,
+    "von": 12,
+    "defesas": "",
+    "pv": 72,
+    "pvTexto": "72",
+    "pm": 12,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cimitarra +12 (1d8+12, 18, mais 1d8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Armadura de Allihanna",
+        "acao": "Movimento, 1 PM",
+        "texto": "Fallandi transforma sua pele em casca de árvore e recebe +2 na Defesa até o fim da cena."
+      },
+      {
+        "nome": "Companheiros Animais",
+        "acao": null,
+        "texto": "Fallandi é acompanhado por um leão (parceiro fortão iniciante) e um urso (parceiro guardião iniciante) já contabilizados."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um druida de Allihanna de 2º nível (CD 16). • Arma Espiritual (Padrão, 1 PM) Até o fim da cena, uma vez por rodada, quando sofre um ataque corpo a corpo, 20 Desafios Fallandi pode usar uma reação para causar 2d6 pontos de dano de impacto no atacante. • Controlar Plantas (Padrão, 1 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada, ou no início de seus próprios turnos, ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Curar Ferimentos (Padrão, 2 PM) Uma criatura adjacente cura 3d8+3 PV."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 2,
+      "int": 1,
+      "sab": 4,
+      "car": 1
+    },
+    "pericias": "Adestramento +9, Intuição +7, Religião +7, Sobrevivência +9",
+    "equipamento": "Armadura de couro, cimitarra de madeira de Tollon",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 60,
+    "nivel": 1
+  },
+  {
+    "nome": "Urso Protetor",
+    "nd": "1",
+    "tipo": "Animal Grande",
+    "pagina": 57,
+    "iniciativa": 2,
+    "percepcao": 5,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 16,
+    "fort": 10,
+    "ref": 0,
+    "von": 6,
+    "defesas": "resistência a magia +2",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +9 (1d6+5) e garras +9 (2d4+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida (teste +10)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": -4,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Atletismo +6",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 61,
+    "nivel": 1
+  },
+  {
+    "nome": "Serval",
+    "nd": "1",
+    "tipo": "Animal Médio",
+    "pagina": 57,
+    "iniciativa": 5,
+    "percepcao": 7,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 15,
+    "fort": 5,
+    "ref": 11,
+    "von": 0,
+    "defesas": "",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "18m (12q)",
+    "corpoACorpo": "Mordida +9 (1d6+2) e duas garras +9 (1d4+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bote Felino",
+        "acao": "Padrão",
+        "texto": "Quando escondido, o serval salta sobre um inimigo em alcance curto e ataca com suas duas garras."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 5,
+      "con": 2,
+      "int": -3,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Atletismo +9 (+11 para saltar), Furtividade +12",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 61,
+    "nivel": 1
+  },
+  {
+    "nome": "Bandido Goblin",
+    "nd": "1/4",
+    "tipo": "Humanoide (goblin) Pequeno",
+    "pagina": 63,
+    "iniciativa": 5,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 13,
+    "fort": 1,
+    "ref": 3,
+    "von": -1,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +7 (1d4+4, 19).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 1,
+      "int": 1,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Furtividade +6",
+    "equipamento": "Adaga",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 67,
+    "nivel": 1
+  },
+  {
+    "nome": "Chiisaku, o Ogro Mago",
+    "nd": "1",
+    "tipo": "Humanoide (gigante) Grande",
+    "pagina": 63,
+    "iniciativa": 2,
+    "percepcao": 3,
+    "sentidos": "visão no escuro",
+    "defesa": 13,
+    "fort": 11,
+    "ref": 7,
+    "von": 5,
+    "defesas": "",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 27,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Maça +7 (1d8+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Covarde Demais…",
+        "acao": null,
+        "texto": "Chiisaku é um valentão. Quando acompanhado, recebe +5 em Intimidação e Vontade (já contabilizados). Sozinho, perde esses bônus e sofre penalidade de –5 em todos os testes. …Para Dar a Cara! Metade de todo dano de corte, impacto ou perfuração que Chiisaku sofre é transferido a um de seus aliados."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 3º nível (CD 17). • Armadura Arcana (Reação, 2 PM) Chiisaku ganha +6 na Defesa contra o próximo ataque que sofrer. • Disfarce Ilusório (Padrão, 3 PM) Chiisaku muda de aparência e odor, ganhando um bônus de +20 em testes de Enganação para disfarce. • Dardo Gélido (Padrão, 3 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano de frio e fica lenta por uma rodada (Fort reduz à metade e evita a condição)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 2,
+      "int": 3,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "Enganação +5, Intimidação +6, Misticismo +6",
+    "equipamento": "Essência de mana, maça, robe místico",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 67,
+    "nivel": 1
+  },
+  {
+    "nome": "Graordek, o Fanático de Ragnar",
+    "nd": "1",
+    "tipo": "Humanoide (bugbear) Médio",
+    "pagina": 63,
+    "iniciativa": 2,
+    "percepcao": 4,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 17,
+    "fort": 11,
+    "ref": -1,
+    "von": 6,
+    "defesas": "imunidade a medo",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 20,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Maça +7 (1d8+5, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Helendira e os Prisioneiros Destruidor de Infiéis",
+        "acao": null,
+        "texto": "Contra devotos de outras divindades, Como tudo na masmorra de Ragnar, o futuro que espera a clériga e os outros prisioneiros é algo cruel: servir de sacrifício, ou condenação a mais torturas no plano da divindade. Mas nem tudo precisa ser tão final nesta história. Caso os jogadores se compadeçam da situação e tenham algum plano mirabolante para resgatá-los da masmorra, a clériga agradece e jura lealdade ao grupo, a quem afeiçoadamente chamará de Libertadores. Passará então a residir em Candeh’ssa, prestando serviços no Templo. Quaisquer outros prisioneiros resgatados também passam a viver em Candeh’ssa. Seus relatos sobre o esforço dos aventureiros para libertá-los se espalha pelos habitantes da cidade, reforçando ainda mais a reputação dos Libertadores. Para cada prisioneiro libertado, cada personagem recebe 1 Ponto de Afinidade com um habitante da cidade à sua escolha e aprovado pelo mestre. Graordek causa um dado extra de dano e a CD de suas habilidades aumenta em +2."
+      },
+      {
+        "nome": "Saborear o Medo",
+        "acao": null,
+        "texto": "Se estiver a até 9m de outra criatura abalada ou apavorada, Graordek recebe um bônus em testes de ataque igual à penalidade causada pela condição."
+      },
+      {
+        "nome": "Toque de Ruína",
+        "acao": "Padrão, 1 PM",
+        "texto": "Graordek toca uma criatura ou objeto adjacente, causando 2d12 pontos de dano de trevas (Fort CD 16 reduz à metade). Um alvo reduzido a 0 PV ou menos por essa habilidade vira pó e Graordek recebe PV temporários iguais a 5 + dano causado. e Magias Como um clérigo de Ragnar de 3º nível (CD 16, limite de PM 3). • Amedrontar (Padrão, 3 PM) Uma criatura em alcance curto fica apavorada por 1 rodada e depois abalada (Von reduz para abalado por 1d4 rodadas). • Curar Ferimentos (Padrão, 2 PM) Uma criatura adjacente cura 3d8+3 PV. • Escudo da Fé (Reação, 3 PM) Quando sofre um ataque, uma criatura em alcance curto recebe +3 na Defesa até seu próximo turno. • Infligir Ferimentos (Padrão, 3 PM) Como parte da execução da magia, Graordek faz um ataque corpo a corpo. Se acertar, além do dano normal, ele causa 2d8+2 pontos de dano de trevas."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 3,
+      "int": -1,
+      "sab": 4,
+      "car": -2
+    },
+    "pericias": "Intimidação +5, Misticismo +3, Religião +8",
+    "equipamento": "Brunea, maça precisa, manto eclesiástico, pergaminho de Dissipar Magia x2, poção de Curar Ferimentos (2d8+2) x2, símbolo sagrado de Ragnar",
+    "tesouro": "Nenhum",
+    "avisos": [
+      "conferir habilidades"
+    ],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 67,
+    "nivel": 1
+  },
+  {
+    "nome": "Hobgoblin Patife",
+    "nd": "2",
+    "tipo": "Humanoide (hobgoblin) Médio",
+    "pagina": 64,
+    "iniciativa": 8,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 7,
+    "ref": 12,
+    "von": 3,
+    "defesas": "",
+    "pv": 63,
+    "pvTexto": "63",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machadinha +12 (1d6+7, x3).",
+    "aDistancia": "Pistola +12 (2d6+12, 19/x3).",
+    "habilidades": [
+      {
+        "nome": "Disparo Canalha",
+        "acao": null,
+        "texto": "Quando o hobgoblin patife faz seu primeiro ataque de pistola contra cada criatura em uma cena, o alvo deve fazer um teste de Percepção (CD 16). Se falhar, fica desprevenido contra esse ataque e sofre +1d6 pontos de dano se atingido."
+      },
+      {
+        "nome": "Saque Rápido",
+        "acao": null,
+        "texto": "O hobgoblin patife pode sacar ou guardar itens como uma ação livre e recarregar sua pistola como uma ação de movimento."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +3, Furtividade +8, Intimidação +2",
+    "equipamento": "Adaga, balas x20, pistola",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 68,
+    "nivel": 1
+  },
+  {
+    "nome": "Ogro Carrasco",
+    "nd": "1/4",
+    "tipo": "Humanoide (gigante) Grande",
+    "pagina": 64,
+    "iniciativa": 5,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 15,
+    "fort": 10,
+    "ref": 5,
+    "von": 1,
+    "defesas": "",
+    "pv": 15,
+    "pvTexto": "15",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de batalha +9 (1d8+7, x3).",
+    "aDistancia": "Adaga +9 (1d4+7, 19).",
+    "habilidades": [
+      {
+        "nome": "Silencioso Demais…",
+        "acao": null,
+        "texto": "O ogro carrasco pode mover seu deslocamento completo sem penalidade em Furtividade. …e Bastante Mortal (Livre) Uma vez por cena, o ogro entra em fúria. Ele recebe +2 em testes de ataque e rolagens de dano. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (mas ainda pode usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "Atletismo +5, Furtividade +2 (+7 em locais escuros)",
+    "equipamento": "Adaga x2, armadura de couro, machado de batalha",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 68,
+    "nivel": 1
+  },
+  {
+    "nome": "Orc ladino",
+    "nd": "1/4",
+    "tipo": "Humanoide (orc) Médio",
+    "pagina": 64,
+    "iniciativa": 5,
+    "percepcao": 1,
+    "sentidos": "(+3 em subterrâneo), visão no escuro",
+    "defesa": 15,
+    "fort": 10,
+    "ref": 5,
+    "von": 1,
+    "defesas": "evasão",
+    "pv": 10,
+    "pvTexto": "10",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +8 (1d4+3, 19).",
+    "aDistancia": "Arco curto +8 (1d6+3, x3).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+1d6."
+      },
+      {
+        "nome": "Feroz",
+        "acao": null,
+        "texto": "Quando sofre dano, o orc ladino recebe +2 em testes de ataque e rolagens de dano até o fim do seu próximo turno."
+      },
+      {
+        "nome": "Fúria",
+        "acao": "Livre",
+        "texto": "Uma vez por cena, o orc entra em fúria. Ele recebe +2 em testes de ataque e rolagens de dano. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (como usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Adaga x2, armadura de couro. Rornagar, O Conquistador Esquecido",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 68,
+    "nivel": 1
+  },
+  {
+    "nome": "Rornagar, O Conquistador Esquecido",
+    "nd": "2",
+    "tipo": "Humanoide (bugbear) Médio",
+    "pagina": 64,
+    "iniciativa": 4,
+    "percepcao": 7,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 19,
+    "fort": 11,
+    "ref": 3,
+    "von": 8,
+    "defesas": "evasão, imunidade a medo, resistência a elfos +2",
+    "pv": 80,
+    "pvTexto": "80",
+    "pm": 19,
+    "deslocamento": "6m (6q)",
+    "corpoACorpo": "Machado de batalha +10 (1d10+5, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Conspurcar",
+        "acao": null,
+        "texto": "Quando causa dano, Rornagar pode pagar 5 PV para mudar o tipo desse dano para trevas."
+      },
+      {
+        "nome": "Expurgo dos Elfos",
+        "acao": null,
+        "texto": "Contra elfos, Rornagar causa um dado extra de dano e a margem de ameaça de seus ataques aumenta em +1."
+      },
+      {
+        "nome": "Fúria Divina",
+        "acao": "Livre",
+        "texto": "Uma vez por cena, Rornagar entra em fúria divina. Ele recebe +2 em testes de ataque e rolagens de dano. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (como usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil."
+      },
+      {
+        "nome": "Saborear o Medo",
+        "acao": null,
+        "texto": "Se estiver até 9m de outra criatura abalada ou apavorada, Rornagar recebe um bônus em testes de ataque igual à penalidade causada pela condição."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Ragnar de 3º nível (CD 16). • Amedrontar (Padrão, 3 PM) Uma criatura em alcance curto fica apavorada por 1 rodada e depois abalada (Von reduz para abalado por 1d4 rodadas). • Arma Mágica (Padrão, 3 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +1 nos testes de ataque e rolagens de dano e +1d6 pontos de dano de frio. • Escudo da Fé (Reação, 3 PM) Quando sofre um ataque, Rornagar recebe +3 na Defesa até seu próximo turno."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": 1,
+      "sab": 4,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Brunea reforçada, machado de batalha aumentado, pergaminho de Arma Espiritual, pergaminho de Crânio Voador de Vladislav x2, símbolo sagrado de Ragnar",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 68,
+    "nivel": 1
+  },
+  {
+    "nome": "Arqueiro de Glórienn",
+    "nd": "1",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 69,
+    "iniciativa": 5,
+    "percepcao": 7,
+    "sentidos": "visão na penumbra",
+    "defesa": 14,
+    "fort": -1,
+    "ref": 7,
+    "von": 10,
+    "defesas": "",
+    "pv": 23,
+    "pvTexto": "23 (28)",
+    "pm": 22,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "",
+    "aDistancia": "Arco longo +7 (1d8+8, x3).",
+    "habilidades": [
+      {
+        "nome": "Arco Arcano",
+        "acao": null,
+        "texto": "Nas mãos do arqueiro de Glórienn, seu arco longo conta como um cetro elemental do fogo (já contabilizado)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um bruxo de 3º nível (CD 16, limite de PM 3). Seu foco arcano é seu arco longo. • Área Escorregadia (Padrão, 3 PM) Até o final da cena, cria um quadrado de 3m em alcance curto, criaturas na área ficam caídas (Reflexos evita). Além disso, criaturas que tentem movimentar-se na área devem fazer testes de Acrobacia para equilíbrio (CD 15). • Arma Mágica (Padrão, 3 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +1 nos testes de ataque e rolagens de dano e +1d6 pontos de dano de fogo. • Explosão de Chamas (Padrão, 1 PM) Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Ref reduz dano à metade e evita a condição)."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 3,
+      "con": -1,
+      "int": 4,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Guerra +6, Misticismo +8",
+    "equipamento": "Arco longo, bandoleira de poções, essências de mana x2, flechas x20",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 73,
+    "nivel": 1
+  },
+  {
+    "nome": "Caçador de Glórienn",
+    "nd": "1/2",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 69,
+    "iniciativa": 5,
+    "percepcao": 6,
+    "sentidos": "visão na penumbra",
+    "defesa": 13,
+    "fort": 0,
+    "ref": 5,
+    "von": 3,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6 (11)",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Dois floretes +7 (1d6, 17).",
+    "aDistancia": "Arco longo +9 (1d8, x3).",
+    "habilidades": [
+      {
+        "nome": "Marcar Inimigo",
+        "acao": "Movimento",
+        "texto": "O caçador de Glórienn analisa um humanoide não elfo em alcance médio. Até o fim da cena, ou até usar essa habilidade em outra criatura, ele recebe +1d4 (ou 1d8 se a criatura for um goblinoide) em rolagens de dano contra esse humanoide."
+      },
+      {
+        "nome": "Saque Rápido",
+        "acao": null,
+        "texto": "O caçador de Glórienn pode sacar ou guardar itens como uma ação livre."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": -1,
+      "int": 1,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Acrobacia +5, Atletismo +2, Furtividade +7, Sobrevivência +4",
+    "equipamento": "Arco longo, couro batido, flechas x20, florete x2, manto camuflado",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 73,
+    "nivel": 1
+  },
+  {
+    "nome": "Menestrel elfo",
+    "nd": "1/2",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 70,
+    "iniciativa": 4,
+    "percepcao": 4,
+    "sentidos": "visão na penumbra",
+    "defesa": 12,
+    "fort": -1,
+    "ref": 6,
+    "von": 2,
+    "defesas": "",
+    "pv": 10,
+    "pvTexto": "10 (15)",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Adaga +4 (1d4+2, 19).",
+    "aDistancia": "Adaga +4 (1d4+4, 19).",
+    "habilidades": [
+      {
+        "nome": "Distrair",
+        "acao": "Padrão",
+        "texto": "O menestrel fascina uma criatura em alcance curto (Von CD 14 evita e a criatura não pode mais ser fascinada por esta habilidade por um dia). A criatura fica fascinada enquanto o menestrel se concentrar (uma ação padrão por rodada)."
+      },
+      {
+        "nome": "Estilo de Arremesso",
+        "acao": null,
+        "texto": "O menestrel pode sacar armas de arremesso como uma ação livre e recebe +2 nas rolagens de dano com elas (já contabilizado)."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": -1,
+      "int": 2,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "Atuação +6, Enganação +6, Diplomacia +6, Jogatina +6",
+    "equipamento": "Adaga x2, instrumento musical",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 74,
+    "nivel": 1
+  },
+  {
+    "nome": "Sharindhallehrannas, Guardiã de Glórienn",
+    "nd": "3",
+    "tipo": "Humanoide (elfa) Médio",
+    "pagina": 70,
+    "iniciativa": 7,
+    "percepcao": 6,
+    "sentidos": "visão na penumbra",
+    "defesa": 19,
+    "fort": 2,
+    "ref": 8,
+    "von": 12,
+    "defesas": "evasão, imunidade a atordoamento e medo, resistência a magia +2",
+    "pv": 74,
+    "pvTexto": "74 (79)",
+    "pm": 36,
+    "deslocamento": "12m (8q), voo 12m (8q)",
+    "corpoACorpo": "Cajado arcano +10 (1d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arcano de Batalha",
+        "acao": null,
+        "texto": "Sharin soma sua Inteligência nas rolagens de dano com magias (já contabilizado)."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Sharin muda a execução dessa ação para livre."
+      },
+      {
+        "nome": "Memórias da Queda",
+        "acao": "Livre",
+        "texto": "No início de cada um dos seus turnos, Sharin pode invocar lembranças da tristeza élfica sobre até duas criaturas em alcance curto. Cada criatura escolhida perde 1d4 PM ou, se tiver 0 PM, sofre uma penalidade cumulativa de –1 em testes até o fim da cena (Von CD 19 reduz a perda de PM à metade ou evita a penalidade). Para cada resultado 4 nesse dado, Sharin recupera 5 PV e 1 PM. e Magias Como uma maga de 4º nível (CD 19, limite de PM 5). • Adaga Mental (Padrão, 5 PM) Uma criatura em alcance curto sofre 5d6+6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Criar Ilusão (Padrão, 5 PM, sustentada) Sharin pode criar ilusões com imagens, odores, sensações térmicas e sons combinados em alcance médio. As ilusões podem ocupar 4 cubos de 1,5m e podem ser alteradas com uma ação livre (Von desacredita). • Explosão de Chamas (Padrão, 3 PM) Criaturas em um cone de 6m sofrem 4d6+6 pontos de dano de fogo e ficam em chamas (Ref reduz dano à metade e evita a condição). • Imagem Espelhada (Padrão, 5 PM) Cinco cópias ilusórias de Sharin surgem ao seu redor, concedendo +10 na Defesa. Cada vez que um ataque erra a elfa, uma das cópias desaparece e o bônus na Defesa diminui em 2."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 4,
+      "con": 1,
+      "int": 6,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Conhecimento +9, Diplomacia +3, Guerra +9, Intuição +4, Investigação +9, Misticismo +13, Nobreza +9",
+    "equipamento": "Bandoleira de poções, cajado arcano canalizador energético, essência de mana x5, poção de Invisibilidade (aprimoramento para duração cena), robe místico aprimorado",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 74,
+    "nivel": 1
+  },
+  {
+    "nome": "Razza’kham Filhote",
+    "nd": "1",
+    "tipo": "Monstro Grande",
+    "pagina": 75,
+    "iniciativa": 2,
+    "percepcao": 8,
+    "sentidos": "faro, percepção às cegas, visão no escuro",
+    "defesa": 16,
+    "fort": 11,
+    "ref": 5,
+    "von": 0,
+    "defesas": "redução de dano 2, redução de ácido, eletricidade, fogo e frio 5",
+    "pv": 36,
+    "pvTexto": "36",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Duas garras +9 (1d6+2, 18) e mordida +9 (1d6+2, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Brutalidade Incontida",
+        "acao": null,
+        "texto": "Sempre que o razza’kham rola um resultado máximo em um dado de dano, rola um dado extra de dano do mesmo tipo."
+      },
+      {
+        "nome": "Dilacerar",
+        "acao": null,
+        "texto": "Se o razza’kham acerta os dois ataques de garra em uma mesma criatura no mesmo turno, causa mais 2d4 pontos de dano."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando o razza’kham faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura ao alcance."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 0,
+      "con": 4,
+      "int": -5,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Uma peça de quitina razza (CD 16 para extrair; Ameaças de Arton, p. 401)",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 79,
+    "nivel": 1
+  },
+  {
+    "nome": "Tandan, Guardião de Lena",
+    "nd": "6",
+    "tipo": "Espírito Grande",
+    "pagina": 75,
+    "iniciativa": 7,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 21,
+    "fort": 4,
+    "ref": 10,
+    "von": 16,
+    "defesas": "imunidade a cansaço e movimento, maior que a morte, resistência a magia +2",
+    "pv": 180,
+    "pvTexto": "180",
+    "pm": 42,
+    "deslocamento": "6m (4q), voo 18m (12q)",
+    "corpoACorpo": "Duas garras +14 (1d6+4, 18) e mordida +14 (2d4+4, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bosque Feérico",
+        "acao": null,
+        "texto": "Tandan habita um bosque místico cuja densa vegetação fornece camuflagem leve a criaturas além de 6m e elimina a penalidade em Furtividade por mover-se ou fazer uma ação chamativa. Além disso, o bosque é igualmente habitado por fadinhas (veja p. 71). • Fonte Restaurativa. Energias místicas fornecem cura acelerada 10 para os personagens. Um personagem pode gastar duas ações completas e fazer um teste de Religião (CD 20); se passar, muda o alvo desse efeito para Tandan (que, por ser vulnerável a cura, passa a sofrer dano a cada rodada). Por ser um efeito causado pela própria arena, não viola o Agrado aos Deuses. e • Linhas Místicas. Tandan recebe +1 na CD de suas habilidades (já contabilizado) e recupera 1 PM no início de cada um de seus turnos. Um personagem pode gastar uma ação padrão e fazer um teste de Misticismo (CD 20) para receber esse benefício no lugar do dragonete por 1d4 rodadas (uma vez por cena por personagem). e Chefes Finais Em sua jornada, os heróis encontram guardiões particularmente poderosos, com capacidades únicas. O primeiro é Tandan, um rei da arena (Ameaças de Arton, p. 368). Os outros chefes são os guardiões da última masmorra de cada patamar (Tanna- Toh, Keenn e Valkaria). Chefes finais são descritos no Ameaças. • Portais Místicos. O bosque tem 3 portais posicionados em lugares à escolha do mestre. Se estiver adjacente a um deles, Tandan pode gastar uma ação de movimento para se deslocar para um ponto adjacente a outro portal. Se ele atacar uma criatura nessa mesma rodada, a vítima é considerada desprevenida contra esse ataque. Um personagem adjacente a um portal pode desativá-lo com uma ação completa e um teste de Misticismo (CD 20). e Inversão de Dano Tandan converte todo dano recebido em cura."
+      },
+      {
+        "nome": "Sopro Sonífero",
+        "acao": "Padrão",
+        "texto": "Tandan sopra pó sonífero em um cone de 9m. Criaturas na área ficam exaustas (Von CD 21 reduz para fatigado). As condições causadas por essa habilidade são cumulativas. Ilusão. Recarga (movimento)."
+      },
+      {
+        "nome": "Telepatia",
+        "acao": null,
+        "texto": "Tandan pode se comunicar telepaticamente com qualquer criatura viva em alcance médio."
+      },
+      {
+        "nome": "Vulnerabilidade a Cura",
+        "acao": null,
+        "texto": "Efeitos de cura causam dano a Tandan (em vez de curar PV). Itens alquímicos podem ser usados como granadas (Ref CD do item reduz à metade)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um feiticeiro de 5º nível (CD 21, limite de PM 5). • Adaga Mental (Padrão, 5 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Criar Ilusão (Padrão, 2 PM) Tandan pode criar ilusões com imagens e sons combinados em alcance médio. As ilusões podem ocupar até 4 cubos de 1,5m. Criaturas que desconheçam serem ilusões não conseguem atravessá-las. As ilusões são incapazes de causar e sofrer dano (Von desacredita e permite atravessar as ilusões). • Hipnotismo (Padrão, 1 PM) As palavras e os movimentos ritmados de Tandan deixam um animal ou humanoide em alcance curto fascinado por 1d4 rodadas (Von anula e a criatura fica imune a essa magia por 1 dia). Esta magia só afeta criaturas que possam perceber Tandan. Criaturas em combate recebem +5 no teste de resistência. • Invisibilidade (Livre, 3 PM) Tandan fica invisível por 1 rodada ou até realizar uma ação hostil. • Leque Cromático (Padrão, 1 PM) Animais e humanoides em um cone de 4,5m ficam atordoados por 1 rodada (apenas uma vez por cena, Von anula) e ofuscados."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 3,
+      "con": 3,
+      "int": 2,
+      "sab": 1,
+      "car": 4
+    },
+    "pericias": "Diplomacia +8, Enganação +13, Furtividade +7, Misticismo +8",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 79,
+    "nivel": 1
+  },
+  {
+    "nome": "Armário Animado",
+    "nd": "4",
+    "tipo": "Construto Grande",
+    "pagina": 82,
+    "iniciativa": 4,
+    "percepcao": 2,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 10,
+    "von": 5,
+    "defesas": "redução de dano 5/ corte, vulnerabilidade a fogo",
+    "pv": 130,
+    "pvTexto": "130",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pancada +16 (2d6+18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Investida Pesada",
+        "acao": null,
+        "texto": "Quando faz uma investida, o armário recebe +2 no teste de ataque (para um total +4) e causa +4d6 pontos de dano."
+      },
+      {
+        "nome": "Imobilidade",
+        "acao": null,
+        "texto": "Um armário animado pode permanecer completamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ele é uma criatura e não uma mobília."
+      },
+      {
+        "nome": "Pegar no Dedinho",
+        "acao": null,
+        "texto": "Quando uma criatura sofre um acerto crítico do armário animado, ela fica alquebrada e lenta por 1d4 rodadas e caída."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 0,
+      "con": 4,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "Atletismo +12",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 86,
+    "nivel": 1
+  },
+  {
+    "nome": "Baú Animado",
+    "nd": "3",
+    "tipo": "Construto Médio",
+    "pagina": 82,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 19,
+    "fort": 9,
+    "ref": 14,
+    "von": 4,
+    "defesas": "redução de dano 5/ corte, vulnerabilidade a fogo",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Pancada +16 (1d12+16).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Golpe do Baú",
+        "acao": "Padrão",
+        "texto": "O baú animado faz uma manobra desarmar (teste +21) contra uma criatura adjacente. Se conseguir desarmar o item, o baú o engole imediatamente e o tranca em seu interior. Um item engolido dessa forma só poderá ser recuperado se o baú for destruído."
+      },
+      {
+        "nome": "Imobilidade",
+        "acao": null,
+        "texto": "Um baú animado pode permanecer completamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ele é uma criatura e não uma mobília."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 4,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "Furtividade +8",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 86,
+    "nivel": 1
+  },
+  {
+    "nome": "Corrente animada",
+    "nd": "1",
+    "tipo": "Construto Pequeno",
+    "pagina": 82,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 19,
+    "fort": 9,
+    "ref": 14,
+    "von": 4,
+    "defesas": "redução de dano 10",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "6m (4q), escalar 9m (6q)",
+    "corpoACorpo": "Duas pancadas +16 (2d4+7).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Pancada (teste +18)."
+      },
+      {
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, a corrente animada causa 4d4+14 pontos de dano de impacto em uma criatura que ela esteja agarrando."
+      },
+      {
+        "nome": "Imobilidade",
+        "acao": null,
+        "texto": "Uma corrente animada pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura e não uma mobília."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 6,
+      "con": 4,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "Furtividade +8",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 86,
+    "nivel": 1
+  },
+  {
+    "nome": "Nandira, Nandara e Nandora",
+    "nd": "4",
+    "tipo": "Espírito Médio",
+    "pagina": 88,
+    "iniciativa": 7,
+    "percepcao": 12,
+    "sentidos": "visão no escuro",
+    "defesa": 21,
+    "fort": 4,
+    "ref": 11,
+    "von": 15,
+    "defesas": "imunidade a efeitos mentais, redução de dano 5/adamante",
+    "pv": 98,
+    "pvTexto": "98",
+    "pm": 24,
+    "deslocamento": "9m (6q), sem redução por terreno difícil natural",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aprofundar Relação",
+        "acao": "Padrão",
+        "texto": "Uma criatura enfeitiçada em alcance curto tem seus PM máximos reduzidos em 1 até sair da masmorra (Ref CD 20 reduz para perda de 1 PM). Caso os PM da criatura sejam reduzidos a 0 por esta habilidade, ela fica fascinada pela dríade e decide ficar perto dela por 1 dia."
+      },
+      {
+        "nome": "Caminhar em Árvores",
+        "acao": "Completa",
+        "texto": "A dríade entra em uma árvore adjacente que seja maior do que ela, e pode permanecer dentro da árvore livremente, percebendo os arredores de forma normal (mas sem poder executar outras ações). Também pode sair na mesma árvore ou em qualquer outra árvore em um raio de 1km como ação livre. Se estiver dentro de uma árvore que seja destruída, a dríade reaparece e perde 10d6 pontos de vida."
+      },
+      {
+        "nome": "Simbiose",
+        "acao": null,
+        "texto": "A verdadeira forma de cada irmã é uma enorme árvore. Quando sua forma humanoide é destruída, outra irá surgir em poucos dias nesta árvore. A forma humanoide não pode se afastar mais de 1km da floresta onde repousa sua árvore, ou perde 8d6 pontos de vida por hora. Essa perda de vida só pode ser curada após retornar para sua árvore. A única forma de matar uma dríade é destruir a árvore."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma feiticeira de 4º nível (CD 20, limite de PM 7). • Comando (Padrão, 4 PM) No início do seu próximo turno, 2 criaturas em alcance curto ficam pasmas por 1 rodada (Von evita; só pode ficar pasmo por esta magia uma vez por cena). • Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von anula). Ações hostis contra o alvo ou seus aliados dissipa a magia. • Marca da Obediência (Padrão, 6 PM) A dríade ordena que uma criatura adjacente não deixe a câmara até o fim do dia (Von evita). A criatura pode repetir o teste de Vontade em cada um de seus turnos subsequentes (ou a cada hora, se não estiver em combate). • Tranquilidade (Padrão, 2 PM) Até o fim da cena, uma criatura em alcance curto tem sua atitude mudada para indiferente e não pode atacar ou realizar qualquer ação hostil (Von reduz para penalidade de –2 em testes de ataque). Ações hostis contra o alvo ou seus aliados dissipam a magia."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 3,
+      "con": 0,
+      "int": 1,
+      "sab": 5,
+      "car": 6
+    },
+    "pericias": "Adestramento +12, Diplomacia +12, Intuição +9, Furtividade +9 (+14 em florestas), Misticismo +6, Sobrevivência +15",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 92,
+    "nivel": 1
+  },
+  {
+    "nome": "Sílfide Bardo",
+    "nd": "4",
+    "tipo": "Espírito (sílfide) Minúsculo",
+    "pagina": 88,
+    "iniciativa": 8,
+    "percepcao": 13,
+    "sentidos": "visão na penumbra",
+    "defesa": 20,
+    "fort": 8,
+    "ref": 10,
+    "von": 16,
+    "defesas": "evasão",
+    "pv": 80,
+    "pvTexto": "80",
+    "pm": 20,
+    "deslocamento": "9m (6q), voo 12m (9q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Espírito da Natureza",
+        "acao": null,
+        "texto": "O sílfide bardo pode falar com animais livremente."
+      },
+      {
+        "nome": "Magia Discreta",
+        "acao": "Livre, +2 PM",
+        "texto": "Quando lança uma magia, o sílfide não precisa gesticular ou falar, e pode lançar a magia com as mãos presas etc. Perceber que ele lançou uma magia exige passar em um teste de Misticismo (CD 20)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um bardo de 4º nível (CD 20, limite de PM 8). • Área Escorregadia (Padrão, 1 PM) Um item em alcance curto fica escorregadio até o fim da cena. Uma criatura segurando o item deve passar em um teste de Reflexos) para não deixar o item cair cada vez que usá-lo. • Criar Ilusão (Padrão, 5 PM) O sílfide pode criar ilusões com imagens e sons combinados em alcance médio. A ilusões podem ocupar até 6 cubos de 1,5m e também criar sensações táteis, como texturas. Criaturas que não saibam ser ilusões não conseguem atravessá-las. As ilusões são incapazes de causar e sofrer dano (Von desacredita e permite atravessar as ilusões). • Enfeitiçar (Padrão, 5 PM) Cada humanoide em alcance curto fica enfeitiçado até o fim da cena, ou até o sílfide ou um de seus aliados tomar uma ação hostil contra a criatura."
+      }
+    ],
+    "atributos": {
+      "for": -2,
+      "des": 3,
+      "con": 1,
+      "int": 2,
+      "sab": 1,
+      "car": 4
+    },
+    "pericias": "Atuação+10, Conhecimento+8, Enganação +10, Misticismo +8",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 92,
+    "nivel": 1
+  },
+  {
+    "nome": "Prislanya",
+    "nd": "6",
+    "tipo": "Espírito Médio",
+    "pagina": 88,
+    "iniciativa": 4,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 6,
+    "ref": 12,
+    "von": 18,
+    "defesas": "imunidade a atordoamento e efeitos mentais, resistência a magia +5",
+    "pv": 144,
+    "pvTexto": "144",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aparência Divina",
+        "acao": null,
+        "texto": "Qualquer criatura inteligente (Int –3 ou maior) que ataca Prislanya deve fazer um teste de Vontade (CD 22). Se falhar, perde sua ação."
+      },
+      {
+        "nome": "Conceder Desejo",
+        "acao": "Padrão",
+        "texto": "Prislanya pode lançar a magia Desejo para cada aventureiro que desiste de salvar Valkaria, sem gastar PM."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 1,
+      "con": 4,
+      "int": 2,
+      "sab": 3,
+      "car": 5
+    },
+    "pericias": "Cura +10, Diplomacia +12, Religião +10",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 92,
+    "nivel": 1
+  },
+  {
+    "nome": "Hayasha",
+    "nd": "5",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 92,
+    "iniciativa": 8,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 22,
+    "fort": 5,
+    "ref": 13,
+    "von": 15,
+    "defesas": "incorpóreo, resistência a magia +2",
+    "pv": 160,
+    "pvTexto": "160",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Toque espectral +15 (2d8+22 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Antinatural",
+        "acao": null,
+        "texto": "Animais em um raio de 9m podem perceber a presença antinatural de Hayasha. Eles não se 20 Desafios aproximam voluntariamente e ficam apavorados caso sejam forçados, até deixarem a área de efeito."
+      },
+      {
+        "nome": "Choro da Banshee",
+        "acao": "Padrão",
+        "texto": "Hayasha chora e se lamenta, causando desconforto e nervosismo. Criaturas a até 9m capazes de ouvi-la ficam abaladas (Von CD 22 evita e a criatura fica imune a este efeito por 1 dia)."
+      },
+      {
+        "nome": "Gritos da Banshee",
+        "acao": "Padrão",
+        "texto": "Uma vez por cena, Hayasha emite gritos terríveis que causam 2d6+8 pontos de dano psíquico em todas criaturas a até 15m que possam ouvi-la."
+      }
+    ],
+    "atributos": {
+      "for": null,
+      "des": 4,
+      "con": 0,
+      "int": 3,
+      "sab": 1,
+      "car": 5
+    },
+    "pericias": "Furtividade +10, Intimidação +13",
+    "equipamento": "Manto do Fascínio",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 96,
+    "nivel": 1
+  },
+  {
+    "nome": "Ravarimm",
+    "nd": "8",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 93,
+    "iniciativa": 9,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 31,
+    "fort": 19,
+    "ref": 8,
+    "von": 17,
+    "defesas": "cura acelerada 5, redução de dano 10/luz",
+    "pv": 224,
+    "pvTexto": "224",
+    "pm": 42,
+    "deslocamento": "9m (6q), escalar 9m (6q)",
+    "corpoACorpo": "Martelo de guerra x2 +24 (2d8+24, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Drenar Sangue",
+        "acao": "Padrão",
+        "texto": "Ravarimm drena sangue de uma criatura viva que esteja agarrando; ele causa 4d6 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Ravarimm ou ficará sob o controle dele até que ele a liberte ou seja destruída."
+      },
+      {
+        "nome": "Forma de Morcego",
+        "acao": "Padrão",
+        "texto": "Ravarimm vira um morcego. Ele se torna Minúsculo (+5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de voo 12m. Seu equipamento é absorvido (retornando quando volta ao normal) e outras estatísticas não são alteradas. A transformação dura quanto tempo ele desejar, mas termina se fizer um ataque, lançar uma magia ou sofrer dano."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 5º nível (CD 20, limite de PM 5). Ele pode lançar magias de armadura sem necessidade de testes de Misticismo. • Área Escorregadia (Padrão, 1 PM) Criaturas na área devem passar em um teste de Reflexos para não cair. Nas rodadas seguintes, criaturas que tentem mo- vimentar-se na área devem fazer testes de Acrobacia para equilíbrio (CD 10). • Imagem Espelhada (Padrão, 5 PM) Quatro cópias ilusórias de Ravarimm surgem ao seu redor, concedendo +8 na Defesa. Cada vez que um ataque erra Ravarimm, uma das cópias desaparece e o bônus na Defesa diminui em 2. • Sussurros Insanos (Padrão, 3 PM) Um humanoide em alcance curto fica confuso (Von anula). • Toque Vampírico (Padrão, 4 PM) Ravarimm faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 6d6 pontos de dano de trevas e recupera pontos de vida em valor igual à metade desse dano de trevas."
+      },
+      {
+        "nome": "Sensibilidade ao Sol",
+        "acao": null,
+        "texto": "Quando exposto à luz solar direta, Ravarimm fica ofuscado e perde 6d6 PV por rodada."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 1,
+      "con": 4,
+      "int": 3,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Atletismo +13, Conhecimento +11, Misticismo +11, Ofício (escultor) +13",
+    "equipamento": "Instrumento de escultor aprimorado, martelo de guerra preciso, meia armadura",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 97,
+    "nivel": 1
+  },
+  {
+    "nome": "Verrkash",
+    "nd": "6",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 93,
+    "iniciativa": 8,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 25,
+    "fort": 6,
+    "ref": 12,
+    "von": 18,
+    "defesas": "incorpóreo, resistência a magia +2",
+    "pv": 168,
+    "pvTexto": "168",
+    "pm": 0,
+    "deslocamento": "voo 18m (12q)",
+    "corpoACorpo": "Toque drenante +18 (2d6+12 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Drenar Vida",
+        "acao": null,
+        "texto": "Uma criatura atingida pelo toque drenante de Verrkash tem seus PV máximos reduzidos em 5 por 1 dia, cumulativamente (Fort CD 24 evita). Caso os PV máximos da criatura sejam reduzidos a 0 desta forma, ela fica inconsciente até que sejam restabelecidos."
+      },
+      {
+        "nome": "Uivo Fantasma",
+        "acao": "Movimento",
+        "texto": "Verrkash emite um uivo que causa 2d8+8 pontos de dano psíquico em criaturas a até 18m (Fort CD 24 reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": null,
+      "des": 3,
+      "con": 0,
+      "int": 3,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Misticismo +8",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 97,
+    "nivel": 1
+  },
+  {
+    "nome": "Al-khab, o Guardião de Azgher",
+    "nd": "10",
+    "tipo": "Espírito Grande",
+    "pagina": 98,
+    "iniciativa": 11,
+    "percepcao": 14,
+    "sentidos": "visão no escuro",
+    "defesa": 33,
+    "fort": 16,
+    "ref": 12,
+    "von": 20,
+    "defesas": "imunidade a fogo e luz, vulnerabilidade a trevas",
+    "pv": 320,
+    "pvTexto": "320",
+    "pm": 55,
+    "deslocamento": "6m (4q), voo 18m (12q)",
+    "corpoACorpo": "Mordida +26 (2d8+24, 19) e cauda +26 (2d6+22, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura de Luz",
+        "acao": null,
+        "texto": "No início dos turnos de Al-khab, criaturas adja- centes à escolha dele sofrem 2d6+8 pontos de dano de luz."
+      },
+      {
+        "nome": "Domínio da Luz",
+        "acao": null,
+        "texto": "Para devotos de deuses que canalizam energia negativa, a CD para resistir às magias de Al-khab aumenta em +2."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um conjurador divino de 10º nível (CD 32). • Amarras Etéreas (Padrão, 10 PM) Três laços de energia sur- gem e enroscam em uma criatura em alcance médio, dei- xando-a agarrada (Ref evita). A vítima pode se livrar com uma ação padrão e um teste de Atletismo. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos superando a CD. Cada laço também pode ser atacado e destruído (Defesa 10, 5 PV, RD 5 e imunidade a dano mágico). Um laço destruído causa 1d8+1 pontos de dano de essência na criatura amarrada. Se todos os laços são destruídos, a magia é dissipada. Os laços afetam criaturas incorpóreas. • Coluna de Chamas (Padrão, 10 PM) Um cilindro com 3m de raio e 30m de altura desce dos céus em um ponto em alcance longo, causando 8d6 pontos de dano de fogo mais 8d6 pontos de dano de luz nas criaturas e objetos livres na área (Ref reduz à metade). • Dispersar as Trevas (Padrão, 6 PM) Magias de até 3º círculo em uma área de 6m de raio são dissipadas se Al-khab passa em um teste de Religião contra a CD de cada uma. Aliados na área recebem +4 em testes de resistência e redução de trevas 10 até o fim da cena. Inimigos na área ficam cegos por 1d4 rodadas (apenas uma vez por cena). • Dissipar Magia (Padrão, 3 PM) Al-khab esco- lhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo com CD igual ou menor que o resultado do teste são dissipadas."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 2,
+      "int": 2,
+      "sab": 5,
+      "car": 1
+    },
+    "pericias": "Conhecimento +11, Diploma- cia +10, Intuição +14, Misticismo +13, Religião +16",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 102,
+    "nivel": 1
+  },
+  {
+    "nome": "Celestial Corrompido",
+    "nd": "6",
+    "tipo": "Espírito Médio",
+    "pagina": 98,
+    "iniciativa": 8,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 27,
+    "fort": 14,
+    "ref": 16,
+    "von": 6,
+    "defesas": "resistência a magia divina +3",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Lança x2 +20 (2d8+20, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Escárnio da Bondade",
+        "acao": null,
+        "texto": "O celestial corrompido emana uma aura de escárnio com 9m de raio. Dentro dessa área, aggelus, paladinos e devotos de deuses que canalizam energia positiva sofrem –2 em testes de perícia."
+      },
+      {
+        "nome": "Lanceiro Ímpio",
+        "acao": "Livre",
+        "texto": "Quando o celestial acerta um ataque de lança, pode usar a manobra derrubar (teste +22) contra o alvo."
+      },
+      {
+        "nome": "Sem Honra",
+        "acao": null,
+        "texto": "O celestial recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 3,
+      "con": 2,
+      "int": 1,
+      "sab": 4,
+      "car": -1
+    },
+    "pericias": "Atletismo +8, Intuição +11, Religião+11",
+    "equipamento": "Lança precisa",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 102,
+    "nivel": 1
+  },
+  {
+    "nome": "Esfinge",
+    "nd": "6",
+    "tipo": "Monstro Grande",
+    "pagina": 99,
+    "iniciativa": 10,
+    "percepcao": 13,
+    "sentidos": "percepção às cegas (médio), visão no escuro",
+    "defesa": 25,
+    "fort": 10,
+    "ref": 12,
+    "von": 16,
+    "defesas": "imunidade a adivinhação, efeitos mentais e medo",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 24,
+    "deslocamento": "12m (8q), voo 18m (12q)",
+    "corpoACorpo": "Mordida +18 (2d6+16) e duas garras +18 (1d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Decifra-me Ou Te Devoro",
+        "acao": null,
+        "texto": "Se não é atacada nem tem seu território invadido, a esfinge não ataca imediatamente. Primeiro, oferece um enigma para aqueles que a visitam. O mestre pode propor um enigma à sua escolha ou pode resolver isso como um teste estendido de uma perícia que represente o tema do enigma (CD 26, 3 sucessos), onde uma falha total representa errar a resposta. Se os visitantes conseguirem decifrar o enigma, a esfinge reconhece sua vitória e permite sua passagem de forma pacífica. Se falharem, ela ataca."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um conjurador de 6º nível (CD 24). • Amarras Etéreas (Padrão, 6 PM) Três laços de energia surgem e enroscam em uma criatura em alcance médio, deixando-a agarrada (Ref evita). A vítima pode se livrar com uma ação padrão e um teste de Atletismo. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos superando a CD. Cada laço também pode ser atacado e destruído (Defesa 10, 10 PV, RD 5 e imunidade a dano mágico). Um laço destruído causa 1d8+1 pontos de dano de essência na criatura amarrada. Se todos os laços são destruídos, a magia é dissipada. Os laços afetam criaturas incorpóreas. • Dissipar Magia (Padrão, 3 PM) A esfinge escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Explosão de Chamas (Padrão, 6 PM) A esfinge causa 6d6 pontos de dano de fogo a criaturas em um cone de 6m e as deixa em chamas (Ref reduz à metade e evita as chamas)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 4,
+      "int": 4,
+      "sab": 5,
+      "car": 5
+    },
+    "pericias": "Conhecimento +14, Diplomacia +15, Intuição +15, Misticismo +14",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 103,
+    "nivel": 1
+  },
+  {
+    "nome": "Enxame de Azgher",
+    "nd": "5",
+    "tipo": "Animal Grande",
+    "pagina": 99,
+    "iniciativa": 7,
+    "percepcao": 8,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 25,
+    "fort": 17,
+    "ref": 11,
+    "von": 5,
+    "defesas": "imunidade a fogo e trevas",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "6m (4q), escalada 6m (4q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Enxame",
+        "acao": null,
+        "texto": "6d6 pontos de dano de perfuração."
+      },
+      {
+        "nome": "Grudar nas Costas",
+        "acao": null,
+        "texto": "Quando uma criatura sai do espaço do enxame de Azgher, alguns besouros ficam presos em suas costas. A criatura continua sofrendo metade do dano de enxame até gastar uma ação de movimento para se livrar deles."
+      }
+    ],
+    "atributos": {
+      "for": -2,
+      "des": 3,
+      "con": 2,
+      "int": null,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 103,
+    "nivel": 1
+  },
+  {
+    "nome": "Górgon de Azgher",
+    "nd": "7",
+    "tipo": "Monstro Enorme",
+    "pagina": 99,
+    "iniciativa": 8,
+    "percepcao": 9,
+    "sentidos": "faro",
+    "defesa": 31,
+    "fort": 21,
+    "ref": 6,
+    "von": 14,
+    "defesas": "cura acelerada 5, imunidade a armas banhadas a ouro, redução de dano 5",
+    "pv": 300,
+    "pvTexto": "300",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Chifre +24 (4d8+20, 19/x3, mais 6d6 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Atropelamento",
+        "acao": "Completa",
+        "texto": "O Górgon de Azgher percorre até o dobro de seu deslocamento. Ele pode passar por espaço ocupado por quaisquer inimigos menores que ele, mas não pode passar duas vezes pelo mesmo espaço. Criaturas atropeladas sofrem 2d8+10 pontos de dano de impacto e 3d6 pontos de dano de fogo e ficam caídas (Ref CD 24 reduz à metade e evita a condição). Recarga (movimento)."
+      },
+      {
+        "nome": "Sopro Dourado",
+        "acao": "Padrão",
+        "texto": "O Górgon sopra um cone de 6m. Criaturas na área ficam lentas; se já estão lentas, são petrificadas (Ref CD 24 evita). Efeitos que removem paralisia revertem a petrificação. Metamorfose. Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 0,
+      "con": 5,
+      "int": -4,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Atletismo +14",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 103,
+    "nivel": 1
+  },
+  {
+    "nome": "Aspecto da Divina Serpente",
+    "nd": "9",
+    "tipo": "Espírito Enorme",
+    "pagina": 104,
+    "iniciativa": 17,
+    "percepcao": 19,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 30,
+    "fort": 20,
+    "ref": 13,
+    "von": 10,
+    "defesas": "imunidade a fogo e veneno, redução de dano 10, resistência a magia +2",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 51,
+    "deslocamento": "12m (8q), escalada 9m (6q), natação 9m (6q)",
+    "corpoACorpo": "Presa de serpente +26 (2d6+10, 16/x3, mais 1d8 fogo), garra +26 (1d10+10, 19, mais 1d8 fogo) e cauda +26 (1d12+10 mais 1d8 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Cauda (teste +43)."
+      },
+      {
+        "nome": "Aura de Calor",
+        "acao": null,
+        "texto": "O Aspecto da Divina Serpente emana um calor intenso. No início de cada turno dela, todas as criaturas em um raio de 9m sofrem 2d6+5 pontos de dano de fogo."
+      },
+      {
+        "nome": "Chama Divina",
+        "acao": null,
+        "texto": "Cada dado de dano de fogo causado pelo Aspecto aumenta em um passo (já contabilizado)."
+      },
+      {
+        "nome": "20 Desafios Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, o Aspecto causa 2d6+10 pontos de dano de impacto em qualquer criatura que esteja agarrando."
+      },
+      {
+        "nome": "Tempestade de Chamas",
+        "acao": null,
+        "texto": "Uma vez por rodada, quando faz um acerto crítico com sua presa de serpente, o Aspecto pode lançar uma magia como uma ação livre."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma clériga de Tauron de 9º nível (CD 30). • Controlar Fogo (Padrão, 3 PM) A Divina Serpente cria, molda, move ou extingue chamas e emanações de calor (Tormenta20, p. 187). • Coluna de Chamas (Padrão, 6 PM) Um pilar de fogo sagrado causa 6d8 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres em um cilindro de 3m de raio e 30m de altura em alcance longo (Ref reduz à metade). • Lança Ígnea de Aleph (Padrão, 6 PM) Um projétil de magma atinge um alvo em alcance médio. Este sofre 4d8 pontos de dano de fogo e 4d6 pontos de dano de perfuração e fica em chamas. As chamas causam 2d8 pontos de dano por rodada (Ref reduz à metade e evita a condição). • Muralha Elemental (Padrão, 6 PM, somente fogo) Uma muralha de fogo se eleva da terra. Pode ser um muro de até 30m de comprimento e 3m de altura (ou o contrário) ou uma cúpula de 3m de raio (Tormenta20, p. 200)."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 4,
+      "con": 8,
+      "int": 2,
+      "sab": 6,
+      "car": 6
+    },
+    "pericias": "Misticismo +12, Religião +19, Sobrevivência +19",
+    "equipamento": "Presa de serpente aumentada (Ameaças de Arton, p. 393)",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 108,
+    "nivel": 1
+  },
+  {
+    "nome": "Potentius, o Guardião de Tauron",
+    "nd": "9",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 105,
+    "iniciativa": 11,
+    "percepcao": 8,
+    "sentidos": "faro",
+    "defesa": 34,
+    "fort": 18,
+    "ref": 15,
+    "von": 12,
+    "defesas": "imunidade a medo, fortificação 50%, evasão, redução de dano 5",
+    "pv": 390,
+    "pvTexto": "390",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Tridente x2 +27 (1d8+21) e chifres +27 (1d6+21).",
+    "aDistancia": "Rede +27 (enredar, veja Tormenta20, p. 150).",
+    "habilidades": [
+      {
+        "nome": "Coro das 100 Esposas",
+        "acao": "Movimento",
+        "texto": "Potentius incentiva sua torcida a vaiar um personagem. O alvo sofre 4d6 pontos de dano psíquico e fica alquebrado por 1 rodada (Von CD 28 reduz à metade e evita a condição). Recarga (fazer um acerto crítico)."
+      },
+      {
+        "nome": "Estilo Espetacular",
+        "acao": "Completa",
+        "texto": "Potentius ataca uma criatura com o tridente, o chifre e a rede. Se acertar o ataque de rede e enredar o alvo, pode fazer um ataque adicional de tridente contra ele."
+      },
+      {
+        "nome": "Rosas de Apreço",
+        "acao": "Movimento",
+        "texto": "Potentius saúda uma de suas esposas nas arquibancadas, que arremessa uma rosa mágica para ele. Essa rosa funciona como uma poção aleatória, que o minotauro pode usar normalmente (role na Tabela 8-12: Poções em Tormenta20, p. 341)."
+      },
+      {
+        "nome": "Sangue e Areia",
+        "acao": null,
+        "texto": "Quando acerta um ataque de tridente em um inimigo enredado por sua rede, Potentius deixa a vítima sangrando."
+      },
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), Potentius fica abalado."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 3,
+      "con": 4,
+      "int": 1,
+      "sab": 0,
+      "car": 3
+    },
+    "pericias": "Atletismo +14, Atuação +11, Enganação +11, Intimidação +11",
+    "equipamento": "Couraça espinhosa fortificada, tridente atroz, rede",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 109,
+    "nivel": 1
+  },
+  {
+    "nome": "Liranny, o Bardo Insano",
+    "nd": "7",
+    "tipo": "Humanoide (meio-elfo) Médio",
+    "pagina": 110,
+    "iniciativa": 7,
+    "percepcao": 4,
+    "sentidos": "visão na penumbra",
+    "defesa": 27,
+    "fort": 7,
+    "ref": 19,
+    "von": 14,
+    "defesas": "",
+    "pv": 149,
+    "pvTexto": "149",
+    "pm": 33,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ária da Tristeza",
+        "acao": "Padrão",
+        "texto": "Criaturas a até 30m de Liranny ficam atordoadas e frustradas e perdem 2d4 PM (Von CD 30 evita e a criatura não pode mais ser atordoada por esta habilidade neste dia). Mental."
+      },
+      {
+        "nome": "Musa Inspiradora",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando Liranny é alvo de um efeito mental, ele pode se concentrar em sua musa para resistir. Ele faz um teste de Atuação oposto à CD do efeito. Se passar, ele reflete o efeito de volta à sua fonte. As características do efeito (CD, dano etc.) se mantêm, mas Liranny toma quaisquer decisões exigidas."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um bardo de 7º nível (CD 26). • Adaga Mental (Padrão, 3 PM) Uma criatura em alcance curto sofre 3d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Esculpir Sons (Padrão, 3PM) Uma criatura em alcance médio tem a voz mudada. Conjuradores que falham no teste de resistência não podem lançar magias (Von anula). • Desespero Esmagador (Padrão, 6 PM) Criaturas em um cone de 6m ficam fracas e frustradas (Vontade reduz para 1 rodada). • Perdição (Padrão, 3 PM) Criaturas escolhidas em alcance curto sofrem –2 em testes de ataque e rolagens de dano até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 3,
+      "con": 2,
+      "int": 4,
+      "sab": -1,
+      "car": 7
+    },
+    "pericias": "Atuação +17, Diplomacia +15, Enganação +15, Misticismo +11",
+    "equipamento": "Alaúde élfico aprimorado poderoso, camisa esvoaçante, partituras inacabadas (1d4 pergaminhos de Desespero Esmagador), sapatos de camurça",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 114,
+    "nivel": 1
+  },
+  {
+    "nome": "Sathane, o Golem Inquisitivo",
+    "nd": "12",
+    "tipo": "Construto Grande",
+    "pagina": 110,
+    "iniciativa": 4,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 36,
+    "fort": 24,
+    "ref": 14,
+    "von": 11,
+    "defesas": "maior que a morte, redução de dano 15",
+    "pv": 400,
+    "pvTexto": "400",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +30 (2d10+25, 18) e machado de batalha +30 (2d10+25, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Imunidade a Magia",
+        "acao": null,
+        "texto": "Sathane é imune a efeitos mágicos, com as seguintes exceções: efeitos mágicos de eletricidade o deixam lento por 1d6 rodadas; efeitos mágicos de fogo removem a condição lento e curam 1 PV para cada 3 pontos de dano que causariam."
+      },
+      {
+        "nome": "Reino das Caveiras de Cristal",
+        "acao": null,
+        "texto": "A “arena” de Sathane é um aposento com inúmeras prateleiras contendo 600 crânios. Sempre que o guardião da masmorra é reduzido a 0 PV ou menos, um crânio some e ele recupera todos os PV. Assim, o guardião só pode ser derrotado quando não houver mais crânios. Eles são bastante frágeis (1 PV cada) e podem ser estilhaçados com um único golpe: qualquer ataque contra as prateleiras acerta automaticamente (não é preciso rolar o ataque) e destrói uma quantidade de crânios igual ao dano provocado. Antes de cada tentativa de quebrar os crânios, o atacante pode fazer um teste de Inteligência (CD 15). Se passar, consegue calcular a melhor forma de destruir os crânios e causa o dobro de dano — ou seja, destrói duas vezes mais crânios. • Púlpitos Inquisitivos Dentro da sala há dois púlpitos de pedra de tamanho Médio. Sathane pode gastar uma ação de 20 Desafios movimento para escolher uma criatura a até 9m de um dos púlpitos. A criatura deve fazer um teste de Conhecimento (CD 30) para responder uma pergunta feita pelo púlpito. Se falhar, a criatura fica frustrada; se falhar duas vezes seguidas, fica esmorecida por uma rodada e confusa. • Púlpitos Informativos Dentro da sala há dois púlpitos de cristal de tamanho Médio. Sathane pode gastar uma ação de movimento para escolher uma criatura a até 9m de um dos púlpitos. O púlpito inunda a mente da criatura com informações variadas; a vítima sofre 4d10+25 pontos de dano psíquico (Von reduz à metade). Se passar na Vontade, entretanto, a criatura consegue absorver parte das informações e recebe +5 em testes de Inteligência até o fim da cena. Um personagem adjacente a um dos púlpitos pode calá-lo permanentemente com uma ação completa e um teste de Misticismo (CD 30) ou com uma habilidade que impeça som (como na magia Silêncio). Um púlpito calado não pode mais ser usado."
+      },
+      {
+        "nome": "“Saber é poder”",
+        "acao": null,
+        "texto": "Sempre que outra criatura a até 30m de Sathane falha em um teste de Conhecimento ou Inteligência, o golem ganha 20 PV temporários. Se o personagem passa no teste, em vez disso ele próprio recebe esses PV."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Movimento",
+        "texto": "Sathane expele uma nuvem de gás venenoso que preenche um cubo de 3m. Criaturas na área perdem 6d12 pontos de vida e ficam enjoadas (Fort CD 30 reduz à metade e evita a condição). Veneno. Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": -1,
+      "con": 10,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d6 fragmentos de cristal (cada fragmento vale T$ 100 para fabricar um item cravejado de gemas)",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 114,
+    "nivel": 1
+  },
+  {
+    "nome": "Thwor Khoshkothruk",
+    "nd": "10",
+    "tipo": "Humanoide (bugbear) Grande",
+    "pagina": 111,
+    "iniciativa": 13,
+    "percepcao": 12,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 36,
+    "fort": 22,
+    "ref": 10,
+    "von": 16,
+    "defesas": "imunidade a medo",
+    "pv": 400,
+    "pvTexto": "400 (por sua luta recente com o avatar de Glórienn, Thwor inicia este combate com 200 PV)",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de guerra x2 +27 (3d6+27, x3, mais 2d8 contra elfos).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Fúria Primeva",
+        "acao": "Livre",
+        "texto": "Thwor Khoshkothruk entra em frenesi de combate. Ele recebe cura acelerada 10 e todas as criaturas em alcance médio ficam abaladas (Von CD 30 evita, criaturas que falham por 10 ou mais ficam apavoradas). Além disso, Thwor recebe +5 em testes de ataque e rolagens de dano, mas não pode realizar ações que exigem calma e concentração. A fúria termina se, ao fim da rodada, Thwor não ataca nem é alvo de um efeito hostil. Recarga (reduzir os PV de uma criatura a 0 ou menos)."
+      },
+      {
+        "nome": "Medo Inebriante",
+        "acao": null,
+        "texto": "Thwor sofre metade do dano de ataques e efeitos de criaturas sob alguma condição de medo. Além disso, enquanto estiver a até 30m de uma criatura sob uma condição de medo, ele recebe um bônus em testes de perícia e rolagens de dano corpo a corpo igual à penalidade causada pela condição. Quando acerta um ataque corpo a corpo em uma dessas criaturas, Thwor recupera uma quantidade de PV igual a essa penalidade."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando Thwor faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura ao alcance."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 4,
+      "con": 4,
+      "int": 3,
+      "sab": 3,
+      "car": 4
+    },
+    "pericias": "Atletismo +16, Furtividade +11, Intimidação +18, Guerra +12, Religião +12",
+    "equipamento": "Gibão de peles reforçado, machado de guerra aumentado atroz e maciço",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 115,
+    "nivel": 1
+  },
+  {
+    "nome": "Monge do sonho",
+    "nd": "7",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 116,
+    "iniciativa": 13,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 29,
+    "fort": 7,
+    "ref": 20,
+    "von": 14,
+    "defesas": "evasão aprimorada, imunidade a medo",
+    "pv": 196,
+    "pvTexto": "196",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "/À Distância Armado e perigoso x3 +18 (1d10+10, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Armado e Perigoso",
+        "acao": null,
+        "texto": "O monge é proficiente com todas as armas existentes na masmorra de Lin-Wu. Ele pode empunhar uma delas ou usar seu ataque desarmado. Se es-"
+      },
+      {
+        "nome": "20 Desafios Ataque de Chi",
+        "acao": null,
+        "texto": "Os ataques do monge ignoram 5 pontos de colher uma arma, ela tem as estatísticas indicadas em seu ataque, modificadas pelo tipo de dano e pelas habilidades da arma (como alongada). Entretanto, se escolher ataque desarmado, pode fazer um ataque adicional. redução de dano."
+      },
+      {
+        "nome": "Integridade Corporal",
+        "acao": "Padrão",
+        "texto": "Uma vez por rodada, o monge remove uma condição entre abalado, apavorado, alquebrado, atordoado, cego, confuso, debilitado, enjoado, envenenado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, ofuscado, pasmo ou surdo, em si mesmo ou uma criatura adjacente."
+      },
+      {
+        "nome": "Mestre de Manobras",
+        "acao": null,
+        "texto": "O monge recebe +5 em testes de manobras (já contabilizado)."
+      },
+      {
+        "nome": "Técnica Combinada",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando acerta um ataque, o monge pode fazer uma manobra de combate (teste +23) contra a criatura atingida."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 4,
+      "con": 2,
+      "int": 0,
+      "sab": 4,
+      "car": 0
+    },
+    "pericias": "Acrobacia +11, Atletismo +9, Intuição +13, Religião +11",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 120,
+    "nivel": 1
+  },
+  {
+    "nome": "Yon-Ude, o monge",
+    "nd": "10",
+    "tipo": "Humanoide (nagah) Médio",
+    "pagina": 117,
+    "iniciativa": 15,
+    "percepcao": 16,
+    "sentidos": "percepção às cegas, visão na penumbra",
+    "defesa": 36,
+    "fort": 10,
+    "ref": 22,
+    "von": 16,
+    "defesas": "evasão aprimorada, imunidade a medo, resistência a veneno +5",
+    "pv": 450,
+    "pvTexto": "450",
+    "pm": 0,
+    "deslocamento": "21m (14q)",
+    "corpoACorpo": "Ataque desarmado x4 +29 (1d10+10, 19/x3) e cauda +29 (1d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque de Chi",
+        "acao": null,
+        "texto": "Os ataques de Yon-Ude ignoram 10 pontos da redução de dano."
+      },
+      {
+        "nome": "Integridade Corporal",
+        "acao": "Padrão",
+        "texto": "Uma vez por rodada, Yon-Ude remove uma condição entre abalado, apavorado, alquebrado, atordoado, cego, confuso, debilitado, enjoado, envenenado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, ofuscado, pasmo ou surdo em si mesmo."
+      },
+      {
+        "nome": "Yon-Ude sabe como",
+        "acao": null,
+        "texto": "Yon-Ude sabe como machucar com seus machucar com seus quatro braços! quatro braços!"
+      },
+      {
+        "nome": "Kiai Divino",
+        "acao": "Livre",
+        "texto": "Quando faz um ataque, Yon-Ude causa dano máximo, sem necessidade de rolar dados. Recarga (padrão)."
+      },
+      {
+        "nome": "Mestre de Manobras",
+        "acao": null,
+        "texto": "Yon-Ude recebe +5 em testes de manobras (já contabilizado)."
+      },
+      {
+        "nome": "Sequência Atordoante",
+        "acao": null,
+        "texto": "Uma criatura que sofre dano de dois ataques desarmados de Yon-Ude fica atordoada por uma rodada (Fort CD 30 evita). Uma criatura só pode ser atordoada por essa habilidade uma vez por rodada."
+      },
+      {
+        "nome": "Técnica Combinada",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando acerta um ataque, Yon-Ude pode fazer uma manobra de combate (teste +34) contra a criatura atingida."
+      },
+      {
+        "nome": "Fraquezas Ofídicas",
+        "acao": null,
+        "texto": "Yon-Ude sofre 1 ponto de dano adicional para cada dado de dano de frio e –5 em testes de resistência contra Músicas de bardo."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 4,
+      "con": 3,
+      "int": 0,
+      "sab": 5,
+      "car": -1
+    },
+    "pericias": "Acrobacia +14, Atletismo +14, Cura +15, Guerra +10, Intuição +15, Religião +15",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 121,
+    "nivel": 1
+  },
+  {
+    "nome": "Yon-Ude, o dragão guerreiro",
+    "nd": "11",
+    "tipo": "Espírito (dragão celestial) Grande",
+    "pagina": 118,
+    "iniciativa": 15,
+    "percepcao": 16,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 36,
+    "fort": 11,
+    "ref": 24,
+    "von": 18,
+    "defesas": "evasão aprimorada, Imunidade a efeitos de atordoamento, medo, metabolismo, metamorfose e paralisia, redução de dano 10, resistência a magia +3",
+    "pv": 550,
+    "pvTexto": "550",
+    "pm": 60,
+    "deslocamento": "21m (14q), voo 21m (14q)",
+    "corpoACorpo": "Quatro garras +32 (3d10+13, 19) e cauda +32 (2d10+13, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque de Chi",
+        "acao": null,
+        "texto": "Os ataques de Yon-Ude ignoram 10 pontos da redução de dano."
+      },
+      {
+        "nome": "Bombardeio Celestial",
+        "acao": "Completa",
+        "texto": "Yon-Ude cria 4 esferas de essência que flutuam ao seu redor até o fim da cena. Uma vez por rodada, ele pode gastar uma ação de movimento para disparar uma esfera em uma criatura em alcance longo; o alvo sofre 10d6 pontos de dano de essência e é empurrado 6m na direção oposta (Fort CD 31 evita o empurrão). Além disso, uma vez por rodada, quando Yon-Ude é alvo de um ataque ou habilidade, ele pode disparar uma dessas esferas contra o atacante."
+      },
+      {
+        "nome": "Integridade Corporal",
+        "acao": "Padrão",
+        "texto": "Uma vez por rodada, Yon-Ude remove uma condição entre abalado, apavorado, alquebrado, atordoado, cego, confuso, debilitado, enjoado, envenenado, esmorecido, exausto, fascinado, fatigado, fraco, frustrado, lento, ofuscado, pasmo ou surdo em si mesmo."
+      },
+      {
+        "nome": "Kiai Divino",
+        "acao": "Livre",
+        "texto": "Quando faz um ataque, Yon-Ude causa dano máximo, sem precisar rolar dados. Recarga (padrão)."
+      },
+      {
+        "nome": "Mestre de Manobras",
+        "acao": null,
+        "texto": "Yon-Ude recebe +5 em testes de manobras (já contabilizado)."
+      },
+      {
+        "nome": "Técnica Combinada",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando acerta um ataque, Yon-Ude pode fazer uma manobra de combate (teste +37) contra a criatura atingida."
+      },
+      {
+        "nome": "Presença Celestial",
+        "acao": null,
+        "texto": "Von CD 31 (veja Ameaças de Arton, p. 167)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Lin-Wu de 11º nível (CD 31). Ele pode lançar magias sem palavras mágicas, gestos, concentração ou componentes materiais. • Coluna de Chamas (Padrão, 10 PM) Um cilindro com 3m de raio e 30m de altura desce dos céus em um ponto em alcance longo. Causa 8d6 pontos de dano de fogo mais 8d6 pontos de dano de luz nas criaturas e objetos livres na área (Ref reduz à metade). • Curar Ferimentos (Padrão, 10 PM) Uma criatura adjacente cura 11d8+11 PV, ou criaturas escolhidas em alcance curto curam 6d8+6. • Dissipar Magia (Padrão, 3 PM) Yon-Ude escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Religião. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Imagem Espelhada (Padrão, 5 PM) Yon-Ude cria 4 cópias ilusórias de si mesmo que fornecem +8 na Defesa. Cada vez que um ataque contra ele erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada."
+      }
+    ],
+    "atributos": {
+      "for": 9,
+      "des": 4,
+      "con": 8,
+      "int": 0,
+      "sab": 5,
+      "car": 1
+    },
+    "pericias": "Acrobacia +14, Atletismo +19, Cura +15, Guerra +10, Intuição +15, Religião +15",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 122,
+    "nivel": 1
+  },
+  {
+    "nome": "Samurai visitante",
+    "nd": "9",
+    "tipo": "Espírito (aggelus) Médio",
+    "pagina": 118,
+    "iniciativa": 15,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 29,
+    "fort": 15,
+    "ref": 10,
+    "von": 20,
+    "defesas": "imunidade a medo",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Katana x2 +26 (2d8+24, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bloqueio dos Dois Céus",
+        "acao": null,
+        "texto": "Quando o samurai visitante acerta dois ataques, ela recebe +5 na Defesa até o início do seu próximo turno."
+      },
+      {
+        "nome": "Kiai Divino",
+        "acao": "Livre",
+        "texto": "Quando faz um ataque, o samurai causa dano máximo, sem precisar rolar dados. Recarga (padrão)."
+      },
+      {
+        "nome": "Luz Celestial",
+        "acao": "Padrão",
+        "texto": "Uma vez por cena, o samurai lança a magia Luz, sem gastar PM (limite de PM 3)."
+      },
+      {
+        "nome": "Mestre de Iaijutsu",
+        "acao": null,
+        "texto": "Na primeira rodada do combate, o samurai pode executar uma ação padrão ou de movimento adicional. Além disso, ele pode sacar ou guardar armas como uma ação livre."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 2,
+      "int": 0,
+      "sab": 3,
+      "car": 1
+    },
+    "pericias": "Diplomacia +11, Guerra +8, Intimidação +9, Intuição +13, Nobreza +8",
+    "equipamento": "Armadura completa delicada, katana",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 122,
+    "nivel": 1
+  },
+  {
+    "nome": "Darkazimm, o Dabbus Aprisionado",
+    "nd": "12",
+    "tipo": "Espírito (gênio) Enorme",
+    "pagina": 125,
+    "iniciativa": 16,
+    "percepcao": 10,
+    "sentidos": "visão no escuro",
+    "defesa": 41,
+    "fort": 22,
+    "ref": 10,
+    "von": 26,
+    "defesas": "imunidade a encantamento, necromancia e trevas, redução de dano 10, resistência a magia arcana +10",
+    "pv": 420,
+    "pvTexto": "420",
+    "pm": 82,
+    "deslocamento": "voo 15m (10q)",
+    "corpoACorpo": "Cimitarra x2 +32 (3d10+20, 18, mais 2d8 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Conduta de Darkazimm",
+        "acao": null,
+        "texto": "Darkazimm só faz pactos com devotos de Tenebra, Sszzaas, Megalokk, Ragnar ou criaturas que se demonstrem verdadeiramente más e crueis. Além disso, como parte da sua natureza ardilosa, ele aceita servir a quem possa manipular para concluir seus objetivos."
+      },
+      {
+        "nome": "Corpo de Trevas",
+        "acao": null,
+        "texto": "Darkazimm sofre dano por efeitos mágicos de cura de luz e recupera PV com dano de trevas."
+      },
+      {
+        "nome": "“Cuidado com o que deseja…”",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando uma criatura a até 30m de Darkazimm lança uma magia, ele altera um ou mais alvos da magia ou a área afetada por ela (Von CD 35 evita)."
+      },
+      {
+        "nome": "Devorar Magia",
+        "acao": null,
+        "texto": "Se Darkazimm passar num teste de resistência contra uma magia que o tem como alvo, ele não sofre efeito nenhum e recupera uma quantidade de PM igual aos que foram gastos naquela magia."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Darkazimm muda a execução desta ação para livre."
+      },
+      {
+        "nome": "Ódio Ancestral",
+        "acao": null,
+        "texto": "Quando Darkazimm reduz os PV de um inimigo a 0 ou menos, ele recupera metade do dano que causou a este inimigo."
+      },
+      {
+        "nome": "Poderes Cósmicos Fenomenais",
+        "acao": "Completa",
+        "texto": "Darkazimm estabelece um pacto com uma criatura inteligente (Int –3 ou maior) voluntária a até 30m, que se torna seu amo. Esse pacto concede ao amo a capacidade de realizar um único pedido (como o efeito básico da magia Desejo) e dura até que o desejo seja atendido ou até que Darkazimm gaste uma ação completa para encerrá-lo."
+      },
+      {
+        "nome": "Dentro de Uma Lampadazinha",
+        "acao": null,
+        "texto": "Enquanto Darkazimm estiver envolvido em um pacto e estiver a até 30m de seu amo, o custo de suas habilidades mágicas é reduzido em –1 PM."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um feiticeiro de 12º nível (CD 35). Além das magias listadas, ele pode lançar qualquer magia de necromancia, arcana ou divina, de até 4º círculo. • Amedrontar (Padrão, 10 PM) Criaturas à escolha de Darkazimm em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Vontade reduz para abalada por 1d4 rodadas). • Toque Vampírico (Padrão, 10 PM) Darkazimm faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 12d6 pontos de dano de trevas e recupera pontos de vida em valor igual à metade desse dano de trevas. • Velocidade (Padrão, 3 PM, sustentada) Darkazimm pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias. • Vitalidade Fantasma (Padrão, 11 PM) Criaturas em um raio de 6m ao redor de Darkazimm sofrem 6d10 pontos de dano de trevas, e ele recebe PV temporários iguais ao dano total causado (Fort reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 4,
+      "con": 4,
+      "int": 5,
+      "sab": 0,
+      "car": 10
+    },
+    "pericias": "Conhecimento +15, Enganação +20, Intuição +10, Misticismo +15",
+    "equipamento": "Braceletes de ouro, cimitarra tumular macabra certeira",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 129,
+    "nivel": 1
+  },
+  {
+    "nome": "Katharmeks",
+    "nd": "10",
+    "tipo": "Monstro Médio",
+    "pagina": 125,
+    "iniciativa": 13,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 32,
+    "fort": 9,
+    "ref": 22,
+    "von": 17,
+    "defesas": "redução de ácido, eletricidade, fogo e frio 15, vulnerabilidade a dano em área",
+    "pv": 260,
+    "pvTexto": "260",
+    "pm": 75,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ajuntamento Escamoso",
+        "acao": null,
+        "texto": "Os Katharmeks contam como Pequenos para efeitos dos espaços por onde podem passar e, quando fazem um teste de resistência contra um efeito que afeta apenas uma criatura e não causa dano, rolam dois dados e usam o melhor resultado."
+      },
+      {
+        "nome": "Chusma Dracônica",
+        "acao": "Movimento",
+        "texto": "Os Katharmeks se revezam para lançar magias. Escolha entre ácido, fogo, frio e eletricidade. Criaturas que falham nos testes de resistência das magias do tipo escolhido sofrem um efeito adicional por 1d6 rodadas. Ácido: vulnerável (cumulativo); eletricidade: paralisado; fogo: em chamas (cumulativo); frio: lento. Os Katharmeks não podem escolher o mesmo elemento duas vezes seguidas."
+      },
+      {
+        "nome": "Dupla Mágica",
+        "acao": "Livre, 4 PM",
+        "texto": "Uma vez por rodada, quando lançam uma magia, os Katharmeks podem lançar outra magia de elemento diferente como ação livre. Essa magia recebe o efeito do elemento correspondente de Chusma Dracônica."
+      },
+      {
+        "nome": "Escudo Mágico",
+        "acao": null,
+        "texto": "Quando lançam uma magia, os Katharmeks recebe um bônus na Defesa igual ao círculo da magia lançada até o início do próximo turno deles. e Magias Como um feiticeiro de 10º nível (CD 32). • Bola de Fogo (Padrão, 5 PM) Os Katharmeks causam 8d6+10 pontos de dano de fogo em todas as criaturas e objetos livres em uma esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 4 PM) Quando sofrem dano, os Katharmeks recebem redução de dano 30 contra este dano. • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Conjurar Monstro (Completa, 7 PM, sustentada) Os Katharmeks conjuram uma criatura Grande em um espaço desocupado em alcance curto. É uma criatura com Defesa 28, imune a efeitos que pedem testes de Fortitude ou Vontade, tem For 7, Des 2, 105 PV, deslocamento 12m e pode fazer uma ação de movimento por rodada. Os Katharmeks Desafio de Wynna Katharmeks em Candeh’ssa Caso tenham sido poupados pelos aventureiros e convencidos a deixar a masmorra — com um teste estendido de Diplomacia (CD 25, três sucessos) — os Katharmeks se mudam para Candeh’ssa. Ali, seu conhecimento sobre magias e pergaminhos permite que sejam aceitos, ainda que com certa relutância, na Biblioteca da cidade. Ainda que dividida entre encontrar seu lugar de fato na cidade e prosseguir com seus estudos arcanos, a barulhenta chusma de kobolds não desistiu de resgatar as almas de seus amigos. Biblioteca (p. 29). Livros, pergaminhos, magia arcana, besouros, roupas remendadas. Crânios, copos trincados, necromancia, penas totalmente brancas. Última Demanda. Os estudos dos Katharmeks os levaram a acreditar que a chave para resgatar os espíritos de seus amigos reside em algum lugar no Desafio de Thyatis. Isso é uma missão de ritual (Misticismo) que deve ser realizada especificamente nessa masmorra."
+      },
+      {
+        "nome": "Benefícios de Afinidade Sensibilidade a Luz",
+        "acao": null,
+        "texto": "Quando expostos à luz do sol ou similar, Cordial (1 a 3 PA). Uma vez por estada em Cande’ssha, você recebe um pergaminho de uma magia arcana de 1º círculo a sua escolha. Leal (4 a 6 PA). Como acima, mas o pergaminho pode conter magias arcanas de até 2º círculo. Íntimo (7 PA). Quando lança uma magia de um pergaminho arcano, você recebe +2 PM para gastar em aprimoramentos. podem gastar uma ação padrão para que ele se desloque o dobro na rodada, ou cause 4d6+10 pontos de dano de impacto em uma criatura adjacente. • Flecha Ácida (Padrão, 5 PM) Uma criatura ou objeto em alcance médio sofre 5d6+10 pontos de dano de ácido e fica coberta por muco corrosivo por 2 rodadas, sofrendo 3d6 pontos de dano de ácido por rodada (Ref reduz à metade e evita o muco corrosivo). • Relâmpago (Padrão, 5 PM) Os Katharmeks causam 8d6 pontos de dano de eletricidade em todas as criaturas em uma linha de 30m (Ref reduz à metade). • Sopro das Uivantes (Padrão, 6 PM) Criaturas em um cone de 9m sofrem 8d6+10 pontos de dano de frio e, se Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). os Katharmeks ficam ofuscados."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 4,
+      "con": 2,
+      "int": 3,
+      "sab": -2,
+      "car": 7
+    },
+    "pericias": "Conhecimento +13, Furtividade +13, Investigação +12, Misticismo +19, Sobrevivência +9",
+    "equipamento": "Coleção de livros (Conhecimento), robe místico aprimorado, símbolo sagrado de Wynna",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 129,
+    "nivel": 1
+  },
+  {
+    "nome": "Qareen Tecelão de Desejos",
+    "nd": "11",
+    "tipo": "Humanoide (qareen da terra) Médio",
+    "pagina": 126,
+    "iniciativa": 12,
+    "percepcao": 9,
+    "sentidos": "",
+    "defesa": 38,
+    "fort": 11,
+    "ref": 24,
+    "von": 18,
+    "defesas": "resistência a magia +2, redução de ácido 10, redução de dano 5",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 88,
+    "deslocamento": "9m (4q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Desejos",
+        "acao": null,
+        "texto": "Se o qareen tecelão de desejos lançar uma magia que alguém tenha pedido desde seu último turno, o custo da magia diminui em –1 PM. Fazer um desejo ao qareen é uma ação livre."
+      },
+      {
+        "nome": "Deturpar Desejos",
+        "acao": "Reação",
+        "texto": "Toda vez que uma criatura a até 30m do qareen falha em um teste de perícia, o qareen recebe 5 PV temporários cumulativos. Se o teste estava relacionado a uma habilidade com custo em PM (como um teste de Vontade para se concentrar em uma magia ou um teste de ataque de um Golpe Pessoal), o qareen recebe também uma quantidade de PM temporários cumulativos igual ao custo pago."
+      },
+      {
+        "nome": "Escudo Mágico",
+        "acao": null,
+        "texto": "Quando lança uma magia, o qareen recebe um bônus na Defesa igual ao círculo da magia lançada até o início do próximo turno deles. e"
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, o qareen muda a execução dela para livre."
+      },
+      {
+        "nome": "Raio Corrosivo",
+        "acao": "Padrão, 1 PM",
+        "texto": "O qareen dispara um raio em uma criatura em alcance médio. A vítima sofre 3d12 pontos de dano de ácido e fica coberta em muco por 1d4 rodadas; enquanto estiver coberta ela sofre –2 em testes de resistência contra magia (Von CD 33 reduz à metade e evita o muco). e Magias Como um feiticeiro de 11º nível (CD 33). • Campo de Força (Reação, 4 PM) Quando sofre dano, o qareen recebe RD 30 contra esse dano. • Dissipar Magia (Padrão, 3 PM) O qareen escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Relâmpago (Padrão, 11 PM) O qareen causa 14d6 pontos de dano de eletricidade em todas as criaturas em uma linha de 30m (Ref reduz à metade)."
+      },
+      {
+        "nome": "20 Desafios",
+        "acao": null,
+        "texto": "• Seta Infalível de Talude (Padrão, 7 PM) O qareen projeta 5 lanças de energia distribuídas em até 5 criaturas em alcance médio. Cada lança causa 1d8+1 pontos de dano de essência."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 2,
+      "int": 3,
+      "sab": 0,
+      "car": 6
+    },
+    "pericias": "Conhecimento +12, Diplomacia +15, Intuição +9, Misticismo +14, Sobrevivência +9",
+    "equipamento": "Símbolo sagrado de Wynna",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 130,
+    "nivel": 1
+  },
+  {
+    "nome": "Coriphena",
+    "nd": "13",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 132,
+    "iniciativa": 14,
+    "percepcao": 19,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 40,
+    "fort": 24,
+    "ref": 17,
+    "von": 20,
+    "defesas": "evasão aprimorada, imunidade a ácido, redução de dano 25, resistência +4, vulnerabilidade a eletricidade",
+    "pv": 1044,
+    "pvTexto": "1044",
+    "pm": 107,
+    "deslocamento": "12m (8q), natação 24m (16q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +33 (3d12+25, 18) e duas garras +33 (2d12+25, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 32 evita."
+      },
+      {
+        "nome": "Esmiuçar a Alma",
+        "acao": null,
+        "texto": "Quando uma criatura fica abalada por Coriphena, ele enxerga seus segredos mais profundos. Além de obter quaisquer informações que o mestre julgue adequadas, até o fim da cena Coriphena recebe +2 em testes de perícia contra aquela criatura e passa automa- ticamente em testes de Intuição contra ela."
+      },
+      {
+        "nome": "Guelras Místicas",
+        "acao": null,
+        "texto": "Enquanto estiver submersa, Coriphena recupera 3 PM no início de cada um dos seus turnos."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quan- do lança uma magia com execução de ação completa ou menor, Coriphena muda a execução para livre."
+      },
+      {
+        "nome": "Profunda Paixão",
+        "acao": null,
+        "texto": "Quando faz um teste de uma perícia baseada em Carisma, Coriphena pode rolar dois dados e escolher o melhor."
+      },
+      {
+        "nome": "Senhora da Voragem",
+        "acao": null,
+        "texto": "A câmara de Coriphena tem um re- demoinho que ocupa uma área de 3m de lado no centro. No final de cada rodada, cada personagem deve passar em um teste de Atletismo ou Reflexos (CD 25) ou é puxado 9m na direção do redemoinho. Um personagem que seja puxado para dentro do redemoinho fica agarrado por ele e sofre 6d6 pontos de dano de impacto no fim de cada rodada. Um personagem agarrado dessa forma pode gastar uma ação padrão e fazer um teste de Atletismo (CD 30) para se soltar."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Uma nuvem de ácido cobre um cubo de 9m de lado por duas rodadas. Criaturas que começam 20 Desafios o turno na área sofrem 12d6 pontos de dano de ácido e ficam vulneráveis por 1d4 rodadas (Fort CD 35 reduz o dano à metade e evita a condição). Recarga (movimento)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "como um conjurador de 13º nível (CD 37). • Campo de Força (Reação, 7 PM) Quando sofre dano, Cori- phena recebe redução de dano 50 contra esse dano. • Compreensão (Padrão, 4 PM) Coriphena vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula). • Dissipar Magia (Padrão, 3 PM) Coriphena escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. • Enfeitiçar (Padrão, 6 PM) Um espírito, humanoide ou mons- tro em alcance curto fica enfeitiçado (Von evita). • Velocidade (Padrão, 3 PM, sustentada) Coriphena pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 1,
+      "con": 10,
+      "int": 6,
+      "sab": 6,
+      "car": 8
+    },
+    "pericias": "Atletismo +25, Diplomacia +22, Enganação +22, Intimidação +22, Intuição +20, Misticismo +22",
+    "equipamento": "",
+    "tesouro": "Dobro e 4 peças de couro de dragão (CD 28 para extrair; veja Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 136,
+    "nivel": 1
+  },
+  {
+    "nome": "Elfo-do-mar Bárbaro",
+    "nd": "10",
+    "tipo": "Humanoide (elfo-do-mar) Médio",
+    "pagina": 132,
+    "iniciativa": 11,
+    "percepcao": 11,
+    "sentidos": "percepção às cegas (apenas embaixo d’água), visão na penumbra",
+    "defesa": 34,
+    "fort": 22,
+    "ref": 11,
+    "von": 18,
+    "defesas": "resistência a magia +5",
+    "pv": 400,
+    "pvTexto": "400",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 9m (6q)",
+    "corpoACorpo": "Tridente x2 +29 (1d12+20, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Fúria dos Mares",
+        "acao": null,
+        "texto": "Uma vez por cena, o elfo-do-mar bárbaro entra em fúria. Ele recebe +4 em testes de ataque e pode fazer um ataque extra por rodada. Nesse estado não pode fazer nenhuma ação que exige calma e concentração (como usar Furtividade). A fúria termina se, ao fim da rodada, ele não ataca nem recebe um efeito hostil."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 4,
+      "int": -1,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Atletismo +13, Furtividade +11 (+13 embaixo d’água), Sobrevivência +12 (+14 embaixo d’água)",
+    "equipamento": "Tridente",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 136,
+    "nivel": 1
+  },
+  {
+    "nome": "Elfo-do-mar Caçador",
+    "nd": "8",
+    "tipo": "Humanoide (elfo-do-mar) Médio",
+    "pagina": 132,
+    "iniciativa": 9,
+    "percepcao": 11,
+    "sentidos": "percepção às cegas (apenas embaixo d’água), visão na penumbra",
+    "defesa": 30,
+    "fort": 16,
+    "ref": 20,
+    "von": 10,
+    "defesas": "",
+    "pv": 90,
+    "pvTexto": "90",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 9m (6q)",
+    "corpoACorpo": "Tridente x2 +28 (1d10+15, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Emboscar",
+        "acao": null,
+        "texto": "O elfo-do-mar caçador pode executar uma ação padrão adicional em seu primeiro turno de combate."
+      },
+      {
+        "nome": "Marca da Presa",
+        "acao": "Movimento",
+        "texto": "O elfo-do-mar analisa uma criatura em alcance curto. Até o fim da cena, ele recebe +1d12 em rolagens de dano contra essa criatura (esse bônus é dobrado contra sereias)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 3,
+      "int": -1,
+      "sab": 3,
+      "car": 1
+    },
+    "pericias": "Acrobacia +12, Atletismo +12, Furtividade+9 (+11 embaixo d’água), Sobrevivência +11 (+13 embaixo d’água)",
+    "equipamento": "Tridente",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 136,
+    "nivel": 1
+  },
+  {
+    "nome": "Sereia Feiticeira",
+    "nd": "11",
+    "tipo": "Humanoide (sereia) Médio",
+    "pagina": 133,
+    "iniciativa": 12,
+    "percepcao": 10,
+    "sentidos": "visão na penumbra",
+    "defesa": 38,
+    "fort": 10,
+    "ref": 18,
+    "von": 24,
+    "defesas": "",
+    "pv": 275,
+    "pvTexto": "275",
+    "pm": 73,
+    "deslocamento": "9m (6q), natação 9m (6q)",
+    "corpoACorpo": "Lança +30 (1d6+5, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Escudo Hídrico",
+        "acao": "Reação, 1 PM",
+        "texto": "Quando sofre dano de corte, impacto, perfuração ou fogo enquanto está submersa, a sereia feiticeira reduz esse dano à metade. Magia Acelerada (Livre, +4 PM) Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, a sereia muda sua execução para livre."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma feiticeira feérica de 11º nível (CD 35; (–1 no custo e +2 na CD de encantamento* e ilusão*). • Adaga Mental* (Padrão, 6 PM) Uma criatura em alcance curto sofre 6d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Comando* (Padrão, 2 PM) No início do seu próximo turno, três criaturas em alcance curto ficam pasmas por 1 rodada (Von evita). Este efeito só pode ser usado uma vez por cena contra uma mesma criatura. • Despedaçar (Padrão, 7 PM) Um alvo em alcance curto sofre 4d8+8 pontos de dano de impacto se for uma criatura (o dobro sem aplicar RD sendo um construto ou objeto mundano Pequeno), e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena. • Sono* (Padrão, 5 PM) Todas criaturas em alcance curto ficam exaustas por 1d4+1 rodadas (Von reduz para fatigado por 1d4 rodadas)."
+      },
+      {
+        "nome": "Linhagem Feérica Superior",
+        "acao": null,
+        "texto": "Se uma criatura passar no teste de resistência contra uma magia de encantamento ou ilusão lançada pela sereia, a sereia fica alquebrada até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 2,
+      "int": 1,
+      "sab": 1,
+      "car": 7
+    },
+    "pericias": "Conhecimento+12, Enganação +18, Misticismo +12",
+    "equipamento": "Bolsa de pó (já contabilizada), lança, veste de seda",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 137,
+    "nivel": 1
+  },
+  {
+    "nome": "Gizzehi de Bronze",
+    "nd": "12",
+    "tipo": "Espírito (gênio) Médio",
+    "pagina": 138,
+    "iniciativa": 13,
+    "percepcao": 12,
+    "sentidos": "visão no escuro",
+    "defesa": 39,
+    "fort": 11,
+    "ref": 27,
+    "von": 19,
+    "defesas": "imunidade a encantamento e fogo.",
+    "pv": 412,
+    "pvTexto": "412",
+    "pm": 85,
+    "deslocamento": "Voo 12m (8q)",
+    "corpoACorpo": "Pancada +27 (1d3+3 mais 8d6 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Conduta Gizzehi",
+        "acao": null,
+        "texto": "Sempre que atende um desejo, a gizzehi de bronze amaldiçoa seu amo de alguma forma relacionada à natureza do desejo (um amo que peça para se tornar mais forte pode adquirir características animalescas, por exemplo). Além disso, a gizzehi nunca firma mais de um pacto com o mesmo amo."
+      },
+      {
+        "nome": "Poderes Cósmicos Fenomenais",
+        "acao": "Completa",
+        "texto": "A gizzehi estabelece um pacto com uma criatura inteligente (Int –3 ou maior) voluntária a até 30m, que se torna seu amo. Esse pacto concede ao amo a capacidade de realizar até três pedidos (como o efeito básico da magia Desejo) e dura até que os três desejos sejam atendidos ou até que a gizzehi gaste uma ação completa para encerrá-lo."
+      },
+      {
+        "nome": "Dentro de Uma Lampadazinha",
+        "acao": null,
+        "texto": "Enquanto a gizzehi estiver envolvida em um pacto e estiver a até 30m de seu amo, o custo de suas habilidades mágicas é reduzido em –1 PM."
+      },
+      {
+        "nome": "Serva dos Deuses",
+        "acao": null,
+        "texto": "A gizzehi pode lançar a magia Viagem Planar, uma vez por dia, sem gastar PM. Entretanto, ela não pode sair da masmorra com esta magia."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma conjuradora de 15º nível (CD 35, limite de PM 15). • Açoite Flamejante (Movimento, 7 PM, sustentada) A gizzehi faz surgir um açoite de fogo em suas mãos. Pode gastar uma ação padrão para açoitar uma criatura em alcance curto, que sofre 6d8 pontos de dano de fogo, fica em chamas, e enredada enquanto estiver em chamas (Ref reduz à metade e evita as condições). • Coluna de Chamas (Padrão, 13 PM) Um cilindro de fogo com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 13d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área (Ref reduz à metade). • Controlar Fogo (Padrão, 3 PM) A gizzehi cria, molda, move ou extingue chamas e emanações de calor em alcance médio (veja Tormenta20, p. 187). • Explosão Caleidoscópica (Padrão, 10 PM) Criaturas em um raio de 6m em alcance curto ficam atordoadas por 1 rodada e enjoadas por 1d4 rodadas (Fort muda para desprevenido e enjoado por 1 rodada). Uma criatura só pode ser atordoada por esta magia uma vez por cena. Criaturas com menos de 10 níveis sofrem efeitos variados (Tormenta20, p. 193)."
+      },
+      {
+        "nome": "20 Desafios",
+        "acao": null,
+        "texto": "• Marca da Obediência (Padrão, 6 PM) A gizzehi ordena que uma criatura adjacente não a ataque, ou seus aliados, até o fim da cena (Von evita). A criatura pode repetir o teste de Vontade em cada um de seus turnos subsequentes mas, se falhar, sofre 3d6 pontos de dano psíquico."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 3,
+      "con": 2,
+      "int": 2,
+      "sab": 1,
+      "car": 7
+    },
+    "pericias": "Diplomacia +19, Enganação +22",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 142,
+    "nivel": 1
+  },
+  {
+    "nome": "Pirohidra",
+    "nd": "12",
+    "tipo": "Monstro Enorme",
+    "pagina": 139,
+    "iniciativa": 9,
+    "percepcao": 9,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 43,
+    "fort": 206,
+    "ref": 26,
+    "von": 12,
+    "defesas": "cura acelerada 100, imunidade a fogo, vulnerabilidade a frio",
+    "pv": 600,
+    "pvTexto": "600",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cinco mordidas +36 (3d6+16 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Apagar Cabeças",
+        "acao": null,
+        "texto": "As cabeças da pirohidra são seu ponto fraco, sendo possível atacá-las diretamente. Atacar uma cabeça impõe uma penalidade de –2 no teste de ataque. Se o ataque acerta e causa pelo menos 25 pontos de dano de impacto, a cabeça é decepada e a pirohidra perde um ataque de mordida. Entretanto, 1d4 rodadas depois, duas novas cabeças nascem em seu lugar (até o limite de dez cabeças). Para impedir o nascimento de novas cabeças é necessário congelar o pescoço. Isso exige 25 pontos de dano de frio ou essência na pirohidra. Se todas as cabeças da pirohidra são decepadas e todos seus pescoços são congelados, ela morre."
+      },
+      {
+        "nome": "Cuspe Flamejante",
+        "acao": "Padrão",
+        "texto": "Para cada cabeça que tiver, a pirohidra dispara uma esfera de chamas que explode em um raio de 3m em alcance médio. Criaturas na área de cada esfera sofrem 6d6 pontos de dano de fogo (Ref CD 33 reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 0,
+      "con": 10,
+      "int": -4,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 143,
+    "nivel": 1
+  },
+  {
+    "nome": "Reyjane, a Fênix Guardiã",
+    "nd": "14",
+    "tipo": "Espírito Enorme",
+    "pagina": 139,
+    "iniciativa": 16,
+    "percepcao": 16,
+    "sentidos": "visão no escuro",
+    "defesa": 45,
+    "fort": 18,
+    "ref": 24,
+    "von": 22,
+    "defesas": "evasão, redução de dano 10/trevas, imunidade a doenças, fogo e medo.",
+    "pv": 690,
+    "pvTexto": "690",
+    "pm": 0,
+    "deslocamento": "6m (4q), voo 18m (12q)",
+    "corpoACorpo": "Mordida +38 (4d10+30 mais 6d6 fogo) e duas garras +38 (4d8+30).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Armas Abençoadas",
+        "acao": null,
+        "texto": "As armas naturais de Reyjane são consideradas mágicas e sagradas; elas causam +2d8 pontos de dano contra devotos de deuses que canalizam apenas energia negativa e criaturas malignas (a critério do mestre)."
+      },
+      {
+        "nome": "Telepatia Inata",
+        "acao": null,
+        "texto": "Reyjane pode se comunicar telepaticamente com qualquer criatura a até 9m de distância."
+      },
+      {
+        "nome": "Visão Flamejante",
+        "acao": null,
+        "texto": "Reyjane está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis. e"
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 5,
+      "con": 3,
+      "int": 2,
+      "sab": 3,
+      "car": 5
+    },
+    "pericias": "Conhecimento +13, Diplomacia +16, Intuição +14, Misticismo +13, Religião +14",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 143,
+    "nivel": 1
+  },
+  {
+    "nome": "Kuroryuh",
+    "nd": "13",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 144,
+    "iniciativa": 18,
+    "percepcao": 17,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 41,
+    "fort": 24,
+    "ref": 18,
+    "von": 20,
+    "defesas": "evasão aprimorada, imunidade a veneno, redução de dano 10, resistência +3, vulnerabilidade a psíquico",
+    "pv": 480,
+    "pvTexto": "480",
+    "pm": 107,
+    "deslocamento": "12m (8q), natação 24m (16q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +34 (3d12+25, 18), duas garras +33 (2d12+25, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 33 evita."
+      },
+      {
+        "nome": "Falso Amigo",
+        "acao": null,
+        "texto": "Magivocador mestre (veja Ameaças de Arton, página 327)."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Kuroryuh muda a execução dela para livre."
+      },
+      {
+        "nome": "Magia Traiçoeira",
+        "acao": null,
+        "texto": "Quando lança uma magia, Kuroryuh não precisa gesticular ou falar, e pode lançar a magia com as mãos presas, amordaçado etc. Perceber que ele lançou uma magia exige passar em um teste de Misticismo (CD 35). Uma criatura que não perceba que ele está lançando uma magia sofre –2 em seu teste de resistência contra ela."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em uma linha de 18m perdem 7d12 PV e ficam envenenadas por 1d4 rodadas (perde 3d12 PV por rodada; For CD 35 reduz à metade e evita a condição). Recarga (movimento). Veneno."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "como um conjurador de 13º nível (CD 35). • Dissipar Magia (Padrão, 3 PM) Kuroryuh escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo com CD menor que o resultado do teste são dissipadas. • Enfeitiçar (Padrão, 6 PM) Um espírito, humanoide ou monstro em alcance curto fica enfeitiçado (Vontade evita). • Imobilizar (Padrão, 6 PM) Um humanoide ou animal em alcance curto fica paralisado (Von reduz para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Ao passar, se liberta do efeito. • Velocidade (Padrão, 3 PM, sustentada) Kuroryuh pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 1,
+      "con": 5,
+      "int": 7,
+      "sab": 6,
+      "car": 8
+    },
+    "pericias": "Diplomacia +20, Enganação +20, Intimidação +20, Intuição +23, Misticismo +19",
+    "equipamento": "",
+    "tesouro": "Dobro e 4 peças de couro de dragão (CD 28 para extrair; veja Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 148,
+    "nivel": 1
+  },
+  {
+    "nome": "Nagah Adoradora",
+    "nd": "10",
+    "tipo": "Humanoide (nagah) Médio",
+    "pagina": 144,
+    "iniciativa": 12,
+    "percepcao": 11,
+    "sentidos": "visão na penumbra",
+    "defesa": 34,
+    "fort": 10,
+    "ref": 22,
+    "von": 16,
+    "defesas": "evasão, resistência a veneno +5",
+    "pv": 95,
+    "pvTexto": "95",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga 2x +34 (1d6+14, 18, mais veneno) e cauda +34 (1d6+15).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar aprimorado",
+        "acao": "Livre",
+        "texto": "Cauda (teste +34)."
+      },
+      {
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, a nagah causa 2d6+15 pontos de dano de impacto na criatura que estiver agarrando com sua cauda."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha potente (2d12 pontos de vida por rodada durante 3 rodadas, Fort CD 30 reduz para 1 rodada)."
+      },
+      {
+        "nome": "Fraquezas Ofídicas",
+        "acao": null,
+        "texto": "A nagah sofre 1 ponto de dano adicional para cada dado de dano de frio e –5 em testes de resistência contra Músicas de bardo."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 2,
+      "int": 0,
+      "sab": 2,
+      "car": 1
+    },
+    "pericias": "Enganação +14, Furtividade +14, Sobrevivência +11",
+    "equipamento": "Adaga",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 148,
+    "nivel": 1
+  },
+  {
+    "nome": "Candidato do Torneio",
+    "nd": "12",
+    "tipo": "Humanoide Médio",
+    "pagina": 150,
+    "iniciativa": 12,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 42,
+    "fort": 25,
+    "ref": 20,
+    "von": 13,
+    "defesas": "imunidade a medo",
+    "pv": 120,
+    "pvTexto": "120",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "ou À Distância Excelência Marcial +37.",
+    "aDistancia": "para criaturas caídas ou engajadas em combate corpo a corpo. • Duas armas (machado de batalha x2, 2d8+20, x3) Se o candidato acerta os dois ataques na mesma criatura no mesmo turno, causa mais +2d8+10 pontos de dano. • Duas mãos (marreta, 4d12+50) Quando acerta um ataque, o candidato pode usar a manobra derrubar como ação livre (teste +39). • Uma arma (espada longa, 2d8+62, 19) Uma vez por rodada, quando é alvo de um ataque corpo a corpo, o candidato pode fazer um teste de ataque e reduzir o resultado deste teste do dano sofrido.",
+    "habilidades": [
+      {
+        "nome": "Excelência Marcial",
+        "acao": null,
+        "texto": "Cada candidato do Torneio possui uma das habilidades a seguir. • Arma longa (alabarda 4d10+55, x3) Quando um inimigo entra ou sai por conta própria de seu alcance pessoal, o candidato pode fazer um ataque contra ele. • Disparo (arco curto 6d6+45, x3) Ignora penalidades de"
+      },
+      {
+        "nome": "Investida Implacável",
+        "acao": null,
+        "texto": "Quando faz uma investida, o candidato causa +6d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro de seu deslocamento."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 3,
+      "int": 1,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Atletismo +17, Guerra +13, Intimidação +12",
+    "equipamento": "Arma (indicada por Excelência Marcial) pungente, meia armadura selada",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 154,
+    "nivel": 1
+  },
+  {
+    "nome": "Harkash",
+    "nd": "16",
+    "tipo": "Espírito (abissal) Médio",
+    "pagina": 150,
+    "iniciativa": 19,
+    "percepcao": 16,
+    "sentidos": "visão no escuro",
+    "defesa": 50,
+    "fort": 28,
+    "ref": 15,
+    "von": 22,
+    "defesas": "imunidade a fogo e medo, redução de dano 20/luz",
+    "pv": 800,
+    "pvTexto": "800",
+    "pm": 0,
+    "deslocamento": "9m (6q), Voo 12m (8q)",
+    "corpoACorpo": "Alfange x2 +47 (3d6+45, 18) e cauda +47 (2d6+32).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura de Medo",
+        "acao": null,
+        "texto": "Harkash emana uma aura de medo de 9m de raio. Todos os inimigos que terminam seus turnos na área da aura ficam abalados (Von CD 42 evita e a criatura fica imune a esta habilidade por um dia)."
+      },
+      {
+        "nome": "Ferimento Abissal",
+        "acao": null,
+        "texto": "Uma criatura atingida pela cauda de Harkash sofre um ferimento profundo e profano. No fim de cada um dos seus turnos, a criatura perde 1d6 PV. Enquanto estiver com este ferimento, a criatura recupera apenas metade da vida por habilidades de cura. Um teste de Cura (CD 31) ou recuperar todos os PV remove o ferimento."
+      },
+      {
+        "nome": "Impacto Fulminante",
+        "acao": "Livre",
+        "texto": "Quando acerta os ataques de alfange e cauda na mesma criatura na mesma rodada, ela fica atordoada (Fortitude CD 42 evita)."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em uma esfera de 9m em alcance curto sofrem 12d12 pontos de dano de fogo e ficam em chamas (Ref CD 42 reduz à metade e evita a condição). Recarga (movimento)."
+      },
+      {
+        "nome": "Talho Persistente",
+        "acao": null,
+        "texto": "Uma criatura atingida pelo alfange de Harkash fica sangrando."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 7,
+      "con": 7,
+      "int": 2,
+      "sab": 4,
+      "car": 6
+    },
+    "pericias": "Atletismo +24, Intimidação +20",
+    "equipamento": "Alfange aumentado pungente atroz sanguinário de adamante",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 154,
+    "nivel": 1
+  },
+  {
+    "nome": "Turukuto desu, guardião de keenn",
+    "nd": "18",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 150,
+    "iniciativa": 15,
+    "percepcao": 18,
+    "sentidos": "",
+    "defesa": 53,
+    "fort": 30,
+    "ref": 16,
+    "von": 24,
+    "defesas": "imunidade a medo, maior que a morte, redução de dano 20",
+    "pv": 1600,
+    "pvTexto": "1600",
+    "pm": 104,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de batalha +46 (5d8+35, 19/x4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Armaria Destrutiva",
+        "acao": null,
+        "texto": "O aposento de Turukuto está lotado de armas e instrumentos de forja que dificutam o combate contra ele. Sempre que um personagem erra um ataque por 5 ou mais, ou falha em um teste de Acrobacia, Atletismo ou Reflexos, sofre 4d8 pontos de dano de corte. Além disso, o lugar armazena diversas gemas mágicas, incrustadas nas paredes, que só podem ser removidas por Turukuto. Ele pode gastar uma ação de movimento para pegar uma dessas gemas e colocar em seu machado; cada gema permite que ele faça um ataque adicional a cada ação agredir e fornece um benefício específico. O machado começa com uma gema (a sua escolha) e pode ter até três gemas. Um personagem pode roubar uma das gemas do machado com uma manobra desarmar. Alternativamente, um personagem com o poder Mãos Rápidas (ou semelhante) pode usá-lo para fazer um teste de Ladinagem para punga (CD 35). Se passar, remove uma das gemas do machado. Cada gema tem 200 PV, RD 70 e imunidade a ácido. • Ametista Ardilosa Quando faz um acerto crítico, Turukuto ganha camuflagem total por uma rodada. • Citrino Fantasma Quando a gema é instalada, surge uma cópia de Turukuto. Uma vez por rodada, quando Turukuto faz um ataque, a cópia faz um único ataque em outra 20 Desafios criatura em alcance curto, usando os mesmos resultados de ataque e dano do ataque original. A cópia desaparece quando a gema é removida. • Jaspe Furioso Quando faz um acerto crítico, Turukuto recebe 30 PV temporários. • Rubi Verdugo Uma vez por rodada, quando faz um ataque, Turukuto ignora a redução de dano e quaisquer outras imunidades do alvo. • Rutilo Atordoante Quando Turukuto acerta um ataque com arma, o alvo fica atordoado (Fort 42 evita; uma criatura só pode ser atordoada por esta habilidade uma vez por cena). • Safira Fulgaz Quando faz um acerto crítico, Turukuto pode fazer uma ação de movimento adicional, mas apenas para se mover."
+      },
+      {
+        "nome": "Celeridade Transcendente",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando faz um acerto crítico, Turukuto pode fazer um ataque adicional contra outra criatura. e"
+      },
+      {
+        "nome": "Prece de Combate",
+        "acao": "Livre, +2 PM",
+        "texto": "Quando lança uma magia divina com tempo de conjuração de uma ação padrão em si mesmo, Turukuto pode lançá-la como uma ação de movimento."
+      },
+      {
+        "nome": "Sede de Batalha",
+        "acao": null,
+        "texto": "Se estiver em combate, Turukuto ganha 1 PM temporário no início de cada um de seus turnos. A cada cena, ele pode ganhar no máximo 18 PM."
+      },
+      {
+        "nome": "Veterano de Guerra",
+        "acao": null,
+        "texto": "Sempre que Turukuto faz um teste de ataque, ele rola dois dados e escolhe o melhor resultado."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Keenn de 10º nível (CD 42, limite de PM 10). • Arma Mágica (Padrão, 8 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano e +2d6 pontos de dano de fogo. • Dissipar Magia (Padrão, 3 PM) Turukuto escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo com CD igual ou menor que o resultado do teste são dissipadas. • Escudo da Fé (Reação, 8 PM) Quando uma criatura em alcance curto sofre sofre um ataque, ela recebe camuflagem leve contra ataques à distância e +5 na Defesa por 1 turno. • Infligir Ferimentos (Padrão, 10 PM) Como parte da execução da magia, Turukuto faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 5d8+5 pontos de dano de trevas e deixa o alvo fraco até o fim da cena. • Oração (Padrão, 5 PM, sustentada) Turukuto e seus aliados em alcance curto recebem +3 em testes de perícia e rolagens de dano, e todos os inimigos em alcance curto recebem –3 em testes de perícia e rolagens de dano."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 1,
+      "con": 5,
+      "int": 2,
+      "sab": 4,
+      "car": 0
+    },
+    "pericias": "Atletismo +23, Guerra +18, Intimidação +16, Ofício (armeiro) +18, Religião +22",
+    "equipamento": "Amuleto da robustez, cinto da força do gigante, machado de batalha atroz maciço magnífico ameaçador de adamante e meia armadura reforçada selada guardiã invulnerável de adamante",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 154,
+    "nivel": 1
+  },
+  {
+    "nome": "Rei-tirano Primordial",
+    "nd": "16",
+    "tipo": "Monstro Enorme",
+    "pagina": 156,
+    "iniciativa": 14,
+    "percepcao": 12,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 52,
+    "fort": 30,
+    "ref": 24,
+    "von": 16,
+    "defesas": "redução de dano 5",
+    "pv": 850,
+    "pvTexto": "850",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +43 (6d10+41, x4) e cauda +40 (6d8+35).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida (teste +48)."
+      },
+      {
+        "nome": "Cauda Avassaladora",
+        "acao": "Livre",
+        "texto": "Quando acerta um ataque de cauda, o rei-tirano primordial arremessa a vítima 1d10 x 1,5m em direção à sua escolha (Fort CD 42 evita). A vítima fica caída e, se atinge algum obstáculo, sofre 2d6 pontos de dano de impacto para cada 1,5m que foi arremessada."
+      },
+      {
+        "nome": "Engolir",
+        "acao": "Padrão",
+        "texto": "No início de cada turno do rei-tirano, uma criatura engolida sofre 4d12+20 pontos de dano de impacto mais 4d12+20 pontos de dano de ácido. Ela pode escapar causando 75 pontos de dano (Defesa 25, redução de dano 5)."
+      },
+      {
+        "nome": "Rugido Estrondoso",
+        "acao": "Padrão",
+        "texto": "Criaturas em um raio de 15m sofrem 8d10 pontos de dano de impacto, ficam abaladas e surdas (Fort CD 42 reduz à metade e evita a surdez). Recarga (movimento)."
+      },
+      {
+        "nome": "Visão Baseada em Movimento",
+        "acao": null,
+        "texto": "O rei-tirano sofre –10 em testes de Percepção para encontrar criaturas imóveis (em termos de jogo, criaturas que tenham feito apenas ações mentais em seu turno anterior)."
+      }
+    ],
+    "atributos": {
+      "for": 11,
+      "des": 1,
+      "con": 6,
+      "int": -4,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d4 dentes do rei-tirano primordial (CD 31 para extrair, valem T$ 3.000 para fabricar armas superiores)",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 160,
+    "nivel": 1
+  },
+  {
+    "nome": "Dragão Feral Venerável",
+    "nd": "16",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 156,
+    "iniciativa": 19,
+    "percepcao": 15,
+    "sentidos": "faro, percepção às cegas, visão no escuro",
+    "defesa": 48,
+    "fort": 31,
+    "ref": 15,
+    "von": 21,
+    "defesas": "imunidade a eletricidade, redução de dano 20, resistência a magia +5, vulnerabilidade a ácido",
+    "pv": 675,
+    "pvTexto": "675",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +43 (5d12+33, 18) e duas garras +30 (4d10+26, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Amadurecimento Primitivo",
+        "acao": null,
+        "texto": "O dragão feral venerável conta como um dragão venerável, mas sem as habilidades Magia Dracônica e Metamorfose Dracônica."
+      },
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 42 evita."
+      },
+      {
+        "nome": "Dilacerar",
+        "acao": null,
+        "texto": "Se o dragão acerta os dois ataques de garra na mesma criatura no mesmo turno, causa mais 4d12+20 pontos de dano."
+      },
+      {
+        "nome": "Investida Imparável",
+        "acao": "Completa",
+        "texto": "O dragão se move até o dobro do deslocamento, passando por qualquer criatura Grande ou menor. Criaturas em seu caminho sofrem 7d12+44 pontos de dano de corte, são empurradas até o fim do deslocamento do dragão e ficam caídas diante dele (Ref CD 42 reduz à metade e evita o empurrão, mas não a condição caído). Recarga (movimento)."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 18m sofrem 16d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 42 reduz à metade e evita a condição). Recarga (movimento)."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando o dragão faz um ataque corpo a corpo e reduz os PV do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura ao alcance."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": 3,
+      "con": 12,
+      "int": -4,
+      "sab": 3,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão e 4 peças de couro de dragão (CD 31 para extrair; veja Tormenta20, p. 312)",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 160,
+    "nivel": 1
+  },
+  {
+    "nome": "Hokgolur",
+    "nd": "16",
+    "tipo": "Monstro Enorme",
+    "pagina": 156,
+    "iniciativa": 20,
+    "percepcao": 12,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 44,
+    "fort": 31,
+    "ref": 23,
+    "von": 15,
+    "defesas": "imunidade a medo, resistência a dano 15",
+    "pv": 700,
+    "pvTexto": "700",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 12m (8q)",
+    "corpoACorpo": "Pancada x4 +45 (4d10+30).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arremesso Tectônico",
+        "acao": "Padrão",
+        "texto": "O hokgolur lança uma pedra em um ponto a até 30m. Criaturas em um raio de 20 Desafios 3m do ponto de impacto sofrem 6d10+39 pontos de dano de impacto e ficam caídas (Ref CD 42 reduz à metade e evita a condição)."
+      },
+      {
+        "nome": "Cuspir Relâmpago",
+        "acao": "Completa",
+        "texto": "Criaturas em uma linha de 18m sofrem 16d12 pontos de dano de eletricidade (Ref CD 40 reduz à metade e evita a condição). Recarga (entrar em fúria)."
+      },
+      {
+        "nome": "Fúria Incessante",
+        "acao": "Livre",
+        "texto": "O hokgolur entra em fúria até o fim da cena. Nesse estado, ele recebe +5 em testes de ataque e rolagens de dano. Os efeitos dessa habilidade são cumulativos. Recarga (matar uma criatura)."
+      }
+    ],
+    "atributos": {
+      "for": 11,
+      "des": 4,
+      "con": 8,
+      "int": -3,
+      "sab": 4,
+      "car": -2
+    },
+    "pericias": "Atletismo +25, Intimidação +25",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 160,
+    "nivel": 1
+  },
+  {
+    "nome": "Vorakking, o Grande Glutão",
+    "nd": "16",
+    "tipo": "Monstro Colossal",
+    "pagina": 157,
+    "iniciativa": 18,
+    "percepcao": 16,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 52,
+    "fort": 30,
+    "ref": 24,
+    "von": 16,
+    "defesas": "imunidade a atordoamento, cansaço, efeitos de movimento, encantamento e medo, redução de dano 15",
+    "pv": 1000,
+    "pvTexto": "1.000",
+    "pm": 0,
+    "deslocamento": "15m (10q), sem redução por terreno difícil",
+    "corpoACorpo": "Mordida +46 (3d20+47, 19/x3) e dois tentáculos +46 (5d12+32).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": null,
+        "texto": "Tentáculo (teste +56)."
+      },
+      {
+        "nome": "Completar Digestão",
+        "acao": null,
+        "texto": "Quando uma criatura é engolida por duas rodadas, Vorakking copia uma de suas habilidades (para esse efeito, cada magia da criatura conta como uma habilidade). Ele pode conter até 5 habilidades copiadas ao mesmo tempo, usando-as com suas próprias características (CD 42 quando aplicável), sem pagar custos de mana (limite de PM 16)."
+      },
+      {
+        "nome": "Engolir",
+        "acao": null,
+        "texto": "No início de cada um dos turnos de Vorakking, a criatura engolida sofre 4d20+40 pontos de dano de corte mais 8d8+30 pontos de dano de ácido. Ela pode escapar causando 150 pontos de dano (Defesa 30, redução de dano 10) ao interior do Vorakking (Defesa 25, redução de dano 5)."
+      },
+      {
+        "nome": "Metamorfose Digestiva",
+        "acao": null,
+        "texto": "Vorakking começa o combate com três habilidades diferentes de monstros, conforme os monstros que ele devorou (veja a p. 153). • Armadura de Espinhos Quando uma criatura causar dano em Vorakking com um ataque corpo a corpo, ela sofre 8d6 pontos de dano de perfuração. • Aura Oxidante No início de cada turno do Vorakking, todas as outras criaturas e objetos soltos em um raio de 9m sofrem 10d6 pontos de dano de essência e ficam fatigadas por 1 rodada. • Brutalidade Incontida Sempre que Vorakking rola o resultado máximo em um dado de dano, ele rola um dado extra de dano do mesmo tipo. • Cauda Avassaladora Vorakking ganha um ataque de cauda (ataque +40, dano 6d8+35). Quando acerta esse ataque ele arremessa a vítima 1d10 x 1,5m em uma direção à sua escolha (Fort CD 42 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 2d6 pontos de dano de impacto para cada 1,5m que foi arremessada. • Crueldade Se acertar seus dois ataques de tentáculo no mesmo turno, Vorakking pode continuar atacando com a mordida, com uma penalidade cumulativa de –5 em cada ataque adicional no mesmo turno, até errar um ataque. • Investida Imparável Vorakking se move até o dobro do deslocamento, passando por qualquer criatura Enorme ou menor. Criaturas em seu caminho sofrem 6d20+47 pontos de dano de corte, são empurradas até o fim do deslocamento de Vorakking e ficam caídas diante dele (Ref CD 42 reduz à metade e evita o empurrão, mas não a queda). Recarga (movimento)."
+      },
+      {
+        "nome": "Olho Desintegrador",
+        "acao": "Padrão",
+        "texto": "Vorakking causa 16d12 pontos de dano de essência em uma criatura ou objeto em até 30m. Se o alvo for reduzido a 0 PV ou menos dessa forma, se torna pó (Fort CD 42 reduz o dano para 5d12). Recarga (Padrão)."
+      },
+      {
+        "nome": "Saco Sem Fundo",
+        "acao": "Completa",
+        "texto": "Vorakking inspira profundamente, sugando o ar em um cone de 30m. Todas as criaturas nessa área são arrastadas em sua direção (Fort CD 42 evita). Uma criatura arrastada deve fazer um teste de agarrar contra Vorakking; se falhar é engolida por ele. Recarga (usar Completar Digestão)."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 4,
+      "con": 10,
+      "int": -3,
+      "sab": 2,
+      "car": -4
+    },
+    "pericias": "Atletismo +35, Intimidação +16, Sobrevivência +19",
+    "equipamento": "",
+    "tesouro": "Dobro. Porém, qualquer item encontrado estará avariado (veja Ameaças de Arton p. 375)",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 161,
+    "nivel": 1
+  },
+  {
+    "nome": "Hit, a guardiã de nimb",
+    "nd": "2",
+    "tipo": "Espírito Médio",
+    "pagina": 163,
+    "iniciativa": 4,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 5,
+    "ref": 0,
+    "von": 11,
+    "defesas": "cura acelerada 10, redução de dano 20/devotos de Khalmyr",
+    "pv": 50,
+    "pvTexto": "50",
+    "pm": 32,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Genkotsu +54 ( d6+ ).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Incoerente",
+        "acao": null,
+        "texto": "Uma criatura que sofre dano de um ataque corpo a corpo de Hit fica confusa por 1 rodada (Von CD 16 evita)."
+      },
+      {
+        "nome": "Realidade Alternativa",
+        "acao": null,
+        "texto": "Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de ."
+      },
+      {
+        "nome": "Sacrifício Inconstante",
+        "acao": null,
+        "texto": "Sempre que Hit sofre dano, role 1d10. Em um resultado igual ou menor que 9, o dano é transferido para um malafex. Se isso acontecer, a chance do próximo dano ser transferido é reduzida cumulativamente em 1 (até uma chance mínima de 1 em 1d10)."
+      },
+      {
+        "nome": "Sobrevivência Improvável",
+        "acao": null,
+        "texto": "Quando sofre um efeito que permite um teste de resistência para reduzir o efeito, Hit não sofre efeito algum se passar."
+      },
+      {
+        "nome": "Sorvete de Mana",
+        "acao": null,
+        "texto": "Flutuando no centro da sala há um enorme sorvete de casquinha de várias cores. No fim de cada rodada, todas as criaturas escolhidas por Hit perdem 1d4 PM (Von CD 16 evita). Um personagem pode gastar uma ação completa para comer um pouco do sorvete. Se fizer isso, o personagem se torna imune ao efeito do sorvete e recupera 2d4 PM. e Viveiro de Malafex Hit ocupa uma câmara habitada por incontáveis malafex. Qualquer teste de perícia gera resultado contrário ao esperado (sucessos se tornam falhas e vice-versa). “Errar de propósito” não funciona, o caos nunca pode ser usado a seu favor. Clérigos de Nimb são imunes, mas podem escolher abraçar o caos, invertendo os resultados de seus próprios testes (mas devem declarar antes de rolar o dado). Além disso, a gravidade na câmara funciona de forma ilógica; qualquer criatura pode caminhar nas paredes ou no teto, como se tivesse deslocamento de escalada."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma clériga de Nimb de 5º nível (CD 16, limite de PM 5). • Arma Espiritual (Padrão, 1 PM) Até o fim da cena, uma vez por rodada, quando sofre um ataque corpo a corpo, Hit pode usar uma reação para causar 2d6 pontos de dano de corte, impacto ou perfuração no atacante (role 1d6 ao lançar a magia para definir o tipo: 1 e 2 corte; 3 e 4 impacto; 5 e 6 perfuração). • Comando (Padrão, 1 PM) No início do seu próximo turno, um humanoide em alcance curto fica pasmo por 1 rodada (Von evita). Este efeito só pode ser usado uma vez por cena contra uma mesma criatura. • Curar Ferimentos (Padrão, 1 PM) Uma criatura adjacente cura 2d8+2 PV. • Despedaçar (Padrão, 3 PM) Um alvo em alcance curto sofre 2d8+4 pontos de dano de impacto (o dobro, sem aplicar RD, para construto ou objeto mundano Pequeno) (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena. • Infligir Ferimentos (Padrão, 5 PM) Como parte da execução da magia, Hit faz um ataque corpo a corpo. Se acerta, além do dano normal, causa 2d8+2 pontos de dano de trevas. • Santuário (Padrão, 1 PM) Hit toca uma criatura. Até o fim da cena, ou até que essa criatura faça uma ação hostil, qualquer outra criatura que tente fazer uma ação hostil contra ela perde a ação (Von evita). • Sussurros Insanos (Padrão, 3 PM) Um humanoide em alcance curto fica confuso (Von anula)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 1,
+      "int": 0,
+      "sab": 4,
+      "car": 1
+    },
+    "pericias": "Cura +7, Diplomacia –3, Intimidação –3, Religião +7",
+    "equipamento": "Couraça, genkotsu (maça maciça)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 167,
+    "nivel": 1
+  },
+  {
+    "nome": "Bando de Baluartes Anões",
+    "nd": "15",
+    "tipo": "Humanoide (anão) Grande",
+    "pagina": 169,
+    "iniciativa": 6,
+    "percepcao": 15,
+    "sentidos": "visão no escuro",
+    "defesa": 50,
+    "fort": 28,
+    "ref": 15,
+    "von": 22,
+    "defesas": "redução de dano 10",
+    "pv": 750,
+    "pvTexto": "750",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "[Bando] Machado de guerra x2 +43 (3d12+25).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Desarmar Aprimorado",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando acerta um ataque corpo a corpo, o bando de baluartes anões usa a manobra desarmar (teste +45)."
+      },
+      {
+        "nome": "Empurrão",
+        "acao": "Movimento",
+        "texto": "O bando usa a manobra empurrar (teste +50) contra um alvo adjacente, mas não pode se mover com ele e sofre –5 na Defesa até o início de seu próximo turno."
+      },
+      {
+        "nome": "Postura Pétrea",
+        "acao": null,
+        "texto": "Se passar seu turno sem se deslocar, o bando recebe +10 na RD até o início do seu próximo turno."
+      },
+      {
+        "nome": "Prontidão",
+        "acao": "Reação",
+        "texto": "Quando um inimigo entra ou sai por conta própria do alcance pessoal do bando, o bando faz um ataque adicional contra essa criatura. Se acertar, além de causar dano, deixa o alvo imóvel até o início de seu próximo turno."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando o bando faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura ao alcance."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": -1,
+      "con": 6,
+      "int": 0,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Atletismo +17, Enganação +17",
+    "equipamento": "Armadura completa, machado de guerra (1d6 cada)",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 173,
+    "nivel": 1
+  },
+  {
+    "nome": "Karlya",
+    "nd": "18",
+    "tipo": "Espírito (abissal) Médio",
+    "pagina": 170,
+    "iniciativa": 10,
+    "percepcao": 10,
+    "sentidos": "visão no escuro",
+    "defesa": 36,
+    "fort": 10,
+    "ref": 26,
+    "von": 32,
+    "defesas": "evasão aprimorada, imunidade a ácido, encantamento e veneno, redução de fogo, frio e trevas 10, vulnerabilidade a luz",
+    "pv": 756,
+    "pvTexto": "756",
+    "pm": 120,
+    "deslocamento": "9m (6q), voo 15m (10q)",
+    "corpoACorpo": "Duas garras +45 (2d10+20, 19, mais 2d10 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Amor Vingativo",
+        "acao": "Reação",
+        "texto": "Se Thomar tem seus PV reduzidos para 0 ou menos, Karlya se enraivece. Ela recebe 50 PM temporários e, uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, muda a execução dela para livre."
+      },
+      {
+        "nome": "Beijo Drenante",
+        "acao": "Padrão",
+        "texto": "Karlya beija uma criatura adjacente, que fica enfeitiçada e frustrada (Von CD 49 evita). Falhas consecutivas na mesma cena se acumulam: na segunda, a criatura fica esmorecida; na terceira, fica inconsciente. Por fim, na quarta falha, a vítima morre e a súcubo recupera 6d6 PM."
+      },
+      {
+        "nome": "Dança Fascinante",
+        "acao": "Padrão, 5 PM",
+        "texto": "Todas as criaturas em alcance médio ficam fascinadas (Von CD 49 evita e a criatura fica imune a esta habilidade até o fim da cena). Alvos hostis ou envolvidos em combate recebem +5 no teste de resistência e têm direito a um novo teste no final de cada turno de Karlya."
+      },
+      {
+        "nome": "Desejo Encarnado",
+        "acao": null,
+        "texto": "Quando faz um teste de uma perícia baseada em Carisma, Karlya rola dois dados e usa o melhor."
+      },
+      {
+        "nome": "Mudar Forma",
+        "acao": "Padrão",
+        "texto": "Karlya assume a forma de qualquer humanoide de tamanho Pequeno a Grande, como a magia Metamorfose. Ela pode permanecer na forma escolhida por tempo indeterminado, mas, se morrer, reverte à forma natural. e Magias Como uma feiticeira de 18º nível (CD 49, 51 para encantamento*). • Área Escorregadia (Padrão, 1 PM) Um objeto em alcance curto se torna escorregadio, exige um teste de Reflexos para não deixar cair cada vez que usá-lo. • Campo de Força (Reação, 11 PM) Quando sofre dano, Karlya recebe redução de dano 70 contra esse dano. • Enfeitiçar* (Padrão, 6 PM) Um espírito, humanoide ou monstro em alcance curto fica enfeitiçado (Von evita). • Imagem Espelhada (Padrão, 17 PM) Dez cópias ilusórias de Karlya surgem ao seu redor, concedendo +20 na Defesa. Cada vez que um ataque erra a súcubo, uma cópia desaparece e o bônus na Defesa diminui em 2, mas a criatura atacante fica ofuscada por 1 rodada. • Libertação (Padrão, 14 PM) Karlya fica imune a efeitos de movimento, ignora qualquer efeito que impede ou restringe seu deslocamento, pode escolher 20 em testes de Atletismo e Acrobacia, e pode fazer todas as manobras desta perícia mesmo sem treinamento. • Marca da Obediência* (Padrão, 3 PM) A súcubo ordena que uma criatura adjacente não ataque ela ou seus aliados até o fim da cena (Von evita). A criatura pode repetir o teste de Vontade a cada turno seguinte. • Marionete* (Padrão, 10 PM, sustentada) Karlya controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada. • Resistência a Energia (Padrão, 17 PM) Criaturas escolhidas em alcance curto se tornam imunes a um tipo de dano entre ácido, eletricidade, fogo, frio, luz ou trevas pelo dia. • Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que esta faz qualquer ação que gasta PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim. • Seta Infalível de Talude (Padrão, 12 PM) Karlya projeta 10 lanças de energia distribuídas em até 10 criaturas em alcance médio. Cada lança causa 1d8+1 pontos de dano de essência (uma delas recebe +7 na rolagem de dano)."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 4,
+      "con": 3,
+      "int": 3,
+      "sab": 2,
+      "car": 12
+    },
+    "pericias": "Atuação +32, Diplomacia +32, Enganação +32, Intuição +17",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 174,
+    "nivel": 1
+  },
+  {
+    "nome": "Thomar Steelwill",
+    "nd": "18",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 170,
+    "iniciativa": 16,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 56,
+    "fort": 32,
+    "ref": 18,
+    "von": 26,
+    "defesas": "imunidade a encantamento, medo e trevas, redução de dano 10",
+    "pv": 1080,
+    "pvTexto": "1080",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda x3 +49 (4d8+27, 19/x3, mais 2d8 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Amor Ensandecido",
+        "acao": "Reação",
+        "texto": "Se Karlya tiver seus pontos de vida reduzidos para 0 ou menos, Thomar entra em um frenesi terrível. Suas estatísticas mudam para espada bastarda x3 +55 (4d10+27, 19/x3, mais 2d10 trevas), Defesa 60, deslocamento 12m (8q) e voo 9m (6q). Entretanto, ele se torna vulnerável a dano e sofre –10 em Vontade."
+      },
+      {
+        "nome": "Aura de Desespero",
+        "acao": null,
+        "texto": "Thomar projeta uma aura desesperadora em um raio de 9m. Qualquer inimigo que começar seu turno nessa área fica apavorado por uma rodada e depois abalado (Von CD 47 muda para abalado por 1 rodada e fica imune a esta habilidade por um dia)."
+      },
+      {
+        "nome": "Chamas Sombrias",
+        "acao": null,
+        "texto": "No início de cada turno de Thomar, todas as criaturas adjacentes a ele sofrem 2d10 pontos de dano de fogo e 2d10 pontos de dano de trevas."
+      },
+      {
+        "nome": "Devorar Dor",
+        "acao": null,
+        "texto": "Sempre que causa dano corpo a corpo, Thomar recupera uma quantidade de PV igual à metade do dano causado."
+      },
+      {
+        "nome": "Interpor-se",
+        "acao": "Reação",
+        "texto": "Quando Karlya sofre dano, se ela estiver adjacente à Thomar, ele sofre todo o dano que ela sofreria."
+      },
+      {
+        "nome": "Julgamento Profano: Opressão",
+        "acao": "Movimento",
+        "texto": "Thomar marca uma criatura em alcance curto. Até o fim da cena, ou até Thomar usar esta habilidade em outra criatura, sempre que acerta um ataque neste alvo, a criatura fica atordoada por 1 rodada (Von CD 47 evita)."
+      },
+      {
+        "nome": "Trespassar",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando Thomar faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura ao alcance."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 1,
+      "con": 4,
+      "int": 0,
+      "sab": -1,
+      "car": 5
+    },
+    "pericias": "Atletismo +25, Guerra +15, Intimidação +22",
+    "equipamento": "Armadura completa de espinhos macabra, reforçada assustadora guardiã zelosa, cinto da força do gigante, espada bastarda gigante de adamante atroz maciça magnífica profana",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 174,
+    "nivel": 1
+  },
+  {
+    "nome": "Avatar de Valkaria",
+    "nd": null,
+    "tipo": "Espirito Médio",
+    "pagina": 175,
+    "iniciativa": 31,
+    "percepcao": 22,
+    "sentidos": "ND s Desafio de Valkaria",
+    "defesa": 63,
+    "fort": 30,
+    "ref": 22,
+    "von": 36,
+    "defesas": "imunidade a efeitos mentais e de movimento e a medo, redução de dano 20, resistência a magia +5, maior que a morte",
+    "pv": 3800,
+    "pvTexto": "3.800",
+    "pm": 0,
+    "deslocamento": "18m (12q), sem redução por terreno difícil",
+    "corpoACorpo": "Desbravador x4 + 65 (especial, veja abaixo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Alcançar o Infinito",
+        "acao": null,
+        "texto": "Quando o avatar de Valkaria faz um teste de perícia, um resultado de 17 ou mais no dado sempre é um sucesso, não importando o valor a ser alcançado."
+      },
+      {
+        "nome": "Aventureira Mística",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando executa uma ação padrão, o avatar lança uma de suas magias."
+      },
+      {
+        "nome": "Centelha Divina",
+        "acao": null,
+        "texto": "O avatar pode lançar qualquer magia divina como um clérigo de 20º nível sem gastar PM (CD 51, limite 20 PM)."
+      },
+      {
+        "nome": "Desbravador",
+        "acao": "Livre",
+        "texto": "A arma empunhada pelo avatar é mutável como a própria deusa. Uma vez por rodada, ela pode mudar a forma do Desbravador para uma das seguintes. • Espada Longa (6d8+32, 19, mais 2d6 fogo). Uma vez por rodada, o avatar pode substituir um de seus ataques por disparar uma rajada de fogo contra uma criatura em alcance médio. O alvo sofre 6d6 pontos de dano e fica em chamas (Ref CD 51 reduz à metade e evita a condição). Se o alvo estiver em chamas, o próximo ataque que o avatar fizer contra ele será considerado um 19 no dado. • Lança (6d6+50). Quando é alvo de um ataque corpo a corpo, Valkaria pode fazer um teste de ataque oposto ao resultado desse ataque. Se vencer, evita o dano e pode fazer um ataque corpo a corpo contra o atacante. • Machado de Batalha (6d8+38, 18/x3). Acertos críticos feitos com essa arma multiplicam também os bônus numéricos da rolagem de dano. • Mangual (6d8+42 essência). Ignora 20 pontos da redução de dano do alvo. • Martelo (6d8+30, x3, mais 2d6 frio). Criaturas atingidas ficam enredadas por uma rodada, ou lentas se já estiverem enredadas (Fort CD 51 evita)."
+      },
+      {
+        "nome": "Liberdade Irrestrita",
+        "acao": null,
+        "texto": "O avatar pode atravessar objetos sólidos, como paredes, como se fosse intangível."
+      },
+      {
+        "nome": "Passo Divino",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, o avatar se move 3m."
+      },
+      {
+        "nome": "Mudança Encarnada",
+        "acao": null,
+        "texto": "O avatar começa cada cena com três habilidades escolhidas entre as descritas a seguir. Ele pode gastar uma ação padrão para trocar uma de suas habilidades por outra que não tenha usado nesta cena, mas apenas se tiver usado cada uma de suas habilidades iniciais pelo menos uma vez na cena. • Aventureira Completa. O avatar recebe +5 em testes de perícia. • Desafiante Sagrada (Livre, sustentada). O avatar gera uma aura de 18m ao seu redor. Cada criatura na aura fica intoxicada pelo desejo de aventura e deve escolher entre combater ousadamente (em termos de regras, a criatura escolhe uma restrição como no poder Bravata Imprudente; Tormenta20, p. 48) ou sofrer –5 em testes de perícia e dano enquanto estiver na aura. Se combater ousadamente, a criatura recebe 1 PM temporário cumulativo no início de cada turno em que estiver dentro da aura. • Intervenção Direta (Completa). Uma vez por cena, o avatar lança até três de suas magias. Após usar essa habilidade, ele fica incapacitada de lançar magias pelas próximas 1d4 rodadas. • Mais Além! (Reação). Uma vez por rodada, quando rola 17 ou mais num d20, o avatar recebe uma ação completa, mesmo que não seja seu turno. • Mestra Exploradora. Quando se move 12m ou mais, o avatar recebe +5 na margem de ameaça e +2d10 de dano contra criaturas não humanas. • Realeza Divina (Reação). Uma vez por rodada, o avatar rola novamente um teste recém-realizado. Ele escolhe qual dos resultados utilizar. • Resiliência Heroica (Reação). Uma vez por cena, quando sofre dano, o avatar evita esse dano."
+      },
+      {
+        "nome": "Senhora de Sua Prisão",
+        "acao": null,
+        "texto": "A prisão de Valkaria é parte do desafio de seus Libertadores. • Choque Mental. Sempre que um personagem usa um efeito (incluindo manobras de combate) que possa causar uma condição mental, de medo ou de movimento, ele perde 1d4 PM. e • Correntes Vivas. No início de cada rodada, as correntes mágicas da prisão tentam agarrar um personagem escolhido aleatoriamente (teste +54). Enquanto estiver agarrada dessa forma, a criatura sofre 4d12 pontos de dano de impacto no início de cada um de seus turnos. Embora mágicas, as correntes podem ser destruídas; elas contam como um único objeto Grande (Defesa 25, RD 10, 10 PV e imunidade a dano não mágico). • Rosas Afiadas. A prisão está repleta de belas rosas. Embora aparentemente mundanas, cada rosa possui afiados espinhos encantados. Sempre que um personagem falha em um teste de ataque, Acrobacia, Atletismo ou Reflexos, esbarra em algumas dessas rosas e sofre 1d6 pontos de dano de perfuração para cada 5 pontos pelos quais falhou no teste. Uma magia Controlar Plantas com o aprimoramento para diminuir plantas na área cancela este efeito na área afetada. e"
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 15,
+      "con": 9,
+      "int": 5,
+      "sab": 4,
+      "car": 20
+    },
+    "pericias": "Acrobacia +33, Atletismo +29, Atuação +41, Diplomacia +36, Intuição + 30",
+    "equipamento": "Desbravador (p. 184). O avatar também usa trajes mágicos com as mesmas propriedades de uma cota de malha fortificada guardiã que não reduz seu deslocamento e não tem penalidade de armadura",
+    "tesouro": "Nenhum",
+    "avisos": [
+      "sem ND"
+    ],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 179,
+    "nivel": 1
+  },
+  {
+    "nome": "Réplica de Guardião",
+    "nd": "19",
+    "tipo": "Espírito Médio",
+    "pagina": 176,
+    "iniciativa": 23,
+    "percepcao": 23,
+    "sentidos": "visão no escuro",
+    "defesa": 57,
+    "fort": 26,
+    "ref": 26,
+    "von": 26,
+    "defesas": "evasão, fortificação 25%, redução de dano 10",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 0,
+    "deslocamento": "9m (6q), sem redução por terreno difícil",
+    "corpoACorpo": "/À Distância Veja Guardião Replicado.",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Guardião Replicado",
+        "acao": null,
+        "texto": "Cada réplica de guardião é encontrada como uma cópia de um dos guardiões anteriores. Ele possui a forma e aparência desse guardião e as características modificadas indicadas em sua forma. Para determinar qual guardião está sendo replicado, role 1d20 e consulte Características de Réplicas a seguir."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 6,
+      "con": 6,
+      "int": 6,
+      "sab": 6,
+      "car": 6
+    },
+    "pericias": "Todas +23",
+    "equipamento": "Veja Guardião Replicado",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - A Libertação de Valkaria",
+    "paginaPdf": 180,
+    "nivel": 1
+  }
+]

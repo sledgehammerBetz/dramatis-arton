@@ -1,0 +1,116 @@
+[
+  {
+    "nome": "Terror de Ônix",
+    "nd": "6",
+    "tipo": "Monstro (enxame) 14, Colossal",
+    "pagina": 43,
+    "iniciativa": 15,
+    "percepcao": 9,
+    "sentidos": "percepção às cegas (alcance médio, apenas para criaturas em contato com o solo), visão no escuro",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 15,
+    "von": 9,
+    "defesas": "imunidade a sangramento, sono e veneno, resistência a dano 5",
+    "pv": 210,
+    "pvTexto": "210",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalar 9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Enxame",
+        "acao": null,
+        "texto": "O terror de ônix é uma aglomeração de criaturas que agem em conjunto. Em termos de regras, pode entrar no espaço ocupado por um personagem e passar por lugares apertados sem a necessidade de testes. No fim de seu turno, o enxame faz com que cada criatura em seu espaço perca 1d4+1 PM automaticamente. Uma criatura que perca pontos de mana desta forma contrai a doença Peste Ônix (Fortitude CD 22 evita). Um enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofrendo apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área."
+      },
+      {
+        "nome": "Fome de Mana",
+        "acao": null,
+        "texto": "O terror de ônix recupera 1 PV para cada ponto de mana que ele fizer uma criatura perder."
+      },
+      {
+        "nome": "Peste Ônix",
+        "acao": null,
+        "texto": "Uma criatura contaminada por esta doença fica alquebrada e deve fazer um teste de Fortitude (CD 22) por dia. Se falhar, sofre uma penalidade em PM cumulativa de –1; esta penalidade aumenta em 1 para cada 5 pontos pelos quais o resultado do teste for inferior à CD. Se passar em dois testes seguidos, está curada e a penalidade em PM se transforma em pontos de mana gastos (que podem ser recuperados normalmente). Uma criatura que tenha seus pontos de mana reduzidos a zero por esta doença morre. A menos que seu corpo seja destruído, um novo terror de ônix surge de seu interior nas próximas 2d12 horas."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 18,
+      "con": 21,
+      "int": 2,
+      "sab": 14,
+      "car": 6
+    },
+    "pericias": "Furtividade +10 (+15 em desertos)",
+    "equipamento": "",
+    "tesouro": "Olhos de ônix (T$ 1.500 total). Um artesão habilidoso pode criar uma espécie de pasta grossa com os olhos, que pode ser aplicada como tinta em uma arma ou item esotérico, funcionando como um aprimoramento de item superior. Sempre que faz um acerto crítico ou reduz um ou mais inimigos a 0 PV usando um item de olho de ônix, você recupera 1 PM",
+    "avisos": [],
+    "fonte": "Dragão Brasil #171",
+    "paginaPdf": 46,
+    "nivel": 4
+  },
+  {
+    "nome": "Astérios de Tauron",
+    "nd": "2",
+    "tipo": "Minotauro 8, médio",
+    "pagina": 62,
+    "iniciativa": 9,
+    "percepcao": 9,
+    "sentidos": "faro",
+    "defesa": 20,
+    "fort": 11,
+    "ref": 5,
+    "von": 4,
+    "defesas": "",
+    "pv": 40,
+    "pvTexto": "40 62 62",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de guerra +13 (1d12+5, x3) e chifres +13 (1d6+5).",
+    "aDistancia": "Rede +9 (enredar).",
+    "habilidades": [
+      {
+        "nome": "Algemar",
+        "acao": "Completa",
+        "texto": "Asterios tenta algemar uma criatura adjacente. Para ser alvo dessa habilidade, a criatura deve ser Grande ou menor e estar enredada, agarrada ou imóvel. Asterios e a vítima devem fazer um teste de manobra. Se o escravagista vencer, algema a criatura, que fica sem poder usar ambas as mãos até se soltar das algemas (veja “algemas”, em Tormenta20, p. 150)."
+      },
+      {
+        "nome": "Enredar",
+        "acao": null,
+        "texto": "Se acertar a rede em uma criatura Grande ou menor, ela fica enredada (veja “rede”, em Tormenta20, p. 146)."
+      },
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um burado ou penhasco), o escravagista fica abalado."
+      },
+      {
+        "nome": "Poção de Alterar Tamanho",
+        "acao": "Padrão",
+        "texto": "Astérios bebe uma poção da magia Alterar Tamanho, tornando-se uma criatura de tamanho Grande e recebendo um bônus de +4 em Força, até o final da cena."
+      },
+      {
+        "nome": "Valentão",
+        "acao": null,
+        "texto": "Astérios recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, enredados, flanqueados ou indefesos."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 12,
+      "con": 16,
+      "int": 8,
+      "sab": 10,
+      "car": 10
+    },
+    "pericias": "Intimidação +8",
+    "equipamento": "Algemas, couraça reforçada, machado de guerra, poção de Alterar Tamanho, rede",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #171",
+    "paginaPdf": 65,
+    "nivel": 4
+  }
+]

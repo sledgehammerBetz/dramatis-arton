@@ -1,0 +1,126 @@
+[
+  {
+    "nome": "Liriavel, forma de quimera",
+    "nd": "8",
+    "tipo": "Espírito (sílfide) Grande",
+    "pagina": 20,
+    "iniciativa": 7,
+    "percepcao": 10,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 33,
+    "fort": 21,
+    "ref": 15,
+    "von": 8,
+    "defesas": "",
+    "pv": 333,
+    "pvTexto": "333",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 12m (8q)",
+    "corpoACorpo": "Duas mordidas +26 (3d8+7), marrada +26 (3d8+7) e duas garras +24 (2d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Mente Tripla",
+        "acao": null,
+        "texto": "Quando faz um teste de Percepção ou Vontade, Liriavel joga três dados e usa o melhor resultado."
+      },
+      {
+        "nome": "Cabeça de Bode",
+        "acao": "Reação",
+        "texto": "Quando faz uma investida e acerta o ataque de marrada, Liriavel arremessa a vítima 1d6 x 1,5m em uma direção à escolha dela (Fort CD 26 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada."
+      },
+      {
+        "nome": "Cabeça de Dragão",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 6m sofrem 10d6+20 pontos de dano de fogo (Ref CD 26 reduz à metade). Recarga (movimento)."
+      },
+      {
+        "nome": "Cabeça de Leão",
+        "acao": "Livre",
+        "texto": "Quando acerta um ataque de mordida com esta cabeça, Liriavel usa a manobra agarrar (teste +28)."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 3,
+      "con": 4,
+      "int": 0,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #28 - Aço e Arcano",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Rashid, Fullgori",
+    "nd": "7",
+    "tipo": "Espírito (fullgori) Grande",
+    "pagina": 21,
+    "iniciativa": 10,
+    "percepcao": 14,
+    "sentidos": "visão no escuro",
+    "defesa": 34,
+    "fort": 21,
+    "ref": 6,
+    "von": 15,
+    "defesas": "imunidade a encantamento e ácido, redução de dano 10",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 57,
+    "deslocamento": "9m (6q), escavação 9m (6q), voo 12m (8q)",
+    "corpoACorpo": "Pancada x2 +24 (2d8+20, mais 2d8 ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Habilidades Fullgori",
+        "acao": null,
+        "texto": "Todos os fullgori têm as seguintes habilidades. Teofagia. Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM desta forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas. Imunidades. Fullgori são imunes a acertos críticos, cansaço, metabolismo, metamorfose e paralisia"
+      },
+      {
+        "nome": "Criatura do Fullgor",
+        "acao": null,
+        "texto": "Rashid é considerado uma criatura corrompida pelo Fullgor e tem todas as habilidades fullgori."
+      },
+      {
+        "nome": "Contramágica Aprimorada",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, Rashid faz uma contramágica."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Rashid muda a execução dela para livre."
+      },
+      {
+        "nome": "Zelador da Academia Arcana",
+        "acao": null,
+        "texto": "Enquanto Rashid estiver na Academia Arcana, o custo de sua magia Controlar Terra é reduzido à metade (já contabilizado)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um feiticeiro de 9º nível (CD 30). • Amarras Etéreas (Padrão, 6 PM) Três laços de energia surgem e se enroscam em uma criatura em alcance médio, deixando-a agarrada (Ref evita). A vítima pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos pelos quais superou a CD. Cada laço também pode ser atacado e destruído (Defesa 10, 10 PV, RD 5 e imunidade a dano mágico). Um laço destruído causa 1d8+1 pontos de dano de essência na criatura amarrada. Se todos os laços forem destruídos, a magia é dissipada. Os laços afetam criaturas incorpóreas. • Controlar Terra (Padrão, 5 PM) Rashid transforma 15 cubos de terra com 1,5m de lado em alcance longo em uma parede (RD 8 e 50 PV) que fornece cobertura total. Ele pode aplicar outros efeitos aos cubos (Tormenta20, p. 188). • Dissipar Magia (Padrão, 3 PM) Rashid escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Jato Corrosivo (Padrão, 9 PM) Rashid projeta uma linha corrosiva de 9m. Criaturas nessa área sofrem 10d6 pontos de dano de ácido, enquanto construtos e objetos soltos sofrem 10d6+4 pontos de dano (Ref reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 5,
+      "int": 2,
+      "sab": 3,
+      "car": 0
+    },
+    "pericias": "Atletismo +14, Misticismo +12, Ofício (arquiteto) +15, + Religião +13",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #28 - Aço e Arcano",
+    "paginaPdf": 21,
+    "nivel": 1
+  }
+]

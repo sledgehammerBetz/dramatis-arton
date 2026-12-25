@@ -1,0 +1,158 @@
+[
+  {
+    "nome": "Defensor Rochoso Desperto",
+    "nd": "8",
+    "tipo": "Construto Médio",
+    "pagina": 42,
+    "iniciativa": 8,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 33,
+    "fort": 20,
+    "ref": 9,
+    "von": 15,
+    "defesas": "imunidade a atordoado e petrificado, redução de dano 10",
+    "pv": 320,
+    "pvTexto": "320",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Duas pancadas +26 (4d8+19, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "IMOBILIDADE",
+        "acao": null,
+        "texto": "Um defensor rochoso pode permanecer completamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ele é uma criatura e não uma estátua."
+      },
+      {
+        "nome": "NATUREZA ABASCANTA",
+        "acao": null,
+        "texto": "O defensor tem 50% de chance de ignorar um efeito mágico (como se fosse imune a ele), com exceção da magia Despedaçar."
+      },
+      {
+        "nome": "PANCADA ATORDOANTE",
+        "acao": null,
+        "texto": "Uma criatura que sofra dano da pancada do defensor rochoso desperto fica atordoada (Fort CD 26 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 0,
+      "con": 3,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #229",
+    "paginaPdf": 42,
+    "nivel": 2
+  },
+  {
+    "nome": "Presa do Grande Basilisco",
+    "nd": "3",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 43,
+    "iniciativa": 5,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 20,
+    "fort": 9,
+    "ref": 4,
+    "von": 14,
+    "defesas": "",
+    "pv": 21,
+    "pvTexto": "21",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de batalha +10 (1d8+5 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ÓDIO SÓRDIDO",
+        "acao": null,
+        "texto": "O presa do Grande Basilisco recebe +2 em testes de ataque e +1d6 em rolagens de dano contra criaturas flanqueadas ou sob efeito de alguma condição."
+      },
+      {
+        "nome": "VITALIDADE PEÇONHENTA",
+        "acao": null,
+        "texto": "Quando sofre perda de pontos de vida por causa de um efeito de veneno, em vez disso o presa recupera 1d12 PV."
+      },
+      {
+        "nome": "VENENO",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida durante 3 rodadas, Fort CD 19 reduz a duração para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 3,
+      "int": 1,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "Furtividade +3, Intimidação +2",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #229",
+    "paginaPdf": 43,
+    "nivel": 2
+  },
+  {
+    "nome": "Basilisco Ancestral",
+    "nd": "9",
+    "tipo": "Monstro Enorme",
+    "pagina": 43,
+    "iniciativa": 10,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 33,
+    "fort": 21,
+    "ref": 14,
+    "von": 10,
+    "defesas": "imunidade a metamorfose, redução de dano 10, resistência a veneno +10",
+    "pv": 370,
+    "pvTexto": "370",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 9m (6q)",
+    "corpoACorpo": "Mordida +27 (4d8+25 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "OLHAR PETRIFICANTE",
+        "acao": null,
+        "texto": "No início de seu turno, cada personagem em alcance curto do basilisco deve fazer um teste de Reflexos (CD 28). Se passar, desvia o olhar. Se falhar, fica lento. Se já estiver lento, fica petrificado permanentemente. Um personagem pode fechar os olhos como uma reação para ficar imune a esta habilidade, mas sofrerá os efeitos de estar cego por uma rodada. Efeitos que removem paralisia revertem a petrificação. Metamorfose."
+      },
+      {
+        "nome": "SOPRO",
+        "acao": null,
+        "texto": "Todas as criaturas em um cone de 9m perdem 3d12 pontos de vida e ficam envenenadas, perdendo 3d12 PV, por 3 rodadas (Fort CD 28 reduz a perda de vida à metade e evita a condição). Recarga (movimento)."
+      },
+      {
+        "nome": "VENENO",
+        "acao": null,
+        "texto": "Peçonha potente (perde 2d12 pontos de vida por rodada durante 3 rodadas, Fort CD 28 reduz a duração para uma rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 2,
+      "con": 5,
+      "int": -4,
+      "sab": 3,
+      "car": 0
+    },
+    "pericias": "Furtividade +10",
+    "equipamento": "",
+    "tesouro": "2d4 doses de peçonha potente (CD 24 para extrair), couro de basilisco (CD 24 para extrair, conta como T$ 2.000 como matéria-prima para fabricar uma armadura superior)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #229",
+    "paginaPdf": 43,
+    "nivel": 2
+  }
+]

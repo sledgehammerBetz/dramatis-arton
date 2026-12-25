@@ -1,0 +1,257 @@
+[
+  {
+    "nome": "Mineiros Bêbados",
+    "nd": "2",
+    "tipo": "Humanoide (bando, humano) Grande",
+    "pagina": 17,
+    "iniciativa": -1,
+    "percepcao": -2,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 13,
+    "ref": 0,
+    "von": 5,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "[bando] Pancadaria +12 (5d6+1)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bando",
+        "acao": null,
+        "texto": "Se um ataque do bando de mineiros bêbados exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área (sofre 50% a mais de dano). Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno)."
+      },
+      {
+        "nome": "Bêbados De Cair",
+        "acao": null,
+        "texto": "O bando sofre –2 em testes de perícias baseadas em Destreza e Sabedoria (já contabilizado)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 0,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #05 - Víbora Enjaulada",
+    "paginaPdf": 17,
+    "nivel": 1
+  },
+  {
+    "nome": "Durgalinn Trança-castanha",
+    "nd": "4",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 18,
+    "iniciativa": 2,
+    "percepcao": 5,
+    "sentidos": "+7 no subterrâneo, visão no escuro",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 4,
+    "von": 10,
+    "defesas": "resistência a encantamento +2 Víbora Enjaulada",
+    "pv": 143,
+    "pvTexto": "143",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machado anão x2 +16 (1d10+6, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Motivação Bruta",
+        "acao": "Movimento",
+        "texto": "Durgalinn concede 2d6 PV temporários para um aliado em alcance curto que possa vê-lo e ouvi-lo. Uma criatura só pode se beneficiar dessa habilidade uma vez por cena."
+      },
+      {
+        "nome": "Aproveite a Brecha",
+        "acao": "Reação",
+        "texto": "Quando um aliado em alcance médio faz um acerto crítico, Durgalinn usa sua reação para fazer outro aliado em alcance médio realizar um ataque contra o mesmo alvo."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": -1,
+      "con": 5,
+      "int": 0,
+      "sab": 2,
+      "car": 2
+    },
+    "pericias": "Diplomacia +9, Intimidação +9, Guerra +6",
+    "equipamento": "Escudo pesado, machado anão, meia armadura",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #05 - Víbora Enjaulada",
+    "paginaPdf": 18,
+    "nivel": 1
+  },
+  {
+    "nome": "Dame Lia",
+    "nd": "6",
+    "tipo": "Monstro (medusa) Médio",
+    "pagina": 20,
+    "iniciativa": 7,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 27,
+    "fort": 6,
+    "ref": 12,
+    "von": 18,
+    "defesas": "resistência a veneno +5",
+    "pv": 244,
+    "pvTexto": "244",
+    "pm": 18,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Mangual certeiro x2 +18 (2d8+10 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Baluarte",
+        "acao": "Reação, 1 PM",
+        "texto": "Quando Dame Lia sofre um ataque ou faz um teste de resistência, ela recebe +2 na Defesa e nos testes de resistência até o início do seu próximo turno."
+      },
+      {
+        "nome": "Duelo",
+        "acao": "Livre, 2 PM",
+        "texto": "Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente."
+      },
+      {
+        "nome": "Nascida na Sela",
+        "acao": null,
+        "texto": "Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida montada, ela pode fazer dois ataques com seu mangual, causa +2d8 pontos de dano em cada um deles e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento."
+      },
+      {
+        "nome": "Olhar Atordoante",
+        "acao": "Movimento, 1 PM",
+        "texto": "Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita)."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Perde 1d12 pontos de vida."
+      },
+      {
+        "nome": "Víbora",
+        "acao": null,
+        "texto": "Lia cavalga Víbora, um cavalo de guerra. Enquanto estiver montada, seu deslocamento se torna 15m, ela recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo."
+      },
+      {
+        "nome": "Voar é Viver",
+        "acao": null,
+        "texto": "Enquanto Lia está montada em Víbora, a égua desenvolve um par de asas mágicas brilhantes, concedendo deslocamento de voo 18m e resistência mental +5."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 4,
+      "int": 0,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Adestramento +12, Atletismo +9, Cavalgar +12, Diplomacia +9, Guerra +4, Nobreza +4",
+    "equipamento": "Escudo pesado, mangual certeiro, armadura completa",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #05 - Víbora Enjaulada",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Ogra Escravizada",
+    "nd": "4",
+    "tipo": "Humanoide (gigante) Grande",
+    "pagina": 20,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "visão na penumbra",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 10,
+    "von": 0,
+    "defesas": "resistência a mental +2",
+    "pv": 126,
+    "pvTexto": "126",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Tacape +16 (1d12+18). Burro Demais... A ogra sofre –5 em testes de Intuição e Vontade (já contabilizados). ...Para Morrer! Todo o dano de corte, impacto e perfuração que a ogra sofre é reduzido à metade.",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Vista de Villent para a",
+        "acao": null,
+        "texto": "Vista de Villent para a Garganta do Troll Garganta do Troll Víbora Enjaulada"
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 0,
+      "con": 4,
+      "int": -3,
+      "sab": -2,
+      "car": -2
+    },
+    "pericias": "Atletismo +12, Intuição –5",
+    "equipamento": "Tacape aumentado",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #05 - Víbora Enjaulada",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Sargento-mor Purista",
+    "nd": "3",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 21,
+    "iniciativa": 4,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 14,
+    "ref": 9,
+    "von": 5,
+    "defesas": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda +14 (1d12+15, 19).",
+    "aDistancia": "Besta pesada +12 (1d12+10, 19).",
+    "habilidades": [
+      {
+        "nome": "Lutar em Formação",
+        "acao": null,
+        "texto": "Se o sargento-mor purista estiver adjacente a um aliado que também possua este poder, recebe +2 em testes de ataque e Defesa."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando o sargento-mor faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura em seu alcance."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 4,
+      "int": 0,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Armadura completa, besta pesada, escudo pesado, espada bastarda aumentada certeira, virotes x10",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #05 - Víbora Enjaulada",
+    "paginaPdf": 21,
+    "nivel": 1
+  }
+]

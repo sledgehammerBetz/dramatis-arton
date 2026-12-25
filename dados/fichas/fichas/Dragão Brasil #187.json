@@ -1,0 +1,318 @@
+[
+  {
+    "nome": "Guarda Corrupto",
+    "nd": "1/4",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 44,
+    "iniciativa": 3,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 2,
+    "ref": 1,
+    "von": -1,
+    "defesas": "",
+    "pv": 5,
+    "pvTexto": "5",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Maça +6 (1d8+2).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "Intimidação +3",
+    "equipamento": "Apito, couro batido, maça",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #187",
+    "paginaPdf": 44,
+    "nivel": 2
+  },
+  {
+    "nome": "Legionário Inexperiente",
+    "nd": "1/2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 44,
+    "iniciativa": 0,
+    "percepcao": 1,
+    "sentidos": "faro",
+    "defesa": 13,
+    "fort": 5,
+    "ref": -1,
+    "von": 3,
+    "defesas": "",
+    "pv": 8,
+    "pvTexto": "8",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Chifres +9 (1d6+3) e lança +9 (1d6+3).",
+    "aDistancia": "Azagaia +7 (1d6).",
+    "habilidades": [
+      {
+        "nome": "Falange",
+        "acao": "Movimento",
+        "texto": "Se o legionário inexperiente estiver usan- do um escudo e adjacente a um aliado com esta habilidade, ele pode formar uma falange com esse aliado. Enquanto estiverem adjacentes um ao outro, os participantes da falange recebem +2 na Defesa e em testes de resistência."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 2,
+      "int": 0,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Couro batido, escudo leve e lança",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #187",
+    "paginaPdf": 44,
+    "nivel": 2
+  },
+  {
+    "nome": "Decúria de Legionários Inexperientes",
+    "nd": "4",
+    "tipo": "Humanoide (minotauro) Grande",
+    "pagina": 44,
+    "iniciativa": 2,
+    "percepcao": 3,
+    "sentidos": "faro",
+    "defesa": 13,
+    "fort": 7,
+    "ref": 1,
+    "von": 5,
+    "defesas": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Chifres +19 (2d6+6) e lança +19 (2d6+6).",
+    "aDistancia": "Azagaia +17 (2d8).",
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque da decúria exceder a Defesa do inimigo por 10 ou mais, causa o dobro do dano (inclusive bônus numéricos e dados extras). Se um ataque da decúria errar, ela ainda assim causa metade do dano."
+      },
+      {
+        "nome": "Bando",
+        "acao": null,
+        "texto": "10 legionários inexperientes."
+      },
+      {
+        "nome": "Falange",
+        "acao": "Movimento",
+        "texto": "Se a decúria estiver usando escudo, pode formar uma falange consigo mesma e com aliados adja- centes com esta habilidade. Enquanto estiver em falange, recebem +2 na Defesa e em testes de resistência."
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "A decúria é imune a efeitos que afetem apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte a decúria pode usar este poder uma vez por turno, pagando seu custo normal."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 2,
+      "int": 0,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Couro batido, escudo leve e lança",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #187",
+    "paginaPdf": 44,
+    "nivel": 2
+  },
+  {
+    "nome": "Secundus Enfurecido",
+    "nd": "1",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 45,
+    "iniciativa": 3,
+    "percepcao": 0,
+    "sentidos": "faro",
+    "defesa": 16,
+    "fort": 11,
+    "ref": 5,
+    "von": 0,
+    "defesas": "",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Ataque desarmado x2 +9 (1d6+4) e chifres +9 (1d6+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Marrada Potente",
+        "acao": "Livre",
+        "texto": "Se Secundus acerta um ataque com chifres, faz a manobra empurrar (teste +11)."
+      },
+      {
+        "nome": "Punhos Desnorteantes",
+        "acao": null,
+        "texto": "Quando Secundus acerta um ataque desarmado, a vítima deste fica enjoada por uma rodada (Fortitude CD 14 evita). Se passar no teste, fica imune a essa habilidade por um dia."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": 2,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #187",
+    "paginaPdf": 45,
+    "nivel": 2
+  },
+  {
+    "nome": "Fitoquimera",
+    "nd": "4",
+    "tipo": "Construto Grande",
+    "pagina": 46,
+    "iniciativa": 2,
+    "percepcao": 2,
+    "sentidos": "percepção às cegas",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 4,
+    "von": 4,
+    "defesas": "imune a efeitos metabólicos, de cansaço e veneno",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "pancada +16 (2d10+5)",
+    "aDistancia": "semente +16 (4d10 mais muda)",
+    "habilidades": [
+      {
+        "nome": "Consumir Fitopoção",
+        "acao": "padrão",
+        "texto": "A fitoquimera consome um de seus frutos e recebe os efeitos da poção. A CD para qualquer dos efeitos é 18. Tentativas de remover os efeitos das fitopoções com dissipar magia sofrem redutor de –5."
+      },
+      {
+        "nome": "Fitoporte",
+        "acao": "movimento",
+        "texto": "A fitoquimera se transporta para qualquer lugar dentro do alcance curto que esteja em contato direto com madeira, plantas ou outra forma de matéria vegetal."
+      },
+      {
+        "nome": "Muda",
+        "acao": null,
+        "texto": "Uma vítima que sofra dano de um tiro de semente deve fazer um teste de Fortitude (CD 18) ou fica fraco. Um humanoide que morra com essa condição fraco e seja deixado em contato com matéria vegetal por uma semana se torna outra fitoquimera. Esse é um efeito metabólico."
+      },
+      {
+        "nome": "Fitopoções",
+        "acao": null,
+        "texto": "Uma fitoquimera tem 1d6 fitopoções, frutos que funcionam como poções. O efeito de cada fitpopo- ção é idêntido ao de uma poção normal, determinado aleatoriamente rolando na tabela 8-12: Poções no livro básico de Tormenta20. Um fruto pode ser removido da fitoquimera com uma manobra de desarme (contra o ataque de pancada da fitoquimera)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 0,
+      "con": 5,
+      "int": -2,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Frutas-poção",
+    "avisos": [],
+    "fonte": "Dragão Brasil #187",
+    "paginaPdf": 46,
+    "nivel": 2
+  },
+  {
+    "nome": "O Vampiro Lestat",
+    "nd": "17",
+    "tipo": "Morto-Vivo Médio",
+    "pagina": 56,
+    "iniciativa": 24,
+    "percepcao": 20,
+    "sentidos": "visão no escuro",
+    "defesa": 52,
+    "fort": 17,
+    "ref": 30,
+    "von": 24,
+    "defesas": "cura acelerada 10, redução de dano 15/luz",
+    "pv": 715,
+    "pvTexto": "715",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 18m (12q)",
+    "corpoACorpo": "Duas pancadas +46 (12d12+35, 16/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Celeridade",
+        "acao": null,
+        "texto": "Lestat realiza uma ação padrão ou de movi- mento extra por rodada."
+      },
+      {
+        "nome": "Dominação Vampírica",
+        "acao": "Padrão",
+        "texto": "Lestat sussurra palavras de controle para um humanoide ou morto-vivo em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha de Lestat (Von CD 46 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. e"
+      },
+      {
+        "nome": "Drenar Sangue",
+        "acao": "Padrão",
+        "texto": "Lestat drena sangue de uma criatura viva que esteja agarrando; ele causa 10d6 pontos de dano de perfuração e recupera a mesma quantidade de PV."
+      },
+      {
+        "nome": "Escolhido de Akasha",
+        "acao": null,
+        "texto": "Sempre que faz um teste de uma perícia baseada em Carisma, Lestat rola dois dados e escolhe o melhor."
+      },
+      {
+        "nome": "Escolha que Nunca Tive",
+        "acao": "Completa",
+        "texto": "Lestat pode erguer uma criatura que tenha sido morta por sua habilidade dre- nar sangue como um vampiro causando 10d6 pontos de dano a si mesmo. O novo vampiro estará abalado até o dia seguinte."
+      },
+      {
+        "nome": "Presença Majestosa",
+        "acao": "Reação",
+        "texto": "Quando uma criatura ataca Lestat, deve passar em um teste de Vontade (CD 46) ou não conseguirá machucá-lo e perderá a ação. Uma cria- tura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena."
+      },
+      {
+        "nome": "Telepatia",
+        "acao": null,
+        "texto": "Lestat pode se comunicar com qualquer criatura inteligente (Int –3 ou mais) que possua uma linguagem em alcance curto, e pode ouvir os pensamentos dessa também. Além disso, com uma ação de movimento, pode extrair qualquer informação da mente de uma criatura dentro do alcance (Vontade CD 46 evita)."
+      },
+      {
+        "nome": "Sensibilidade ao Sol",
+        "acao": null,
+        "texto": "Quando exposto a luz solar direta, Lestat fica ofuscado e perde 6d6 PV por rodada."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 9,
+      "con": 4,
+      "int": 2,
+      "sab": 3,
+      "car": 10
+    },
+    "pericias": "Acrobacia +23, Atuação +24, Diplomacia +26, Enganação +26, Intimidação +24, Nobreza +16",
+    "equipamento": "Traje da corte banhado a ouro e cravejado de gemas",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #187",
+    "paginaPdf": 56,
+    "nivel": 2
+  }
+]

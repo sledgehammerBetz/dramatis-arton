@@ -1,0 +1,246 @@
+[
+  {
+    "nome": "Falcão Fatídico",
+    "nd": "3",
+    "tipo": "Monstro Médio",
+    "pagina": 60,
+    "iniciativa": 8,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 6,
+    "ref": 13,
+    "von": 8,
+    "defesas": "",
+    "pv": 72,
+    "pvTexto": "72",
+    "pm": 0,
+    "deslocamento": "3m (2q), voo 18m (12q)",
+    "corpoACorpo": "Mordida +12 (1d8+6) e garras +12 (1d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "CÓPIA TEMPORAL",
+        "acao": "MOVIMENTO",
+        "texto": "Uma vez por dia, o falcão fatídico tenta invocar outro falcão fatídico (na verdade uma cópia de si mesmo, vinda de outro momento no tempo), com 50% de chance de sucesso. Cada cópia, por sua vez, pode tentar invocar outra cópia, e assim por diante. Todas as cópias desaparecem ao fim da cena. Se um falcão fatídico for morto, todas as cópias que surgiram a partir dele caem mortas também. Observe que as cópias não contam para propósitos de determinar os pontos de experiência e o tesouro do encontro."
+      },
+      {
+        "nome": "VIBRAÇÃO TEMPORAL",
+        "acao": null,
+        "texto": "Qualquer ataque ou ação hostil realizado contra o falcão fatídico tem 50% de chance de não afetá-lo."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 3,
+      "con": 1,
+      "int": -5,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Furtividade +11",
+    "equipamento": "",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #214",
+    "paginaPdf": 60,
+    "nivel": 2
+  },
+  {
+    "nome": "Bandido Nezumi",
+    "nd": "1",
+    "tipo": "Humanoide (nezumi) Pequeno",
+    "pagina": 59,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 15,
+    "fort": 11,
+    "ref": 5,
+    "von": 0,
+    "defesas": "resistência a medo de criaturas maiores +5",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Machado de guerra +9 (3d6+3, x3) e mordida +9 (1d6+1, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 1,
+      "int": -1,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "Atletismo +5, Intimidação +2",
+    "equipamento": "Machado grande aumentado",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #214",
+    "paginaPdf": 59,
+    "nivel": 2
+  },
+  {
+    "nome": "Kappa Negociante",
+    "nd": "1",
+    "tipo": "Espírito (kappa) Médio",
+    "pagina": 59,
+    "iniciativa": 5,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 17,
+    "fort": 0,
+    "ref": 5,
+    "von": 11,
+    "defesas": "não pode ser flanqueado",
+    "pv": 25,
+    "pvTexto": "25",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 9m (6q)",
+    "corpoACorpo": "Ataque desarmado x2 +5 (1d6+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "CARAPAÇA KAPPA",
+        "acao": null,
+        "texto": "O kappa negociante recebe cobertura leve quando está caído ou submerso."
+      },
+      {
+        "nome": "CURA DAS ÁGUAS",
+        "acao": "PADRÃO",
+        "texto": "Uma vez por cena, o kappa pode lançar Curar Ferimentos para curar 2d8+2 PV de uma criatura. Ele não pode usar esta habilidade se a água de sua cabeça estiver derramada."
+      },
+      {
+        "nome": "DURO DE ENROLAR",
+        "acao": null,
+        "texto": "O kappa negociante recebe +5 em Vontade para testes de barganha."
+      },
+      {
+        "nome": "TIGELA D’ÁGUA",
+        "acao": null,
+        "texto": "Quando falha por 5 ou mais em um teste para evitar ser agarrado, derrubado ou empurrado, o kappa derrama a água de sua cabeça. Ele fica enjoado até encher a tigela novamente (o que exige uma fonte de água e uma ação padrão)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 2,
+      "int": 1,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Diplomacia +5",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #214",
+    "paginaPdf": 59,
+    "nivel": 2
+  },
+  {
+    "nome": "Mulher-Aranha Jovem",
+    "nd": "2",
+    "tipo": "Espírito Grande",
+    "pagina": 59,
+    "iniciativa": 7,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 2,
+    "ref": 7,
+    "von": 13,
+    "defesas": "",
+    "pv": 49,
+    "pvTexto": "49",
+    "pm": 28,
+    "deslocamento": "12m (8q), escalar 12m (8q)",
+    "corpoACorpo": "Duas garras +10 (1d6+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "TEIA",
+        "acao": "PADRÃO",
+        "texto": "A mulher-aranha dispara teia em um quadrado de 3m de lado em alcance curto. Criaturas na área ficam enredadas (Ref CD 18 evita). Uma criatura enredada pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20) ou cortando a teia (cada espaço de 1,5m de teia tem 5 PV e RD 5). Fogo queima a teia em duas rodadas (e liberta as criaturas), mas causa 1d6 pontos de dano de fogo por rodada a todas as criaturas nela. A mulher aranha também pode usar a teia para cobrir uma área quadrada com 6m de lado. Por sua semitransparência, a teia é difícil de ver (Percepção CD 20). Uma criatura que entre na área fica enredada. A mulher-aranha pode andar na própria teia sem se enredar. Ela percebe automaticamente (como se tivesse percepção às cegas) qualquer criatura na teia."
+      },
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "Como um feiticeiro de 2º nível (CD 18, 20 para encantamento*). • Disfarce Ilusório* (Padrão, 1 PM) Até o fim da cena, a mulher-aranha muda a própria aparência, incluindo seu equipamento, e ainda os odores e as sensações que transmite. Isso afeta altura, peso, tom de pele, cor de cabelo, timbre de voz etc. Ela recebe +10 em testes de Enganação para disfarce (Von desacredita). • Enfeitiçar* (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 4,
+      "con": 1,
+      "int": 1,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Diplomacia +9, Enganação +9",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #214",
+    "paginaPdf": 59,
+    "nivel": 2
+  },
+  {
+    "nome": "Jadunan",
+    "nd": "12",
+    "tipo": "Humanoide (qareen) Médio",
+    "pagina": 74,
+    "iniciativa": 14,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 43,
+    "fort": 12,
+    "ref": 26,
+    "von": 22,
+    "defesas": "redução de eletricidade 10",
+    "pv": 576,
+    "pvTexto": "576",
+    "pm": 84,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Ataque desarmado +36 (1d6+26).",
+    "aDistancia": "Arco longo x2 +36 (3d8+46, 19, x3).",
+    "habilidades": [
+      {
+        "nome": "FLECHA DE TOQUE",
+        "acao": null,
+        "texto": "Quando lança uma magia que permite fazer um ataque corpo a corpo como parte de sua execução, Jadunan pode substituir o ataque corpo a corpo por um ataque à distância com seu arco arcano. Ele costuma usar essa habilidade com Toque Chocante."
+      },
+      {
+        "nome": "FLECHAS SUPERIORES",
+        "acao": null,
+        "texto": "Quando usa suas flechas de injeção alquímica preparadas com bombas, o ataque com arco longo causa 6d6 pontos de dano adicionais de fogo. Quando usa suas flechas maciças de adamante, o dano muda para 4d8+46 e o crítico para x4. Finalmente, quando usa suas flechas de aço-rubi, ignora 10 pontos da redução de dano do alvo."
+      },
+      {
+        "nome": "MAGIA ACELERADA",
+        "acao": "LIVRE, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Jadunan muda a execução dela para livre."
+      },
+      {
+        "nome": "MAGIAS",
+        "acao": null,
+        "texto": "Como um feiticeiro de 10º nível (CD 33). • Bola de Fogo (Padrão, 11 PM) Jadunan causa 14d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 7 PM) Quando sofre dano, Jadunan recebe redução de dano 50 contra esse dano. • Concentração de Combate (Padrão, 3 PM) Até o fim da cena, sempre que faz um ataque, Jadunan rola dois dados e usa o melhor resultado. • Dissipar Magia (Padrão, 3 PM) Jadunan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Salto Dimensional (Reação, 5 PM) Jadunan recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, ele salta para um espaço adjacente desocupado. • Toque Chocante (Padrão, 9 PM) Jadunan faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 8d8+8 pontos de dano de eletricidade. • Velocidade (Padrão, 3 PM, sustentada) Jadunan pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 4,
+      "con": 2,
+      "int": 1,
+      "sab": 0,
+      "car": 4
+    },
+    "pericias": "Acrobacia +14, Conhecimento +11, Furtividade +14, Misticismo +16, Sobrevivência +15",
+    "equipamento": "Arco longo formidável preciso pungente de madeira tollon, bomba x20, flechas de aço-rubi x20, flechas de injeção alquímica x20, flechas maciças de adamante x20, Manto do Emissário Arcano, Mochila de Carga, 1d4 pergaminhos com magias arcanas",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #214",
+    "paginaPdf": 74,
+    "nivel": 2
+  }
+]

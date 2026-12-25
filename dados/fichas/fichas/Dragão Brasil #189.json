@@ -1,0 +1,101 @@
+[
+  {
+    "nome": "Bando de Guardas",
+    "nd": "4",
+    "tipo": "Humanoide (humano) Grande (lacaio)",
+    "pagina": 38,
+    "iniciativa": 6,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 7,
+    "ref": 4,
+    "von": 3,
+    "defesas": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Maça +17 (2d8+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano."
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia raio do enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma bola de fogo. Um personagem com o poder Trespassar que acerte um bando pode fazer um ataque adicional."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Atletismo +7",
+    "equipamento": "Apito, couro batido, maça (1d8 de cada)",
+    "tesouro": "nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #189",
+    "paginaPdf": 38,
+    "nivel": 2
+  },
+  {
+    "nome": "Carniceiro Rubro",
+    "nd": "10",
+    "tipo": "Humanoide Médio",
+    "pagina": 39,
+    "iniciativa": 9,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 36,
+    "fort": 22,
+    "ref": 10,
+    "von": 16,
+    "defesas": "",
+    "pv": 400,
+    "pvTexto": "400",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Foice aberrante x2 +29 (3d12, x4, mais 3d6 trevas).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Montaria Macabra",
+        "acao": null,
+        "texto": "O carniceiro cavalga um corcel morto-vivo, um parceiro montaria Grande. Enquanto o carniceiro estiver montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra (apenas para se deslocar) e seus ataques corpo a corpo causam +3d6 pontos de dano de trevas (já contabilizado)."
+      },
+      {
+        "nome": "Roubar Rosto",
+        "acao": null,
+        "texto": "A montaria do carniceiro pode roubar o rosto de qualquer humanoide morto pelo carniceiro. O rosto substitui o rosto atual da montaria e ela passa a usar a voz daquela criatura. Desde que não seja visto, o carniceiro recebe +10 em testes de Enganação para se passar pelo humanoide. Além disso, qualquer criatura que veja o rosto na montaria pela primeira vez fica abalada por 1 rodada."
+      },
+      {
+        "nome": "Simbiose Rubra",
+        "acao": null,
+        "texto": "A montaria do carniceiro existe em uma simbiose completa com ele. O carniceiro não é capaz de falar, mas pode projetar seus pensamentos para a montaria, que fala por ele. Quando o carniceiro é reduzido a 0 PV, fica fraco, mas pode continuar executando ações. Sempre que ele sofrer dano enquanto estiver com 0 PV ou menos, role 1d12. Em um resultado 1, o carniceiro e sua montaria morrem. A critério do mestre, se a montaria for eliminada, o carniceiro perde esta habilidade."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 0,
+      "con": 6,
+      "int": 0,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "Adestramento +12, Cavalgar +16, Enganação +9",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #189",
+    "paginaPdf": 39,
+    "nivel": 2
+  }
+]

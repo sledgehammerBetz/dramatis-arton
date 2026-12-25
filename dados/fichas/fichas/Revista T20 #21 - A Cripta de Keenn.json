@@ -1,0 +1,222 @@
+[
+  {
+    "nome": "Gorlogg do Rancor",
+    "nd": "1",
+    "tipo": "Animal Grande",
+    "pagina": 25,
+    "iniciativa": 4,
+    "percepcao": 3,
+    "sentidos": "percepção às cegas",
+    "defesa": 14,
+    "fort": 5,
+    "ref": 2,
+    "von": 0,
+    "defesas": "imunidade a efeitos baseados em visão",
+    "pv": 16,
+    "pvTexto": "16",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +8 (2d6+4, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "livre",
+        "texto": "Mordida (teste +12)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 5,
+      "int": -4,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Atletismo +7",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #21 - A Cripta de Keenn",
+    "paginaPdf": 25,
+    "nivel": 1
+  },
+  {
+    "nome": "Cicatriz de Keenn",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 26,
+    "iniciativa": 3,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 12,
+    "fort": 6,
+    "ref": 3,
+    "von": -1,
+    "defesas": "",
+    "pv": 8,
+    "pvTexto": "8",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +7 (1d8+3, 19) e machado de batalha +7 (1d8+3, x3).",
+    "aDistancia": "Azagaia +6 (1d6+3).",
+    "habilidades": [
+      {
+        "nome": "Escarificação Ritualística",
+        "acao": null,
+        "texto": "Quando causa ou sofre dano, o cicatriz de Keenn recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena. O bônus some se o cicatriz de Keenn passar 1 rodada sem causar ou sofrer dano."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": -1,
+      "sab": -2,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Azagaia x6, espada longa, machado de batalha",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #21 - A Cripta de Keenn",
+    "paginaPdf": 26,
+    "nivel": 1
+  },
+  {
+    "nome": "Guardião das Cinzas",
+    "nd": "1/2",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 26,
+    "iniciativa": 2,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 15,
+    "fort": 6,
+    "ref": -1,
+    "von": 3,
+    "defesas": "redução de corte, frio e perfuração 5",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Arma da Ira +6.",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arma da Ira",
+        "acao": null,
+        "texto": "Cada guardião das cinzas possui uma das armas abaixo. • Escudo pesado e maça (1d8+5 impacto). O guardião e seus aliados adjacentes recebem +2 na Defesa. • Lança montada (1d8+6 perfuração, x3). Quando acerta um ataque, o guardião faz uma manobra de combate como ação livre (teste +13). • Machado de guerra (1d12+5 corte, x3). O guardião pode gastar uma ação de movimento para aumentar seu dano para 2d12+5 por 1 rodada. • Montante (2d6+4 corte, 19). Uma vez por rodada, quando faz um ataque corpo a corpo e reduz os PV do alvo para 0 ou menos, o guardião pode realizar um ataque adicional contra outra criatura em seu alcance."
+      },
+      {
+        "nome": "Fúria Sagrada",
+        "acao": "Reação",
+        "texto": "Quando é reduzido a 10 PV ou menos, o guardião entra em um frenesi fanático. Até o fim da cena, ele passa a fazer um ataque adicional sempre que ataca com sua Arma da Ira e, em seu turno seguinte, ele faz um ataque adicional."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 2,
+      "int": null,
+      "sab": -1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "Cota de malha reforçada (ou inscrita, se tiver o livro Deuses de Arton, p. 54) e um entre: lança montada, machado de guerra, montante ou maça cruel e escudo pesado",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #21 - A Cripta de Keenn",
+    "paginaPdf": 26,
+    "nivel": 1
+  },
+  {
+    "nome": "Protetor de Keenn",
+    "nd": "1",
+    "tipo": "Espírito (celestial) Médio",
+    "pagina": 26,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 11,
+    "ref": 0,
+    "von": 5,
+    "defesas": "redução de dano 5, resistência a magia +2",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Lança +9 (1d8+5 mais 1d6 luz).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Protetora",
+        "acao": "Movimento",
+        "texto": "O protetor projeta uma aura de 9m de raio que dura até o fim da cena. Seus aliados dentro da aura recebem +2 na Defesa e em testes de resistência. e Rasante Quando executa uma investida voando contra um inimigo no solo, o protetor causa +1d6 pontos de dano de luz com seu ataque."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": 1,
+      "sab": -1,
+      "car": 2
+    },
+    "pericias": "Guerra +3, Intuição +1, Religião +3",
+    "equipamento": "Lança de mitral",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #21 - A Cripta de Keenn",
+    "paginaPdf": 26,
+    "nivel": 1
+  },
+  {
+    "nome": "Protetor Fullgori",
+    "nd": "2",
+    "tipo": "Espírito (fullgori) Médio",
+    "pagina": 27,
+    "iniciativa": 4,
+    "percepcao": 2,
+    "sentidos": "percepção às cegas",
+    "defesa": 20,
+    "fort": 13,
+    "ref": 2,
+    "von": 7,
+    "defesas": "redução de dano 10, resistência a magia +5",
+    "pv": 80,
+    "pvTexto": "80",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Braço-lança +12 (1d10+5 perfuração mais 1d8 essência, alcance 3m).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Fullgori",
+        "acao": null,
+        "texto": "O protetor fullgori emite uma aura de 9m de raio. Sempre que uma criatura tentar lançar uma magia divina ou usar um poder concedido com um custo em PM dentro dessa aura, deve fazer um teste de Vontade (CD 16). Se falhar, a magia ou poder não funciona, mas seus custos são pagos mesmo assim."
+      },
+      {
+        "nome": "Rasante",
+        "acao": null,
+        "texto": "Quando executa uma investida voando contra um inimigo no solo, o protetor causa +1d8 pontos de dano de essência com seu ataque."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": -1,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #21 - A Cripta de Keenn",
+    "paginaPdf": 27,
+    "nivel": 1
+  }
+]

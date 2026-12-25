@@ -1,0 +1,419 @@
+[
+  {
+    "nome": "Javaporco Gigante",
+    "nd": "1",
+    "tipo": "Animal Grande",
+    "pagina": 31,
+    "iniciativa": 2,
+    "percepcao": 3,
+    "sentidos": "faro visão na penumbra",
+    "defesa": 16,
+    "fort": 10,
+    "ref": 5,
+    "von": 2,
+    "defesas": "",
+    "pv": 32,
+    "pvTexto": "32",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +8 (1d8+8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Retaliação Feroz",
+        "acao": null,
+        "texto": "Se o javaporco sofrer dano, ele recebe +2 em testes de ataque e rolagens de dano até o fim de seu próximo turno."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 10,
+      "con": 18,
+      "int": 2,
+      "sab": 12,
+      "car": 4
+    },
+    "pericias": "Furtividade +2",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #183",
+    "paginaPdf": 31,
+    "nivel": 4
+  },
+  {
+    "nome": "Madhallaidh de Allihana",
+    "nd": "2",
+    "tipo": "Elfa Média",
+    "pagina": 32,
+    "iniciativa": 5,
+    "percepcao": 8,
+    "sentidos": "visão na penumbra",
+    "defesa": 21,
+    "fort": 2,
+    "ref": 7,
+    "von": 13,
+    "defesas": "",
+    "pv": 48,
+    "pvTexto": "48",
+    "pm": 23,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Lança +9 (1d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Madhallaidh lança magias como uma druida de 4º nível (CD 17). Controlar Plantas (Padrão, 2 PM) Plantas se enroscam nas criaturas dentro de um quadrado com 9m de lado, tornando-as enredadas e imóveis. Além disso, a área é considerada terreno difícil, e no início dos turnos de Madhallaidh a vegetação tenta enredar novamente qualquer criatura em sua área. Reflexos evita que fique enredado e imóvel, e se libertar requer uma ação padrão e um teste de Acrobacia ou Atletismo. Despedaçar (Padrão, 3 PM) Esta magia emite um som alto e agudo, causando 2d8+4 pontos de dano de impacto contra uma criatura a alcance curto. Construtos sofrem o dobro do dano e objetos inanimados são destruídos. Fortitude reduz o dano à metade e Reflexos anula o efeito contra objetos. Outras Magias 1ª — Curar Ferimentos, Escudo da Fé (já contabilizado)."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": 18,
+      "con": 14,
+      "int": 12,
+      "sab": 20,
+      "car": 10
+    },
+    "pericias": "Religião +11, Sobrevivência +8",
+    "equipamento": "Gibão de peles, lança",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #183",
+    "paginaPdf": 32,
+    "nivel": 4
+  },
+  {
+    "nome": "Mestre da caça Haggar",
+    "nd": "2",
+    "tipo": "Humano Médio",
+    "pagina": 32,
+    "iniciativa": 7,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 9,
+    "ref": 13,
+    "von": 2,
+    "defesas": "",
+    "pv": 72,
+    "pvTexto": "72",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas machadinhas +12 (1d6+6, x3).",
+    "aDistancia": "Arco longo +14 (1d8+14, x3).",
+    "habilidades": [
+      {
+        "nome": "Bater com Tudo",
+        "acao": "Completa",
+        "texto": "Haggar executa seus dois ataques com machadinha, troca de armas e executa um terceiro ataque com seu arco longo, sem sofrer penalidade por fazer um ataque a distância contra um alvo envolvido em combate corpo a corpo. Ele não pode usar esta habilidade novamente até gastar uma ação de movimento para trocar suas armas novamente."
+      },
+      {
+        "nome": "Marca da Presa",
+        "acao": "Movimento",
+        "texto": "Haggar analisa uma criatura em alcance curto. Até o final da cena, ele recebe +1d4 em rolagens de dano contra essa criatura. Ele só pode ter uma presa marcada desta forma por vez."
+      },
+      {
+        "nome": "Perícias",
+        "acao": null,
+        "texto": "Sobrevivência +10."
+      },
+      {
+        "nome": "Equipamento",
+        "acao": null,
+        "texto": "Tiro Certo (arco longo pungente), couro batido reforçado, duas machadinhas. Tesouro Padrão. Aliado Veterano Um caçador experiente, Haggar ensinou gerações dos jovens locais. Como aliado, ele concede +2 em Percepção e Sobrevivência, e a habilidade de caçador Marca da Presa. Caso o personagem já a possua, seu dano progride em um grau (veja a progressão desta habilidade no caçador). DANIEL DURAN"
+      },
+      {
+        "nome": "Legado do Ódio, campanha canônica Rosa no nosso canal na Twitch, e depois",
+        "acao": null,
+        "texto": "Esta coluna traz o resumo mensal de de Tormenta20, mestrada por Thiago"
+      }
+    ],
+    "atributos": {},
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [
+      "sem atributos",
+      "conferir habilidades"
+    ],
+    "fonte": "Dragão Brasil #183",
+    "paginaPdf": 32,
+    "nivel": 4
+  },
+  {
+    "nome": "Dagara",
+    "nd": "8",
+    "tipo": "Monstro (dragão) Grande",
+    "pagina": 34,
+    "iniciativa": 8,
+    "percepcao": 14,
+    "sentidos": "",
+    "defesa": 34,
+    "fort": 18,
+    "ref": 8,
+    "von": 12,
+    "defesas": "imunidade a fogo, metamorfose, paralisia e sono, resistência a magia +3, resistência a dano 10, vulnerabilidade a frio",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 52,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +24 (4d8+10, 18) e duas garras +24 (2d8+10, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "A simples visão de Dagara amedronta o mais valente dos aventureiros. Uma criatura que comece seu turno em alcance longo dela fica apavorada, se tiver 5 níveis ou menos, ou abalada, se tiver 6 níveis ou mais, até o fim da cena (Vontade CD 26). Uma criatura que passe no teste de resistência fica imune a esta habilidade por 24 horas."
+      },
+      {
+        "nome": "Contramágica Aprimorada",
+        "acao": "Reação, 2 PM",
+        "texto": "Uma vez por rodada, Dagara pode usar Dissipar Magia para fazer uma contramágica."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": null,
+        "texto": "Dagara pode mudar a a execução de uma magia para ação livre. Ela só pode aplicar este aprimoramento em magias com execução de movimento, padrão ou completa e só pode lançar uma magia como ação livre por rodada."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão, 3 PM",
+        "texto": "Cone médio. Criaturas na área sofrem 12d12 pontos de dano de fogo e ficam em chamas (Ref CD 24 reduz o dano à metade e evita as chamas). Dagara não pode usar esta habilidade duas rodadas seguidas."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Dagara lança magias como uma maga de 8º nível (CD 26). • Armadura Arcana (Padrão, 7 PM) Dagara recebe +6 na Defesa por um dia. • Curar Ferimentos (Padrão, 8 PM) Uma criatura adjacente cura 9d8+9 PV. • Dissipar Magia (Padrão, 3 PM) Dagara escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas."
+      }
+    ],
+    "atributos": {
+      "for": 30,
+      "des": 10,
+      "con": 24,
+      "int": 18,
+      "sab": 18,
+      "car": 20
+    },
+    "pericias": "Conhecimento +12, Cura +12, Intuição +14, Misticismo +14",
+    "equipamento": "",
+    "tesouro": "Triplo",
+    "avisos": [],
+    "fonte": "Dragão Brasil #183",
+    "paginaPdf": 34,
+    "nivel": 4
+  },
+  {
+    "nome": "Mithanar",
+    "nd": "8",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 35,
+    "iniciativa": 15,
+    "percepcao": 9,
+    "sentidos": "visão na penumbra",
+    "defesa": 24,
+    "fort": 14,
+    "ref": 21,
+    "von": 9,
+    "defesas": "",
+    "pv": 320,
+    "pvTexto": "320",
+    "pm": 62,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Espada Gélida +26 (2d10+7 mais 1d6+2 frio, 19)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Espada e Magia",
+        "acao": "Padrão",
+        "texto": "Mithanar faz dois ataques com sua Espada Gélida e lança uma magia."
+      },
+      {
+        "nome": "Velocidade do Relâmpago",
+        "acao": "Movimento, 3 PM",
+        "texto": "Mithanar se teletransporta até 12m em linha reta para qualquer direção, deixando um “rastro” de eletricidade no caminho. Criaturas na linha que ele percorreu sofrem (6d8) pontos de dano de eletricidade (Reflexos CD 26 reduz à metade)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Mithanar lança magias arcanas como um mago de 10º nível (CD 26). • Armadura Arcana (Padrão, 7 PM) Mithanar recebe +7 na Defesa até o fim da cena. • Impacto Fulminante (Padrão, 6 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano de eletricidade e 4d6 pontos de dano de impacto e fica caída e atordoada por uma rodada (Fortitude reduz o dano à metade, evita as condições e a criatura não pode mais ser atordoada por essa magia até o fim da cena) (DB 182). • Nuvem Tempestuosa (Padrão, 8 PM, sustentada) Mithanar cria uma nuvem espessa carregada com eletricidade que causa 9d8 pontos de dano elétrico a qualquer criatura no mesmo espaço (Fortitude reduz à metade). Ele pode gastar uma ação de movimento para fazer a nuvem voar 6m em qualquer direção. Uma criatura só pode sofrer dano da nuvem uma vez por rodada. A nuvem é imune a dano e conta como uma criatura Pequena para qualquer efeito de vento (DB 182). • Relâmpago (Padrão, 7 PM) Mithanar causa 10d6 pontos de dano de eletricidade em todas as criaturas em uma linha com alcance médio (Reflexos reduz à metade). • Salto Dimensional (Reação, 5 PM) Quando é alvo de um ataque ou efeito, Mithanar salta para um espaço adjacente, recebendo +5 na Defesa e em testes de Reflexos contra este ataque ou efeito. • Toque Chocante (Padrão, 8 PM) Mithanar faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 7d8+7 pontos de dano de eletricidade."
+      }
+    ],
+    "atributos": {
+      "for": 13,
+      "des": 24,
+      "con": 22,
+      "int": 22,
+      "sab": 13,
+      "car": 10
+    },
+    "pericias": "Atletismo +9, Guerra +14, Misticismo +15",
+    "equipamento": "",
+    "tesouro": "Espada Gélida (espada longa certeira congelante de gelo eterno)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #183",
+    "paginaPdf": 35,
+    "nivel": 4
+  },
+  {
+    "nome": "Kritauro",
+    "nd": "7",
+    "tipo": "Monstro Grande",
+    "pagina": 37,
+    "iniciativa": 3,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 34,
+    "fort": 21,
+    "ref": 15,
+    "von": 18,
+    "defesas": "imune a condições mentais, de medo, de paralisia, de fadiga e de sentidos",
+    "pv": 335,
+    "pvTexto": "335",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Tromba espigada x2 +24 (3d8+10, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cristais de Poder",
+        "acao": null,
+        "texto": "As estalagmites de cristal nas costas do kritauro brilham conforme ele absorve poder. Ele pode armazenar até seis cargas de energia em seus cristais, que usa para ativar suas habilidades. Além disso, se tiver dois ou mais cristais carregados, o kritauro se torna uma criatura Enorme e o dano de sua tromba aumenta em +2d8."
+      },
+      {
+        "nome": "Infecção Cristalina",
+        "acao": "Reação",
+        "texto": "Quando o kritauro reduz os PV de um humanoide a 0 ou menos, ele descarrega a energia de um de seus cristais e transforma a criatura em um protokritauro (veja abaixo)."
+      },
+      {
+        "nome": "Rajada Mineral",
+        "acao": "Padrão",
+        "texto": "O kritauro pode descarregar a energia de um de seus cristais em uma linha com alcance médio. Criaturas na área sofrem 5d10 pontos de dano de essência (Reflexos CD 22 reduz à metade). O kritauro pode usar esta habilidade como uma reação quando obtém um acerto crítico com sua tromba."
+      },
+      {
+        "nome": "Roubar Poder",
+        "acao": "Reação",
+        "texto": "Quando o kritauro é atingido por um acerto crítico ou falha em um teste de resistência, um de seus cristais absorve poder do atacante e fica carregado de energia. Além disso, uma das habilidades do atacante, escolhida aleatoriamente, fica indisponível até o final da cena (cada magia conta como uma habilidade separada para esse efeito)."
+      }
+    ],
+    "atributos": {
+      "for": 30,
+      "des": 10,
+      "con": 24,
+      "int": 6,
+      "sab": 14,
+      "car": 6
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d6 kristais (CD 20 para extrair). Cada kristal vale como T$ 1.000 em matéria-prima para fabricar itens alquímicos ou mágicos. Itens feitos com kristais costumam ter aspecto cristalino",
+    "avisos": [],
+    "fonte": "Dragão Brasil #183",
+    "paginaPdf": 37,
+    "nivel": 4
+  },
+  {
+    "nome": "Protokritauro",
+    "nd": "2",
+    "tipo": "Humanoide Médio",
+    "pagina": 38,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 18,
+    "fort": 7,
+    "ref": 12,
+    "von": 3,
+    "defesas": "",
+    "pv": 19,
+    "pvTexto": "19",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 6m",
+    "corpoACorpo": "Pancada +14 (2d6+10, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Imunidade Mineral",
+        "acao": null,
+        "texto": "O protokritauro é imune à rajada mineral do kritauro."
+      },
+      {
+        "nome": "Protoinfecção",
+        "acao": null,
+        "texto": "Quando um protokritauro desfere um acerto crítico com sua pancada, a vítima fica fraca. Se já estiver fraca, em vez disso se torna um protokritauro (Fort CD 17 evita em ambos os casos)."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 20,
+      "con": 10,
+      "int": null,
+      "sab": 10,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #183",
+    "paginaPdf": 38,
+    "nivel": 4
+  },
+  {
+    "nome": "Jean Jacket",
+    "nd": "11",
+    "tipo": "Monstro Colossal",
+    "pagina": 56,
+    "iniciativa": 5,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 41,
+    "fort": 24,
+    "ref": 11,
+    "von": 18,
+    "defesas": "imunidade a efeitos de atordoamento e à condição caído",
+    "pv": 573,
+    "pvTexto": "573",
+    "pm": 0,
+    "deslocamento": "voo 24m (16q)",
+    "corpoACorpo": "Trombada +33 (4d12+20) e dois tentáculos +33 (4d10+20).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aspirar",
+        "acao": "Completa",
+        "texto": "Jean Jacket pode aspirar tudo abaixo de si em um cone de 30m. Qualquer criatura ou objeto na área sofre 6d6 pontos de dano de impacto e é arrastada 9m na direção do monstro (Reflexos CD 27 reduz o dano à metade e evita que a criatura seja arrastada; se estiver adjacente a uma estrutura onde se agarrar, a vítima recebe +5 no teste de resistência). Uma criatura Enorme ou menor que fique adjacente à Jean Jacket devido a esta habilidade fica agarrada e é engolida automaticamente."
+      },
+      {
+        "nome": "Disfarce Nebuloso",
+        "acao": null,
+        "texto": "Apesar do tamanho, Jean Jacket pode se disfarçar em plena vista como uma nuvem. Enquanto está escondido dessa forma, não pode usar seus ataques de tentáculos nem sua habilidade de aspirar, mas recebe +20 em testes de Furtividade."
+      },
+      {
+        "nome": "Mastigar",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, no começo de seu turno, Jean Jacket faz um teste de agarrar (modificador +54) e compara com os testes opostos de todas as vítimas engolidas. Cada criatura engolida que perder esse teste oposto sofre 8d12+40 pontos de dano de impacto e fica agarrada; se vencer, a criatura escapa, mas pode sofrer dano pela queda. No começo de seu turno, Jean Jacket faz um teste de agarrar e compara com os testes opostos de todas as vítimas agarradas. Se tiver sucesso, a vítima sofre 8d12+40 pontos de dano de impacto e continua agarrada. Caso não consiga causar dano a uma criatura ou objeto depois de dois turnos, Jean Jacket fica debilitado, enjoado e vulnerável até conseguir expelir a criatura ou objeto."
+      },
+      {
+        "nome": "Forma de Disco",
+        "acao": "Movimento",
+        "texto": "Jean Jacket é capaz de assumir uma forma de disco. Nessa forma ele pode usar Disfarce Nebuloso, tem redução de dano 20 e não pode usar seus tentáculos."
+      }
+    ],
+    "atributos": {
+      "for": 40,
+      "des": 10,
+      "con": 30,
+      "int": 6,
+      "sab": 14,
+      "car": 6
+    },
+    "pericias": "Furtividade +10",
+    "equipamento": "",
+    "tesouro": "Triplo (no estômago)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #183",
+    "paginaPdf": 56,
+    "nivel": 4
+  }
+]

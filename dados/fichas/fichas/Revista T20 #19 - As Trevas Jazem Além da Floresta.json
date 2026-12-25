@@ -1,0 +1,473 @@
+[
+  {
+    "nome": "Verme do Pântano",
+    "nd": "8",
+    "tipo": "Monstro Enorme",
+    "pagina": 23,
+    "iniciativa": 9,
+    "percepcao": 10,
+    "sentidos": "visão no escuro",
+    "defesa": 28,
+    "fort": 21,
+    "ref": 15,
+    "von": 10,
+    "defesas": "",
+    "pv": 64,
+    "pvTexto": "64",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 15m (10q)",
+    "corpoACorpo": "Mordida +27 (4d8+48).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida (teste +29)."
+      },
+      {
+        "nome": "Fome Tremedálica",
+        "acao": "Padrão",
+        "texto": "Se o verme do pântano começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de manobra agarrar contra ela. Se vencer, engole a criatura e recupera 8d8+8 PV. Uma criatura engolida continua agarrada e sofre 2d10+12 pontos de dano de impacto e 4d6+8 pontos de dano de ácido no início de cada turno do verme. O verme só pode manter uma criatura engolida por vez. Uma criatura engolida pode escapar causando 20 pontos de dano ao estômago do verme (Defesa 10). Isso faz com que ela seja regurgitada e fique caída na frente dele."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 1,
+      "con": 8,
+      "int": -4,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #19 - As Trevas Jazem Além da Floresta",
+    "paginaPdf": 23,
+    "nivel": 1
+  },
+  {
+    "nome": "Koivus",
+    "nd": "15",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 18,
+    "iniciativa": 13,
+    "percepcao": 22,
+    "sentidos": "faro",
+    "defesa": 48,
+    "fort": 22,
+    "ref": 15,
+    "von": 28,
+    "defesas": "",
+    "pv": 530,
+    "pvTexto": "530",
+    "pm": 79,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas garras +41 (6d6+43, 18/x3) e chifres +41 (6d6+43).",
+    "aDistancia": "e +5 na Defesa por 1 turno.",
+    "habilidades": [
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Koivus muda a execução dela para livre."
+      },
+      {
+        "nome": "Natureza Gloriosa",
+        "acao": "Livre, 2 PM",
+        "texto": "Koivus transforma partes de seu corpo em uma forma animalesca até ele ficar inconsciente ou escolher voltar ao normal (uma ação livre). Quando faz isso, ele recebe dois benefícios entre os seguintes: * Braços de Gorila. +5 em Atletismo e Fortitude. * Couro de Rinoceronte. +2 na Defesa. * Nadadeiras. deslocamento de natação 9m. * Pernas de Gazela. +6m de deslocamento."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Zadbblein (CD 42, ou 43 para efeitos de medo). • Comunhão com a Natureza (Completa, 6 PM) Koivus recebe 6d4 dados de auxílio que duram pelo dia ou até serem gastos. Sempre que faz um teste de perícia na natureza, ele pode gastar dois desses dados para receber +2d4 no teste. • Concentração de Combate (Padrão, 8 PM) Até o fim da cena, quando faz um ataque, Koivus rola dois dados e usa o melhor resultado, e quando um oponente ataca Koivus, rola dois dados e usa o pior resultado. • Controlar Água (Padrão, 6 PM) Até o fim da cena, Koivus controla a água em uma esfera de 30m em alcance longo (veja Tormenta20, p. 186). • Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Fort evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV. • Escudo da Fé (Reação, 8 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe camuflagem leve contra"
+      },
+      {
+        "nome": "As Trevas Jazem Além da Floresta",
+        "acao": null,
+        "texto": "• Resistência a Energia (Padrão, 6 PM) Criaturas escolhidas em alcance curto recebem redução de fogo 10 até o fim da cena. • Sopro das Uivantes (Padrão, 14 PM) Criaturas em um cone de 9m sofrem 17d6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Suporte Ambiental (Padrão, 5 PM) Por 1 dia, criaturas escolhidas em alcance curto ficam imunes aos efeitos de calor e frio extremos, podem respirar na água e não sufocam em fumaça densa. • Vidência (Completa, 6 PM, sustentada) Koivus pode ver e ouvir uma criatura a sua escolha e os arredores dela em alcance ilimitado (Von evita). O teste de resistência é modificado de acordo com a familiaridade de Koivus com o alvo da magia (veja Tormenta20, p. 211)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 0,
+      "con": 4,
+      "int": 0,
+      "sab": 4,
+      "car": 0
+    },
+    "pericias": "Diplomacia +4, Intimidação +21, Misticismo +13, Sobrevivência +17",
+    "equipamento": "Cetro elemental (frio) macabro poderoso, armadura de ossos defensora sob medida (Ameaças de Arton, p. 395), garra feroz ameaçadora maciça",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Revista T20 #19 - As Trevas Jazem Além da Floresta",
+    "paginaPdf": 18,
+    "nivel": 1
+  },
+  {
+    "nome": "Horda de kallyagrai das trevas",
+    "nd": "14",
+    "tipo": "Espírito Colossal",
+    "pagina": 19,
+    "iniciativa": 17,
+    "percepcao": 18,
+    "sentidos": "visão no escuro",
+    "defesa": 45,
+    "fort": 22,
+    "ref": 27,
+    "von": 15,
+    "defesas": "imunidade a trevas, vulnerabilidade a luz",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Garras x2 +43 (6d12+22, 19, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Sombra do Dragão",
+        "acao": "Reação",
+        "texto": "Quando a horda de kallyagrai é atingida, explode em uma onda de trevas profanas de Kallyadranoch. Todas as criaturas em um raio de 9m sofrem 20d10+40 pontos de dano de trevas (Ref CD 38 reduz à metade). Recarga (perder 70 PV). e"
+      },
+      {
+        "nome": "Raio Necromântico",
+        "acao": "Padrão",
+        "texto": "O kallyagrai dispara um raio púrpura em um inimigo em alcance curto, que sofre 20d8+40 pontos de dano de trevas e não pode recuperar pontos de vida por 1 rodada (Ref CD 38 reduz à metade e permite recuperar pontos de vida normalmente). Recarga (devorar o coração de um humanoide). e"
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 6,
+      "con": 2,
+      "int": 0,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #19 - As Trevas Jazem Além da Floresta",
+    "paginaPdf": 19,
+    "nivel": 1
+  },
+  {
+    "nome": "Horda de lacedons",
+    "nd": "14",
+    "tipo": "Morto-vivo Colossal",
+    "pagina": 19,
+    "iniciativa": 14,
+    "percepcao": 12,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 45,
+    "fort": 15,
+    "ref": 22,
+    "von": 27,
+    "defesas": "",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 9m (6q)",
+    "corpoACorpo": "[Bando] Mordida +43 (6d6+36 mais doença) e duas garras +12 (6d4+36).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Doença",
+        "acao": null,
+        "texto": "Uma criatura mordida por uma horda de lacedons é exposta à doença febre do carniçal (veja mais adiante)."
+      },
+      {
+        "nome": "Lamento dos Afogados",
+        "acao": "Reação",
+        "texto": "Quando morre, a horda de lacedons emite um último lamento. Criaturas em alcance médio perdem 1d8+2 PM (Von CD 38 evita)."
+      },
+      {
+        "nome": "Paralisia",
+        "acao": null,
+        "texto": "Uma criatura atingida pela mordida da horda de lacedons fica paralisada por 1d4 rodadas (Fort CD 38 evita e a criatura não pode mais ser paralisada por esta habilidade até o fim da cena)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 0,
+      "int": -2,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "Revista T20 #19 - As Trevas Jazem Além da Floresta",
+    "paginaPdf": 19,
+    "nivel": 1
+  },
+  {
+    "nome": "Mzzileyn, Dragão-Rei das Trevas",
+    "nd": "20",
+    "tipo": "Monstro (dragão, deus menor) Colossal",
+    "pagina": 20,
+    "iniciativa": 19,
+    "percepcao": 28,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 63,
+    "fort": 34,
+    "ref": 20,
+    "von": 28,
+    "defesas": "imunidade a trevas, redução de dano 20, resistência a magia +5, vulnerabilidade a luz",
+    "pv": 1950,
+    "pvTexto": "1.950",
+    "pm": 140,
+    "deslocamento": "12m (8q), voo 36m (24q)",
+    "corpoACorpo": "Mordida +54 (4d20+40, 18), duas garras +54 (4d20+40, 18) e cauda +54 (4d20+40, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 50 evita. Uma criatura que falhe no teste de Vontade sofre 4d6 pontos de dano psíquico."
+      },
+      {
+        "nome": "Fluxo de Mana",
+        "acao": null,
+        "texto": "Mzzileyn pode manter duas magias sustentadas simultaneamente com apenas uma ação livre (mas pagando o custo de cada uma)."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "livre, 4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Mzzileyn muda a execução dela para livre."
+      },
+      {
+        "nome": "Pujança Necromântica",
+        "acao": null,
+        "texto": "Mzzileyn soma sua Inteligência nas rolagens de dano quando lança magias (já contabilizado)."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Uma nuvem de trevas cobre um cubo de 15m de lado por 15m de altura por 2 rodadas. Criaturas que comecem o turno na área sofrem 20d6 dano de trevas e ficam enjoadas por 1d4 rodadas (apenas uma vez por cena) (Fort CD 50 reduz à metade e evita a condição). Recarga (movimento)."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando Mzzileyn faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+      },
+      {
+        "nome": "Magia",
+        "acao": null,
+        "texto": "Como um conjurador arcano de 20º nível (CD 50). • Crânio Voador de Vladislav* (Padrão, 10 PM) Um crânio de energia negativa que causa 8d8+27 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Dissipar Magia (Padrão, 3 PM) Mzzileyn escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. • Legião (Padrão, 15 PM, sustentada) Mzzileyn domina a mente de até 10 criaturas em alcance médio. Elas obedecem cegamente aos seus comandos, exceto ordens claramente suicidas. Um alvo tem direito a um teste de Vontade no final de cada um de seus turnos para se livrar do efeito. Alvos que passarem no teste ficam abalados por 1 rodada enquanto recuperam a consciência. • Marionete (Padrão, 10 PM, sustentada) Mzzileyn controla uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se falhar, ela pode ser manipulada para se movimentar, lutar, usar habilidades de combate, qualquer coisa de que seja fisicamente capaz até o final do seu turno. Se o dragão perder linha de visão do alvo, não poderá controlá-lo — mas ele estará paralisado até que o dragão recupere o controle ou a magia termine. • Névoa (Padrão, 5 PM) Mzzileyn cria uma nuvem de 6m de raio em um espaço em alcance curto. Criaturas que comecem seus turnos dentro da nuvem ficam enjoadas. Além disso, a nuvem concede camuflagem para o dragão e seus aliados. Um vento forte dispersa a nuvem em 4 rodadas e um vendaval a dispersa em 1 rodada. • Poeira da Podridão (Padrão, 14 PM) Mzzileyn manifesta uma nuvem de poeira de 6m de raio em alcance médio. Ao lançar a magia, e no começo de seus turnos, criaturas na área sofrem 5d8+59 de dano de trevas e não podem recuperar PV por 1 rodada (Fortitude reduz o dano à metade e evita a penalidade de recuperação de PV). • Sombra Assassina (Padrão, 25 PM) Mzzileyn faz duplicatas de sombras de todas as criaturas em alcance curto. As duplicatas de sombras seguem automaticamente os alvos. Sempre que uma criatura faz uma ação hostil — fazer um ataque, usar uma habilidade, lançar uma magia — sua sombra imediatamente realiza a mesma ação contra ela, usando as mesmas estatísticas e rolagens. As sombras podem ser atacadas, têm as mesmas estatísticas dos alvos e são destruídas quando chegam a 0 PV (Vontade faz com que as sombras desapareçam ao final do turno de cada alvo). • Toque Vampírico (Padrão, 9 PM) Mzzileyn envolve suas garras com energia profana e faz um ataque. Se acertar, causa o dano de suas garras +10d6+19 pontos de dano de trevas e recupera PV iguais a metade do dano da magia. • Velocidade (Padrão, 10 PM, sustentada) Mzzileyn pode executar uma ação padrão adicional por turno."
+      }
+    ],
+    "atributos": {
+      "for": 14,
+      "des": 0,
+      "con": 10,
+      "int": 19,
+      "sab": 5,
+      "car": 7
+    },
+    "pericias": "Conhecimento +38, Cura +28, Enganação +30, Intimidação +26, Intuição +21, Misticismo +38, Ofício (alquimista) +38",
+    "equipamento": "",
+    "tesouro": "Triplo mais 10 peças de couro de dragão (CD 35 para extrair)",
+    "avisos": [],
+    "fonte": "Revista T20 #19 - As Trevas Jazem Além da Floresta",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Saragi Dokuzawa",
+    "nd": "17",
+    "tipo": "Espírito (sulfure) Médio",
+    "pagina": 22,
+    "iniciativa": 27,
+    "percepcao": 19,
+    "sentidos": "visão no escuro",
+    "defesa": 52,
+    "fort": 16,
+    "ref": 30,
+    "von": 25,
+    "defesas": "evasão aprimorada",
+    "pv": 715,
+    "pvTexto": "715",
+    "pm": 93,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Clemência x2 +45 (4d10+58, 18/x3, mais 3d6 ácido) e garra +41 (6d6+43).",
+    "aDistancia": "Shuriken x4 +45 (4d4+22 mais veneno).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+9d8 (+9d10 contra humanoides)."
+      },
+      {
+        "nome": "Assassino Em Série",
+        "acao": "Livre, 2 PM",
+        "texto": "Saragi pode usar Ataque Furtivo uma segunda vez na mesma rodada."
+      },
+      {
+        "nome": "Enganar os Olhos",
+        "acao": null,
+        "texto": "Quando Saragi faz um teste de Acrobacia para passar por um inimigo, esse inimigo o considera invisível por 1 rodada (Ref CD 46 evita)."
+      },
+      {
+        "nome": "Finta Acrobática",
+        "acao": null,
+        "texto": "Saragi soma sua Destreza em testes de En ganação para fintar (já contabilizado) e pode fintar como uma ação de movimento."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Saragi muda a execução dela para livre."
+      },
+      {
+        "nome": "Velocidade Ladina",
+        "acao": "Livre, 2 PM",
+        "texto": "Uma vez por rodada, Saragi faz uma ação de movimento adicional."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 46 reduz a duração para 1 rodada)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 10º nível (CD 46, limite de PM 10)."
+      },
+      {
+        "nome": "As Trevas Jazem Além da Floresta",
+        "acao": null,
+        "texto": "• Invisibilidade (Padrão, 6 PM) Saragi fica invisível até o fim da cena (recebe camuflagem total, +10 em Furtividade contra ouvir e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques). A magia termina se Saragi fizer uma ação hostil contra uma criatura. • Imagem Espelhada (Padrão, 8 PM) Seis cópias ilusórias de Saragi surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra Saragi, uma das cópias desaparece e o bônus na Defesa diminui em 2, mas a criatura atacante fica ofuscada por 1 rodada. • Manto de Sombras (Padrão, 6 PM, sustentada) Saragi se torna incorpóreo. Ele pode gastar uma ação de movimento e 1 PM para “entrar” em uma sombra do seu tamanho ou maior e se teletransportar para outra sombra, também do seu tamanho ou maior, em alcance médio. Além disso, torna-se vulnerável a luz direta: se for exposto a uma fonte de luz, sofre 1 ponto de dano por rodada. • Silêncio (Padrão, 3 PM, sustentada) Saragi cria uma esfera de 6m em alcance médio. Criaturas nessa área ficam surdas e por isso não podem lançar magias. • Velocidade (Padrão, 10 PM, sustentada) Saragi pode executar uma ação padrão adicional por turno."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 5,
+      "con": 2,
+      "int": 5,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Acrobacia +27, Conhecimento +19, Cura +15, Enganação +26 (+31 para fintar), Furtividade +27, Misticismo +19, Ladinagem +19",
+    "equipamento": "Clemência (katana de mitral corrosiva defensora maciça), peçonha concentrada x20, shuriken x20 ",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #19 - As Trevas Jazem Além da Floresta",
+    "paginaPdf": 22,
+    "nivel": 1
+  },
+  {
+    "nome": "Bando de Vermes do Pântano",
+    "nd": "14",
+    "tipo": "Monstro Colossal",
+    "pagina": 23,
+    "iniciativa": 13,
+    "percepcao": 14,
+    "sentidos": "visão no escuro",
+    "defesa": 52,
+    "fort": 29,
+    "ref": 24,
+    "von": 17,
+    "defesas": "",
+    "pv": 160,
+    "pvTexto": "160",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 15m (10q)",
+    "corpoACorpo": "[Bando] Mordida x2 +43 (4d8+48).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida +45."
+      },
+      {
+        "nome": "Fome Tremedálica",
+        "acao": "Padrão",
+        "texto": "Se o bando de vermes do pântano começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de manobra agarrar contra ela. Se vencer, um dos vermes engole a criatura e o bando recupera 8d8+8 PV. Uma criatura engolida continua agarrada e sofre 4d10+12 pontos de dano de impacto e 8d6+8 pontos de dano de ácido no início de cada turno do verme. O bando de vermes só pode manter vinte criaturas engolidas por vez. Uma criatura engolida pode escapar causando 20 pontos de dano ao estômago do verme (Defesa 10). Isso faz com que ela seja regurgitada e fique caída na frente dele."
+      }
+    ],
+    "atributos": {
+      "for": 7,
+      "des": 1,
+      "con": 8,
+      "int": -4,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Revista T20 #19 - As Trevas Jazem Além da Floresta",
+    "paginaPdf": 23,
+    "nivel": 1
+  },
+  {
+    "nome": "Zadbblein, Dragoa-Rainha das Florestas",
+    "nd": "20",
+    "tipo": "Monstro (dragão) Colossal",
+    "pagina": 24,
+    "iniciativa": 19,
+    "percepcao": 38,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 62,
+    "fort": 28,
+    "ref": 20,
+    "von": 34,
+    "defesas": "imunidade a veneno, redução de dano 20, resistência a magia +5, vulnerabilidade a dano psíquico",
+    "pv": 2200,
+    "pvTexto": "2.200",
+    "pm": 128,
+    "deslocamento": "12m (8q), voo 36m (24q)",
+    "corpoACorpo": "Mordida +54 (4d20+40, 18), duas garras +54 (4d20+40, 18) e cauda +54 (4d20+40, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Vontade CD 50 evita. Uma criatura que falhe no teste de Vontade sofre 4d6 pontos de dano psíquico."
+      },
+      {
+        "nome": "Espírito dos Equinócios",
+        "acao": null,
+        "texto": "Sempre que rola um dado, Zadbblein pode rolar novamente qualquer resultado 1."
+      },
+      {
+        "nome": "Fluxo de Mana",
+        "acao": null,
+        "texto": "Zadbblein pode manter duas magias sustentadas simultaneamente com apenas uma ação livre (mas pagando o custo de cada uma)."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "livre, 4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Zadbblein muda a execução dela para livre."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 18m perdem 10d12 pontos de vida por veneno e ficam envenenadas, perdendo 6d12 pontos de vida por 1d4 rodadas (Fort CD 50 reduz a perda à metade e evita o envenenamento). Recarga (movimento)."
+      },
+      {
+        "nome": "Magia",
+        "acao": null,
+        "texto": "Como um conjurador arcano de 20º nível (CD 50). • Campo de Força (Reação, 7 PM) Quando sofre dano, Zadbblein recebe redução de dano 50 contra este dano. • Controlar Plantas (Padrão, 2 PM) Uma área quadrada de 9m de lado de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Fortitude evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Dissipar Magia (Padrão, 3 PM) Zadbblein escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. • Fúria do Panteão (Sustentada, 15 PM) Zadbblein invoca uma nuvem de tempestade violenta que atinge um cubo de 90m em alcance longo, com efeitos variados (veja Tormenta20, p. 194). • Segunda Chance (Padrão, 20 PM) Uma criatura adjacente cura 300 PV e condições (veja Tormenta20, p. 205). • Tempestade Divina (Completa, 9 PM, sustentada) Esta magia só pode ser lançada em ambientes abertos. Uma tempestade preenche um cilindro de 15m de raio e 15m de altura. Nessa área, ataques à distância e testes de percepção sofrem penalidade de –5, chamas são apagadas, névoas são dissipadas, a silhuetas de criaturas invisíveis são reveladas, criaturas Médias ou menores ficam lentas e criaturas voadoras precisam passar num teste de Atletismo por rodada ou caem ao solo (mas podem fazer testes de Acrobacia para reduzir o dano de queda). Além disso, criaturas na área sofrem 2d6 pontos de dano de frio no início de seus turnos. • Terremoto (Padrão, 10 PM) Um tremor de terra que rasga o solo afeta uma esfera com 30m de raio em alcance longo. O terremoto dura 1 rodada, durante a qual criaturas sobre o solo ficam atordoadas (apenas uma vez por cena). Barreiras físicas não interrompem a área do terremoto. O efeito exato depende do terreno (veja Tormenta20, p. 209). • Velocidade (Padrão, 10 PM, sustentada) Zadbblein pode executar uma ação padrão adicional por turno."
+      }
+    ],
+    "atributos": {
+      "for": 17,
+      "des": 0,
+      "con": 12,
+      "int": 7,
+      "sab": 19,
+      "car": 7
+    },
+    "pericias": "Conhecimento +26, Cura +38, Enganação +26, Intimidação +26, Intuição +26, Misticismo +26, Sobrevivência +38",
+    "equipamento": "",
+    "tesouro": "Triplo mais 10 peças de couro de dragão (CD 35 para extrair)",
+    "avisos": [],
+    "fonte": "Revista T20 #19 - As Trevas Jazem Além da Floresta",
+    "paginaPdf": 24,
+    "nivel": 1
+  }
+]

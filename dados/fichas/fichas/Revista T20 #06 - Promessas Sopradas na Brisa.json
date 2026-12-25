@@ -1,0 +1,398 @@
+[
+  {
+    "nome": "Dame Lia",
+    "nd": "6",
+    "tipo": "Monstro (medusa) Médio",
+    "pagina": 20,
+    "iniciativa": 7,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 27,
+    "fort": 6,
+    "ref": 12,
+    "von": 18,
+    "defesas": "resistência a veneno +5",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 18,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Mangual certeiro x2 +18 (2d8+10 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Baluarte",
+        "acao": "Reação, 1 PM",
+        "texto": "Quando Dame Lia sofre um ataque ou faz um teste de resistência, ela recebe +2 na Defesa e nos testes de resistência até o início do seu próximo turno."
+      },
+      {
+        "nome": "Duelo",
+        "acao": "Livre, 2 PM",
+        "texto": "Lia recebe +2 em testes de ataque e rolagens de dano contra um oponente a sua escolha em alcance curto. Este bônus dura até o fim da cena ou até ela atacar outro oponente."
+      },
+      {
+        "nome": "Nascida na Sela",
+        "acao": null,
+        "texto": "Lia passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montada. Além disso, quando faz uma investida montada, ela pode fazer dois ataques com seu mangual, causa +2d8 pontos de dano em cada um deles e pode continuar se movendo depois do ataque. Ela deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento."
+      },
+      {
+        "nome": "Olhar Atordoante",
+        "acao": "Movimento, 1 PM",
+        "texto": "Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita)."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Perde 1d12 pontos de vida."
+      },
+      {
+        "nome": "Víbora",
+        "acao": null,
+        "texto": "Lia cavalga Víbora, um cavalo de guerra. Enquanto estiver montada, seu deslocamento se torna 15m, ela recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo."
+      },
+      {
+        "nome": "Voar é Viver",
+        "acao": null,
+        "texto": "Enquanto Lia está montada em Víbora, a égua desenvolve um par de asas mágicas brilhantes, concedendo deslocamento de voo 18m e resistência mental +5."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 4,
+      "int": 0,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Atletismo +9, Cavalgar +12, Diplomacia +9, Guerra +4, Nobreza +4",
+    "equipamento": "Escudo pesado, mangual certeiro, armadura completa",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #06 - Promessas Sopradas na Brisa",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Sir Aegoron",
+    "nd": "13",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 19,
+    "iniciativa": 18,
+    "percepcao": 13,
+    "sentidos": "visão no escuro",
+    "defesa": 44,
+    "fort": 26,
+    "ref": 26,
+    "von": 13,
+    "defesas": "resistência a encantamento e paralisia +5, redução de dano 10",
+    "pv": 650,
+    "pvTexto": "650",
+    "pm": 0,
+    "deslocamento": "6m (4q), voo 12m (8q)",
+    "corpoACorpo": "Cimitarra ameaçadora precisa de mitral x3 +37 (4d8+25, 13).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cavaleiro Cerúleo",
+        "acao": null,
+        "texto": "Aegoron passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele pode fazer três ataques com sua cimitarra, causando +2d8 pontos de dano em cada um deles e podendo continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento."
+      },
+      {
+        "nome": "Céu É Tudo Aquilo Acima do Chão",
+        "acao": "Movimento",
+        "texto": "Aegoron pode fazer um teste de Acrobacia com CD igual à Defesa de um inimigo em alcance curto. Caso tenha sucesso, até o final da rodada, todos os seus ataques contra esse inimigo recebem os benefícios de uma investida, sem que precise usar a ação investida. Recarga (movimento)."
+      },
+      {
+        "nome": "Proteger Sempre",
+        "acao": null,
+        "texto": "Quando Aegoron encerra seu turno a até 1,5m de quaisquer aliados, esses aliados recebem +2 na Defesa e em Reflexos por uma rodada."
+      },
+      {
+        "nome": "Vendaval",
+        "acao": null,
+        "texto": "Aegoron cavalga Vendaval, um cavalo de guerra. Enquanto estiver montado, seu deslocamento se torna 15m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo."
+      },
+      {
+        "nome": "Voar é Viver",
+        "acao": null,
+        "texto": "Enquanto Sir Aegoron está montado em Vendaval, o cavalo desenvolve um par de asas mágicas brilhantes, concedendo deslocamento de voo 18m e resistência a mental +5."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 5,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": 3
+    },
+    "pericias": "Acrobacia +18, Atletismo +18, Cavalgar +22, Diplomacia +15, Guerra +12, Ofício +20, Nobreza +12",
+    "equipamento": "Armadura completa defensora sob medida de mitral, cimitarra ameaçadora precisa de mitral, escudo pesado defensor sob medida de mitral",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #06 - Promessas Sopradas na Brisa",
+    "paginaPdf": 19,
+    "nivel": 1
+  },
+  {
+    "nome": "Cavaleiro Iniciante",
+    "nd": "3",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 19,
+    "iniciativa": 3,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 22,
+    "fort": 16,
+    "ref": 3,
+    "von": 8,
+    "defesas": "resistência a medo +2",
+    "pv": 100,
+    "pvTexto": "100",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa x2 +12 (1d8+6, 19).",
+    "aDistancia": "enquanto montado.",
+    "habilidades": [
+      {
+        "nome": "Cavaleiro Iniciante",
+        "acao": null,
+        "texto": "O cavaleiro iniciante passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar"
+      },
+      {
+        "nome": "Corcel de Batalha",
+        "acao": null,
+        "texto": "O cavaleiro cavalga um cavalo de guerra (veja Tormenta20, p. 262). Enquanto ele estiver montado, seu deslocamento se torna 15m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2 nos testes de ataque corpo a corpo."
+      },
+      {
+        "nome": "Duelo",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, o cavaleiro escolhe um oponente em alcance curto e recebe +2 em testes de ataque e rolagens de dano contra ele até o fim da cena ou até atacar outro oponente."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": 3
+    },
+    "pericias": "Atletismo +6, Cavalgar +4, Diplomacia +6, Guerra +3, Nobreza +3",
+    "equipamento": "Cavalo de guerra, escudo pesado, espada longa, meia armadura",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #06 - Promessas Sopradas na Brisa",
+    "paginaPdf": 19,
+    "nivel": 1
+  },
+  {
+    "nome": "Dennis stramm",
+    "nd": "7",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 21,
+    "iniciativa": 8,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 31,
+    "fort": 20,
+    "ref": 7,
+    "von": 14,
+    "defesas": "resistência a medo +6",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa x3 +24 (3d8+6, 19).",
+    "aDistancia": "Besta leve +20 (2d8, 19).",
+    "habilidades": [
+      {
+        "nome": "Durão",
+        "acao": "Reação",
+        "texto": "Quando sofre dano, Dennis Stramm reduz esse dano à metade. Recarga (fazer um acerto crítico)."
+      },
+      {
+        "nome": "Instruir",
+        "acao": "Movimento",
+        "texto": "Dennis faz um teste de Guerra para ajudar (veja Tormenta20, p. 221) o próximo teste de ataque, feito em até uma rodada, de um aliado em alcance curto que possa ouvi-lo."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 6,
+      "int": 0,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Guerra +22, Intimidação +18",
+    "equipamento": "Armadura completa, besta leve, escudo pesado, espada longa",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #06 - Promessas Sopradas na Brisa",
+    "paginaPdf": 21,
+    "nivel": 1
+  },
+  {
+    "nome": "Hanalendariana",
+    "nd": "17",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 22,
+    "iniciativa": 22,
+    "percepcao": 16,
+    "sentidos": "percepção às cegas, visão no escuro.",
+    "defesa": 55,
+    "fort": 20,
+    "ref": 17,
+    "von": 24,
+    "defesas": "cura acelerada 5, imunidade a efeitos de atordoamento, cansaço, dano de eletricidade, metamorfose e paralisia, resistência a magia +5",
+    "pv": 1000,
+    "pvTexto": "1.000",
+    "pm": 0,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Espada enigma de mitral precisa elétrica magnífica x4 +47 (6d6+10, 15, mais 4d6 eletricidade, alcance 3m).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Asas da Tempestade",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em alcance curto sofrem 6d6 pontos de dano de impacto e ficam caídas devido aos ventos fortes (Ref CD 44 reduz à metade e evita a condição). Recarga (passar uma rodada sem voar)."
+      },
+      {
+        "nome": "Mestra dos Enigmas",
+        "acao": null,
+        "texto": "Hana passa automaticamente em testes de Conhecimento para mudar a forma de uma espada enigma. Ela pode mudar as formas como uma ação livre e, quando a arremessa em forma de lua crescente, a arma retorna para a sua mão imediatamente depois do ataque."
+      },
+      {
+        "nome": "Reflexos Perfeitos",
+        "acao": "Reação",
+        "texto": "Quando sofre dano de um ataque corpo a corpo, Hana evita esse dano e faz com que o atacante seja considerado desprevenido contra o próximo ataque dela, desde que feito em até 1 rodada. Recarga (fazer um acerto crítico)."
+      },
+      {
+        "nome": "Relâmpago e Trovão",
+        "acao": null,
+        "texto": "Quando Hana faz um acerto crítico com sua espada enigma, a vítima fica atordoada por uma rodada (Fort CD 44 evita) e um raio é disparado da vítima até outro inimigo em alcance curto. Esse inimigo sofre 8d6 pontos de dano de eletricidade (Ref CD 44 reduz à metade)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 8,
+      "con": 4,
+      "int": 2,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Acrobacia +20, Conhecimento +21, Diplomacia +18, Furtividade +20, Intuição +16, Sobrevivência +16",
+    "equipamento": "Anel da regeneração, couraça de mitral defensora, espada enigma de mitral precisa elétrica magnífica",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Revista T20 #06 - Promessas Sopradas na Brisa",
+    "paginaPdf": 22,
+    "nivel": 1
+  },
+  {
+    "nome": "Sir Jann Marlinor",
+    "nd": "6",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 23,
+    "iniciativa": 8,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 27,
+    "fort": 18,
+    "ref": 6,
+    "von": 12,
+    "defesas": "resistência a medo +6",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 0,
+    "deslocamento": "9m (6q).",
+    "corpoACorpo": "Lança montada +20 (6d8+14, x3, alcance 3m) ou espada longa +20 (1d8+14, 19).",
+    "aDistancia": "enquanto montado. Além disso, quando faz uma investida montada, causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.",
+    "habilidades": [
+      {
+        "nome": "Poder Usurpado",
+        "acao": "Padrão",
+        "texto": "Uma criatura em alcance curto sofre 10d8 pontos de dano de fogo (Ref CD 22 reduz à metade). Com uma ação de movimento, Sir Jann Marlinor pode trocar esse dano para ácido, eletricidade ou frio."
+      },
+      {
+        "nome": "Prodígio da Cavalaria",
+        "acao": null,
+        "texto": "Sir Jann Marlinor passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar"
+      },
+      {
+        "nome": "Montaria Sem Nome",
+        "acao": null,
+        "texto": "Sir Jann Marlinor cavalga uma serpe (Tormenta20, p. 293). Enquanto está montado tem deslocamento de voo 18m e recebe +1d12 em rolagens de dano corpo a corpo."
+      },
+      {
+        "nome": "Nova arma: espada enigma Arma Exótica • Uma Mão • T$ 750 Dano 1d6 • Crítico 19 • Corte • 1 Espaço Habilidade de arma: híbrida Promessas Sopradas na Brisa Novo item: Cetro Versátil",
+        "acao": null,
+        "texto": "Sir Jann Marlinor pode trocar entre seus itens Essa espada segmentada é capaz de assumir várias formas dependendo de como é empunhada. A arma é um verdadeiro quebra-cabeças marcial e exige uma mente tão afiada quanto a lâmina. A espada enigma é uma arma híbrida, mas mudar de uma forma para a outra é mais complexo: uma ação padrão em vez de uma ação de movimento. A mudança pode ser feita como uma ação de movimento com sucesso em um teste de Conhecimento (CD 20). Se tiver Saque Rápido, você pode mudar as formas com uma ação de movimento ou uma ação livre com o teste de Conhecimento. Todas as formas são ágeis e desbalanceadas. Serpente. A forma básica da espada enigma é uma arma ágil e alongada. Escudo. A lâmina se enrola em formato de círculo, funcionando como um escudo leve. Você perde o bônus na Defesa do escudo por uma rodada se atacar com a espada enigma. Mesmo nesta forma, a arma não pode receber melhorias e encantos específicos para escudos. Lua. A lâmina fica na forma de uma letra C. Nesta forma, pode ser arremessada em alcance curto. Se fizer um acerto crítico, ela ricocheteia e volta para a sua mão. Pilar. Todos os segmentos ficam travados na forma de uma haste pontiaguda; é uma arma adaptável e alongada. Uma arma híbrida possui dois ou mais modos de uso. Quando usa a arma, você considera apenas as características do modo que está usando e aplica apenas habilidades e efeitos que afetem este modo. Trocar de modo normalmente é uma ação de movimento (ou livre, se você tiver Saque Rápido). Aplicar melhorias e encantos em uma arma híbrida custa o dobro do preço em tibares. do Poder Usurpado Esse cetro se parece com a pata de um dragão segurando um orbe em sua extremidade. Quando o empunha, você pode usar o poder Raio Arcano (CD seu atributo-chave de magias ou Car); se já o possuir, em vez disso cada dado de dano aumenta em um passo. O cetro concede habilidades adicionais conforme sua ligação com dragões. Se você for um devoto de Kallyadranoch, pode usar também o poder Raio Elemental; se já o possuir, em vez disso seu custo é reduzido a 0 PM. Se for um kallyanach, o dano do seu Raio Arcano aumenta em 1 passo adicional e, se você for um feiticeiro de linhagem dracônica, a CD para resistir ao seu Raio aumenta em +2. Acessório menor, T$ 9.000. empunhados como uma ação livre."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 3,
+      "int": 1,
+      "sab": 2,
+      "car": 3
+    },
+    "pericias": "Guerra +22, Intimidação +18",
+    "equipamento": "Armadura completa, cetro do poder usurpado, escudo pesado, espada longa, lança montada",
+    "tesouro": "Padrão",
+    "avisos": [
+      "conferir habilidades"
+    ],
+    "fonte": "Revista T20 #06 - Promessas Sopradas na Brisa",
+    "paginaPdf": 23,
+    "nivel": 1
+  },
+  {
+    "nome": "Serpe Jovem",
+    "nd": "3",
+    "tipo": "Monstro Médio",
+    "pagina": 24,
+    "iniciativa": 5,
+    "percepcao": 5,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 20,
+    "fort": 9,
+    "ref": 15,
+    "von": 3,
+    "defesas": "imunidade a paralisia",
+    "pv": 120,
+    "pvTexto": "120",
+    "pm": 0,
+    "deslocamento": "9m (6q), voo 18m (12q)",
+    "corpoACorpo": "Mordida +14 (2d6+5) e ferrão +14 (1d8+5 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida (teste +14)."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 17 reduz a duração para uma rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 4,
+      "int": -2,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d4 doses de peçonha concentrada (CD 18 para extrair)",
+    "avisos": [],
+    "fonte": "Revista T20 #06 - Promessas Sopradas na Brisa",
+    "paginaPdf": 24,
+    "nivel": 1
+  }
+]

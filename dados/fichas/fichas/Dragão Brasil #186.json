@@ -1,0 +1,143 @@
+[
+  {
+    "nome": "Canceronte de Guarda",
+    "nd": "2",
+    "tipo": "Animal Grande",
+    "pagina": 39,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "visão no escuro B R E V E S J O R N A D A S",
+    "defesa": 22,
+    "fort": 13,
+    "ref": 2,
+    "von": 7,
+    "defesas": "redução de dano 5/impacto",
+    "pv": 50,
+    "pvTexto": "50",
+    "pm": 0,
+    "deslocamento": "6m (4q), natação 12m (8q)",
+    "corpoACorpo": "Duas pinças +12 (1d10+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "livre",
+        "texto": "Se o canceronte acertar um ataque de pinça, pode fazer a manobra agarrar (teste +14)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 4,
+      "int": -5,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum, mas sua carne pode ser vendida por T$ 100 ou usada de matéria-prima para uma grande refeição que pode ser dividida pelo grupo, fornecendo +2 PV temporários a todos",
+    "avisos": [],
+    "fonte": "Dragão Brasil #186",
+    "paginaPdf": 39,
+    "nivel": 2
+  },
+  {
+    "nome": "Capitão Rothger",
+    "nd": "2",
+    "tipo": "Humanoide (tritão) Médio",
+    "pagina": 40,
+    "iniciativa": 12,
+    "percepcao": 9,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 8,
+    "ref": 11,
+    "von": 3,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 12m (8q)",
+    "corpoACorpo": "Machado de guerra +14 (1d12+13, x4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Assustar",
+        "acao": "padrão",
+        "texto": "O capitão Rothger faz um teste de Intimidação oposto pela Vontade de uma criatura em alcance curto. Se o resultado for maior que a Vontade da criatura, ela fica abalada pelo resto da cena, e se passar por 10 pontos ou mais, a criatura fica apavorada por uma rodada e abalada pelo resto da cena."
+      },
+      {
+        "nome": "Grito Despedaçador",
+        "acao": "padrão",
+        "texto": "Um alvo em alcance curto sofre 1d8+2 pontos de dano de impacto e fica atordoado (Fortitude CD 16 reduz o dano à metade e evita a condição). e"
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 4,
+      "con": 2,
+      "int": -1,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Acrobacia +12, Atletismo +8, Intimidação +11, Pilotagem +12",
+    "equipamento": "Couro batido, machado de guerra cruel",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #186",
+    "paginaPdf": 40,
+    "nivel": 2
+  },
+  {
+    "nome": "Folião Funesto",
+    "nd": "18",
+    "tipo": "Espírito Colossal",
+    "pagina": 41,
+    "iniciativa": 25,
+    "percepcao": 11,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 56,
+    "fort": 18,
+    "ref": 32,
+    "von": 26,
+    "defesas": "imune a efeitos de medo e movimento",
+    "pv": 1080,
+    "pvTexto": "1080",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Chute x2 +49 (10d10+17) e chifre x2 +49 (8d12+20).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Invocar Celebrantes de Pano",
+        "acao": "padrão",
+        "texto": "O folião funesto invoca 2d6 celebrantes de pano em alcance médio. Os celebrantes agem a partir da próxima rodada do folião. Eles têm deslocamento 12m e podem gastar uma ação padrão para causar 1d10 pontos de dano de corte em uma criatura adjacente. Os celebrantes possuem For 0, Des 2, Defesa 56, 1 PV e falham automaticamente em qualquer teste de resistência ou oposto. Quando morre, um celebrante explode em fogos de artifício e paetês em um raio de 1,5m. Criaturas nessa área sofrem 6d6 pontos de dano de fogo e ficam atordoadas por uma rodada e ofuscadas até o fim da cena (Reflexos CD 47 reduz o dano à metade e evita as condições). Recarga (não haver nenhum celebrante de pano na cena)."
+      },
+      {
+        "nome": "Máscara de Baile",
+        "acao": null,
+        "texto": "Quando o Folião Funesto é derrotado, caso sua máscara não seja destruída, ele se reforma com seus pontos de vida comple- tos em 24 horas. Um artefato do caos, a máscara só pode ser destruída caso seja atingida por uma vingadora sagrada com um golpe em um ângulo reto. Descobrir essa informação exige um teste de Religião (CD 50); ou uma missão por si só."
+      },
+      {
+        "nome": "Roubar Alegria",
+        "acao": "reação",
+        "texto": "Quando é alvo de um ataque ou efeito que cause dano, o Folião Funesto pode roubar a alegria do atacante. O alvo fica pasmo por 1d6 rodadas. (Vontade CD 47 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 0,
+      "con": 10,
+      "int": 2,
+      "sab": 2,
+      "car": 8
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum. O Folião Funesto não acumula riquezas materiais",
+    "avisos": [],
+    "fonte": "Dragão Brasil #186",
+    "paginaPdf": 41,
+    "nivel": 2
+  }
+]

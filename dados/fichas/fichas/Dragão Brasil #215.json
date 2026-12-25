@@ -1,0 +1,210 @@
+[
+  {
+    "nome": "Suplicante",
+    "nd": "1/4",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 74,
+    "iniciativa": 0,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 10,
+    "fort": 3,
+    "ref": 0,
+    "von": 1,
+    "defesas": "imunidade a medo",
+    "pv": 3,
+    "pvTexto": "3",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Ataque desarmado +5 (1d3+1, não letal).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Abraço Apertado",
+        "acao": "Livre",
+        "texto": "Se o suplicante acerta um ataque desarmado, pode fazer a manobra agarrar (teste +7)."
+      },
+      {
+        "nome": "Culpa Acachapante",
+        "acao": null,
+        "texto": "Se uma criatura reduz o suplicante a 0 PV ou menos com dano letal, ela fica abalada e alquebrada até o dia seguinte (Von CD 12 muda a duração para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 0,
+      "con": 1,
+      "int": 0,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #215",
+    "paginaPdf": 74,
+    "nivel": 2
+  },
+  {
+    "nome": "Edmond Gillern",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 74,
+    "iniciativa": 2,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 11,
+    "ref": 5,
+    "von": 0,
+    "defesas": "",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +9 (1d8+10, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Interpor-se",
+        "acao": "Reação",
+        "texto": "Se estiver adjacente à Sarriel quanto ele sofre dano, Edmond sofre todo o dano que Sarriel sofreria."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 2,
+      "int": 1,
+      "sab": 0,
+      "car": 3
+    },
+    "pericias": "Diplomacia +5, Nobreza +3, Guerra +3,",
+    "equipamento": "Escudo pesado reforçado, espada longa certeira",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #215",
+    "paginaPdf": 74,
+    "nivel": 2
+  },
+  {
+    "nome": "Sarriel de Marah",
+    "nd": "2",
+    "tipo": "Espírito (aggelus) Médio",
+    "pagina": 74,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 15,
+    "fort": 2,
+    "ref": 7,
+    "von": 13,
+    "defesas": "",
+    "pv": 49,
+    "pvTexto": "49",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Amor Encarnado",
+        "acao": null,
+        "texto": "Quando faz um teste de perícia baseada em Carisma, Sarriel rola dois dados e usa o melhor resultado."
+      },
+      {
+        "nome": "Aura Pacífica",
+        "acao": null,
+        "texto": "Sarriel emana uma aura de calmaria de 9m de raio. Criaturas nessa área sofrem –5 em testes de ataque e rolagens de dano."
+      },
+      {
+        "nome": "Dominar Sentimentos",
+        "acao": "Padrão",
+        "texto": "Sarriel fala e gesticula para uma criatura inteligente (Int –3 ou maior) em alcance curto. O alvo fica enfeitiçado ou fascinado até o final da cena, à escolha de Sarriel (Von CD 18 evita e deixa imune a esta habilidade até o fim da cena) e"
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": 0,
+      "int": 0,
+      "sab": 3,
+      "car": 4
+    },
+    "pericias": "Atuação +7, Cura +6, Diplomacia +7",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #215",
+    "paginaPdf": 74,
+    "nivel": 2
+  },
+  {
+    "nome": "Stitch",
+    "nd": "13",
+    "tipo": "Monstro Pequeno",
+    "pagina": 95,
+    "iniciativa": 17,
+    "percepcao": 13,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 43,
+    "fort": 23,
+    "ref": 23,
+    "von": 13,
+    "defesas": "redução de dano 20, imunidade a eletricidade e fogo",
+    "pv": 650,
+    "pvTexto": "650",
+    "pm": 0,
+    "deslocamento": "15m (10q), escalada 15m (10q)",
+    "corpoACorpo": "Garra x4 +37 (4d8+15, 19).",
+    "aDistancia": "Cuspe ácido x4 +37 (6d6+15 ácido, x3).",
+    "habilidades": [
+      {
+        "nome": "Aparência Inofensiva",
+        "acao": null,
+        "texto": "A primeira criatura inteligente (Int –3 ou maior) que atacar Stitch em uma cena deve fazer um teste de Vontade (CD 35). Se falhar, perderá sua ação."
+      },
+      {
+        "nome": "Aprendizado Rápido",
+        "acao": "Completa",
+        "texto": "Stitch se torna treinado em uma perícia a sua escolha ou recebe uma proficiência a sua escolha, até usar essa habilidade novamente."
+      },
+      {
+        "nome": "Bocarra Alienígena",
+        "acao": "Padrão",
+        "texto": "Stitch engole um item adjacente que não esteja sendo empunhado. Ele só pode engolir um item por vez. Além disso, ele pode escolher digerir o item (se este for mundano) como uma ação completa, destruindo-o, ou pode vomitar o item intacto como uma ação padrão."
+      },
+      {
+        "nome": "Densidade Extrema",
+        "acao": null,
+        "texto": "Stitch é incapaz de boiar ou nadar, afundando e se afogando em qualquer ambiente aquático. Além disso, ao ser atingido por água ou efeitos de água, fica abalado."
+      },
+      {
+        "nome": "Quatro Braços",
+        "acao": "Livre",
+        "texto": "Se Stich acerta todos os ataques de pancada em uma mesma criatura na mesma rodada, ele rasga a vítima, causando mais 4d8 pontos de dano de corte."
+      },
+      {
+        "nome": "Nível de Raiva",
+        "acao": "Movimento",
+        "texto": "Stitch entra em fúria e recebe +5 em testes de ataque e rolagens de dano. Além disso, ignora redução de dano de objetos, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade ou distinguir amigos de inimigos)."
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 7,
+      "con": 15,
+      "int": 7,
+      "sab": 5,
+      "car": 5
+    },
+    "pericias": "Acrobacia +17, Atletismo +25, Conhecimento +17, Enganação +15, Furtividade +17, Ladinagem +17",
+    "equipamento": "",
+    "tesouro": "Um instrumento musical e um item de vestuário. ■",
+    "avisos": [],
+    "fonte": "Dragão Brasil #215",
+    "paginaPdf": 95,
+    "nivel": 2
+  }
+]

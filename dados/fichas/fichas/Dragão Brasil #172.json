@@ -1,0 +1,158 @@
+[
+  {
+    "nome": "Ossos Afogados",
+    "nd": "10",
+    "tipo": "Construto 10, Médio",
+    "pagina": 25,
+    "iniciativa": 9,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 29,
+    "fort": 15,
+    "ref": 11,
+    "von": 13,
+    "defesas": "imunidade a doenças, fadiga, sangramento, sono, trevas e veneno, resistência a dano 5",
+    "pv": 350,
+    "pvTexto": "350",
+    "pm": 0,
+    "deslocamento": "6m (4q), natação 6m (4q)",
+    "corpoACorpo": "2 âncora odiosa +28 (2d6+17, x3, impacto).",
+    "aDistancia": "âncora odiosa +20 (2d6+12, x3, alcance médio, impacto).",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando o Ossos Afogados acerta um ataque de âncora odiosa, pode usar a manobra agarrar (bônus +28). Se agarrar uma criatura com um ataque à distância, o Ossos Afogados pode gastar uma ação de movimento para trazê-la para perto de si."
+      },
+      {
+        "nome": "Âncora Odiosa",
+        "acao": null,
+        "texto": "O Ossos Afogados empunha uma grande âncora impregnada com seu ódio e rancor. Ela conta como uma arma mágica que ignora 10 pontos de resistência a dano e causa dano dobrado contra objetos. A âncora é presa ao braço do Ossos Afogados por uma corrente igualmente amaldiçoada de 30 metros. Ele recebe +5 em testes para resistir a ser desarmado e, se arremessar a âncora, pode recuperá-la como uma ação livre."
+      },
+      {
+        "nome": "Assimilar Armas",
+        "acao": "Reação",
+        "texto": "Sempre que uma criatura ataca o Ossos Afogados em corpo a corpo e erra o ataque por 5 ou mais, ele pode tentar desarmar o atacante. Se conseguir, o Ossos Afogados assimila a arma da criatura e recupera 10 pontos de vida, mas passa a não poder mais usar essa habilidade até o final de seu próximo turno. Uma arma assimilada pode ser recuperada com uma manobra desarmar (o Ossos Afogados recebe +10 no teste para resistir). Se o Ossos Afogados for reduzido a 0 PV, as armas assimiladas têm uma chance de serem destruídas. A chance é de 50% para armas normais, 25% para superiores e 10% para mágicas."
+      },
+      {
+        "nome": "Engolfar",
+        "acao": "Padrão",
+        "texto": "Se o Ossos Afogados começar seu turno adjacente a uma criatura Média ou menor que ele esteja agarrando, poderá fazer um novo teste de agarrar contra ela. Se vencer, engolfa a criatura, que passa a “vestir” o Ossos Afogados. Uma criatura engolfada fica paralisada e sofre 4d8 pontos de dano de trevas no início de cada turno do Ossos Afogados, que recupera PVs iguais à metade do dano de trevas causado desta forma. No início de seu turno, a criatura engolfada pode fazer um teste de Vontade (CD 21). Se passar, se liberta. Ela também pode ser libertada por um ataque que cause 30 pontos de dano ou mais ao Ossos Afogados. O Ossos Afogados só pode engolfar uma criatura por vez."
+      },
+      {
+        "nome": "Indestrutível",
+        "acao": null,
+        "texto": "Reduzir o Ossos Afogados a 0 pontos de vida não é suficiente para destruí-lo. Para colocar um fim à maldição da criatura, é necessário realizar um ritual que exige os restos do Ossos Afogados, componentes no valor de T$ 1000 e o lançamento de uma magia Banimento. Se o ritual não for executado em 24 horas, o Ossos Afogados ressurgirá a partir de seus restos mortais."
+      }
+    ],
+    "atributos": {
+      "for": 25,
+      "des": 11,
+      "con": 18,
+      "int": 2,
+      "sab": 14,
+      "car": 5
+    },
+    "pericias": "Atletismo +18 (+23 em ambientes aquáticos)",
+    "equipamento": "",
+    "tesouro": "O metal da âncora odiosa pode ser usado como matéria prima para até três itens mágicos. O custo em PM para fabricar cada um destes itens é reduzido em 1 (podendo chegar a 0)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #172",
+    "paginaPdf": 25,
+    "nivel": 4
+  },
+  {
+    "nome": "Corneteiros Amaldiçoados",
+    "nd": "1/4",
+    "tipo": "Morto-vivo 1, médio",
+    "pagina": 35,
+    "iniciativa": 0,
+    "percepcao": 0,
+    "sentidos": "visão no escuro",
+    "defesa": 12,
+    "fort": 3,
+    "ref": 0,
+    "von": 0,
+    "defesas": "resistência a corte, frio e perfuração 5",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Garra +3 (1d4+1).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cacofonia Infernal",
+        "acao": "Padrão",
+        "texto": "Todos os personagens a alcance Curto do corneteiro devem fazer um teste de Vontade (CD 12). Se falharem, devem fazer todo o possível para atacar o Corneteiro nessa rodada."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 8,
+      "con": 15,
+      "int": null,
+      "sab": 8,
+      "car": 14
+    },
+    "pericias": "",
+    "equipamento": "Couro batido, corneta",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #172",
+    "paginaPdf": 35,
+    "nivel": 4
+  },
+  {
+    "nome": "Comandante Sem Cabeça",
+    "nd": "2",
+    "tipo": "Morto-vivo 8, médio",
+    "pagina": 35,
+    "iniciativa": 9,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 10,
+    "ref": 9,
+    "von": 8,
+    "defesas": "resistência a corte, fogo e perfuração 5, vulnerabilidade a frio",
+    "pv": 48,
+    "pvTexto": "48",
+    "pm": 8,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Montante +13 (2d6+5, 19)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Apavorar",
+        "acao": "Padrão, 2 PM",
+        "texto": "O comandante faz um teste de Intimidação oposto pela Vontade de todas as criaturas a escolha dele em Alcance Médio. Criaturas que falhem ficam Abaladas pelo resto da cena; criaturas que falhem por 10 ou mais ficam Apavoradas por 1d4 rodadas e Abaladas pelo resto da cena."
+      },
+      {
+        "nome": "Desprezo pelo Medo",
+        "acao": null,
+        "texto": "O comandante sofre metade do dano de ataques e efeitos de criaturas Abaladas ou Apavoradas."
+      },
+      {
+        "nome": "Gritar Ordens",
+        "acao": "Livre, 1 PM+",
+        "texto": "O comandante pode gastar até 4 PM. Até o início do próximo turno dele, todos os aliados em alcance curto recebem um bônus nos testes de perícia igual à quantidade de PM que ele gastou."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 12,
+      "con": 14,
+      "int": 10,
+      "sab": 10,
+      "car": 16
+    },
+    "pericias": "Intimidação +11",
+    "equipamento": "Meia-armadura, montante",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #172",
+    "paginaPdf": 35,
+    "nivel": 4
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "nome": "Magatixa",
+    "nd": "1/4",
+    "tipo": "Monstro Minúsculo",
+    "pagina": 31,
+    "iniciativa": 9,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 13,
+    "fort": 0,
+    "ref": 3,
+    "von": -2,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalada 12m (8q)",
+    "corpoACorpo": "Crista +7 (1d4+3, 19, corte).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Devoradora de Magia",
+        "acao": "Completa",
+        "texto": "Magatixas são conhecidas por entrar em bolsas de aventureiros e comer pergaminhos mágicos, devorar itens alquímicos ou beber poções. A magatixa pode consumir uma poção, pergaminho ou preparado alquímico de uma criatura adjacente."
+      },
+      {
+        "nome": "Flato Disruptivo",
+        "acao": "Livre",
+        "texto": "A magatixa solta um flato capaz de tirar a concentração de usuários de magia. Toda vez que alguém for lançar uma magia à alcance curto da magatixa, deve fazer um teste de Vontade contra CD 15 + custo em PM da magia. Se falhar, a magia é perdida, mas os PM são gastos mesmo assim."
+      }
+    ],
+    "atributos": {
+      "for": -3,
+      "des": 5,
+      "con": 1,
+      "int": 1,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Furtividade +7, Misticismo +10, Sobrevivência +4",
+    "equipamento": "",
+    "tesouro": "Dobro (sempre itens alquímicos)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #185",
+    "paginaPdf": 31,
+    "nivel": 2
+  },
+  {
+    "nome": "Esfera Alquímica",
+    "nd": "2",
+    "tipo": "Monstro Grande",
+    "pagina": 31,
+    "iniciativa": null,
+    "percepcao": null,
+    "sentidos": "+, Percepção +, percepção às cegas",
+    "defesa": 19,
+    "fort": 13,
+    "ref": 7,
+    "von": 2,
+    "defesas": "imunidade à críticos e ácido",
+    "pv": 63,
+    "pvTexto": "63",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Pancada +12 (2d6+5, mais 1d6 de ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Composição Perigosa",
+        "acao": "Padrão",
+        "texto": "No interior da esfera existem poções flutuando que a criatura, após anos de exposição, é capaz de utilizar em combate. • Granada de Área Escorregadia. Criaturas adjacentes à esfera ficam caídas (Reflexos CD 16 evita). Pelo resto da cena, criaturas que se movam na área adjacente à esfera devem fazer um teste de Acrobacia (CD 10) para não cair novamente. • Granada de Explosão de Chamas. Cria um cone de chamas de 6m. Criaturas na área sofrem 3d6 pontos de dano de fogo (Reflexos CD 16 reduz o dano à metade). • Poção de Curar Ferimentos. A esfera alquímica recupera 3d8+3 pontos de vida."
+      },
+      {
+        "nome": "Corpo Corrosivo",
+        "acao": null,
+        "texto": "Feito de um material instável e quase líquido, a esfera alquímica pode entrar no espaço ocupado por outras criaturas. No fim do turno dela, causa 1d6 pontos de dano de ácido a qualquer um que esteja em seu espaço, automaticamente. Além disso, quando ela está parada, se torna difícil de ser vista, recebendo um bônus de +10 em seus testes de Furtividade para ser percebida fora de combate."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 4,
+      "int": null,
+      "sab": 1,
+      "car": -4
+    },
+    "pericias": "Furtividade +4",
+    "equipamento": "",
+    "tesouro": "Padrão, mais 1d3 poções",
+    "avisos": [],
+    "fonte": "Dragão Brasil #185",
+    "paginaPdf": 31,
+    "nivel": 2
+  },
+  {
+    "nome": "Caititã",
+    "nd": "11",
+    "tipo": "Monstro Grande",
+    "pagina": 33,
+    "iniciativa": 5,
+    "percepcao": 12,
+    "sentidos": "visão no escuro, percepção às cegas",
+    "defesa": 41,
+    "fort": 26,
+    "ref": 15,
+    "von": 10,
+    "defesas": "imune a efeitos de fadiga",
+    "pv": 555,
+    "pvTexto": "555",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Cabeçada +33 (4d10+20, impacto) e duas patadas +33 (3d8+10, corte)..",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Esfera Inversa",
+        "acao": "padrão",
+        "texto": "O caititã se fecha em uma bola blindada. Nessa forma, adquire redução de dano 30 e pode usar as habilidades Rolo Compressor e Abertura Afiada, mas não pode atacar com a cabeça e as patas."
+      },
+      {
+        "nome": "Rolo Compressor",
+        "acao": "padrão",
+        "texto": "Na forma de bola, o caititã pode se mover em uma linha com alcance curto. Todas as criaturas nessa área sofrem 10d6 pontos de dano de impacto e ficam caídas (Reflexos CD 31 reduz à metade e evita a condição)."
+      },
+      {
+        "nome": "Abertura Afiada",
+        "acao": "livre",
+        "texto": "O caititã sai de sua forma de esfera, ferindo todas as criaturas adjacentes com suas rebarbas ósseas. Cada criatura sofre 10d6 pontos de dano de corte (Reflexos CD 31 reduz à metade).."
+      },
+      {
+        "nome": "Ímpeto Caititânico",
+        "acao": "Reação",
+        "texto": "Quando usa Abertura Afiada e Rolo Compressor no mesmo turno, o caititã pode fazer um ataque de patada contra cada criatura adjacente que tenha falhado nos testes de resistência contra as duas habilidades."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 0,
+      "con": 10,
+      "int": -4,
+      "sab": 11,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão e pode ser usado para fazer taturresmo",
+    "avisos": [],
+    "fonte": "Dragão Brasil #185",
+    "paginaPdf": 33,
+    "nivel": 2
+  },
+  {
+    "nome": "Galadriel",
+    "nd": "15",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 45,
+    "iniciativa": 26,
+    "percepcao": 20,
+    "sentidos": "visão na penumbra",
+    "defesa": 54,
+    "fort": 20,
+    "ref": 31,
+    "von": 25,
+    "defesas": "",
+    "pv": 650,
+    "pvTexto": "650",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Espada longa x3 +42 (3d6+25, 17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Reflexo",
+        "acao": "reação",
+        "texto": "Se um alvo em alcance dos ataques corpo a corpo de Galadriel ficar desprevenido ou se mover voluntariamente para fora do alcance dela, a elfa pode realizar um ataque corpo a corpo contra esse alvo."
+      },
+      {
+        "nome": "Comandante Veterana",
+        "acao": "padrão",
+        "texto": "A experiência tática de Galadriel é inigualável, e quando grita ordens, todos os seus aliados em alcance médio recebem +5 em testes de perícia e 1d4 PM temporários. Esses benefícios duram até o final da cena."
+      },
+      {
+        "nome": "Esgrimista Primorosa",
+        "acao": "reação",
+        "texto": "Uma vez por rodada, quando é atingida por um ataque, Galadriel faz um teste de ataque com um bônus igual ao seu ND, e se o resultado for maior do que o ataque que a atingiu, ela o evita."
+      },
+      {
+        "nome": "Graça Élfica",
+        "acao": null,
+        "texto": "Se Galadriel sofrer um efeito que permite um teste de Reflexos para reduzir o dano à metade, ela não sofre dano algum se passar, e sofre apenas metade do dano se falhar. Além disso, não sofre os efeitos de terreno difícil, podendo até mesmo realizar investidas nestes."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 8,
+      "con": 2,
+      "int": 4,
+      "sab": 3,
+      "car": 5
+    },
+    "pericias": "Conhecimento +17, Diplomacia +18, Intimidação +18, Nobreza +17",
+    "equipamento": "Armadura completa élfica*, espada longa magnífica precisa veloz de mitral",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #185",
+    "paginaPdf": 45,
+    "nivel": 2
+  }
+]

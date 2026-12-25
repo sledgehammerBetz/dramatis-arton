@@ -1,0 +1,3587 @@
+[
+  {
+    "nome": "Golem de Espelhos",
+    "nd": "8",
+    "tipo": "Construto Grande",
+    "pagina": 110,
+    "iniciativa": 8,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 32,
+    "fort": 21,
+    "ref": 8,
+    "von": 15,
+    "defesas": "",
+    "pv": 310,
+    "pvTexto": "310",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas pancadas +27 (2d10+24).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Copiar",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é alvo de um efeito que permite um teste de resistência e passa nesse teste, o golem de espelhos pode refletir todo o efeito para uma criatura a sua escolha em alcance curto (o golem não sofre nenhuma parte do efeito). A criatura escolhida se torna o novo alvo do efeito, que é resolvido normalmente."
+      },
+      {
+        "nome": "Defender Nobre",
+        "acao": null,
+        "texto": "O golem de espelhos foi feito sob encomenda para Norla, e seu objetivo é defendê-la. Sempre que Norla é atacada, se o golem de espelhos estiver em alcance curto dela, Norla sofre apenas metade do dano do ataque e o golem sofre a outra metade."
+      },
+      {
+        "nome": "Imunidade a Magia",
+        "acao": null,
+        "texto": "O golem de espelhos é imune a magia, com as seguintes exceções. A magia Despedaçar causa 50% a mais do dano no golem. Magias de escuridão deixam o golem de espelhos lento enquanto ele estiver na área afetada."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 0,
+      "con": 5,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 112,
+    "nivel": 1
+  },
+  {
+    "nome": "Legionário",
+    "nd": "2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 86,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "faro",
+    "defesa": 19,
+    "fort": 13,
+    "ref": 2,
+    "von": 7,
+    "defesas": "",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Gládio +12 (1d8+5, 19/x3) e chifres +12 (1d6+5).",
+    "aDistancia": "Azagaia +10 (1d6+5).",
+    "habilidades": [
+      {
+        "nome": "Falange",
+        "acao": "Movimento",
+        "texto": "Se o legionário estiver usando um escudo e adjacente a um aliado com esta habilidade, ele pode formar uma falange com esse aliado. Enquanto estiverem adjacentes um ao outro, os participantes da falange recebem +2 na Defesa e em testes de resistência."
+      },
+      {
+        "nome": "“ME SEGURA SENÃO ACABO COM ELES”",
+        "acao": null,
+        "texto": "Enquanto não for atacado com dano letal, o legionário vai atacar somente com seus punhos (ataque +12, dano 1d3+4) e sem seu escudo (isso reduz sua Defesa para 17)."
+      },
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o legionário fica abalado."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": 1,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "Azagaia x3, escudo pesado, gládio, loriga segmentada",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 88,
+    "nivel": 1
+  },
+  {
+    "nome": "Ogro Esqueleto",
+    "nd": "5",
+    "tipo": "Morto-vivo Grande",
+    "pagina": 69,
+    "iniciativa": 5,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 24,
+    "fort": 16,
+    "ref": 5,
+    "von": 10,
+    "defesas": "",
+    "pv": 180,
+    "pvTexto": "180",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Tacape x2 +17 (2d12+8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Osso Duro…",
+        "acao": "Padrão",
+        "texto": "O ogro desfere uma série de golpes contra inimigos ao seu redor. Ele faz um único ataque corpo a corpo e compara seu resultado com a Defesa de cada inimigo no alcance. Então, faz uma rolagem de dano com um bônus cumulativo de +5 para cada acerto e a aplica em cada inimigo atingido. …De roer! Todo dano de corte, frio e perfuração que o ogro esqueleto sofre é reduzido à metade."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 1,
+      "con": 4,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "Tacape aumentado",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 71,
+    "nivel": 1
+  },
+  {
+    "nome": "Búrash, Chefe do Submundo",
+    "nd": "4",
+    "tipo": "Humanoide (orc), Médio",
+    "pagina": 32,
+    "iniciativa": 1,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 15,
+    "ref": 5,
+    "von": 10,
+    "defesas": "imunidade a medo",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machado de guerra +16 (1d12+17, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Abusar dos Fracos",
+        "acao": null,
+        "texto": "Quando ataca uma criatura sob efeito de uma condição de medo, Búrash tem seu dano aumentado em um passo (para um total de 3d6+17)."
+      },
+      {
+        "nome": "PEGUEM ELES!",
+        "acao": "Movimento",
+        "texto": "A chefe do submundo grita ordens aos seus subordinados para os “motivar”. Cada aliado de Búrash em alcance médio recebe +1 em testes de perícia e rolagens de dano por uma rodada."
+      },
+      {
+        "nome": "Sensibilidade a Luz",
+        "acao": null,
+        "texto": "Quando exposta a luz do sol ou similar, Búrash fica ofuscada."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": -1,
+      "con": 5,
+      "int": 0,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "Intimidação +11, Intuição +7",
+    "equipamento": "Gibão de peles e machado de guerra",
+    "tesouro": "De acordo com o quadro “Recompensas da Parte 2”",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 34,
+    "nivel": 1
+  },
+  {
+    "nome": "Cultistas Cultista Esqueleto",
+    "nd": "1/4",
+    "tipo": "Morto-vivo, Médio",
+    "pagina": 32,
+    "iniciativa": 3,
+    "percepcao": 0,
+    "sentidos": "visão no escuro",
+    "defesa": 11,
+    "fort": -1,
+    "ref": 0,
+    "von": 2,
+    "defesas": "redução de corte, frio e perfuração 5",
+    "pv": 5,
+    "pvTexto": "5",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cimitarra +7 (1d6+5, 18).",
+    "aDistancia": "Besta leve +7 (1d8+4, 19).",
+    "habilidades": [],
+    "atributos": {
+      "for": 1,
+      "des": 1,
+      "con": 0,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "Besta leve, cimitarra, 10 virotes",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 34,
+    "nivel": 1
+  },
+  {
+    "nome": "Cultista Zumbi",
+    "nd": "1/2",
+    "tipo": "Morto-vivo, Médio",
+    "pagina": 32,
+    "iniciativa": 0,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": -1,
+    "ref": 3,
+    "von": 6,
+    "defesas": "",
+    "pv": 28,
+    "pvTexto": "28",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Pancada +9 (1d6+7).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Fraqueza Zumbi",
+        "acao": null,
+        "texto": "O cultista zumbi sofre o dobro de dano de acertos críticos ou de ataques feitos contra seu cérebro (Defesa 24)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 0,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 34,
+    "nivel": 1
+  },
+  {
+    "nome": "Líder Cultista",
+    "nd": "2",
+    "tipo": "Morto-vivo Médio",
+    "pagina": 32,
+    "iniciativa": 5,
+    "percepcao": 0,
+    "sentidos": "visão no escuro",
+    "defesa": 16,
+    "fort": 2,
+    "ref": 7,
+    "von": 12,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pancada +12 (1d6+7, mais toque macabro).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Espalhar o Mal!",
+        "acao": "Padrão",
+        "texto": "O líder cultista emana uma onda de energia negativa que se espalha em alcance curto. Criaturas nessa área sofrem 2d6+2 pontos de dano de trevas (Vontade CD 16 reduz à metade). Recarga (causar dano em uma criatura com Toque Macabro)."
+      },
+      {
+        "nome": "Toque Macabro",
+        "acao": null,
+        "texto": "As mãos do líder cultista brilham com energia azulada capaz de drenar a força vital de seres vivos. Uma criatura atingida pela pancada do líder cultista sofre 2d6 pontos de dano de trevas e fica fraca (Fortitude CD 16 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 1,
+      "int": 1,
+      "sab": 1,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 34,
+    "nivel": 1
+  },
+  {
+    "nome": "Tuk-tuk",
+    "nd": "1",
+    "tipo": "Animal Médio",
+    "pagina": 33,
+    "iniciativa": 4,
+    "percepcao": 6,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 17,
+    "fort": 11,
+    "ref": 5,
+    "von": 0,
+    "defesas": "",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +9 (2d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ímpeto Feroz",
+        "acao": null,
+        "texto": "Por sua ferocidade, Tuk-tuk pode continuar agindo mesmo quando seus PV chegam a 0 ou menos por mais 1 rodada."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 3,
+      "int": -4,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "Armadura de ferro (específica para Tuk-tuk, vale T$ 50 como sucata)",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 35,
+    "nivel": 1
+  },
+  {
+    "nome": "Goblin Baloeiro",
+    "nd": "1/4",
+    "tipo": "Humanoide (goblin) Pequeno",
+    "pagina": 33,
+    "iniciativa": 5,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 12,
+    "fort": 2,
+    "ref": 2,
+    "von": -1,
+    "defesas": "",
+    "pv": 5,
+    "pvTexto": "5",
+    "pm": 0,
+    "deslocamento": "9m (6q), escalada 9m (6q)",
+    "corpoACorpo": "Clava +6 (1d6).",
+    "aDistancia": "Besta leve +7 (1d8+5, 19).",
+    "habilidades": [
+      {
+        "nome": "Combatente Alado",
+        "acao": null,
+        "texto": "O goblin baloeiro recebe +2 na Defesa e em rolagens de dano quando está em posição elevada."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 0,
+      "int": 2,
+      "sab": -1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "Besta leve, clava, instrumentos de artesão, virotes x10",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 35,
+    "nivel": 1
+  },
+  {
+    "nome": "Guarda de Vectora",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 33,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 17,
+    "fort": 9,
+    "ref": 4,
+    "von": 3,
+    "defesas": "",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +9 (1d8+10, 19).",
+    "aDistancia": "Besta leve +9 (1d8+5, 19).",
+    "habilidades": [
+      {
+        "nome": "Disparo Preciso",
+        "acao": null,
+        "texto": "O guarda de Vectora pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade padrão de –5 no teste de ataque."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Atletismo +5, Intuição +2, Misticismo +2",
+    "equipamento": "Apito, besta leve, couro batido, escudo leve, espada longa, virotes x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 35,
+    "nivel": 1
+  },
+  {
+    "nome": "Molag, Campeão do Fosso",
+    "nd": "2",
+    "tipo": "Gigante Grande",
+    "pagina": 34,
+    "iniciativa": 0,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 11,
+    "ref": 7,
+    "von": 3,
+    "defesas": "imunidade a atordoamento",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas clavas +12 (1d8+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Duas cabeças…",
+        "acao": null,
+        "texto": "Quando acerta dois ataques com suas clavas em criaturas diferentes na mesma rodada, Molag pode fazer um ataque de cabeçada adicional como uma ação livre contra uma dessas criaturas (ataque +12, dano 1d4+2). Após esse ataque, Molag fica vulnerável até o início de seu próximo turno. …pensam melhor do que uma! Molag recebe +2 em testes de ataque para empurrar (teste +16). Molag também não pode ser flanqueado."
+      },
+      {
+        "nome": "Resistência Bicéfala",
+        "acao": null,
+        "texto": "Quando faz um teste de Vontade, Molag joga dois dados e usa o melhor resultado."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": -1,
+      "con": 6,
+      "int": -1,
+      "sab": 0,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "Duas clavas aumentadas",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 36,
+    "nivel": 1
+  },
+  {
+    "nome": "Tumrag, o Porteiro do Submundo",
+    "nd": "2",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 34,
+    "iniciativa": 3,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 13,
+    "ref": 2,
+    "von": 7,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machado anão +12 (1d10+4, x3).",
+    "aDistancia": "Besta pesada +7 (1d12, 19).",
+    "habilidades": [
+      {
+        "nome": "Golpe Covarde",
+        "acao": null,
+        "texto": "Contra alvos flanqueados, Tumrag recebe +2 em testes de ataque corpo a corpo e causa +3d6 pontos de dano com esses ataques."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 3,
+      "int": 0,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "Enganação +0, Intuição +3",
+    "equipamento": "Besta pesada, escudo pesado, machado anão certeiro, meia armadura, virotes x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 36,
+    "nivel": 1
+  },
+  {
+    "nome": "Zairon, Ladrão de Magia",
+    "nd": "3",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 34,
+    "iniciativa": 8,
+    "percepcao": 3,
+    "sentidos": "visão na penumbra",
+    "defesa": 21,
+    "fort": 4,
+    "ref": 15,
+    "von": 9,
+    "defesas": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Florete 2x +14 (1d6+4, 18, mais 1d6, veja Preparação Arcana).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agilidade das Ruas",
+        "acao": null,
+        "texto": "Zairon pode realizar uma ação de movimento adicional por rodada. Além disso, uma vez por rodada, quando sofre dano, pode usar uma reação para realizar um rolamento defensivo para reduzir o dano à metade. Se fizer isso, fica caído."
+      },
+      {
+        "nome": "Arcabouço Furtado",
+        "acao": "Completa",
+        "texto": "Zarion revira seus bolsos em busca de um dos vários pergaminhos não identificados que roubou de seu mestre e o conjura. Jogue 1d100, divida o resultado pela metade e consulte a Tabela 8-13: Poções (Tormenta20, p. 327) para determinar o pergaminho."
+      },
+      {
+        "nome": "Maestria em Perícia",
+        "acao": "Reação",
+        "texto": "Zairon escolhe 10 em um teste de Acrobacia, Enganação, Ladinagem, Furtividade ou Misticismo."
+      },
+      {
+        "nome": "Preparação Arcana",
+        "acao": null,
+        "texto": "Utilizando um dos itens roubados de seu antigo mestre, Zairon se prepara para combater quem estiver em seu caminho. Ele começa o combate com a magia Arma Mágica lançada sobre seu florete, com o aprimoramento de dano elemental. No começo do combate jogue 1d4 para definir o elemento deste dano: 1, fogo; 2, frio; 3, eletricidade e 4, ácido."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 4,
+      "con": 1,
+      "int": 5,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Acrobacia +10, Misticismo +13",
+    "equipamento": "Armadura de couro reforçada, florete certeiro, pergaminho de bola de fogo, óleo de arma mágica (aprimoramento de dano elemental), 1d6 pergaminhos arcanos de 1º círculo (Tormenta20, Capítulo 4: Magias)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 36,
+    "nivel": 1
+  },
+  {
+    "nome": "Caius & Ticius",
+    "nd": "2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 50,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "faro",
+    "defesa": 19,
+    "fort": 13,
+    "ref": 2,
+    "von": 7,
+    "defesas": "",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Gládio +12 (1d8+5, 19/x3) e chifres +12 (1d6+5).",
+    "aDistancia": "Azagaia +10 (1d6+5).",
+    "habilidades": [
+      {
+        "nome": "Falange",
+        "acao": "Movimento",
+        "texto": "Se Caius (ou Ticius) estiver usando um escudo e adjacente a um aliado com esta habilidade, ele pode formar uma falange com esse aliado. Enquanto estiverem adjacentes um ao outro, os participantes da falange recebem +2 na Defesa e em testes de resistência."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": 1,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "",
+    "equipamento": "Azagaia x3, escudo pesado, gládio, loriga segmentada",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 52,
+    "nivel": 1
+  },
+  {
+    "nome": "Espíritos Revoltados",
+    "nd": "2",
+    "tipo": "Morto-vivo Grande",
+    "pagina": 50,
+    "iniciativa": 5,
+    "percepcao": 5,
+    "sentidos": "percepção às cegas",
+    "defesa": 19,
+    "fort": 2,
+    "ref": 13,
+    "von": 7,
+    "defesas": "incorpóreo",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Enxame",
+        "acao": null,
+        "texto": "Os espíritos revoltados são uma aglomeração de almas que agem em conjunto. Em termos de regras, podem entrar no espaço ocupado por um personagem. No fim de seu turno, eles causam 4d6+4 pontos de dano de trevas a qualquer personagem em seu espaço, automaticamente. O enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofre apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área."
+      },
+      {
+        "nome": "Murmúrios do Além",
+        "acao": "Padrão",
+        "texto": "Os espíritos resmungam palavras perturbadoras para um inimigo adjacente. O sofrimento dos mortos afeta o corpo e a alma dos vivos, deixando a vítima fraca e frustrada por uma rodada (Vontade CD 16 evita)."
+      }
+    ],
+    "atributos": {
+      "for": null,
+      "des": 4,
+      "con": 0,
+      "int": -2,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 52,
+    "nivel": 1
+  },
+  {
+    "nome": "Galanodel",
+    "nd": "2",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 50,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "visão na penumbra",
+    "defesa": 16,
+    "fort": 2,
+    "ref": 13,
+    "von": 7,
+    "defesas": "",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "12m (9q)",
+    "corpoACorpo": "Adaga +7 (1d4, 19).",
+    "aDistancia": "Arco curto +14 (1d6+5, x3).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, Galanodel causa +3d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+      },
+      {
+        "nome": "Disparo Preciso",
+        "acao": null,
+        "texto": "Galanodel pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade padrão de –5 no teste de ataque e contra oponentes envolvidos na manobra agarrar com apenas 25% de chance de acertar a outra criatura."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 5,
+      "con": 0,
+      "int": 1,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Acrobacia +8, Furtividade +13, Sobrevivência +5",
+    "equipamento": "Adaga, arco curto, couro batido, flechas x20",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 52,
+    "nivel": 1
+  },
+  {
+    "nome": "Mévio",
+    "nd": "3",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 51,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "faro",
+    "defesa": 21,
+    "fort": 15,
+    "ref": 4,
+    "von": 9,
+    "defesas": "",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Gládio +14 (1d8+6, 19/x3) e chifres +14 (1d6+6).",
+    "aDistancia": "Azagaia +12 (1d6+6).",
+    "habilidades": [
+      {
+        "nome": "Comandar",
+        "acao": "Movimento",
+        "texto": "Mévio grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena."
+      },
+      {
+        "nome": "Falange",
+        "acao": "Movimento",
+        "texto": "Se Mévio estiver usando um escudo e adjacente a um aliado com esta habilidade, ele pode formar uma falange com esse aliado. Enquanto estiverem adjacentes um ao outro, os participantes da falange recebem +2 na Defesa e em testes de resistência."
+      },
+      {
+        "nome": "Líder de Falange",
+        "acao": null,
+        "texto": "Enquanto Mévio estiver participando de uma falange, todos os integrantes da falange recebem +2 em jogadas de ataque."
+      },
+      {
+        "nome": "Parede de Escudos",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando um inimigo se move para ficar adjacente a um personagem em uma falange da qual Mévio faça parte, Mévio pode realizar um ataque corpo a corpo contra esse inimigo ou ordenar que um dos integrantes da falange o faça."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 0,
+      "con": 3,
+      "int": 1,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Guerra +4, Intimidação +4, Nobreza +4",
+    "equipamento": "Azagaia x3, couraça do comando, escudo pesado, gládio",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 53,
+    "nivel": 1
+  },
+  {
+    "nome": "Belranoszz & Sitarossz",
+    "nd": "1",
+    "tipo": "Monstro (nagah) Grande",
+    "pagina": 66,
+    "iniciativa": 1,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 11,
+    "ref": 0,
+    "von": 5,
+    "defesas": "resistência a veneno +5",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cimitarra +9 (1d6+4, 18) e cauda +9 (1d6+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Fraquezas Ofídias",
+        "acao": null,
+        "texto": "Belranoszz e Sitarossz sofrem 1 ponto de dano adicional para cada dado de dano de frio e sofrem −5 em testes de resistência contra Músicas de Bardo."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 3,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Cimitarra, gibão de peles",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 68,
+    "nivel": 1
+  },
+  {
+    "nome": "Dracnídea",
+    "nd": "2",
+    "tipo": "Monstro Grande",
+    "pagina": 66,
+    "iniciativa": 8,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 7,
+    "ref": 13,
+    "von": 2,
+    "defesas": ", imunidade a paralisia e a magia Teia, redução de fogo 10",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalar 12m (8q)",
+    "corpoACorpo": "Mordida +12 (1d8+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ignição",
+        "acao": "Livre",
+        "texto": "Uma vez por turno, a dracnídea pode inflamar sua teia, aquecendo ainda mais seu magma. Todas as criaturas na área enredadas pela teia ficam em chamas ou, se já estiverem em chamas, sofrem 1d6 pontos de dano de fogo (Fortitude CD 16 evita a condição ou o dano adicional)."
+      },
+      {
+        "nome": "Miríade de Olhos",
+        "acao": null,
+        "texto": "A dracnídea não pode ser surpreendida nem flanqueada."
+      },
+      {
+        "nome": "Tece-Fogo",
+        "acao": "Padrão",
+        "texto": "A dracnídea dispara uma teia de magma derretido em uma área de 3m de lado em alcance curto. Criaturas na área ficam enredadas (Reflexos CD 16 evita). Uma criatura pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20) ou cortando a teia (cada espaço de 1,5m de teia tem 15 PV e RD 5). A dracnídea também pode usar a teia para cobrir uma área quadrada de 6m de lado. Uma criatura que entre na área fica enredada e uma criatura que comece seu turno na área sofre 1d6 pontos de dano de fogo. A dracnídea pode andar na própria teia sem se enredar. Ela percebe automaticamente qualquer criatura em sua teia, como se tivesse percepção às cegas."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 6,
+      "con": 3,
+      "int": -4,
+      "sab": 0,
+      "car": -4
+    },
+    "pericias": "Furtividade +11",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 68,
+    "nivel": 1
+  },
+  {
+    "nome": "Enora, Serva de Kallyadranoch",
+    "nd": "5",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 66,
+    "iniciativa": 5,
+    "percepcao": 10,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 10,
+    "ref": 5,
+    "von": 16,
+    "defesas": "imunidade a paralisia",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 36,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança x2 +16 (1d10+7).",
+    "aDistancia": "Lança +16 (1d10+14).",
+    "habilidades": [
+      {
+        "nome": "Aura de Medo",
+        "acao": null,
+        "texto": "O Terceiro faz a sua influência se mostrar por meio de seus devotos. Enora, como um desses, possui uma presença que intimida todos que se aproximam. Qualquer criatura que entre em alcance curto de Enora, ou inicie seu turno neste alcance, fica apavorada por 1d4 rodadas, depois abalada até o fim da cena (Vontade CD 20 reduz o efeito para abalada por 1d4 rodadas e faz com que a criatura não possa mais ser afetada por esta habilidade até o fim do dia)."
+      },
+      {
+        "nome": "Convocação Volátil",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Enora pode acelerar o fim da vida de um de seus kobolds explosivos. Ele morre de forma horrível, explodindo e causando 6d6 pontos de dano de fogo em um raio de 3m (Reflexos CD 20 reduz à metade)."
+      },
+      {
+        "nome": "Crias de Corieth",
+        "acao": "Movimento",
+        "texto": "Quando todos os kobolds são derrotados, Enora convoca mais 6 kobolds explosivos que aparecem em espaços desocupados em alcance curto."
+      },
+      {
+        "nome": "Essência Dracônica",
+        "acao": "Movimento",
+        "texto": "Enora urge à Kally que aumente o poder de seus servos. Seus aliados em alcance médio causam +1d6 pontos de dano fogo até o fim da cena."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Enora lança magias como uma clériga de 5º nível (CD 20). • Comando (Padrão, 1 PM) Enora faz com que um humanoide em alcance curto fique pasmo por 1 rodada (Vontace evita). • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Despedaçar (Padrão, 5 PM) Um som alto e agudo atinge um alvo em alcance curto. O alvo sofre 3d8+6 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um Construto ou um objeto mundano Pequeno, e fica atordoado (Fortitude reduz o dano à metade e evita o atordoamento). Uma criatura só pode ficar atordoada por esta magia uma vez por cena. • Físico Divino (Padrão, 3 PM) Enora aumenta em +2 a Força, Destreza ou Constituição de uma criatura em alcance de toque até o fim da cena. Esse aumento não oferece PV ou PM adicionais. • Infligir Ferimentos (Padrão, 5 PM) Imbuindo sua lança com energias profanas, Enora faz um ataque com sua lança em um alvo adjacente. Se acertar, além do dano da lança, ela causa mais 3d8+3 pontos de dano de trevas e deixa o alvo fraco até o fim da cena. • Oração (Padrão, 3 PM) Com uma prece a Kallyadranoch, o poder de seus servos é aumentado. Enora e seus aliados em alcance curto recebem +2 em testes de perícia e rolagens de dano, e todos os inimigos em alcance curto sofrem –2 em todos os testes de perícia e rolagens de dano."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 3,
+      "int": 1,
+      "sab": 6,
+      "car": 3
+    },
+    "pericias": "Intimidação +7, Religião +13, Sobrevivência +11",
+    "equipamento": "Couraça reforçada, lança de adamante atroz de arremesso",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 68,
+    "nivel": 1
+  },
+  {
+    "nome": "Enxame de Salamandras de Kally",
+    "nd": "2",
+    "tipo": "Monstro Médio",
+    "pagina": 67,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 16,
+    "fort": 7,
+    "ref": 13,
+    "von": 2,
+    "defesas": "imunidade a fogo",
+    "pv": 88,
+    "pvTexto": "88",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura de Calor",
+        "acao": null,
+        "texto": "No início de cada turno do enxame de salamandras, todas as criaturas em alcance curto sofrem 2d6+3 pontos de dano de fogo."
+      },
+      {
+        "nome": "Enxame",
+        "acao": null,
+        "texto": "Um enxame é uma aglomeração de criaturas menores que agem em conjunto. Em termos de regras, pode entrar no espaço ocupado por um personagem. No fim de seu turno, o enxame causa 3d6 pontos de dano de perfuração a qualquer personagem em seu espaço, automaticamente. Um enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofre apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 3,
+      "con": 1,
+      "int": -4,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 69,
+    "nivel": 1
+  },
+  {
+    "nome": "Fannius e Pinarius",
+    "nd": "2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 67,
+    "iniciativa": 4,
+    "percepcao": 2,
+    "sentidos": "faro",
+    "defesa": 17,
+    "fort": 11,
+    "ref": 2,
+    "von": 7,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Gládio +12 (1d6+5, 19/x3) e escudo pesado +10 (1d6+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Soldado de Tauron",
+        "acao": null,
+        "texto": "Fannius e Pinarius não perdem seu bônus na Defesa por atacar com escudo. Além disso, sempre que acertam um ataque com escudo, o alvo fica desprevenido por 1 rodada (Fortitude CD 16 evita)."
+      },
+      {
+        "nome": "Falange",
+        "acao": "Movimento",
+        "texto": "Se Fannius (ou Pinarus) estiver usando um escudo e adjacente a um aliado com esta habilidade, ele pode formar uma falange com esse aliado. Enquanto estiverem adjacentes um ao outro, os participantes da falange recebem +2 na Defesa e em testes de resistência."
+      },
+      {
+        "nome": "Fadiga",
+        "acao": null,
+        "texto": "Por estarem cansados, perdidos e famintos, Fannius e Pinarius estão sob efeito da condição fatigado (já contabilizada)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "Escudo pesado, gládio, loriga segmentada",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 69,
+    "nivel": 1
+  },
+  {
+    "nome": "Juarlladan",
+    "nd": "4",
+    "tipo": "Humanoide (elfo) Médio",
+    "pagina": 68,
+    "iniciativa": 10,
+    "percepcao": 9,
+    "sentidos": "visão na penumbra",
+    "defesa": 23,
+    "fort": 5,
+    "ref": 16,
+    "von": 10,
+    "defesas": "",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "12m (9q)",
+    "corpoACorpo": "Espada curta +12 (1d6+6).",
+    "aDistancia": "Arco longo x2 +16 (1d8+8, x3).",
+    "habilidades": [
+      {
+        "nome": "Ervas Curativas",
+        "acao": "Completa",
+        "texto": "Juarlladan aplica ervas em si mesmo que o curam ou desintoxicam, curando 6d6 PV ou removendo uma condição envenenado que esteja o afetando."
+      },
+      {
+        "nome": "Fantasma de Lenórienn",
+        "acao": "Completa",
+        "texto": "Valendo-se de sua agilidade e experiência, Juarlladan desaparece à plena vista. Ele faz um teste de Furtividade contra a Percepção de um alvo em alcance médio; se vencer, ele se esconde, move-se até o limite de seu deslocamento e efetua um disparo mortal contra o alvo que causa +1d8 pontos de dano. Juarlladan não precisa de cobertura para se esconder."
+      },
+      {
+        "nome": "Marca da Presa",
+        "acao": "Movimento",
+        "texto": "Juarlladan analisa um inimigo em alcance longo, recebendo +1d4 nas rolagens de dano contra essa criatura até o fim da cena. Esse bônus é dobrado se o alvo for um goblin ou minotauro. Ele só pode ter uma presa marcada desta forma por vez."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 6,
+      "con": 1,
+      "int": 1,
+      "sab": 3,
+      "car": 0
+    },
+    "pericias": "Acrobacia +10, Furtividade +15, Sobrevivência +15",
+    "equipamento": "Arco longo, couro batido ajustado, espada curta, flechas certeiras x20",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 70,
+    "nivel": 1
+  },
+  {
+    "nome": "Bando de Kobolds Patrulheiros",
+    "nd": "4",
+    "tipo": "Monstro (kobold, bando) Médio",
+    "pagina": 69,
+    "iniciativa": 6,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 5,
+    "ref": 7,
+    "von": 1,
+    "defesas": "",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança +19 (2d6+2).",
+    "aDistancia": "Funda +19 (2d4+12).",
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano (inclusive bônus numéricos e dados extras). Se um ataque do bando errar, ele ainda assim causa metade do dano."
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte um bando pode usar este poder uma vez por turno, pagando seu custo normal."
+      },
+      {
+        "nome": "Peste Oportunista",
+        "acao": null,
+        "texto": "Os ataques do bando de kobolds patrulheiros causam +2d4 pontos de dano contra inimigos que já sofreram dano na rodada."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 0,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Armadura de couro, balas x10, funda, lança",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 71,
+    "nivel": 1
+  },
+  {
+    "nome": "Urso-Coruja Dracônico",
+    "nd": "5",
+    "tipo": "Monstro Grande",
+    "pagina": 69,
+    "iniciativa": 5,
+    "percepcao": 5,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 24,
+    "fort": 16,
+    "ref": 10,
+    "von": 5,
+    "defesas": "imunidade a atordoamento e paralisia, redução de fogo 5",
+    "pv": 200,
+    "pvTexto": "200",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +17 (2d8+8 mais 1d6 fogo) e duas garras +17 (1d6+8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando acerta um ataque de mordida, o urso-coruja dracônico pode usar a manobra agarrar (teste +19)."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "O urso-coruja dracônico cospe fogo em um cone de 9m. Criaturas na área sofrem 6d6 pontos de dano de fogo e ficam em chamas (Ref CD 20 reduz à metade e evita a condição). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 3,
+      "con": 5,
+      "int": -4,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 71,
+    "nivel": 1
+  },
+  {
+    "nome": "Zulanaszz",
+    "nd": "3",
+    "tipo": "Monstro (nagah) Grande",
+    "pagina": 69,
+    "iniciativa": 6,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 4,
+    "ref": 9,
+    "von": 15,
+    "defesas": "resistência a veneno +5",
+    "pv": 105,
+    "pvTexto": "105",
+    "pm": 30,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Adaga +9 (1d4, 19 mais veneno) e cauda +9 (1d6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Fraquezas Ofídias",
+        "acao": null,
+        "texto": "Zulanaszz sofre 1 ponto de dano adicional para cada dado de dano de frio e sofre −5 em testes de resistência contra Músicas de Bardo."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha comum (perde 1d12 pontos de vida)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Zulanaszz lança magias como uma clériga de 5º nível (CD 17). • Escudo da Fé (Reação, 1 PM) Um escudo místico se manifesta momentaneamente para bloquear um golpe. Zulanaszz recebe +2 na Defesa até o fim do turno. • Infligir Ferimentos (Padrão, 5 PM) Zulanaszz canaliza energia negativa contra um alvo, causando 4d8+4 pontos de dano de trevas (Fortitude reduz à metade). • Marca da Obediência (Padrão, 3 PM) Zulanaszz toca uma criatura, gravando uma marca mística no corpo dela enquanto profere uma ordem, como “não ataque a mim ou meus aliados”, “siga-me” ou “não saia desta sala”. A criatura deve seguir essa ordem, gastando todas as ações de seu turno para isso. A ordem não pode ser genérica demais (como “ajude-me”, por exemplo), nem forçar o alvo a atos suicidas. A cada rodada, o alvo pode fazer um teste de Vontade. Se passar, a magia é dissipada."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 2,
+      "int": 0,
+      "sab": 5,
+      "car": 4
+    },
+    "pericias": "Enganação +9, Intuição +10, Religião +8",
+    "equipamento": "Adaga, cota de malha, essência de mana x2",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 71,
+    "nivel": 1
+  },
+  {
+    "nome": "Alce Gigante Esqueleto",
+    "nd": "4",
+    "tipo": "Morto-vivo Enorme",
+    "pagina": 86,
+    "iniciativa": 7,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 14,
+    "ref": 11,
+    "von": 5,
+    "defesas": "imunidade a frio, redução de corte e perfuração 5",
+    "pv": 125,
+    "pvTexto": "125",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Galhada +16 (2d8+15).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Anatomia Insana",
+        "acao": null,
+        "texto": "O alce gigante esqueleto tem 25% de chance (resultado “1” em 1d4) de ignorar o dano adicional de um acerto crítico ou ataque furtivo."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 88,
+    "nivel": 1
+  },
+  {
+    "nome": "Guarda de Malpetrim",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 86,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "(+6 em ambientes urbanos)",
+    "defesa": 18,
+    "fort": 10,
+    "ref": 7,
+    "von": 5,
+    "defesas": "",
+    "pv": 18,
+    "pvTexto": "18",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa +14 (1d8+12, 19).",
+    "aDistancia": "Besta leve +14 (1d8+12, 19).",
+    "habilidades": [
+      {
+        "nome": "Manter a Ordem",
+        "acao": null,
+        "texto": "Treinada para neutralizar malfeitores sem violência, a guarda de Malpetrim recebe +2 em testes de ataque para manobras de combate."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": 0,
+      "car": 0
+    },
+    "pericias": "Atletismo +5 (+7 em ambientes urbanos), Intuição +3 (+5 em ambientes urbanos)",
+    "equipamento": "Algemas, apito, besta leve, cota de malha, espada longa, escudo leve, lampião, virotes x10",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 88,
+    "nivel": 1
+  },
+  {
+    "nome": "Oficial da Guarda de Malpetrim",
+    "nd": "4",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 86,
+    "iniciativa": 6,
+    "percepcao": 6,
+    "sentidos": "(+8 em ambientes urbanos)",
+    "defesa": 24,
+    "fort": 21,
+    "ref": 16,
+    "von": 12,
+    "defesas": "",
+    "pv": 110,
+    "pvTexto": "110",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa +15 (1d8+12, 19) e escudo leve +15 (1d4+12).",
+    "aDistancia": "Besta leve +15 (1d8+12, 19).",
+    "habilidades": [
+      {
+        "nome": "Derrubar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se o oficial da guarda de Malpetrim acertar um ataque de espada longa, pode usar a manobra derrubar (teste +17)."
+      },
+      {
+        "nome": "Manter a Ordem",
+        "acao": null,
+        "texto": "Treinado para neutralizar malfeitores sem violência, o oficial da guarda de Malpetrim recebe +2 em testes de ataque para manobras de combate (já contabilizado)."
+      },
+      {
+        "nome": "Ordens",
+        "acao": "Movimento",
+        "texto": "O oficial da guarda de Malpetrim grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +7 (+9 em ambientes urbanos), Intuição +5 (+7 em ambientes urbanos)",
+    "equipamento": "Algemas, apito, besta leve, cota de malha, espada longa, escudo leve, lampião, virotes x10",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 88,
+    "nivel": 1
+  },
+  {
+    "nome": "Capitão da Guarda de Malpetrim",
+    "nd": "6",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 86,
+    "iniciativa": 7,
+    "percepcao": 8,
+    "sentidos": "(+10 em ambientes urbanos)",
+    "defesa": 33,
+    "fort": 16,
+    "ref": 12,
+    "von": 10,
+    "defesas": "redução de dano 5, resistência a medo +2",
+    "pv": 110,
+    "pvTexto": "110",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa +19 (2d8+16, 22/x3) e escudo pesado +19 (1d6+22).",
+    "aDistancia": "Besta leve +19 (2d8+22, 19).",
+    "habilidades": [
+      {
+        "nome": "Mexa-se, soldado!",
+        "acao": "Movimento",
+        "texto": "O capitão da guarda de Malpetrim dá um comando a um aliado em alcance médio, que pode fazer uma ação padrão imediatamente."
+      },
+      {
+        "nome": "Aventura Quatro Ordens",
+        "acao": "Movimento",
+        "texto": "O capitão da guarda de Malpetrim grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 3,
+      "int": 1,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "Atletismo +9 (+11 em ambientes urbanos), Guerra +6, Intuição +7 (+9 em ambientes urbanos)",
+    "equipamento": "Algemas, apito, besta leve, espada longa, escudo pesado, lampião, meia armadura, virotes x10",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 88,
+    "nivel": 1
+  },
+  {
+    "nome": "Mago de Batalha de Malpetrim",
+    "nd": "6",
+    "tipo": "Humanoide (humano) Médio (especial)",
+    "pagina": 87,
+    "iniciativa": 7,
+    "percepcao": 7,
+    "sentidos": "(+9 em ambientes urbanos)",
+    "defesa": 24,
+    "fort": 7,
+    "ref": 12,
+    "von": 17,
+    "defesas": "",
+    "pv": 130,
+    "pvTexto": "130",
+    "pm": 36,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Arcano de batalha",
+        "acao": null,
+        "texto": "O mago de batalha de Malpetrim soma sua Inteligência nas rolagens de dano para magias (já contabilizado)."
+      },
+      {
+        "nome": "Magia Acelerada",
+        "acao": "Livre, 4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, o mago de batalha de Malpetrim muda a execução dela para livre."
+      },
+      {
+        "nome": "Raio Arcano",
+        "acao": "Padrão",
+        "texto": "Uma criatura em alcance médio sofre 2d8+6 pontos de dano de frio e fica lenta por uma rodada (Reflexos CD 25 reduz o dano à metade e evita a condição lento)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "O mago de batalha de Malpetrim lança magias como um mago de 6º nível (CD 25). • Amarras Etéreas (Padrão, 3 PM) O mago de batalha lança três laços de energia que agarram uma criatura em alcance médio. A vítima pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo (CD 25). Se passar, destrói um laço, mais um laço adicional para cada 5 pontos pelos quais superou a CD. Os laços também podem ser atacados e destruídos: cada um tem Defesa 10, 10 PV, RD 5 e imunidade a dano mágico. • Campo de Força (Reação, 4 PM) Quando sofre dano, o mago de batalha recebe redução de dano 30 contra este dano. • Dissipar Magia (Padrão, 3 PM) O mago de batalha escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. • Invisibilidade (Livre, 3 PM) Até seu próximo turno, o mago de batalha fica invisível (incluindo seu equipamento) e recebe camuflagem total e +10 em testes de Furtividade contra ouvir. Criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. A magia termina se o mago fizer uma ação hostil contra uma criatura. • Relâmpago (Padrão, 5 PM) O mago de batalha dispara um raio que atinge uma linha com alcance médio. Criaturas nessa área sofrem 8d6+6 pontos de dano de eletricidade (Reflexos reduz à metade). • Seta Infalível de Talude (Padrão, 5 PM) O mago de batalha projeta três lanças de energia. Cada lança atinge um alvo em alcance médio, causando 1d8+1 pontos de dano de essência (uma das lanças recebe +6 na rolagem de dano)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 1,
+      "con": 1,
+      "int": 6,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Atletismo +5 (+7 em ambientes urbanos), Conhecimento +13, Intuição +6 (+8 em ambientes urbanos), Misticismo +13",
+    "equipamento": "Essência de mana, varinha arcana",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 89,
+    "nivel": 1
+  },
+  {
+    "nome": "Lobo da Tormenta",
+    "nd": "2",
+    "tipo": "Monstro (lefeu) Médio",
+    "pagina": 87,
+    "iniciativa": 7,
+    "percepcao": 6,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 21,
+    "fort": 10,
+    "ref": 7,
+    "von": 5,
+    "defesas": "redução de dano 5",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Mordida +14 (1d12+14).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "1d4 PM (Vontade CD 16 evita)."
+      },
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Se o lobo da tormenta acerta um ataque de mordida, pode fazer a manobra derrubar (teste +14)."
+      },
+      {
+        "nome": "Táticas de Alcateia",
+        "acao": null,
+        "texto": "Quando flanqueia um inimigo, o lobo da tormenta recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 2,
+      "int": -4,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Furtividade +10",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 89,
+    "nivel": 1
+  },
+  {
+    "nome": "Lobo da Tormenta Alfa",
+    "nd": "5",
+    "tipo": "Monstro (lefeu) Grande",
+    "pagina": 88,
+    "iniciativa": 9,
+    "percepcao": 7,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 25,
+    "fort": 16,
+    "ref": 9,
+    "von": 6,
+    "defesas": "redução de dano 10",
+    "pv": 180,
+    "pvTexto": "180",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Mordida x2 +17 (1d12+14).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "2d4 PM (Vontade CD 20 evita)."
+      },
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Se o lobo da Tormenta acerta um ataque de mordida, pode fazer a manobra derrubar (teste +19)."
+      },
+      {
+        "nome": "Ferocidade da Matilha",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando erra um ataque de mordida, o lobo pode comandar um aliado em alcance curto para que ataque um inimigo adjacente a este aliado."
+      },
+      {
+        "nome": "Táticas de Alcateia",
+        "acao": null,
+        "texto": "Quando flanqueia um inimigo, o lobo recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 3,
+      "con": 4,
+      "int": -4,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Furtividade +12",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 90,
+    "nivel": 1
+  },
+  {
+    "nome": "Ogro Bicéfalo Insano",
+    "nd": "7",
+    "tipo": "Humanoide (gigante) Grande",
+    "pagina": 88,
+    "iniciativa": 6,
+    "percepcao": 8,
+    "sentidos": "visão na penumbra",
+    "defesa": 32,
+    "fort": 17,
+    "ref": 14,
+    "von": 10,
+    "defesas": "",
+    "pv": 290,
+    "pvTexto": "290",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Duas Cabeças…",
+        "acao": null,
+        "texto": "O ogro bicéfalo não pode ser flanqueado e, quando faz um teste de Percepção ou Vontade pode rolar duas vezes e escolher o melhor resultado. …Duplamente Confusas (Padrão) O contato com a Tormenta deixou esse ogro completamente insano. Sempre que esta habilidade é usada, role 1d6 duas vezes. O resultado de cada dado indica que ação é tomada. Resultados repetidos se ativam normalmente. 1) O ogro faz um ataque corpo a corpo com uma de suas clavas contra uma criatura adjacente (ataque +22, 2d10+15). 2) O ogro gira, acertando todas as criaturas adjacentes com suas clavas desajeitadas. Criaturas atingidas sofrem 2d10+8 de dano de impacto (Reflexos CD 24 reduz o dano à metade). 3) O ogro corre em uma direção aleatória. Jogue 1d8 para determinar a direção (sendo “1” diretamente à frente, “2” à frente e à direita e assim por diante) e 1d12 para a distância (medida em quadrados de 1,5m). 4) O ogro bate simultaneamente com suas duas clavas em um mesmo alvo (dois ataques +22, 2d10+15), se ambos acertarem a vítima fica atordoada por uma rodada (Fortitude CD 24 evita a condição atordoado). 5) O ogro arremessa uma pedra em uma criatura em alcance curto (ataque +20, 1d8+15). 6) As duas cabeças começam a discutir e se batem. O ogro ataca a si mesmo, sofrendo 2d10+15 pontos de dano."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": -1,
+      "con": 5,
+      "int": -1,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "Atletismo +15",
+    "equipamento": "Clava aumentada x2, gibão de peles",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 90,
+    "nivel": 1
+  },
+  {
+    "nome": "Odara da Tormenta",
+    "nd": "7",
+    "tipo": "Monstro (lefeu) Grande",
+    "pagina": 88,
+    "iniciativa": 8,
+    "percepcao": 11,
+    "sentidos": "",
+    "defesa": 32,
+    "fort": 12,
+    "ref": 11,
+    "von": 18,
+    "defesas": "redução de dano 10",
+    "pv": 230,
+    "pvTexto": "230",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Braço-machado +24 (2d12+19, x3) e cascos +24 (2d8+19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Galope Rubro",
+        "acao": null,
+        "texto": "Quando faz uma investida, Odara causa +2d8 pontos de dano e pode continuar se movendo após o ataque, até o limite total na rodada de seu deslocamento. Além disso, Odara não é afetada por terrenos difíceis naturais."
+      },
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "2d4 PM (Vontade CD 24 evita)."
+      },
+      {
+        "nome": "Pisotear",
+        "acao": "Livre",
+        "texto": "Se Odara vencer um teste de atropelar contra uma criatura Média ou menor, ela causa o dano de seus cascos automaticamente contra essa criatura."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": 2,
+      "sab": 4,
+      "car": -2
+    },
+    "pericias": "Atletismo +10, Furtividade +8, Sobrevivência +13",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 90,
+    "nivel": 1
+  },
+  {
+    "nome": "Sayekk, Lefou",
+    "nd": "6",
+    "tipo": "Monstro (lefeu) Médio",
+    "pagina": 88,
+    "iniciativa": 12,
+    "percepcao": 5,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 26,
+    "fort": 12,
+    "ref": 18,
+    "von": 6,
+    "defesas": "redução de dano 10",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas garras +24 (2d6+15, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "2d4 PM (Vontade CD 22 evita)."
+      },
+      {
+        "nome": "Membros Estendidos",
+        "acao": null,
+        "texto": "Os braços de Sayekk nessa forma são grotescamente longos, o que aumenta seu alcance pessoal para 4,5m."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 5,
+      "con": 2,
+      "int": 1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 90,
+    "nivel": 1
+  },
+  {
+    "nome": "Sayekk, Encouraçado",
+    "nd": "7",
+    "tipo": "Monstro (lefeu) Enorme",
+    "pagina": 88,
+    "iniciativa": 12,
+    "percepcao": 5,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 31,
+    "fort": 12,
+    "ref": 18,
+    "von": 6,
+    "defesas": "redução de dano 10",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Duas garras +24 (2d8+15, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Armadura Rubra",
+        "acao": null,
+        "texto": "A carapaça sangrenta que envolve o corpo encouraçado de Sayekk reduz todo o dano de corte, impacto e perfuração que ele sofre pela metade. Apesar disso, ela possui pontos fracos, que podem ser encontrados com uma ação de movimento e um sucesso em um teste de Percepção (CD 20). Um personagem que encontre um ponto fraco pode atacar Sayekk com –5 no teste de ataque, mas se acertar, ignora sua Armadura Rubra e sua redução de dano."
+      },
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "2d6 PM (Vontade CD 26 evita)."
+      },
+      {
+        "nome": "Membros Estendidos",
+        "acao": null,
+        "texto": "Os braços de Sayekk nessa forma são grotescamente longos, o que aumenta seu alcance pessoal para 4,5m."
+      },
+      {
+        "nome": "Jato Rubro",
+        "acao": "Movimento",
+        "texto": "Sayekk dispara um jato cáustico em um cone de 6m. Criaturas nessa área sofrem 3d6+2 pontos de dano de ácido (Reflexos CD 21 reduz a metade). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 5,
+      "con": 2,
+      "int": 1,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 90,
+    "nivel": 1
+  },
+  {
+    "nome": "Sayekk, Névoa Viva",
+    "nd": "7",
+    "tipo": "Monstro (lefeu) Enorme",
+    "pagina": 89,
+    "iniciativa": 12,
+    "percepcao": 9,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 29,
+    "fort": 12,
+    "ref": 18,
+    "von": 6,
+    "defesas": "",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 0,
+    "deslocamento": "voo 3m (2q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Absorver Magia",
+        "acao": null,
+        "texto": "Sayekk é imune a magias. Quando ele é alvo de uma magia, ou começa seu turno na área de efeito de uma magia, ele recupera uma quantidade de pontos de vida igual ao total de PM gastos para lançar essa magia."
+      },
+      {
+        "nome": "Névoa Vermelha",
+        "acao": null,
+        "texto": "Como uma névoa, Sayekk pode entrar no espaço ocupado por outros personagens. No fim de seu turno, ele causa 8d8 pontos de dano de ácido a qualquer personagem em seu espaço, automaticamente, e essas criaturas ficam fracas e frustradas (Fortitude CD 20 evita estas condições). Ele é imune a manobras de combate e sofre apenas metade do dano de ataques com armas."
+      },
+      {
+        "nome": "Ponto Fraco",
+        "acao": null,
+        "texto": "No centro da névoa há um núcleo — uma esfera de carne vermelha, inchada e pulsante. O núcleo sofre dano normal de armas, mas está localizado no centro de Sayekk e tem camuflagem total contra ataques a distância."
+      }
+    ],
+    "atributos": {
+      "for": null,
+      "des": 3,
+      "con": 5,
+      "int": 1,
+      "sab": 2,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 91,
+    "nivel": 1
+  },
+  {
+    "nome": "Sayekk, Caverna Viva",
+    "nd": "8",
+    "tipo": "Monstro (lefeu) Colossal",
+    "pagina": 89,
+    "iniciativa": 8,
+    "percepcao": 12,
+    "sentidos": "percepção às cegas",
+    "defesa": 30,
+    "fort": 21,
+    "ref": 6,
+    "von": 17,
+    "defesas": "redução de dano 15",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 0,
+    "deslocamento": "0m (0q)",
+    "corpoACorpo": "Quatro estalactites +26 (2d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Caverna Viva",
+        "acao": null,
+        "texto": "Sayekk agora é toda a caverna e está próximo de todos que estiverem dentro dela. Qualquer criatura na caverna é considerada adjacente a Sayekk."
+      },
+      {
+        "nome": "Desabamento",
+        "acao": "Completa",
+        "texto": "Sayekk derruba parte de sua estrutura sobre todas as criaturas em uma das câmaras. Criaturas nessa câmara sofrem 10d8 pontos de dano de impacto e são soterradas pelas pedras (Reflexos CD 26 reduz o dano à metade e evita o soterramento). Um personagem soterrado fica agarrado e imóvel e sofre 5d8 pontos de dano de impacto no início de cada um de seus turnos. Soltar-se (ou soltar um aliado soterrado) exige uma ação completa e um sucesso em um teste de Força (CD 25), em que vários personagens podem prestar ajuda."
+      },
+      {
+        "nome": "Moldar Terreno",
+        "acao": "Movimento",
+        "texto": "O chão da câmara em que os personagens estão torna-se lama corrosiva, tornando o terreno difícil. No final de cada turno de Sayekk, cada criatura na câmara sofre 3d6 pontos de dano de ácido. Sayekk só pode manter uma câmara em forma de lava ao mesmo tempo. Recarga (movimento)."
+      },
+      {
+        "nome": "Ponto Fraco",
+        "acao": null,
+        "texto": "Um personagem que ataque Sayekk em corpo a corpo pode gastar uma reação para fazer um teste de Percepção (CD 20). Se passar, nota trechos onde a parede da caverna é porosa e frágil — pontos que escondem os antigos órgãos vitais de Sayekk ainda não completamente absorvidos pela Tormenta. Esses pontos têm Defesa 27, mas nenhuma redução de dano. É possível revelar esses pontos aos outros personagens com uma ação de movimento."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": null,
+      "con": 8,
+      "int": 0,
+      "sab": -1,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 91,
+    "nivel": 1
+  },
+  {
+    "nome": "Norla Zinfraud",
+    "nd": "8",
+    "tipo": "Humanoide (humana) Média",
+    "pagina": 108,
+    "iniciativa": 11,
+    "percepcao": 14,
+    "sentidos": "",
+    "defesa": 33,
+    "fort": 12,
+    "ref": 7,
+    "von": 21,
+    "defesas": "",
+    "pv": 190,
+    "pvTexto": "190",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +17 (2d4+20, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Argumentação",
+        "acao": "Livre",
+        "texto": "Uma vez por cena, Norla pode somar +5 em um teste qualquer, ou +10 em um teste de Diplomacia, Enganação ou Intimidação."
+      },
+      {
+        "nome": "Aura de Nobreza",
+        "acao": null,
+        "texto": "Qualquer criatura inteligente (Int -3 ou maior) que tentar causar dano a Norla deve fazer um teste de Vontade (CD 30). Se falhar, não conseguirá feri-la por um dia. A criatura ainda pode fazer outras ações contra Norla, como agarrá-la, desde que não cause dano. Se Norla atacar a criatura, esta habilidade é anulada."
+      },
+      {
+        "nome": "Aventura Cinco Palavras Afiadas",
+        "acao": "Padrão",
+        "texto": "Norla pode submeter a sua vontade uma criatura inteligente em alcance curto. Ela faz um teste de Diplomacia ou Intimidação oposto ao teste de Vontade da criatura. Se vencer, Norla causa 4d6 pontos de dano psíquico não letal à criatura, do contrário, causa metade deste dano. Caso a criatura seja reduzida a 0 PV ou menos, rende-se (caso ela tenha usado Diplomacia) ou fica apavorada (caso tenha usado Intimidação), em vez de cair inconsciente."
+      },
+      {
+        "nome": "Presença Grandiosa",
+        "acao": "Movimento",
+        "texto": "A simples presença de Norla influencia seus servos. Qualquer capanga dela em alcance curto recebe +2 em testes de perícia e rolagens de dano."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 1,
+      "con": 1,
+      "int": 6,
+      "sab": 5,
+      "car": 5
+    },
+    "pericias": "Conhecimento +14, Diplomacia +15, Enganação +13, Intimidação +15, Intuição +13, Ofício (administradora) +14, Ofício (bordadeira) +14",
+    "equipamento": "Adaga de mitral certeira, traje da corte",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 110,
+    "nivel": 1
+  },
+  {
+    "nome": "Galuk, Camareiro-Chefe da Mansão Zinfraud",
+    "nd": "6",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 108,
+    "iniciativa": 14,
+    "percepcao": 11,
+    "sentidos": "visão no escuro",
+    "defesa": 31,
+    "fort": 15,
+    "ref": 19,
+    "von": 10,
+    "defesas": "",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Adaga x2 +24 (1d6+8, 19 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, Galuk causa +8d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+      },
+      {
+        "nome": "Sumir na Multidão",
+        "acao": null,
+        "texto": "Sendo o chefe da mansão e um dos braços direitos de Norla, Galuck sabe se esconder a plena vista. Galuck pode usar Furtividade para se esconder mesmo sem cobertura disponível. Além disso, quando faz uma ação chamativa, sua penalidade de Furtividade é reduzida para -10."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha potente (perde 2d12 pontos de vida por rodada durante 3 rodadas, Fortitude CD 26 reduz a duração para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 4,
+      "con": 3,
+      "int": 3,
+      "sab": 3,
+      "car": 1
+    },
+    "pericias": "Enganação +14, Intimidação +17, Furtividade +14",
+    "equipamento": "Adaga de adamante pungente",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 110,
+    "nivel": 1
+  },
+  {
+    "nome": "Inigo, Espadachim Bandido",
+    "nd": "6",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 109,
+    "iniciativa": 19,
+    "percepcao": 63,
+    "sentidos": "",
+    "defesa": 31,
+    "fort": 14,
+    "ref": 20,
+    "von": 9,
+    "defesas": "",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Florete x2 +24 (1d6+12, 17 x2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Cumprir Promessa",
+        "acao": "Padrão",
+        "texto": "Inigo faz valer sua ameaça anterior e mira nos olhos de seu alvo. Ele faz um ataque com uma penalidade de –5. Caso acerte, além de sofrer o dano, o alvo fica cego até o próximo turno de Inigo."
+      },
+      {
+        "nome": "Evasão",
+        "acao": null,
+        "texto": "Quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, Inigo não sofre dano algum se passar. Esta habilidade exige liberdade de movimentos; e ele não pode usá-la se estiver de armadura pesada ou sob alguma condição de movimento."
+      },
+      {
+        "nome": "Patrocínio Zinfraud",
+        "acao": null,
+        "texto": "O dinheiro de Norla e a sede de sangue do Inigo são um par perigosíssimo. Quando acerta um ataque crítico com seu florete, Inigo multiplica seus bônus numéricos, além dos dados de sua arma."
+      },
+      {
+        "nome": "Prepare-se para Morrer",
+        "acao": null,
+        "texto": "Inigo é um espadachim astuto, e sua movimentação é rápida e perigosa. No primeiro turno de combate, Inigo é o primeiro a agir sempre, independente do resultado de seu teste de iniciativa. Após a primeira rodada, ele volta a agir no valor de sua iniciativa normal. Além disso, sempre que ataca alguém que age depois dele na iniciativa, sua margem de ameaça aumenta em +5 e seu multiplicador de crítico aumenta em +2."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 5,
+      "con": 3,
+      "int": 2,
+      "sab": -1,
+      "car": 4
+    },
+    "pericias": "Enganação +13, Intimidação +13",
+    "equipamento": "Couraça de mitral reforçada, florete de mitral lancinante",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 111,
+    "nivel": 1
+  },
+  {
+    "nome": "Ângela Zinfraud",
+    "nd": "7",
+    "tipo": "Humanoide (humana) Média",
+    "pagina": 109,
+    "iniciativa": 11,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 26,
+    "fort": 7,
+    "ref": 14,
+    "von": 20,
+    "defesas": "",
+    "pv": 189,
+    "pvTexto": "189",
+    "pm": 59,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +22 (1d4+1).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Duelo Arcano",
+        "acao": "Movimento",
+        "texto": "Como campeã de duelos de sua turma, Ângela sabe combater de um para um. Ela escolhe um oponente em alcance curto e recebe +2 em testes de resistência contra magia e +5 em rolagens de dano e testes de desarmar contra ele até o fim da cena. Se atacar outro oponente, o bônus termina."
+      },
+      {
+        "nome": "Foco Vital",
+        "acao": null,
+        "texto": "Ângela é uma bruxa, que só pode conjurar suas magias se tiver sua varinha em mãos. A varinha possui RD 10 e 140 PV. Se estiver segurando o foco e sofrer dano que a levaria a 0 PV ou menos, Ângela fica com 1 PV e o foco perde pontos de vida igual ao valor excedente, até ser destruído."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Angela lança magias como uma bruxa de 9° nível (CD 26, limite 14 PM). • Armadura Arcana (Padrão, 5 PM) Angela recebe +5 na Defesa por um dia. • Armadura Arcana (Reação, 2 PM) Angela recebe +6 na Defesa contra o próximo ataque que sofrer até o fim do turno. • Amarras Etéreas (Padrão, 14 PM) Sete laços de energia surgem do chão e se enroscam em um alvo em alcance médio, deixando-o agarrado. A vítima pode gastar uma ação padrão para fazer um teste de Atletismo CD 24. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos pelos quais superou a CD. Os laços também podem ser Briga em Família atacados. Cada um é destruído automaticamente com um único ataque bem-sucedido; porém, cada laço destruído libera um choque de energia que causa 1d6+1 pontos de dano de essência na criatura amarrada. Se todos os laços forem destruídos, a magia é dissipada. • Campo de Força (Reação, 4 PM) Angela recebe redução de dano 30 contra o próximo dano que sofrer até o fim do turno atual. • Flecha Ácida (Padrão, 13 PM) Angela causa 9d6 pontos de dano de ácido em um alvo em alcance médio, que fica coberto por muco corrosivo por duas rodadas, sofrendo 7d6 pontos de dano de ácido no início de seus turnos (Reflexos reduz o dano à metade e evita o muco corrosivo). Se lançada contra um objeto livre (que não esteja em posse de uma criatura) a magia causa dano dobrado e ignora a RD do objeto."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": 1,
+      "int": 5,
+      "sab": -1,
+      "car": 5
+    },
+    "pericias": "Misticismo +14, Intimidação +14, Diplomacia +12",
+    "equipamento": "Adaga pungente e atroz, bálsamo restaurador x2, essência de mana x5, traje da corte",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 111,
+    "nivel": 1
+  },
+  {
+    "nome": "Guarda da Família Zinfraud",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 110,
+    "iniciativa": 3,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 11,
+    "ref": 4,
+    "von": 7,
+    "defesas": "",
+    "pv": 32,
+    "pvTexto": "32",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa +14 (2d8+12, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Formação de Defensiva",
+        "acao": null,
+        "texto": "Se o Guarda da Família Zinfraud estiver adjacente a um aliado que também possua este poder, recebe +1 na Defesa."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +7",
+    "equipamento": "Escudo pesado, espada longa, meia armadura",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 112,
+    "nivel": 1
+  },
+  {
+    "nome": "Membros Importantes Taerir Hordiggard",
+    "nd": "10",
+    "tipo": "Monstro (dragão) Enorme",
+    "pagina": 112,
+    "iniciativa": 10,
+    "percepcao": 12,
+    "sentidos": "percepção às cegas, visão no escuro",
+    "defesa": 37,
+    "fort": 23,
+    "ref": 10,
+    "von": 17,
+    "defesas": "redução de dano 10, resistência a magia +3, vulnerabilidade a eletricidade",
+    "pv": 460,
+    "pvTexto": "460",
+    "pm": 64,
+    "deslocamento": "12m (8q), voo 24m (16q)",
+    "corpoACorpo": "Mordida +28 (4d10+23, 18) e duas garras +28 (3d10+23, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Aterradora",
+        "acao": null,
+        "texto": "Uma criatura que comece seu turno em alcance longo de Taerir fica apavorada (se tiver 4 níveis ou menos) ou abalada (se tiver 5 níveis ou mais) até o fim da cena (Vontade CD 31 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 9m sofrem 12d12 pontos de dano de ácido e ficam vulneráveis (Ref CD 31 reduz o dano à metade e evita a condição)."
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando Taerir faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+      },
+      {
+        "nome": "Magia",
+        "acao": null,
+        "texto": "Taerir lança magias arcanas como um conjurador de 10º nível (CD 31). • Campo de Força (Reação, 4 PM) Quando sofre dano, Taerir recebe redução de dano 30 contra este dano. • Curar Ferimentos (Padrão, 10 PM) Uma criatura adjacente cura 11d8+11 PV. • Dissipar Magia (Padrão, 3 PM) Taerir escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado até o final da cena. • Globo de Invulnerabilidade (Padrão, 6 PM, sustentada) Taerir é envolto por uma esfera mágica com 3m de raio que detém qualquer magia de 2º círculo ou menor. • Velocidade (Padrão, 3 PM, sustentada) Taerir pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+      }
+    ],
+    "atributos": {
+      "for": 13,
+      "des": 1,
+      "con": 8,
+      "int": 4,
+      "sab": 3,
+      "car": 4
+    },
+    "pericias": "Enganação +13, Intimidação +15, Misticismo +15",
+    "equipamento": "",
+    "tesouro": "Dobro e couro de dragão (CD 25 para extrair). Conta como T$ 2.000 em matéria-prima para fabricar itens superiores de couro de dragão",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 114,
+    "nivel": 1
+  },
+  {
+    "nome": "Milana, a Lâmina Dançante",
+    "nd": "7",
+    "tipo": "Humanoide (humana) Média",
+    "pagina": 112,
+    "iniciativa": 14,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 30,
+    "fort": 9,
+    "ref": 14,
+    "von": 18,
+    "defesas": "resistência mental +2",
+    "pv": 230,
+    "pvTexto": "230",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga x2 +24 (1d6+12, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Reflexo",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada por criatura, se uma criatura adjacente ficar desprevenida ou se mover voluntariamente para fora do alcance de Milana, ela faz um ataque corpo a corpo contra essa criatura."
+      },
+      {
+        "nome": "Dança Macabra",
+        "acao": "Movimento",
+        "texto": "Mesclando sua luta com movimentos de dança, Milana faz uma finta. Se passar no teste desta finta, ela pode se mover até metade de seu deslocamento no final de seu turno."
+      },
+      {
+        "nome": "Lâminas Dançantes",
+        "acao": "Reação",
+        "texto": "Milana possui um conjunto de lâminas mágicas, presente do próprio Taerir, que flutuam sozinhas ao seu redor. Uma vez por rodada por criatura, quanto uma criatura em alcance curto fica desprevenida, Milana causa 5d4+20 pontos de dano de corte nesta criatura."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 5,
+      "con": 2,
+      "int": 1,
+      "sab": 1,
+      "car": 5
+    },
+    "pericias": "Acrobacia +12, Atuação +12, Diplomacia +12, Enganação +12, Intuição +8",
+    "equipamento": "Adaga pungente excruciante",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 114,
+    "nivel": 1
+  },
+  {
+    "nome": "Bandido de Hordiggard",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 113,
+    "iniciativa": 4,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 12,
+    "ref": 7,
+    "von": 3,
+    "defesas": "",
+    "pv": 18,
+    "pvTexto": "18",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Tacape +14 (1d10+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agressor Sanguinolento",
+        "acao": null,
+        "texto": "Na primeira rodada de cada combate, e enquanto estiver abaixo de metade dos seus PV totais, o bandido de Hordiggard pode fazer um ataque de tacape adicional sempre que fizer a ação agredir."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": -1,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "Gibão de peles, tacape",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 115,
+    "nivel": 1
+  },
+  {
+    "nome": "Ogro Viciado",
+    "nd": "5",
+    "tipo": "Gigante Grande",
+    "pagina": 113,
+    "iniciativa": 11,
+    "percepcao": 3,
+    "sentidos": "visão na penumbra",
+    "defesa": 24,
+    "fort": 17,
+    "ref": 11,
+    "von": 5,
+    "defesas": "",
+    "pv": 165,
+    "pvTexto": "165",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Tacape +17 (3d12+20).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Intoxicado demais…",
+        "acao": null,
+        "texto": "O ogro viciado sofre –5 em testes de Intuição, de Vontade e para resistir a magias. …para se importar. Todo dano de corte, impacto e perfuração que o Ogro Viciado sofre é reduzido à metade. Além disso, qualquer condição que o ogro viciado sofra que dure mais que uma rodada tem a duração reduzida para uma rodada."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 1,
+      "con": 4,
+      "int": -3,
+      "sab": -1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "Couro batido, tacape aumentado",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 115,
+    "nivel": 1
+  },
+  {
+    "nome": "Membros Importantes Astos Tivanor",
+    "nd": "10",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 115,
+    "iniciativa": 9,
+    "percepcao": 12,
+    "sentidos": "",
+    "defesa": 34,
+    "fort": 15,
+    "ref": 11,
+    "von": 22,
+    "defesas": "",
+    "pv": 260,
+    "pvTexto": "260",
+    "pm": 77,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Combinação Insidiosa",
+        "acao": "Completa",
+        "texto": "Astos lança duas magias de encantamento e/ou ilusão que tenham, cada uma, tempo de conjuração de uma ação padrão ou menor. Ele paga os custos de ambas as magias normalmente."
+      },
+      {
+        "nome": "Foco Vital",
+        "acao": null,
+        "texto": "Como um bruxo, Astos possui uma varinha arcana que serve como seu foco. Para lançar suas magias, Astos precisa empunhar esse foco ou então passar em um teste de Misticismo (CD 20 + o custo da magia em PM). O foco tem RD 10, 130 PV, e se for reduzido a 0 PV, Astos fica atordoado por uma rodada. Além disso, enquanto estiver segurando seu foco, se sofrer dano que o levaria a 0 PV ou menos, ele fica com 1 PV e o objeto perde pontos de vida igual ao valor excedente."
+      },
+      {
+        "nome": "Manipulador Ultrajante",
+        "acao": null,
+        "texto": "As magias de encantamento e ilusão de Astos não são dissipadas ou fornecem qualquer bônus em testes para resistir a elas, mesmo que ele realize uma ação hostil ou esteja envolvido em combate."
+      },
+      {
+        "nome": "Mestre Mental",
+        "acao": null,
+        "texto": "O domínio de Astos sobre magias que afetam a mente é incomparável, permitindo-o lançar magias sem fazer gestos ou palavras."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Astos lança magias como um bruxo de 10º nível (CD 32, 33 para encantamento e ilusão*). • Adaga Mental (Padrão, 9 PM)* Uma criatura em alcance curto sofre 6d6 pontos de dano mental e fica atordoada por uma rodada (Vontade reduz o dano à metade, evita a condição e a criatura não pode mais ser atordoada por esta magia nesta cena). • Ilusão Lacerante (Padrão, 17 PM)* Astos cria a ilusão de um perigo mortal contra até quatro criaturas em alcance médio. Quando a magia é lançada, e no início de cada turno de cada criatura, os alvos devem fazer um teste de Vontade; se falharem, acreditam que a ilusão é real e sofrem 5d6 pontos de dano de um tipo adequado à ilusão. Se passarem percebem a ilusão. • Imagem Espelhada (Padrão, 15 PM)* Astos é cercado por nove cópias ilusórias de si mesmo que concedem a ele +18 na Defesa. Cada vez que um ataque contra Astos erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Além disso, toda vez que uma cópia é destruída, emite um clarão e a criatura que destruiu a cópia fica ofuscada por uma rodada."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 0,
+      "con": 1,
+      "int": 7,
+      "sab": 3,
+      "car": 2
+    },
+    "pericias": "Conhecimento +16, Diplomacia +12, Enganação +11, Intimidação +11, Misticismo +16, Nobreza +16",
+    "equipamento": "Brincos da sagacidade, essência de mana x5, traje da corte aprimorado, varinha arcana",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 117,
+    "nivel": 1
+  },
+  {
+    "nome": "Gorzum, Líder dos Gnolls Escravistas",
+    "nd": "7",
+    "tipo": "Humanoide (gnoll) Médio",
+    "pagina": 116,
+    "iniciativa": 11,
+    "percepcao": 11,
+    "sentidos": "faro",
+    "defesa": 32,
+    "fort": 20,
+    "ref": 14,
+    "von": 7,
+    "defesas": "",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas machadinhas +24 (2d6+9, x3) e mordida +24 (1d6+7).",
+    "aDistancia": "Machadinha +24 (2d6+9, x3).",
+    "habilidades": [
+      {
+        "nome": "Machadadas Frenéticas",
+        "acao": null,
+        "texto": "Uma vez por turno, quando faz a ação agredir com suas machadinhas, Gorzum pode fazer um ataque à distância com uma de suas machadinhas."
+      },
+      {
+        "nome": "Marca da Presa",
+        "acao": "Movimento",
+        "texto": "Gorzum analisa um inimigo em alcance longo, recebendo +1d8 nas rolagens de dano e +2 na margem de ameaça contra essa criatura até o fim da cena. Ele só pode ter uma presa marcada desta forma por vez."
+      },
+      {
+        "nome": "Mestre em Arremesso",
+        "acao": null,
+        "texto": "Gorzum pode sacar armas de arremesso como uma ação livre e não sofre a penalidade padrão de –5 em testes de ataque a distância contra oponentes envolvidos em combate corpo a corpo."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 4,
+      "int": -1,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "Furtividade +8, Intimidação +6, Sobrevivência +11",
+    "equipamento": "Couro batido, machadinha x8",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 118,
+    "nivel": 1
+  },
+  {
+    "nome": "Zanir, Aprendiz de Astos",
+    "nd": "7",
+    "tipo": "Humanoide (qareen) Médio",
+    "pagina": 116,
+    "iniciativa": 7,
+    "percepcao": 9,
+    "sentidos": "",
+    "defesa": 28,
+    "fort": 9,
+    "ref": 14,
+    "von": 18,
+    "defesas": "imunidade a condição enfeitiçado, redução de ácido 10",
+    "pv": 170,
+    "pvTexto": "170",
+    "pm": 60,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Austeridade da Terra",
+        "acao": "Reação, 2 PM",
+        "texto": "Desde que começou a usar os poderes de sua linhagem, Zanir aprendeu muitos truques úteis, tais como enrijecer seu mana para transformar sua pele momentaneamente em pedra. Quando sofre dano, Zanir reduz esse dano à metade."
+      },
+      {
+        "nome": "Derreter Corações",
+        "acao": null,
+        "texto": "Zanir aprendeu algumas manipulações mentais com seu mestre Tivanor e sabe influenciar as pessoas utilizando de sua lábia e sua mágica. Qualquer efeito que melhore a atitude de uma criatura em relação a Zanir muda essa atitude em um passo adicional. Se o alvo já estiver prestativo, ele fica desprevenido."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Zanir lança magias como um feiticeiro de 7º nível (CD 26, magias de ácido* custam –1 PM, já contabilizado). • Enfeitiçar (Padrão, 6 PM) Todos os humanoides em alcance curto a escolha de Zanir ficam prestativos em relação a ele até o fim da cena (Vontade evita). Alvos hostis ou envolvidos em combate recebem +5 nesse teste. • Flecha Ácida* (Padrão, 8 PM) Zamir causa 7d6+12 pontos de dano de ácido em um alvo em alcance médio, que fica coberto por muco corrosivo por duas rodadas, sofrendo 5d6 pontos de dano de ácido no início de seus turnos. Se o alvo estiver usando armadura ou escudo, o item é corroído, o que reduz seu bônus na Defesa em 2 (Reflexos reduz o dano à metade e evita o muco corrosivo e o dano aos itens). Se lançada contra um objeto livre (que não esteja em posse de uma criatura) a magia causa dano dobrado e ignora a RD do objeto. • Névoa* (Padrão, 7 PM) Zanir cria uma nuvem de areia de 6m de raio em um espaço em alcance curto. Criaturas que comecem seus turnos dentro da nuvem sofrem 4d4 pontos de dano de ácido. Além disso, ela obscurece toda a visão, concedendo camuflagem a Zanir e seus aliados. Um vento forte dispersa a nuvem em 4 rodadas e um vendaval a dispersa em 1 rodada."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": 3,
+      "int": 3,
+      "sab": 0,
+      "car": 6
+    },
+    "pericias": "Diplomacia +15, Enganação +15, Intimidação +13, Misticismo +10, Nobreza +10",
+    "equipamento": "Essência de mana x3, manto do fascínio",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 118,
+    "nivel": 1
+  },
+  {
+    "nome": "Bando de Piratas de Gorsengred",
+    "nd": "5",
+    "tipo": "Humanoide (humano, bando) Grande",
+    "pagina": 117,
+    "iniciativa": 5,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 16,
+    "fort": 7,
+    "ref": 13,
+    "von": 2,
+    "defesas": "",
+    "pv": 175,
+    "pvTexto": "175",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cimitarra +19 (2d6+20, 18).",
+    "aDistancia": "Pistola +19 (4d6+10, 18/x3).",
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro de dano. Se um ataque do bando errar o alvo, ele ainda assim causa metade do dano."
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano por efeitos de área. Um personagem com o poder Trespassar que acerte o bando pode usá-lo para fazer um ataque adicional contra ela (mas só uma vez por turno)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "Acrobacia +7",
+    "equipamento": "Cimitarra, couro batido, pistola, munição x10. (1d6 de cada item)",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 119,
+    "nivel": 1
+  },
+  {
+    "nome": "Sargento Horglof",
+    "nd": "5",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 119,
+    "iniciativa": 3,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 24,
+    "fort": 16,
+    "ref": 7,
+    "von": 10,
+    "defesas": "",
+    "pv": 190,
+    "pvTexto": "190",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa x2 +17 (1d8+17, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Valentão",
+        "acao": null,
+        "texto": "O sargento Horglof recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": -1,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Enganação +3, Intimidação +6, Investigação +4",
+    "equipamento": "Couraça, escudo pesado, espada longa",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 121,
+    "nivel": 1
+  },
+  {
+    "nome": "Soldado de Ahlen",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 119,
+    "iniciativa": 53,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 18,
+    "fort": 11,
+    "ref": 7,
+    "von": 3,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Alabarda +14 (1d10+12, x3).",
+    "aDistancia": "Besta Leve +12 (1d8+15, 19).",
+    "habilidades": [
+      {
+        "nome": "Disparo Preciso",
+        "acao": null,
+        "texto": "O soldado de Ahlen pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade padrão de –5 no teste de ataque."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 1,
+      "int": 0,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Alabarda, besta leve, cota de malha, virotes x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 121,
+    "nivel": 1
+  },
+  {
+    "nome": "Aranha Gigante de Galrasia",
+    "nd": "6",
+    "tipo": "Monstro Enorme",
+    "pagina": 144,
+    "iniciativa": 11,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 27,
+    "fort": 20,
+    "ref": 14,
+    "von": 7,
+    "defesas": "imunidade a magia Teia",
+    "pv": 240,
+    "pvTexto": "240",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalar 12m (8q)",
+    "corpoACorpo": "Mordida +20 (3d8+10 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Teia",
+        "acao": "Padrão",
+        "texto": "A aranha gigante de Galrasia dispara teia em uma área de 3m de lado em alcance curto. Criaturas na área ficam enredadas (Reflexos CD 22 evita). Uma criatura enredada pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20) ou cortando a teia (cada espaço de 1,5m de teia tem 5 PV e RD 5). Fogo queima a teia em duas rodadas (e liberta as criaturas), mas causa 1d6 pontos de dano de fogo por rodada a todas as criaturas nela. A aranha também pode usar a teia para cobrir uma área quadrada com 6m de lado. Por sua semitransparência, a teia é difícil de ver (Percepção CD 20) até ser tarde demais. Uma criatura que entre na área fica enredada. A aranha pode andar na própria teia sem se enredar. Ela percebe automaticamente (como se tivesse percepção às cegas) qualquer criatura na teia."
+      },
+      {
+        "nome": "Digerir",
+        "acao": "Movimento",
+        "texto": "Quando a aranha gigante de Galrasia acerta um ataque de mordida, ela injeta seus sucos gástricos na vítima, que sofre 6d6+6 pontos de dano de ácido por 3 rodadas (Fortitude CD 22 reduz para 1 rodada)."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha comum (perde 1d12 pontos de vida, Fortitude CD 22 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 4,
+      "con": 1,
+      "int": -4,
+      "sab": 0,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d4 doses de peçonha comum (CD 21 para extrair)",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 146,
+    "nivel": 1
+  },
+  {
+    "nome": "Aracnarcano",
+    "nd": "9",
+    "tipo": "Monstro Médio",
+    "pagina": 144,
+    "iniciativa": 10,
+    "percepcao": 8,
+    "sentidos": "visão no escuro",
+    "defesa": 31,
+    "fort": 9,
+    "ref": 15,
+    "von": 21,
+    "defesas": "imunidade a magia Teia e a veneno",
+    "pv": 250,
+    "pvTexto": "250",
+    "pm": 73,
+    "deslocamento": "9m(6q), escalar 9m (6q)",
+    "corpoACorpo": "Mordida +24 (2d6+4 mais veneno) e seis garras +24 (2d4+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "O aracnarcano lança magias como um arcanista de 11° nível (CD 28, limite de PM 16). • Campo de força (Reação, 6 PM) Quando sofre dano, o aracnoarcano recebe redução de dano 50 contra este dano. • Enxame de Pestes (Padrão, 16 PM) O aracnoarcano conjura, num ponto a sua escolha em alcance médio, dois enxames de aranhas venenosas que ocupam, cada um, um quadrado de 1,5m. Os enxames podem passar pelo espaço de outras criaturas e não impede que outras criaturas entrem no espaço dele. No final de cada um de seus turnos, os enxames causam 6d12 pontos de dano de veneno a qualquer criatura em seu espaço (Fortitude reduz à metade). Ele pode gastar uma ação de movimento para mover um enxame com deslocamento de 12m."
+      },
+      {
+        "nome": "Aventura Sei Magia Venosa",
+        "acao": null,
+        "texto": "As magias do aracnarcano recebem o seguinte • Ferver Sangue (Padrão, 14 PM) Uma maldição é rogada pelo aracnídeo contra uma criatura em alcance curto. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 8d8 pontos de dano de fogo e fica enjoado por uma rodada (Fortitude reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduz ido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Reflexos reduz à metade). Essa magia não afeta criaturas sem sangue, como construtos ou mortos-vivos. • Seta Infalível de Talude (Padrão, 9 PM) O aracnarcano projeta cinco lanças de energia. Cada lança atinge um alvo em alcance médio, causando 1d8+1 pontos de dano de essência (uma das lanças também inflige os efeitos de Peçonha Arcana, se causar dano). aprimoramento: +2 PM. Além do efeito normal, criaturas que sofram dano da magia sofrem os mesmos efeitos do veneno peçonha arcana."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha Arcana (perde 2d12 pontos de vida e 1 ponto de mana por 3 rodadas, Fortitude CD 28 reduz para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 0,
+      "int": 7,
+      "sab": 4,
+      "car": 1
+    },
+    "pericias": "Enganação +11, Intuição +8, Misticismo+17",
+    "equipamento": "",
+    "tesouro": "Dobro mais 1d4 doses de peçonha arcana (CD 24 para extrair)",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 146,
+    "nivel": 1
+  },
+  {
+    "nome": "Besouro do Óleo",
+    "nd": "11",
+    "tipo": "Animal Enorme",
+    "pagina": 145,
+    "iniciativa": 8,
+    "percepcao": 11,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 41,
+    "fort": 29,
+    "ref": 18,
+    "von": 23,
+    "defesas": "redução de fogo 20",
+    "pv": 550,
+    "pvTexto": "550",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +34 (4d10+22 mais 6d6 de fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Couraça Cáustica",
+        "acao": null,
+        "texto": "Uma criatura que cause dano ao besouro do óleo com um ataque corpo a corpo sofre 2d12+11 pontos de dano de fogo devido ao muco que recobre o corpo do inseto. Criaturas com alcance natural maior que 1,5m não sofrem esse dano."
+      },
+      {
+        "nome": "Expedição de Darvo Rajada Flamejante",
+        "acao": "Padrão",
+        "texto": "O besouro do óleo cospe seu óleo flamejante em um cone com alcance 18m. Criaturas na área sofrem 12d10+12 pontos de dano de fogo e ficam em chamas (Reflexos CD 31 reduz o dano à metade e evita a condição em chamas). Recarga (passar uma rodada sem usar esta habilidade)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": -1,
+      "con": 7,
+      "int": -5,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d4 doses de óleo de besouro (CD 26 paara extrair, cada dose vale T$ 250) e 2d4 casulos de seda (CD 26 para extrair, cada casulo vale T$ 100)",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 147,
+    "nivel": 1
+  },
+  {
+    "nome": "Besouro Gigante",
+    "nd": "7",
+    "tipo": "Animal Grande",
+    "pagina": 146,
+    "iniciativa": 3,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 31,
+    "fort": 20,
+    "ref": 14,
+    "von": 9,
+    "defesas": "redução de dano 10",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "9m (4q)",
+    "corpoACorpo": "Mordida x2 +24 (2d8+19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Pinças Estilhaçadoras",
+        "acao": null,
+        "texto": "A mordida do besouro gigante causa 2d8+18 pontos de dano adicional contra objetos e ignora 10 pontos de sua redução de dano."
+      },
+      {
+        "nome": "Quebrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se o besouro gigante acertar um ataque de mordida, pode fazer a manobra quebrar (teste +26)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": -1,
+      "con": 6,
+      "int": -5,
+      "sab": 0,
+      "car": -4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 148,
+    "nivel": 1
+  },
+  {
+    "nome": "Iryna Ullott, “Abençoada” por Tenebra",
+    "nd": "11",
+    "tipo": "Morta-viva Média",
+    "pagina": 146,
+    "iniciativa": 17,
+    "percepcao": 13,
+    "sentidos": "visão no escuro",
+    "defesa": 40,
+    "fort": 11,
+    "ref": 23,
+    "von": 17,
+    "defesas": "cura acelerada 10, redução de dano 10/luz",
+    "pv": 535,
+    "pvTexto": "535",
+    "pm": 77,
+    "deslocamento": "9m (6q), voo 12m (8q)",
+    "corpoACorpo": "Mordida +33 (3d8+20) e duas garras +33 (2d8+15).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Loba em Pele de Cordeiro",
+        "acao": "Reação, 2 PM",
+        "texto": "A aparência de Iryna, ainda não mudada pela maldição, misturada aos encantamentos dos poderes vampíricos, mexe com o discernimento dos seus ex-aliados. A primeira vez que cada criatura tenta executar uma ação hostil contra Iryna, deve fazer um teste de Vontade (CD 30). Se falhar, perde a ação."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Iryna lança magias como uma feiticeira de 11° nível (CD 30). • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado até o final da cena. • Imobilizar (Padrão, 6 PM) Um animal ou humanoide em alcance curto fica paralisado (Vontade reduz para lento). A cada rodada, o alvo pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, se liberta do efeito. • Legião (Padrão, 15 PM, sustentada) Iryna domina a mente de até 10 criaturas em alcance médio. Eles obedecem cegamente a seus comandos, exceto ordens claramente suicidas. Um alvo tem direito a um teste de Vontade no final de cada um de seus turnos para se livrar do efeito. Alvos que passarem no teste ficam abalados por 1 rodada enquanto recuperam a consciência. • Marionete (Padrão, 10 PM, sustentada) Iryna controla uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada. Se falhar, todas Aventura Sei as suas ações físicas naquele turno estarão sob controle de Iryna, e ela pode ser manipulada para se movimentar, lutar, usar habilidades de combate, qualquer coisa de que seja fisicamente capaz. Iryna precisa de linha de efeito para controlar a vítima. Se perder o contato, não poderá controlá-la — mas ela estará paralisada até que Iryna recupere o controle ou a magia termine • Sussurros Insanos (Padrão, 3 PM) Um humanoide em alcance curto fica confuso até o fim da cena (Vontade evita)."
+      },
+      {
+        "nome": "Predadora Noturna Abençoada por Tenebra",
+        "acao": null,
+        "texto": ", enquanto estiver em locais escuros Iryna recebe +10 em Furtividade (já contabilizado). Além disso, quando ataca com sua mordida, recupera uma quantidade de pontos de vida igual a metade do dano causado."
+      },
+      {
+        "nome": "Sensibilidade ao Sol",
+        "acao": null,
+        "texto": "Quando exposta à luz solar direta, Iryna fica ofuscada e perde 6d6 pontos de vida por rodada."
+      },
+      {
+        "nome": "Simulacro de Não-Vida",
+        "acao": null,
+        "texto": "Iryna ainda não é uma vampira completa, por isso ainda tem dificuldades em acessar parte de seus poderes. Se for descoberta antes do décimo dia, ela não terá as habilidades Loba em Pele de Cordeiro e Predadora Noturna."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 8,
+      "con": 3,
+      "int": 3,
+      "sab": 2,
+      "car": 5
+    },
+    "pericias": "Conhecimento +11, Diplomacia +14, Enganação +14, Furtividade +27, Nobreza +11",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 148,
+    "nivel": 1
+  },
+  {
+    "nome": "Luminescente",
+    "nd": "10",
+    "tipo": "Espírito Médio",
+    "pagina": 147,
+    "iniciativa": 15,
+    "percepcao": 16,
+    "sentidos": "visão no escuro",
+    "defesa": 34,
+    "fort": 16,
+    "ref": 16,
+    "von": 11,
+    "defesas": "imunidade a fogo, vulnerabilidade a frio.",
+    "pv": 360,
+    "pvTexto": "360",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Duas pancadas +27 (1d10+10 mais 2d6 fogo).",
+    "aDistancia": "Quatro disparos solares +26 (4d6+10 de fogo).",
+    "habilidades": [
+      {
+        "nome": "Aura de Calor",
+        "acao": null,
+        "texto": "No início de cada turno do luminescente, todas as criaturas em alcance médio sofrem 4d6+10 pontos de dano de fogo."
+      },
+      {
+        "nome": "Inimigo dos Mortos",
+        "acao": null,
+        "texto": "Contra mortos-vivos, o luminescente causa +1d6 pontos de dano de fogo."
+      },
+      {
+        "nome": "Miragem Fervente",
+        "acao": null,
+        "texto": "O calor emitido pela criatura é muito forte, tornando difícil vê-lo com clareza. O luminescente possui camuflagem leve."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 6,
+      "con": 4,
+      "int": 0,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 149,
+    "nivel": 1
+  },
+  {
+    "nome": "Marujo do Filha do Oceano",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 148,
+    "iniciativa": 6,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 5,
+    "ref": 9,
+    "von": 2,
+    "defesas": "",
+    "pv": 11,
+    "pvTexto": "11",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cimitarra +11 (2d6+7, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Pernas do Mar",
+        "acao": null,
+        "texto": "Quando está se equilibrando ou escalando, o marujo não fica desprevenido e seu deslocamento não é reduzido à metade."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 2,
+      "con": 0,
+      "int": -1,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 150,
+    "nivel": 1
+  },
+  {
+    "nome": "Primeiro Imediato Ortius",
+    "nd": "7",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 148,
+    "iniciativa": 8,
+    "percepcao": 6,
+    "sentidos": "faro",
+    "defesa": 32,
+    "fort": 17,
+    "ref": 14,
+    "von": 10,
+    "defesas": "",
+    "pv": 280,
+    "pvTexto": "280",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada curta +23 (1d6+15, 19), escudo pesado +23 (1d6+15) e chifres +23 (1d6+15).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ordens de Combate",
+        "acao": "Movimento",
+        "texto": "Ortius grita comandos para seus aliados, fornecendo +2 nos testes de ataque pela cena."
+      },
+      {
+        "nome": "Pancada Estonteante",
+        "acao": null,
+        "texto": "Uma criatura atingida pelo escudo pesado de Ortius fica atordoada por uma rodada (Fortitude CD 26 evita e a criatura não pode mais ser atordoada por esta habilidade até fim da cena)."
+      },
+      {
+        "nome": "Proteger os Fracos",
+        "acao": "Reação",
+        "texto": "Quando um aliado adjacente a Ortius sofre dano, o minotauro pode escolher sofrer metade do dano no lugar do alvo original."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 1,
+      "con": 3,
+      "int": 0,
+      "sab": -1,
+      "car": 1
+    },
+    "pericias": "Intimidação +8, Guerra +9",
+    "equipamento": "Escudo pesado, espada curta, loriga segmentada",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 150,
+    "nivel": 1
+  },
+  {
+    "nome": "Pterodáctilo",
+    "nd": "4",
+    "tipo": "Animal Grande",
+    "pagina": 148,
+    "iniciativa": 8,
+    "percepcao": 6,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 21,
+    "fort": 8,
+    "ref": 15,
+    "von": 7,
+    "defesas": "",
+    "pv": 32,
+    "pvTexto": "32",
+    "pm": 0,
+    "deslocamento": "6m (4q), vôo 24m (16q)",
+    "corpoACorpo": "Mordida +17 (2d8+9) e garras +17 (2d6+9).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se o pterodáctilo acerta um ataque de garras, pode fazer a manobra agarrar (teste +19)."
+      },
+      {
+        "nome": "Ossos Pneumáticos",
+        "acao": null,
+        "texto": "O pterodáctilo sofre 1 ponto de dano adicional por dado de dano de impacto."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 4,
+      "con": 1,
+      "int": -5,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 150,
+    "nivel": 1
+  },
+  {
+    "nome": "Rei-Tirano Gigante",
+    "nd": "15",
+    "tipo": "Animal Enorme",
+    "pagina": 148,
+    "iniciativa": 14,
+    "percepcao": 14,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 50,
+    "fort": 28,
+    "ref": 22,
+    "von": 15,
+    "defesas": "redução de dano 5 Aventura Sei",
+    "pv": 775,
+    "pvTexto": "775",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +44 (6d8+16) e cauda + 44 (6d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando o rei-tirano acerta um ataque de mordida, pode usar a manobra agarrar (teste +49)."
+      },
+      {
+        "nome": "Cauda Avassaladora",
+        "acao": "Livre",
+        "texto": "Quando acerta um ataque de cauda, o rei-tirano gigante arremessa a vítima 1d6 x 1,5m em uma direção à escolha dele (Fortitude CD 40 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 1d8 pontos de dano de impacto para cada 1,5m que foi arremessada."
+      },
+      {
+        "nome": "Engolir",
+        "acao": "Padrão",
+        "texto": "Se o rei-tirano começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 4d12+10 pontos de dano de impacto, mais 4d12+10 pontos de dano de ácido, no início de cada turno do rei-tirano. Uma criatura engolida pode escapar causando 50 pontos de dano ao estômago do rei-tirano (Defesa 20). Isso faz com que a criatura seja regurgitada e fique caída na frente dele."
+      }
+    ],
+    "atributos": {
+      "for": 12,
+      "des": 1,
+      "con": 6,
+      "int": -4,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 150,
+    "nivel": 1
+  },
+  {
+    "nome": "Senhor da Montanha",
+    "nd": "11",
+    "tipo": "Monstro Colossal",
+    "pagina": 149,
+    "iniciativa": 10,
+    "percepcao": 11,
+    "sentidos": "percepção às cegas",
+    "defesa": 39,
+    "fort": 24,
+    "ref": 11,
+    "von": 18,
+    "defesas": "imunidade a ácido, fogo, paralisia e sono, redução de dano 5, vulnerabilidade a trevas",
+    "pv": 575,
+    "pvTexto": "575",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +34 (3d6+20 mais 3d6 fogo) e cauda +34 (2d12+20)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Emanação Positiva",
+        "acao": null,
+        "texto": "Quando sofre um acerto crítico, o senhor da montanha libera uma onda de energia positiva que afeta todas criaturas em alcance curto. Criaturas vivas na área recuperam 5d8 pontos de vida e mortos-vivos sofrem 5d8 pontos de dano de luz (Vontade CD 30 reduz o dano à metade)."
+      },
+      {
+        "nome": "Piroclasma",
+        "acao": "Completa",
+        "texto": "O Senhor da Montanha avança em linha reta, trazendo consigo uma enorme onda de magma superaquecido. Ele percorre até o dobro do seu deslocamento, passando por qualquer criatura Enorme ou menor, mas não pode passar pelo mesmo espaço duas vezes. Uma criatura atingida sofre 5d10+10 pontos de dano de fogo e 5d10+10 pontos de dano de impacto (Reflexos CD 32 reduz todo o dano à metade). Recarga (movimento)."
+      },
+      {
+        "nome": "Vulcão",
+        "acao": "Livre",
+        "texto": "A agitação do Senhor da Montanha afeta todo o vulcão ao seu redor, gerando efeitos devastadores e imprevisíveis. No início de cada rodada, role 1d6 e consulte a tabela abaixo para determinar esse efeito. O Senhor da Montanha é imune a estes efeitos. 1) Cratera. Uma cratera se abre debaixo de um personagem escolhido aleatoriamente. Ele cai num poço de lava e fica parcialmente imerso (Ref CD 30 evita e move o personagem 1,5m). Um personagem parcialmente submerso desta forma sofre 10d6 pontos de dano de fogo por rodada. Ele pode sair do poço gastando uma ação padrão e passando em um teste de Atletismo (CD 20). 2) Tremor. O vulcão convulsiona e treme. Todas as criaturas ficam caídas (Fortitude CD 30 evita). 3) Fuligem. Uma nuvem de cinzas obstrui a visão. Durante essa rodada, o Senhor da Montanha tem camuflagem total. 4) Chuva de Fogo. Pequenas pedras em chamas caem sobre a área. Todas as criaturas na área sofrem 10d6 pontos de dano de fogo (Reflexos CD 30 reduz à metade). 5) Fumaça Tóxica. O ar é tomado por fumaça pesada e tóxica. Todas as criaturas ficam enjoadas por uma rodada (Fort CD 28 evita). 6) Pedregulho. Uma criatura escolhida aleatoriamente é atingida por um pedregulho em chamas expelido do vulcão. A vítima sofre 10d8+20 pontos de dano de impacto (Reflexos CD 30 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 1,
+      "con": 6,
+      "int": -4,
+      "sab": 2,
+      "car": -4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 151,
+    "nivel": 1
+  },
+  {
+    "nome": "Serpente Marinha",
+    "nd": "11",
+    "tipo": "Monstro Colossal",
+    "pagina": 149,
+    "iniciativa": 14,
+    "percepcao": 11,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 41,
+    "fort": 23,
+    "ref": 18,
+    "von": 12,
+    "defesas": "",
+    "pv": 560,
+    "pvTexto": "560",
+    "pm": 0,
+    "deslocamento": "6m (4q), natação 24m (16q)",
+    "corpoACorpo": "Mordida +34 (5d8+30).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se a serpente marinha acerta um ataque de mordida, pode realizar a manobra agarrar (teste +44)."
+      },
+      {
+        "nome": "Arremessar",
+        "acao": "Movimento",
+        "texto": "A serpente marinha pode arremessar em direção ao mar uma criatura que esteja agarrando. A criatura é arremessada por 2d6 x 1,5m na água, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada e fica atordoada por uma rodada (Fortitude CD 31 reduz o dano à metade e evita a condição atordoado)."
+      },
+      {
+        "nome": "Guincho",
+        "acao": "Movimento",
+        "texto": "O monstro marinho emite um guincho alto e agudo; todas criaturas em alcance médio sofrem 5d8+20 pontos de dano de impacto e ficam surdas até o final da cena (Fortitude CD 28 reduz o dano à metade e evita a condição surdo). Recarga (movimento)."
+      },
+      {
+        "nome": "Névoa",
+        "acao": null,
+        "texto": "A serpente marinha expele constantemente nesgas de uma densa neblina cinzenta que se concentra ao seu redor. A serpente recebe camuflagem leve pela névoa, e pode enxergar normalmente dentro dela. Ventos fortes como um vendaval impedem a formação da névoa."
+      },
+      {
+        "nome": "Soçobrar",
+        "acao": "Padrão",
+        "texto": "A serpente marinha atira seu corpanzil contra uma embarcação, fazendo com que ela balance violentamente. Todas as criaturas na embarcação sofrem 5d8+10 pontos de dano de impacto e ficam atordoadas por uma rodada e caídas (Reflexos CD 28 reduz o dano a metade e evita as condições)."
+      }
+    ],
+    "atributos": {
+      "for": 11,
+      "des": 3,
+      "con": 6,
+      "int": -5,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 151,
+    "nivel": 1
+  },
+  {
+    "nome": "Tarantuloide",
+    "nd": "5",
+    "tipo": "Monstro Grande",
+    "pagina": 150,
+    "iniciativa": 10,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 11,
+    "von": 6,
+    "defesas": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "9m (6q), escalada 9m (6q)",
+    "corpoACorpo": "Mordida +19 (2d6+10 mais veneno) e duas garras +19 (2d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fortitude CD 20 reduz a duração para 1 rodada)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 6,
+      "con": 1,
+      "int": -2,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d4 doses de peçonha concentrada (CD 20 para extrair)",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 152,
+    "nivel": 1
+  },
+  {
+    "nome": "Voraci Guarda",
+    "nd": "6",
+    "tipo": "Humanoide (voraci) Médio",
+    "pagina": 151,
+    "iniciativa": 11,
+    "percepcao": 7,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 27,
+    "fort": 18,
+    "ref": 12,
+    "von": 6,
+    "defesas": "",
+    "pv": 190,
+    "pvTexto": "190",
+    "pm": 0,
+    "deslocamento": "9m (6q), escalar 9m (6q)",
+    "corpoACorpo": "Duas garras +20 (2d6+16, 14/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Corta-Passos",
+        "acao": "Livre",
+        "texto": "Quando faz um ataque corpo a corpo, a voraci guarda pode sofrer –2 no teste de ataque ferir a perna do alvo. Se acertar o ataque, além de causar dano, a voraci deixa o alvo lento (Fortitude CD 22 evita a condição lento)."
+      },
+      {
+        "nome": "Fúria",
+        "acao": "Livre",
+        "texto": "Uma vez por cena, a voraci guarda entra em fúria até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade...) hostil. Ela recebe +4 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 6,
+      "con": 1,
+      "int": -1,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "Atletismo +8, Furtividade +13, Sobrevivência +9",
+    "equipamento": "Couro batido ajustado",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 153,
+    "nivel": 1
+  },
+  {
+    "nome": "Zumbi de Tenebra",
+    "nd": "6",
+    "tipo": "Morto Vivo Médio",
+    "pagina": 151,
+    "iniciativa": 2,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 26,
+    "fort": 17,
+    "ref": 12,
+    "von": 7,
+    "defesas": "",
+    "pv": 120,
+    "pvTexto": "120",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Duas pancadas +24 (3d6+20). Vitarium:",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Energia Positiva Portátil Fraqueza Zumbi",
+        "acao": null,
+        "texto": "O zumbi de Tenebra sofre o dobro de dano de Um elemento mágico, encontrado apenas em Galrasia, o vitarium parece âmbar, mas pulsa com calor agradável e luz dourada. Isso porque não é um mineral, mas energia positiva concentrada e solidificada! O processo de formação do vitarium leva séculos, e exige um fluxo constante de energia positiva. Com o tempo, essa energia se acumula e toma forma sólida. Em Arton, o único lugar capaz de fornecer esse fluxo é Galrasia — e mesmo assim, apenas nos pontos mais profundos da ilha. O vitarium é encontrado em “pedras”, que variam do tamanho de um cascalho até o de um punho. Uma pedra bruta de vitarium pode ser usada como um item vestido (guardada em um bolso ou usada como um pingente) que fornece redução de dano 2/trevas. Alternativamente, o vitarium pode ser trabalhado como um material especial para fabricação de itens esotéricos, um segredo conhecido por algumas artesãs de Galrasia. Um item exotérico de vitarium potencializa magias de cura de luz, aumentando sua cura em +1 PV por dado. Vitarium raramente é comercializado, as poucas pedras à venda foram contrabandeadas de Galrasia. Uma pedra bruta (suficiente para fabricar um item esotérico) vale T$ 4.500. acertos críticos ou de ataques feitos contra seu cérebro (Defesa 36)."
+      },
+      {
+        "nome": "Olhar Funesto",
+        "acao": null,
+        "texto": "Uma criatura viva que enxergue o zumbi de Tenebra deve fazer um teste de Vontade (CD 22). Se falhar, fica abalada. Se passar, fica imune a esta habilidade por um dia."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": -1,
+      "con": 3,
+      "int": null,
+      "sab": 1,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 153,
+    "nivel": 1
+  },
+  {
+    "nome": "Efígie Animada",
+    "nd": "2",
+    "tipo": "Construto, Grande",
+    "pagina": 155,
+    "iniciativa": 3,
+    "percepcao": 3,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 8,
+    "ref": 4,
+    "von": 4,
+    "defesas": "redução de dano 5",
+    "pv": 45,
+    "pvTexto": "45",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas pancadas +12 (1d8+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Imobilidade",
+        "acao": null,
+        "texto": "Uma efígie animada pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura e não uma estátua."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 0,
+      "con": 4,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 157,
+    "nivel": 1
+  },
+  {
+    "nome": "Andrew, o Azul",
+    "nd": "2",
+    "tipo": "Morto-vivo (osteon) Médio",
+    "pagina": 155,
+    "iniciativa": 7,
+    "percepcao": 3,
+    "sentidos": "visão no escuro",
+    "defesa": 13,
+    "fort": 5,
+    "ref": 5,
+    "von": 13,
+    "defesas": "redução de corte, frio e perfuração 5",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 20,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Raio Arcano",
+        "acao": "Padrão",
+        "texto": "Uma criatura em alcance curto sofre 2d8+4 pontos de dano de essência (Reflexos CD 18 reduz o dano à metade)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": ". Magias. Andrew lança magias como um bruxo de 2º nível (CD 18). • Armadura Arcana (Padrão, 1 PM) Andrew recebe +5 na Defesa até o fim da cena. • Armadura Arcana (Reação, 2 PM) Andrew recebe +5 na Defesa contra o próximo ataque que sofrer neste turno. • Seta Infalível de Talude (Padrão, 1 PM) Andrew projeta duas setas de energia. Cada seta atinge um alvo em alcance médio, causando 1d4+1 pontos de dano de essência (uma das setas recebe +4 na rolagem de dano)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 1,
+      "int": 4,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Misticismo +9",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 157,
+    "nivel": 1
+  },
+  {
+    "nome": "Pequena Chama",
+    "nd": "1/4",
+    "tipo": "Espírito Pequeno",
+    "pagina": 159,
+    "iniciativa": 5,
+    "percepcao": -1,
+    "sentidos": "percepção às cegas",
+    "defesa": 10,
+    "fort": 0,
+    "ref": 2,
+    "von": -1,
+    "defesas": "imunidade a fogo, vulnerabilidade a frio",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Pancada +7 (1d6+2 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Incendiário",
+        "acao": null,
+        "texto": "No início de cada turno, todas as criaturas adjacentes à pequena chama sofrem 1d6 pontos de dano de fogo e ficam em chamas (Reflexos CD 12 evita a condição em chamas)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 1,
+      "con": 0,
+      "int": -4,
+      "sab": -3,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 161,
+    "nivel": 1
+  },
+  {
+    "nome": "Nahtia, Escolhida das Chamas",
+    "nd": "2",
+    "tipo": "Humanoide (humana) Média",
+    "pagina": 159,
+    "iniciativa": 8,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 18,
+    "fort": 6,
+    "ref": 8,
+    "von": 6,
+    "defesas": "redução de fogo 10",
+    "pv": 45,
+    "pvTexto": "45",
+    "pm": 10,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Ataque desarmado x2 +12 (1d6+5).",
+    "aDistancia": "Disparo elemental +12 (2d6 fogo, alcance médio).",
+    "habilidades": [
+      {
+        "nome": "Defesa Elemental",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, Nahtia pode criar uma pequena barreira de pedras que fornece redução de dano 5 contra um efeito."
+      },
+      {
+        "nome": "Moldar a Terra",
+        "acao": "Completa, 3 PM",
+        "texto": "Nahtia controla uma porção de solo equivalente a um quadrado de 9m de ado em alcance curto. Quando usa esta habilidade, ela pode escolher um dos efeitos abaixo. Recarga (movimento). • Amolecer. Transforma a área em terreno difícil. • Solidificar. Endurece o solo, aprisionando criaturas. Todas as criaturas na área ficam agarradas (Reflexos CD 16 evita). Se Nahtia usar este efeito em uma área sobre efeito de amolecer, a CD do teste para resistir aumenta em +5."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 5,
+      "con": 3,
+      "int": 0,
+      "sab": 3,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "Nenhum",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Só Aventuras",
+    "paginaPdf": 161,
+    "nivel": 1
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "nome": "Yasuke, o Samurai",
+    "nd": "12",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 103,
+    "iniciativa": 18,
+    "percepcao": 14,
+    "sentidos": "",
+    "defesa": 43,
+    "fort": 26,
+    "ref": 20,
+    "von": 12,
+    "defesas": "imunidade a medo, redução de dano 10",
+    "pv": 620,
+    "pvTexto": "620",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Katana x2 +36 (2d10+60, 17) ou Tetsubo x2 +38 (4d6+64, x2).",
+    "aDistancia": "Arcabuz +34 (2d10+50, 19/x3).",
+    "habilidades": [
+      {
+        "nome": "Código do Samurai",
+        "acao": null,
+        "texto": "Yasuke sempre mantém sua palavra e nunca recusa um pedido de ajuda de alguém inocente a não ser que vá de encontro às ordens do seu senhor. Além disso, ele nunca mente, trapaceia ou rouba."
+      },
+      {
+        "nome": "Derrubar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se Yasuke acertar um ataque com o tetsubo, pode usar a manobra derrubar (teste +40)."
+      },
+      {
+        "nome": "Iaijutsu",
+        "acao": null,
+        "texto": "Yasuke pode sacar ou guardar itens como uma ação livre. Além disso, quando faz um teste de iniciativa, recebe +1 em testes de ataque e rolagens de dano para cada 10 pontos no teste, mas apenas para ataques corpo a corpo feitos com armas que sacou na mesma rodada em que fez o ataque. O bônus dura por 1 rodada."
+      },
+      {
+        "nome": "Kiai Assustador",
+        "acao": "Livre",
+        "texto": "Quando faz um ataque, Yasuke rola dois dados e usa o melhor resultado. Além disso, se acertar o ataque, o alvo e todos os aliados dele em alcance curto, ficam abalados pela cena (Von CD 33 evita). Recarga (fazer um acerto crítico)."
+      },
+      {
+        "nome": "Ripostar",
+        "acao": "Reação",
+        "texto": "Quando Yasuke é alvo de um ataque corpo a corpo, pode se defender fazendo um teste de ataque oposto. Se passar, Yasuke evita o golpe e desfere um ataque corpo a corpo contra a fonte do golpe que evitou. Recarga (sofrer dano)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 3,
+      "con": 2,
+      "int": 4,
+      "sab": 2,
+      "car": 3
+    },
+    "pericias": "Atletismo +17, Cavalgar +15, Diplomacia +15, Guerra +16, Intimidação +17, Intuição +16",
+    "equipamento": "Arcabuz atroz certeiro magnífico, armadura completa de adamante invulnerável, katana atroz precisa ameaçadora formidável, tetsubo atroz equilibrado de adamante magnífico",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #213",
+    "paginaPdf": 103,
+    "nivel": 2
+  }
+]

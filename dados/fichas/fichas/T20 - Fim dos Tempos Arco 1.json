@@ -1,0 +1,1257 @@
+[
+  {
+    "nome": "Cão do Inferno",
+    "nd": "2",
+    "tipo": "Espírito Grande",
+    "pagina": 122,
+    "iniciativa": 6,
+    "percepcao": 4,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 21,
+    "fort": 11,
+    "ref": 9,
+    "von": 7,
+    "defesas": "imunidade a condição ofuscado e a fogo, redução de dano 10/mágico, vulnerabilidade a frio",
+    "pv": 95,
+    "pvTexto": "95",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +14 (2d6+6 mais 2d6 de fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "O cão do inferno cospe fogo em um cone de 6m. Criaturas na área sofrem 4d6+4 pontos de dano de fogo (Ref CD 17 reduz à metade). Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 3,
+      "con": 4,
+      "int": -2,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Atletismo +9",
+    "equipamento": "",
+    "tesouro": "1d4 doses de essência abissal (CD 17 para extrair)",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 126,
+    "nivel": 1
+  },
+  {
+    "nome": "Syvarian",
+    "nd": "5",
+    "tipo": "Humanoide (kliren) Médio",
+    "pagina": 56,
+    "iniciativa": 10,
+    "percepcao": 9,
+    "sentidos": "",
+    "defesa": 25,
+    "fort": 12,
+    "ref": 13,
+    "von": 9,
+    "defesas": "imunidade a atordoamento e efeitos que dependam de respiração, redução de dano 5",
+    "pv": 180,
+    "pvTexto": "180",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Serra giratória +17 (2d6+9, 19/x3).",
+    "aDistancia": "Lançador de arpão +17 (1d12+4, x3, alcance médio).",
+    "habilidades": [
+      {
+        "nome": "Engenhosidade",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Syvarian pode somar sua Inteligência em um teste de perícia (exceto em testes de ataque)."
+      },
+      {
+        "nome": "Evasão Blindada",
+        "acao": null,
+        "texto": "Quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, Syvarian não sofre dano al- gum se passar, mas ainda sofre dano nor- mal se falhar. Ele não pode usar esta habilidade se esti- ver imóvel."
+      },
+      {
+        "nome": "Forma Final",
+        "acao": "Reação",
+        "texto": "Se for reduzido a 60 PV ou menos, Syvarian se transforma, adquirindo tentáculos que emergem de todo o seu corpo. Seu escafandro se adapta a essa transformação horrenda, abrindo dutos para os novos apêndices. Nesta forma final, Syvarian adquire as características a seguir. Monstro Seu tipo de criatura muda para monstro."
+      },
+      {
+        "nome": "Corpo a corpo",
+        "acao": null,
+        "texto": "Três pancadas +17 (1d8+9, alcance 3m). Transformação Enlouquecedora Uma criatura que testemunhe a transformação de Syvarian fica alquebrada até o fim da cena (Von CD 20 evita). Ele perde todos os outros ataques e habilidades."
+      },
+      {
+        "nome": "Granada Sônica",
+        "acao": "Padrão",
+        "texto": "Syvarian arremessa uma granada em um ponto em alcance médio. Criaturas a até 3 m desse ponto sofrem 4d6 pontos de dano de impacto e ficam atordoadas por 1 rodada (Ref CD 20 reduz à metade e evita a condição atordoado)."
+      },
+      {
+        "nome": "Torgo, assim como o Lançador de Arpões Serra Giratória",
+        "acao": null,
+        "texto": "Quando ataca com sua homem macaco, não tem alma e nem coração. Uma criatura atin- gida pelo lançador de arpões é empur- rada 4,5 m para trás (Fort CD 20 evita). Se for empurrada até um objeto como uma árvore ou parede, a criatura fica imóvel, presa pelo arpão. Uma criatura presa desta forma pode gastar uma ação padrão e fa- zer um teste de Força (CD 15). Se passar, se solta. Recarregar o lançador de arpões é uma ação de movimento. serra giratória, Syvarian rola dois dados e usa o melhor resultado. Se o ataque exceder a Defesa do alvo por 10 ou mais, a serra causa +2d6 pontos de dano."
+      },
+      {
+        "nome": "Ossos Frágeis",
+        "acao": null,
+        "texto": "Syvarian sofre 1 ponto de dano adicional por dado de dano de impacto."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 4,
+      "con": 3,
+      "int": 5,
+      "sab": 2,
+      "car": 1
+    },
+    "pericias": "Atletismo +5, Furtividade +7, Ofício (armeiro) +11, Pilotagem +10",
+    "equipamento": "Granada sônica x3",
+    "tesouro": "As armas e o es- cafandro de Syvarian são engenhocas que apenas ele sabe usar. Entretanto, se desmontadas, contam como T$ 1.000 em matérias primas para armas, armaduras e engenhocas. Se todas elas forem empregadas em um mesmo item, a CD do teste de Ofício (armeiro) para fabricá-lo ou aprimorá-lo será reduzida em 5",
+    "avisos": [
+      "conferir habilidades"
+    ],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 60,
+    "nivel": 1
+  },
+  {
+    "nome": "Torgo",
+    "nd": "5",
+    "tipo": "Construto (golem) Médio",
+    "pagina": 57,
+    "iniciativa": 7,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 24,
+    "fort": 13,
+    "ref": 10,
+    "von": 8,
+    "defesas": "imunidade a efeitos de cansaço, metabólicos e de veneno, redução de dano 5",
+    "pv": 170,
+    "pvTexto": "170",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Duas pancadas +16 (1d8+6 mais 1d6 eletricidade).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Elemental Elétrico",
+        "acao": null,
+        "texto": "Se for sofrer dano mágico de eletricidade, em vez disso Torgo recupera uma quantidade de PV igual à metade do dano que seria causado e, até o fim de seu próximo turno, suas pancadas e seu Olhar Elétrico causam +1d6 pontos de dano de eletricidade."
+      },
+      {
+        "nome": "Fúria",
+        "acao": "Movimento",
+        "texto": "Torgo entra em fúria. Ele recebe +2 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer ações que exijam calma e concentração. A Fúria termina se, ao fim da rodada, Torgo não tiver atacado nem sido alvo de um efeito hostil. Ele pode entrar em fúria uma vez por cena."
+      },
+      {
+        "nome": "Olhar Elétrico",
+        "acao": "Movimento",
+        "texto": "Torgo projeta uma rajada elétrica de seus olhos que afeta uma linha de 1,5 m com alcance curto. Criaturas nesta área sofrem 4d6 pontos de dano de eletricidade (Ref CD 20 reduz à metade). Recarga (acertar um ataque de pancada em uma criatura viva)."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 3,
+      "con": 5,
+      "int": 0,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "Acrobacia +9, Atletismo +15",
+    "equipamento": "Poção de relâmpago (granada, aprimoramento para área em alvo de criaturas escolhidas)",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 61,
+    "nivel": 1
+  },
+  {
+    "nome": "Orc Canibal",
+    "nd": "1/4",
+    "tipo": "Humanoide (orc) Médio",
+    "pagina": 66,
+    "iniciativa": 2,
+    "percepcao": -1,
+    "sentidos": "visão no escuro",
+    "defesa": 11,
+    "fort": 3,
+    "ref": 0,
+    "von": -1,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Clava +7 (1d6+4).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 1,
+      "int": -2,
+      "sab": -1,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "Clava, couro batido",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 70,
+    "nivel": 1
+  },
+  {
+    "nome": "Aharadak",
+    "nd": "1",
+    "tipo": "Humanoide (orc) Médio",
+    "pagina": 70,
+    "iniciativa": 5,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 17,
+    "fort": 7,
+    "ref": 5,
+    "von": 3,
+    "defesas": "imunidade a cansaço e medo",
+    "pv": 39,
+    "pvTexto": "39",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Clava +9 (1d6+5) e braços lefeu +9 (1d4+5).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 3,
+      "int": -1,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Intimidação +6",
+    "equipamento": "Clava",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 74,
+    "nivel": 1
+  },
+  {
+    "nome": "Chupacabra da Tormenta",
+    "nd": "2",
+    "tipo": "Monstro (lefeu) Médio",
+    "pagina": 82,
+    "iniciativa": 7,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 6,
+    "ref": 12,
+    "von": 5,
+    "defesas": "imunidades de lefeu (Tormenta20, capítulo 7), não pode ser flanqueado",
+    "pv": 56,
+    "pvTexto": "56",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +12 (1d6+4) e cauda bipartida +12 (1d8+4 impacto).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se o chupacabra da Tormenta acerta um ataque de mordida, pode fazer a manobra agarrar (teste +12)."
+      },
+      {
+        "nome": "Drenar Sangue",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, o chupacabra da Tormenta faz com que qualquer criatura que ele esteja agarrando perca 1d6 pontos de vida (este é um efeito de metabolismo). O chupacabra ganha uma quantidade de PV temporários igual à perda de pontos de vida que ele causar."
+      },
+      {
+        "nome": "Insanidade da Tormenta",
+        "acao": null,
+        "texto": "CD 14"
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 3,
+      "con": 1,
+      "int": -4,
+      "sab": 1,
+      "car": -4
+    },
+    "pericias": "Furtividade +7",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 86,
+    "nivel": 1
+  },
+  {
+    "nome": "X’illirienn",
+    "nd": "2",
+    "tipo": "Espírito Médio",
+    "pagina": 88,
+    "iniciativa": 13,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 21,
+    "fort": 6,
+    "ref": 12,
+    "von": 7,
+    "defesas": "imunidade a acertos críticos e efeitos de atordoamento, fogo, metabolismo e movimento, redução de dano 5/frio, vulnerabilidade a frio",
+    "pv": 55,
+    "pvTexto": "55",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Língua de fogo +12 (1d6+5 corte mais 1d6 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Incendiar",
+        "acao": null,
+        "texto": "Ao sofrer dano de fogo de X’illirienn, a vítima fica em chamas (Reflexos CD 18 evita)."
+      },
+      {
+        "nome": "Pirotecnia",
+        "acao": "livre",
+        "texto": "Sempre que X’illirienn acerta um ataque com sua língua de fogo, fagulhas de um brilho intenso explodem pelo ar. Outras criaturas capazes de ver a criatura atingida ficam ofuscadas por 1 rodada (Reflexos CD 18 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 5,
+      "con": 1,
+      "int": 0,
+      "sab": 2,
+      "car": 4
+    },
+    "pericias": "Atuação +9",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 92,
+    "nivel": 1
+  },
+  {
+    "nome": "Bhuluk",
+    "nd": "2",
+    "tipo": "Humanoide (anão) Médio",
+    "pagina": 89,
+    "iniciativa": 4,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 16,
+    "fort": 9,
+    "ref": 3,
+    "von": 4,
+    "defesas": "",
+    "pv": 63,
+    "pvTexto": "63",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Picareta coberta de insetos +10 (1d6+2, x4 mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Armadura de Insetos",
+        "acao": null,
+        "texto": "Os insetos ao redor de Bhuluk concedem +6 na Defesa. Quando Bhuluk sofre dano, o dano é reduzido à metade e o bônus dos insetos é reduzido em 2. Se o bônus chegar a zero, esta habilidade deixa de fazer efeito."
+      },
+      {
+        "nome": "Escudo de Insetos",
+        "acao": "reação",
+        "texto": "Os insetos no braço de Bhuluk o protegem como um escudo vivo. Na primeira vez a cada turno em que uma criatura errar um ataque em corpo a corpo contra Bhuluk, a criatura perde 1d4 pontos de vida por veneno."
+      },
+      {
+        "nome": "Enxame",
+        "acao": "movimento",
+        "texto": "Bhuluk invoca 1d4+1 pequenos enxames de insetos corrompidos em espaços desocupados em alcance curto. Ele pode usar uma ação de movimento para fazer os enxames andarem (eles têm deslocamento de voo 9m) ou uma ação padrão para fazê-los envenenar criaturas adjacentes (perda de 1d4 PV por veneno cada). Os enxames têm For 1, Des 14, 1 PV, não têm valor de Defesa ou testes de resistência e falham automaticamente em qualquer teste oposto. Eles desaparecem quando morrem ou no fim da cena."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Perde 1d4 PV."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 5,
+      "int": 0,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 93,
+    "nivel": 1
+  },
+  {
+    "nome": "Gronko",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Grande",
+    "pagina": 90,
+    "iniciativa": 0,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 17,
+    "fort": 15,
+    "ref": 0,
+    "von": 3,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Bocarra estomacal +14 (2d6+6 corte).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se Gronko acerta um ataque de bocarra estomacal, pode fazer a manobra agarrar (teste +16)."
+      },
+      {
+        "nome": "Digestão Insana",
+        "acao": null,
+        "texto": "Gronko mastiga suas presas de boca aberta, revelando os horrores de sua alimentação. No início de seu turno, se Gronko estiver engolindo uma criatura, cada personagem em alcance curto deve fazer um teste de Vontade (CD 20). Se falhar, passa mal e fica pasmo por um turno. Cada personagem só pode ser afetado por esta habilidade uma vez por cena."
+      },
+      {
+        "nome": "Engolir",
+        "acao": "padrão",
+        "texto": "Se Gronko começar seu turno agarrando uma criatura Média ou menor, poderá realizar um teste de agarrar contra ela. Se vencer, engolirá a criatura. Uma vez dentro do monstro, a criatura continua agarrada e sofre 1d4+6 pontos de dano de esmagamento, mais 2d4 pontos de dano de ácido, no início de cada rodada. Uma criatura engolida pode escapar com um teste de agarrar bem-sucedido ou causando 15 pontos de dano ao estômago de Gronko (Defesa 17). Isso faz com que a criatura seja regurgitada e fique caída na frente de Gronko."
+      },
+      {
+        "nome": "Regurgitar",
+        "acao": "padrão",
+        "texto": "Gronko expele parte de seu conteúdo estomacal em um cone de 9m. Criaturas na área sofrem 4d4 pontos de dano de ácido e ficam enjoadas por uma rodada (Reflexos CD 20 reduz o dano à metade e evita a condição enjoado). Recarga (usar a habilidade Engolir)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": -1,
+      "con": 7,
+      "int": -1,
+      "sab": -1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 94,
+    "nivel": 1
+  },
+  {
+    "nome": "Gaspar",
+    "nd": "2",
+    "tipo": "Monstro Médio",
+    "pagina": 90,
+    "iniciativa": 4,
+    "percepcao": 0,
+    "sentidos": "",
+    "defesa": 18,
+    "fort": 8,
+    "ref": 2,
+    "von": 1,
+    "defesas": "",
+    "pv": 64,
+    "pvTexto": "64",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Marreta de madeira +16 (1d10+17).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Anatomia Insana",
+        "acao": null,
+        "texto": "Gaspar tem 25% de chance de ignorar o dano adicional de um acerto crítico ou ataque furtivo"
+      },
+      {
+        "nome": "Golpe Avassalador",
+        "acao": "Livre",
+        "texto": "Quando acerta um ataque de tacape, Gaspar arremessa a vítima 1d4 x 1,5m em uma direção à escolha dele. A vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada (Fortitude CD 18 evita o arremesso)."
+      },
+      {
+        "nome": "Garotinho Assustado",
+        "acao": null,
+        "texto": "Gaspar sofre −5 em testes de resistência contra efeitos de medo."
+      }
+    ],
+    "atributos": {
+      "for": 6,
+      "des": 1,
+      "con": 4,
+      "int": -1,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "Atletismo +19",
+    "equipamento": "Marreta de madeira (tacape)",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 94,
+    "nivel": 1
+  },
+  {
+    "nome": "Zardu",
+    "nd": "2",
+    "tipo": "Humanoide (kliren) Médio",
+    "pagina": 92,
+    "iniciativa": 10,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 18,
+    "fort": 5,
+    "ref": 10,
+    "von": 6,
+    "defesas": "",
+    "pv": 32,
+    "pvTexto": "32",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +8 (1d4–1, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bombas Ilusórias",
+        "acao": "Padrão",
+        "texto": "Zardu arremessa uma bomba em uma criatura em alcance curto, causando 4d6 pontos de dano de impacto (Reflexos CD 20 reduz à metade)."
+      },
+      {
+        "nome": "Engenhosidade",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Zardu pode somar sua Inteligência em um teste de perícia (exceto em testes de ataque)."
+      },
+      {
+        "nome": "Meu Palco",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Zardu pode alterar a configuração do terreno do circo de forma ilusória, criando um dos seguintes efeitos: • Buraco. O palco se abre sob os pés de uma criatura em alcance médio. A criatura sofre 1d6 pontos de dano de impacto e fica caída (Vontade CD 20 evita o dano e a condição). • Fogos de Artificio. Uma explosão de luz e cores enche o palco, ofuscando todas as criaturas por 1 rodada. • Fumaça. Zardu fica envolto em brumas, recebendo camuflagem total (ataques contra ele têm 50% de chance de falha) até o início de seu próximo turno. • Palhaço Sinistro. Uma imagem ilusória (ou não?) de Ralphus surge adjacente a uma criatura em alcance médio e a golpeia com um porrete. A criatura sofre 2d6 pontos de dano de impacto (Vontade CD 20 evita o dano). • Mil Faces. Zardu desaparece e quatro cópias dele surgem em vários pontos do palco. Quaisquer efeitos gerados por Zardu parecem se originar de todas as cópias ao mesmo tempo. Sempre que uma cópia sofrer dano, ela desaparece. A última cópia será o Zardu verdadeiro. Zardu só pode usar este poder uma vez por cena."
+      },
+      {
+        "nome": "Ossos Frágeis",
+        "acao": null,
+        "texto": "Zardu sofre 1 ponto de dano adicional por dado de dano de impacto."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": 3,
+      "int": 5,
+      "sab": -1,
+      "car": 2
+    },
+    "pericias": "Enganação +10, Misticismo +10, Ofício (alquimista) +10",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 96,
+    "nivel": 1
+  },
+  {
+    "nome": "Guarda de Dornbach",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 102,
+    "iniciativa": 4,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 6,
+    "ref": 2,
+    "von": 0,
+    "defesas": "",
+    "pv": 9,
+    "pvTexto": "9",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada curta +8 (1d6+5, 19).",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": 2,
+      "des": 1,
+      "con": 2,
+      "int": 0,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Atletismo +5",
+    "equipamento": "Couro batido, escudo leve, espada curta",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 106,
+    "nivel": 1
+  },
+  {
+    "nome": "Aldeão de Dornbach",
+    "nd": "1/4",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 102,
+    "iniciativa": 2,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 10,
+    "fort": 1,
+    "ref": 2,
+    "von": -1,
+    "defesas": "",
+    "pv": 5,
+    "pvTexto": "5",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Clava +6 (1d6+2).",
+    "aDistancia": "Arco curto +5 (1d6, x3).",
+    "habilidades": [],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 1,
+      "int": -1,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Furtividade +4, Intimidação +1",
+    "equipamento": "Arco curto, clava, flechas x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 106,
+    "nivel": 1
+  },
+  {
+    "nome": "Zagar, Cobaia “purificada”",
+    "nd": "1/4",
+    "tipo": "Monstro (lefou) Médio",
+    "pagina": 103,
+    "iniciativa": 2,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 14,
+    "fort": 6,
+    "ref": 1,
+    "von": 0,
+    "defesas": "imunidade a efeitos de metamorfose",
+    "pv": 7,
+    "pvTexto": "7",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Tacape +7 (1d10+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Desajeitado",
+        "acao": null,
+        "texto": "A Destreza de Zagar está temporariamente reduzida em 3, enquanto ele se acostuma a sua nova forma."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 1,
+      "int": -1,
+      "sab": 0,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Tacape",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 107,
+    "nivel": 1
+  },
+  {
+    "nome": "Soldados de Lorelei",
+    "nd": "2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 103,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 10,
+    "ref": 4,
+    "von": 2,
+    "defesas": "resistência a magia divina +5, resistência a Tormenta +10",
+    "pv": 32,
+    "pvTexto": "32",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada bastarda +12 (1d10+10, 19).",
+    "aDistancia": "Besta pesada +9 (1d12, 19).",
+    "habilidades": [
+      {
+        "nome": "Lutar em Formação",
+        "acao": null,
+        "texto": "Se o soldado de Lorelei estiver adjacente a um aliado que também possua este poder, recebe +1 em testes de ataque e na Defesa."
+      },
+      {
+        "nome": "Ódio Puro",
+        "acao": null,
+        "texto": "Enquanto estiver seguindo ordens de um purista de ND 3 ou maior, o soldado de Lorelei recebe +5 em Vontade e +2 em rolagens de dano contra humanoides não humanos."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 1,
+      "con": 3,
+      "int": -1,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "Besta pesada, escudo pesado, espada bastarda, meia armadura, virotes x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 107,
+    "nivel": 1
+  },
+  {
+    "nome": "Capelã de Guerra Lorelei Wulff",
+    "nd": "4",
+    "tipo": "Monstro (lefou) Médio",
+    "pagina": 103,
+    "iniciativa": 5,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 21,
+    "fort": 10,
+    "ref": 7,
+    "von": 15,
+    "defesas": "+imunidade a medo, resistência a magia divina +5, resistência a Tormenta +10",
+    "pv": 110,
+    "pvTexto": "110",
+    "pm": 24,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Martelo de guerra cruel +15 (1d8+13, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Lorelei lança magias como um clérigo de 5º nível (CD 18). • Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Soco de Arsenal (Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 1,
+      "con": 4,
+      "int": 0,
+      "sab": 3,
+      "car": 2
+    },
+    "pericias": "Misticismo +4, Religião +7",
+    "equipamento": "Armadura completa, escudo leve, martelo de guerra cruel, símbolo sagrado",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 107,
+    "nivel": 1
+  },
+  {
+    "nome": "Bandoleiro",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 122,
+    "iniciativa": 5,
+    "percepcao": 2,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 3,
+    "ref": 5,
+    "von": 0,
+    "defesas": "imunidade a condição ofuscado",
+    "pv": 10,
+    "pvTexto": "10",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +9 (1d8+2, 19).",
+    "aDistancia": "Besta leve +9 (1d8+2, 19).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, o bandoleiro causa +1d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 1,
+      "int": -1,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Acrobacia +5, Atletismo +4",
+    "equipamento": "Besta leve, couro batido, espada longa, virotes x10",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 126,
+    "nivel": 1
+  },
+  {
+    "nome": "Irmão da Companhia",
+    "nd": "1",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 157,
+    "iniciativa": 5,
+    "percepcao": 3,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 3,
+    "ref": 8,
+    "von": 5,
+    "defesas": "",
+    "pv": 12,
+    "pvTexto": "12",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada curta +11 (1d6+6, 19).",
+    "aDistancia": "Pistola +11 (2d6, 19/x3).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, o irmão da Companhia causa +2d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+      },
+      {
+        "nome": "Bomba",
+        "acao": "Completa",
+        "texto": "O irmão da Companhia arremessa uma bomba que explode em uma área de 3m de raio em alcance curto. Criaturas na área sofrem 6d6 pontos de dano de impacto (Reflexos CD 16 reduz à metade). (Apenas um em cada quatro irmãos da Companhia carrega uma bomba.)"
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 3,
+      "con": 0,
+      "int": 0,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Furtividade +5, Intimidação +2",
+    "equipamento": "Armadura de couro, balas x20, bomba (1 em 4 irmãos), espada curta, pistola",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 161,
+    "nivel": 1
+  },
+  {
+    "nome": "Bando Desesperado",
+    "nd": "4",
+    "tipo": "Humanoide (humano, bando) Grande",
+    "pagina": 166,
+    "iniciativa": 7,
+    "percepcao": 4,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 5,
+    "ref": 7,
+    "von": 2,
+    "defesas": "",
+    "pv": 50,
+    "pvTexto": "50",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada curta +19 (2d6+4, 19).",
+    "aDistancia": "Arco curto +19 (2d6, x3).",
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque do bando desesperado exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano."
+      },
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "Uma vez por rodada, o bando desesperado causa +4d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que esteja flanqueando."
+      },
+      {
+        "nome": "Bomba",
+        "acao": "Completa",
+        "texto": "Uma vez por cena, o bando desesperado arremessa bombas que explodem em uma área de 4,5m de raio em alcance curto. Criaturas na área sofrem 12d6 pontos de dano de impacto (Reflexos CD 18 reduz à metade)."
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como Bola de Fogo. Um personagem com o poder Trespassar que acerte o bando pode usá-lo para fazer um ataque adicional contra ele (mas apenas uma vez por turno)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 3,
+      "con": 1,
+      "int": -1,
+      "sab": 0,
+      "car": 1
+    },
+    "pericias": "Furtividade +5, Intimidação +4",
+    "equipamento": "Arco curto, armadura de couro, bomba, espada curta, flechas x10",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 170,
+    "nivel": 1
+  },
+  {
+    "nome": "Ameba Gigante Jovem",
+    "nd": "3",
+    "tipo": "Monstro Grande",
+    "pagina": 202,
+    "iniciativa": -2,
+    "percepcao": -2,
+    "sentidos": "percepção às cegas",
+    "defesa": 18,
+    "fort": 15,
+    "ref": 2,
+    "von": 4,
+    "defesas": "imunidade a eletricidade e metamorfose, redução de dano 5, vulnerabilidade a fogo",
+    "pv": 126,
+    "pvTexto": "126",
+    "pm": 0,
+    "deslocamento": "4,5m (3q)",
+    "corpoACorpo": "Quatro pseudópodos +12 (1d6+4 impacto).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando a ameba gigante acerta um ataque de pesudópodo, pode usar a manobra agarrar (teste +14)."
+      },
+      {
+        "nome": "Engolir",
+        "acao": "Padrão",
+        "texto": "Se a ameba começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 2d6+8 pontos de dano de ácido, no início de cada turno da ameba. Uma criatura engolida pode escapar causando 10 pontos de dano à membrana da ameba (Defesa 10). Isso faz com que a criatura seja expelida e fique caída na frente da ameba."
+      },
+      {
+        "nome": "Núcleo",
+        "acao": null,
+        "texto": "Uma criatura engolida pode tentar atacar o núcleo da ameba (Defesa 12) em vez de escapar. Ataques contra o núcleo ignoram a redução de dano da ameba gigante e causam o dobro de dano."
+      },
+      {
+        "nome": "Paralisia",
+        "acao": null,
+        "texto": "Uma criatura engolida pela ameba fica paralisada por 1 minuto (Fortitude CD 18 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": -5,
+      "con": 8,
+      "int": null,
+      "sab": -5,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Metade (apenas material inorgânico)",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 206,
+    "nivel": 1
+  },
+  {
+    "nome": "Ameba Gigante Adulta",
+    "nd": "5",
+    "tipo": "Monstro Enorme",
+    "pagina": 202,
+    "iniciativa": -1,
+    "percepcao": -1,
+    "sentidos": "percepção às cegas",
+    "defesa": 21,
+    "fort": 18,
+    "ref": 4,
+    "von": 6,
+    "defesas": "imunidade a eletricidade e metamorfose, redução de dano 10, vulnerabilidade a fogo",
+    "pv": 209,
+    "pvTexto": "209",
+    "pm": 0,
+    "deslocamento": "4,5m (3q)",
+    "corpoACorpo": "Quatro pseudópodos +15 (1d8+5 impacto).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Quando a ameba gigante acerta um ataque de pesudópodo, pode usar a manobra agarrar (teste +20)."
+      },
+      {
+        "nome": "Engolir",
+        "acao": "Padrão",
+        "texto": "Se a ameba começar seu turno agarrando uma criatura Grande ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 2d6+9 pontos de dano de ácido, no início de cada turno da ameba. Uma criatura engolida pode escapar causando 10 pontos de dano à membrana da ameba (Defesa 10). Isso faz com que a criatura seja expelida e fique caída na frente da ameba."
+      },
+      {
+        "nome": "Núcleo",
+        "acao": null,
+        "texto": "Uma criatura engolida pode tentar atacar o núcleo da ameba (Defesa 12) em vez de escapar. Ataques contra o núcleo ignoram a redução de dano da ameba gigante e causam o dobro de dano."
+      },
+      {
+        "nome": "Paralisia",
+        "acao": null,
+        "texto": "Uma criatura engolida pela ameba fica paralisada por 1 minuto (Fortitude CD 21 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": -5,
+      "con": 9,
+      "int": null,
+      "sab": -5,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Padrão (apenas material inorgânico)",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 206,
+    "nivel": 1
+  },
+  {
+    "nome": "Cardume Carnívoro",
+    "nd": "3",
+    "tipo": "Animal (enxame) Grande",
+    "pagina": 202,
+    "iniciativa": 6,
+    "percepcao": 4,
+    "sentidos": "percepção às cegas, visão na penumbra",
+    "defesa": 18,
+    "fort": 8,
+    "ref": 12,
+    "von": 4,
+    "defesas": "",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 0,
+    "deslocamento": "natação 12m (8q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Enxame",
+        "acao": null,
+        "texto": "Um enxame é uma aglomeração de criaturas que agem em conjunto. Em termos de regras, pode entrar no espaço ocupado por um personagem. No fim de seu turno, o enxame causa 2d6 pontos de dano de corte a qualquer personagem em seu espaço, automaticamente. Um enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofre apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área."
+      },
+      {
+        "nome": "Morte por Mil Dentes",
+        "acao": null,
+        "texto": "Sempre que rola um resultado 6 em um dado de dano, o cardume causa +1d6 pontos de dano."
+      },
+      {
+        "nome": "Sangrar",
+        "acao": null,
+        "texto": "Uma criatura que sofra 10 ou mais pontos de dano do cardume na mesma rodada fica sangrando."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 1,
+      "int": -5,
+      "sab": 1,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 206,
+    "nivel": 1
+  },
+  {
+    "nome": "Mecanículo",
+    "nd": "2",
+    "tipo": "Construto Pequeno",
+    "pagina": 203,
+    "iniciativa": 4,
+    "percepcao": 3,
+    "sentidos": "visão no escuro",
+    "defesa": 18,
+    "fort": 10,
+    "ref": 8,
+    "von": 9,
+    "defesas": "redução de ácido, eletricidade e fogo 5",
+    "pv": 32,
+    "pvTexto": "32",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Picareta aumentada +14 (1d8+10, x4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Descarregar",
+        "acao": "Reação",
+        "texto": "Quando é reduzido a 0 ou menos pontos de vida, o mecanículo faz um ataque de picareta contra uma criatura adjacente (geralmente, aquela que causou dano a ele por último)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 3,
+      "int": null,
+      "sab": 0,
+      "car": -5
+    },
+    "pericias": "",
+    "equipamento": "Picareta aumentada",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 207,
+    "nivel": 1
+  },
+  {
+    "nome": "Monstro da Ferrugem",
+    "nd": "2",
+    "tipo": "Monstro Médio",
+    "pagina": 203,
+    "iniciativa": 7,
+    "percepcao": 4,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 20,
+    "fort": 7,
+    "ref": 9,
+    "von": 4,
+    "defesas": "",
+    "pv": 72,
+    "pvTexto": "72",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Antena +12 (ferrugem) e mordida +12 (1d8+4).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ferrugem",
+        "acao": null,
+        "texto": "A antena do monstro da ferrugem corrói qualquer objeto de metal atingido, quebrando-o em pedaços imediatamente. Uma arma de metal que cause dano a um monstro da ferrugem também é corroída imediatamente. Itens mágicos empunhados têm direito a um teste de Fortitude (CD 17) para resistir à ferrugem."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 4,
+      "con": 2,
+      "int": -4,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 207,
+    "nivel": 1
+  },
+  {
+    "nome": "Tirano das Águas",
+    "nd": "1",
+    "tipo": "Monstro Médio",
+    "pagina": 203,
+    "iniciativa": 5,
+    "percepcao": 3,
+    "sentidos": "percepção às cegas (apenas dentro d’água), visão no escuro",
+    "defesa": 15,
+    "fort": 6,
+    "ref": 6,
+    "von": 4,
+    "defesas": "",
+    "pv": 16,
+    "pvTexto": "16",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 12m (8q)",
+    "corpoACorpo": "Mordida +11 (1d6+3) e duas garras +11 (1d4+3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Frenesi Sangrento",
+        "acao": null,
+        "texto": "Sempre que causa dano com sua mordida, o tirano das águas recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 1,
+      "int": -1,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +7, Furtividade +4 (+9 dentro d’água)",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 207,
+    "nivel": 1
+  },
+  {
+    "nome": "Tirano das Águas Barão",
+    "nd": "5",
+    "tipo": "Monstro Médio",
+    "pagina": 203,
+    "iniciativa": 6,
+    "percepcao": 5,
+    "sentidos": "percepção às cegas (apenas dentro d’água), visão no escuro",
+    "defesa": 24,
+    "fort": 12,
+    "ref": 12,
+    "von": 10,
+    "defesas": "",
+    "pv": 156,
+    "pvTexto": "156",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 12m (8q)",
+    "corpoACorpo": "Mordida +17 (1d6+10) e duas garras +17 (1d4+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Monstro da Ferrugem vs. Golem",
+        "acao": null,
+        "texto": "Quando o monstro da ferrugem usa sua antena contra um construto de metal, como um golem, obriga-o a fazer um teste de Fortitude (CD 17). Em caso de falha, o construto fica fatigado, então exausto, então paralisado. Estas condições só podem ser removidas com reparos específicos (como aqueles feitos pelas estátuas no Templo ou testes de Ofício [artesão])."
+      },
+      {
+        "nome": "Frenesi Sangrento",
+        "acao": null,
+        "texto": "Sempre que causa dano com sua mordida, o tirano das águas recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena."
+      },
+      {
+        "nome": "Mutação Rubra",
+        "acao": null,
+        "texto": "O tirano das águas barão recebe o benefício de uma mutação, escolhida entre as seguintes. Duas Cabeças Um ataque adicional de mordida e não pode • ser flanqueado. • Escamas Reforçadas Sua Defesa se torna 28. • Quatro Braços Dois ataques adicionais de garra. • Vômito Cáustico (Movimento) O tirano das águas barão regurgita um líquido cáustico em uma criatura adjacente, que sofre 4d4 pontos de dano de ácido, mais 2d4 pontos de dano de ácido na rodada seguinte (Reflexos CD 18 reduz o dano inicial e subsequente à metade). Recarga (acertar um ataque de mordida)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 2,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +10, Furtividade +6 (+11 dentro d’água)",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Fim dos Tempos Arco 1",
+    "paginaPdf": 207,
+    "nivel": 1
+  }
+]

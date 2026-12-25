@@ -1,0 +1,126 @@
+[
+  {
+    "nome": "Guardião do, Lamento Abissal",
+    "nd": "9",
+    "tipo": "Monstro Enorme",
+    "pagina": 20,
+    "iniciativa": 6,
+    "percepcao": 12,
+    "sentidos": "faro, percepção às cegas",
+    "defesa": 33,
+    "fort": 22,
+    "ref": 16,
+    "von": 9,
+    "defesas": "imunidade a frio, maior que a morte, redução de dano 5, vulnerabilidade a eletricidade",
+    "pv": 560,
+    "pvTexto": "560",
+    "pm": 0,
+    "deslocamento": "6m (4q), natação 24m (12q)",
+    "corpoACorpo": "Mordida +26 (1d8+10, mais sangramento) e três tentáculos +26 (1d6+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Tentáculo +36."
+      },
+      {
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, o guardião causa 2d6+10 pontos de dano de impacto em cada criatura que estiver agarrando."
+      },
+      {
+        "nome": "Encastelar-se",
+        "acao": "Movimento",
+        "texto": "O guardião protege-se com sua carapaça, recebendo +5 na Defesa e RD 10, mas fica imóvel."
+      },
+      {
+        "nome": "Fluxo Circular",
+        "acao": "Completa",
+        "texto": "O guardião gira seu corpo empurrando a água em todas as direções, causando 6d6 de dano, metade frio e metade impacto, a criaturas em alcance curto e as empurrando 9m (Ref CD 24 reduz à metade e evita o empurrão). Se atingir algum obstáculo, a criatura sofre 1d6 pontos de dano de impacto por cada 1,5m que foi empurrada. O guardião não pode utilizar essa habilidade se estiver imóvel."
+      },
+      {
+        "nome": "Templo",
+        "acao": null,
+        "texto": "O guardião controla um templo devotado a Oceano. Este templo está sob efeito da magia Consagrar e, dentro dele, devotos de Oceano recebem +2 na Defesa e em testes de perícia (já contabilizados). Uma magia Profanar anula esses efeitos por 1d6 rodadas. • Armadilha Oculta. Uma concha de tamanho médio está escondida no chão. O guardião pode gastar uma ação de movimento para ativar a armadilha, fazendo uma criatura em alcance médio sofrer 2d6 pontos de dano de perfuração e ficar imóvel (Ref CD 24). Um personagem imobilizado precisa gastar uma ação padrão e passar em um teste de Atletismo ou Ladinagem (CD 24) para se livrar da condição. • Fonte Curativa. Energias místicas fornecem cura acelerada 10 para o guardião. Um personagem pode gastar duas ações completas e fazer um teste de Religião (CD 24) para gerar um pulso curativo que cura 10 PV em todos os personagens e desativa a fonte. e • Passagens Secretas. A arena possui três passagens secretas em pontos distintos. Se estiver adjacente a uma dessas passagens, o guardião pode gastar uma ação de movimento para se deslocar para um ponto adjacente a qualquer outra passagem. Se o guardião atacar uma criatura na mesma rodada que usou uma passagem secreta, a vítima é considerada desprevenida contra esse ataque. Um personagem pode desativar a passagem com uma ação completa e um teste de Ladinagem (CD 24). • Selo Místico. A arena possui um símbolo místico que armazena a magia Sopro das Uivantes. O guardião pode gastar uma ação de movimento para lançar o efeito básico dessa magia sem gastar PM (criaturas em um cone de 9m sofrem 4d6 pontos de dano de frio, se forem médias ou menores ficam caídas e são empurradas 6m na direção oposta, sofrendo +2d6 pontos de dano de impacto caso se choquem com um objeto no caminho; Fort CD 24 reduz o dano à metade, evita a condição e o empurrão). Um personagem pode desativar o selo com uma ação completa e um teste de Misticismo (CD 24). e"
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 3,
+      "con": 8,
+      "int": -1,
+      "sab": 5,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "Revista T20 #29 - Dor Profunda",
+    "paginaPdf": 20,
+    "nivel": 1
+  },
+  {
+    "nome": "Namasqall Abandonado",
+    "nd": "9",
+    "tipo": "Espírito (elemental) Colossal",
+    "pagina": 21,
+    "iniciativa": 14,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 37,
+    "fort": 24,
+    "ref": 18,
+    "von": 10,
+    "defesas": "imunidade a acertos críticos, atordoado, cansaço, efeitos de metabolismo, frio e paralisia, vulnerabilidade a fogo",
+    "pv": 550,
+    "pvTexto": "550",
+    "pm": 0,
+    "deslocamento": "12m (8q), natação 18m (12q)",
+    "corpoACorpo": "Quatro tentáculos d’água +34 (1d10+25, impacto).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Tentáculo d’água (teste +44), apenas criaturas Grandes ou menores."
+      },
+      {
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, o namasqall causa 2d10+25 pontos de dano de impacto em cada criatura que esteja agarrando."
+      },
+      {
+        "nome": "Corpo Torrencial",
+        "acao": null,
+        "texto": "O clima em uma esfera de 90m ao redor do namasqall é de tempestade constante (sem chance de queda de raios) e, em uma esfera de 500m, é de chuva. Estes climas não podem ser alterados."
+      },
+      {
+        "nome": "Maremoto",
+        "acao": "Padrão",
+        "texto": "O namasqall cria uma onda que varre um cone de 12m. Criaturas na área sofrem 10d6+30 de dano, metade frio e metade impacto, e são empurradas 6m (Ref CD 31 reduz à metade e evita o empurrão)."
+      },
+      {
+        "nome": "Olho da Tempestade",
+        "acao": null,
+        "texto": "Se estiver na área de um efeito mágico que altera o clima, o namasqall fica atordoado por 1 rodada (Fort CD do efeito, se houver, evita). Ele só pode ser atordoado dessa forma uma vez por cena."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 4,
+      "con": 10,
+      "int": -3,
+      "sab": -1,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d4+1 doses de éter elemental (frio)* (CD 26 para extrair)",
+    "avisos": [],
+    "fonte": "Revista T20 #29 - Dor Profunda",
+    "paginaPdf": 21,
+    "nivel": 1
+  }
+]

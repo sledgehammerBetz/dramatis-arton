@@ -1,0 +1,514 @@
+[
+  {
+    "nome": "Estátua Solar",
+    "nd": "1",
+    "tipo": "Construto Médio",
+    "pagina": 43,
+    "iniciativa": 3,
+    "percepcao": 5,
+    "sentidos": "visão no escuro",
+    "defesa": 18,
+    "fort": 11,
+    "ref": 0,
+    "von": 5,
+    "defesas": "redução de dano 5",
+    "pv": 35,
+    "pvTexto": "35",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Cimitarra +9 (1d6+5, 18, mais 1d6 fogo e 1d6 contra mortos-vivos).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Face Solar",
+        "acao": "Movimento",
+        "texto": "Todas as criaturas em alcance curto da estátua ficam ofuscadas por uma rodada (Reflexos CD 14 evita). Uma criatura que falhe duas vezes seguidas no teste de resistência fica cega até o fim da cena. Uma criatura pode fechar os olhos como uma reação para ficar imune a esta habilidade, mas sofrerá os efeitos de estar cego por uma rodada."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 3,
+      "int": null,
+      "sab": 3,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Cimitarra banhada a ouro",
+    "avisos": [],
+    "fonte": "Dragão Brasil #193",
+    "paginaPdf": 43,
+    "nivel": 2
+  },
+  {
+    "nome": "Anomalocaris",
+    "nd": "2",
+    "tipo": "Monstro Pequeno",
+    "pagina": 46,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 20,
+    "fort": 7,
+    "ref": 10,
+    "von": 5,
+    "defesas": "",
+    "pv": 65,
+    "pvTexto": "65",
+    "pm": 0,
+    "deslocamento": "6m (4q), nadar 9m (6q), voo 9m (6q)",
+    "corpoACorpo": "Duas presas preênseis +12 (2d6+2 corte).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bocarra Serrilhada",
+        "acao": null,
+        "texto": "Se o anomalocaris acerta os dois ataques de presas preênseis em uma mesma criatura na mesma rodada, a vítima fica sangrando."
+      },
+      {
+        "nome": "Bote",
+        "acao": "Completa",
+        "texto": "O anomalocaris faz uma investida com suas duas presas preênseis. Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 2,
+      "int": -5,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Furtividade +9",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #193",
+    "paginaPdf": 46,
+    "nivel": 2
+  },
+  {
+    "nome": "Glop Sangrento",
+    "nd": "5",
+    "tipo": "Monstro Médio",
+    "pagina": 47,
+    "iniciativa": -5,
+    "percepcao": 0,
+    "sentidos": "percepção às cegas",
+    "defesa": 23,
+    "fort": 19,
+    "ref": 3,
+    "von": 11,
+    "defesas": "imunidade a ácido e fogo",
+    "pv": 232,
+    "pvTexto": "232",
+    "pm": 0,
+    "deslocamento": "3m (2q)",
+    "corpoACorpo": "Pancada +17 (2d12+12 mais 4d6 ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Pancada (teste +19). O glop sangrento não ocupa sua pancada enquanto agarra, mas só pode manter uma criatura agarrada por vez."
+      },
+      {
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, o glop causa 4d12+12 pontos de dano de impacto, mais 4d6 pontos de dano de ácido, na criatura que estiver agarrando."
+      },
+      {
+        "nome": "Sangue Cáustico",
+        "acao": null,
+        "texto": "Qualquer criatura que faça um ataque corpo a corpo contra o glop sangrento sofre 2d6 pontos de dano de ácido (Reflexos CD 20 evita)."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": -5,
+      "con": 6,
+      "int": null,
+      "sab": -4,
+      "car": -4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #193",
+    "paginaPdf": 47,
+    "nivel": 2
+  },
+  {
+    "nome": "Incubador",
+    "nd": "7",
+    "tipo": "Monstro Médio",
+    "pagina": 47,
+    "iniciativa": 14,
+    "percepcao": 11,
+    "sentidos": "faro, visão no escuro",
+    "defesa": 34,
+    "fort": 7,
+    "ref": 17,
+    "von": 17,
+    "defesas": "redução de dano 5/mágico",
+    "pv": 293,
+    "pvTexto": "293",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 9m (6q)",
+    "corpoACorpo": "Quatro ferrões +24 (1d8+6 mais veneno) e mordida +24 (1d10+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Inserir Larva",
+        "acao": "Padrão",
+        "texto": "O incubador perfura uma criatura viva indefesa adjacente com o ferrão em sua cauda. A vítima sofre 1d6+6 pontos de dano de perfuração e é infectada por uma larva de incubador (Fortitude CD 24 evita a infecção). Veja o quadro larvas de Incubador."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Visco paralisante (fica paralisada por 3 rodadas, Fortitude CD 24 reduz para lenta por 3 rodadas)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 5,
+      "con": 3,
+      "int": -1,
+      "sab": 2,
+      "car": 1
+    },
+    "pericias": "Atletismo +11, Furtividade +14",
+    "equipamento": "",
+    "tesouro": "1d4 doses de visco paralisante (CD 22 para extrair; cada dose equivale a uma dose de beladona)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #193",
+    "paginaPdf": 47,
+    "nivel": 2
+  },
+  {
+    "nome": "Lursh-Lyin Feral",
+    "nd": "3",
+    "tipo": "Monstro Médio",
+    "pagina": 48,
+    "iniciativa": 5,
+    "percepcao": 6,
+    "sentidos": "percepção às cegas (apenas dentro d’água), visão no escuro",
+    "defesa": 24,
+    "fort": 10,
+    "ref": 11,
+    "von": 6,
+    "defesas": "",
+    "pv": 26,
+    "pvTexto": "26",
+    "pm": 0,
+    "deslocamento": "Natação 15m (10q)",
+    "corpoACorpo": "Mordida +16 (2d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida (teste +18)."
+      },
+      {
+        "nome": "Frenesi Sangrento",
+        "acao": null,
+        "texto": "Sempre que causa dano com sua mordida, o lursh-lyin feral recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena."
+      },
+      {
+        "nome": "Língua Evisceradora",
+        "acao": "Livre",
+        "texto": "No início de cada um dos seus turnos, o lursh-lyin causa 4d6+6 pontos de dano de perfuração na criatura que estiver agarrando. Para cada resultado 6 nessa rolagem de dano, a vítima sofre uma penalidade cumulativa de –1 em testes até o fim da cena (esta penalidade é um efeito de metabolismo)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 2,
+      "con": 2,
+      "int": -4,
+      "sab": 1,
+      "car": -3
+    },
+    "pericias": "Atletismo +8, Furtividade +5 (+10 dentro d’água)",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #193",
+    "paginaPdf": 48,
+    "nivel": 2
+  },
+  {
+    "nome": "Lursh-Lyin Barão",
+    "nd": "5",
+    "tipo": "Monstro Médio",
+    "pagina": 48,
+    "iniciativa": 6,
+    "percepcao": 5,
+    "sentidos": "percepção às cegas (apenas dentro d’água), visão no escuro",
+    "defesa": 24,
+    "fort": 12,
+    "ref": 12,
+    "von": 10,
+    "defesas": "",
+    "pv": 156,
+    "pvTexto": "156",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 12m (8q)",
+    "corpoACorpo": "Mordida +17 (1d6+10) e duas garras +17 (1d4+10).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Frenesi Sangrento",
+        "acao": null,
+        "texto": "Sempre que causa dano com sua mordida, o lursh-lyin barão recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena."
+      },
+      {
+        "nome": "Mutação Rubra",
+        "acao": null,
+        "texto": "O lursh-lyin recebe o benefício de uma mutação, escolhida entre as seguintes. • Duas Cabeças Um ataque adicional de mordida e não pode ser flanqueado. • Escamas Reforçadas Sua Defesa se torna 28. • Quatro Braços Dois ataques adicionais de garra. • Vômito Cáustico (Movimento) O lursh-lyin regurgita um líquido cáustico em uma criatura adjacente, que sofre 4d4 pontos de dano de ácido, mais 2d4 pontos de dano de ácido na rodada seguinte (Reflexos CD 18 reduz o dano inicial e subsequente à metade). Recarga (acertar um ataque de mordida)."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 2,
+      "con": 2,
+      "int": 0,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Atletismo +10, Furtividade +6 (+11 dentro d’água)",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #193",
+    "paginaPdf": 48,
+    "nivel": 2
+  },
+  {
+    "nome": "Trilobita",
+    "nd": "1",
+    "tipo": "Monstro Pequeno",
+    "pagina": 49,
+    "iniciativa": 6,
+    "percepcao": 3,
+    "sentidos": "visão no escuro",
+    "defesa": 15,
+    "fort": 5,
+    "ref": 10,
+    "von": 1,
+    "defesas": "evasão",
+    "pv": 11,
+    "pvTexto": "11",
+    "pm": 0,
+    "deslocamento": "9m (6q), nadar 9m (6q)",
+    "corpoACorpo": "Mordida +11 (2d6+2 mais 2d4 ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aparição Paralisante",
+        "acao": null,
+        "texto": "Na primeira rodada de combate, cada criatura em alcance médio do trilobita deve fazer um teste de Vontade (CD 14). Se falhar, em seu primeiro turno a criatura só pode executar uma ação padrão ou de movimento (não ambas). Medo."
+      },
+      {
+        "nome": "Mordida Repulsiva",
+        "acao": null,
+        "texto": "Uma criatura atingida pela mordida do trilobita fica enjoada por 1 rodada."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": 2,
+      "con": 3,
+      "int": -5,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Sobrevivência +5",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #193",
+    "paginaPdf": 49,
+    "nivel": 2
+  },
+  {
+    "nome": "Enxame Trilobita",
+    "nd": "8",
+    "tipo": "Monstro Grande",
+    "pagina": 49,
+    "iniciativa": 12,
+    "percepcao": 9,
+    "sentidos": "visão no escuro",
+    "defesa": 32,
+    "fort": 15,
+    "ref": 20,
+    "von": 9,
+    "defesas": "evasão",
+    "pv": 71,
+    "pvTexto": "71",
+    "pm": 0,
+    "deslocamento": "9m (6q), nadar 9m (6q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Enxame",
+        "acao": null,
+        "texto": "6d6 perfuração mais 6d4 ácido."
+      },
+      {
+        "nome": "Aparição Paralisante",
+        "acao": null,
+        "texto": "Na primeira rodada de combate, cada criatura em alcance médio do enxame de trilobitas deve fazer um teste de Vontade (CD 26). Se falhar, em seu primeiro turno a criatura só pode executar uma ação padrão ou de movimento (não ambas). Medo."
+      },
+      {
+        "nome": "Mordida Repulsiva",
+        "acao": null,
+        "texto": "Uma criatura que sofra dano do enxame fica enjoada por 1 rodada."
+      },
+      {
+        "nome": "Pavor Insano",
+        "acao": null,
+        "texto": "Uma criatura que comece seu turno no espaço do enxame perde 2d4 PM e fica abalada (Vontade CD 26 evita e a criatura não pode mais ser afetada por esta habilidade até o fim da cena)."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 3,
+      "int": -5,
+      "sab": 1,
+      "car": 0
+    },
+    "pericias": "Sobrevivência +11",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #193",
+    "paginaPdf": 49,
+    "nivel": 2
+  },
+  {
+    "nome": "Nautilon",
+    "nd": "4",
+    "tipo": "Monstro Grande",
+    "pagina": 50,
+    "iniciativa": 5,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 24,
+    "fort": 14,
+    "ref": 7,
+    "von": 9,
+    "defesas": "",
+    "pv": 130,
+    "pvTexto": "130",
+    "pm": 0,
+    "deslocamento": "Natação 12m (8q), voo 12m (8q)",
+    "corpoACorpo": "Dois tentáculos +16 (2d6+5, alcance 4,5m).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Tentáculo (teste +20). O nautilon não ocupa um tentáculo enquanto agarra, mas só pode manter uma criatura agarrada por vez."
+      },
+      {
+        "nome": "Bicada Atroz",
+        "acao": "Livre",
+        "texto": "No início de cada um dos seus turnos, o nautilon causa 4d6+5 pontos de dano de corte na criatura que estiver agarrando."
+      },
+      {
+        "nome": "Onda Tentacular",
+        "acao": "Padrão",
+        "texto": "O nautilon projeta seus múltiplos tentáculos contra tudo que estiver à sua frente. Ele faz um único ataque de tentáculo e compara o resultado com a Defesa de cada inimigo em um cone de 4,5m. Então, ele faz uma rolagem de dano, com um bônus cumulativo de +2 para cada acerto, e aplica o resultado em cada inimigo atingido."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 0,
+      "con": 2,
+      "int": -4,
+      "sab": 2,
+      "car": -1
+    },
+    "pericias": "Atletismo +7",
+    "equipamento": "",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #193",
+    "paginaPdf": 50,
+    "nivel": 2
+  },
+  {
+    "nome": "Shirosaki Ichiro",
+    "nd": "10",
+    "tipo": "Morto-vivo (osteon) Médio",
+    "pagina": 55,
+    "iniciativa": 13,
+    "percepcao": 11,
+    "sentidos": "visão no escuro, redução de corte, frio e perfuração 5",
+    "defesa": 41,
+    "fort": 24,
+    "ref": 18,
+    "von": 11,
+    "defesas": "",
+    "pv": 550,
+    "pvTexto": "550",
+    "pm": 0,
+    "deslocamento": "12m",
+    "corpoACorpo": "Lua de Sangue x2 (1d8+12, 17/x3, mais 4d10 trevas) ou duas garras +27 (1d8+8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Kessen Tanjou Ryu Satsujinken Ougi - Akatsuki Yami",
+        "acao": "Livre",
+        "texto": "Quando faz um acerto crítico com Lua de Sangue, Shirosaki dispara uma onda de energia em formato de lua contra um alvo em alcance curto. Essa onda funciona como um ataque com Lua de Sangue."
+      },
+      {
+        "nome": "Kessen Tanjou Ryu Satsujinken - Shingetsu",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, Shirosaki pode fazer um ataque com Lua de Sangue contra uma criatura que se aproxime a 1,5m dele ou contra uma criatura adjacente que se afaste dele. Ele não pode usar esta habilidade se o seu deslocamento estiver reduzido por qualquer motivo."
+      },
+      {
+        "nome": "Kessen Tanjou Ryu Satsujinken - Gesshoku",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando Shirosaki sofre dano, ele pode se mover para qualquer lugar dentro do seu alcance curto. Ele não pode usar essa habilidade se tiver o deslocamento reduzido de qualquer forma ou se não estiver portando Lua de Sangue."
+      },
+      {
+        "nome": "Kessen Tanjou Ryu Satsujinken - Mikazuki",
+        "acao": "Padrão",
+        "texto": "Shirosaki faz um ataque com Lua de Sangue contra uma criatura em alcance curto. Se ele acertar, a criatura é puxada até 1,5m dele (Reflexos CD 28 evita)."
+      },
+      {
+        "nome": "Kessen Tanjou Ryu Satsujinken - Mangetsu",
+        "acao": "Padrão",
+        "texto": "Shirosaki segura Lua Vermelha pelas faixas que envolvem seu cabo e roda a espada em um grande arco; qualquer criatura em alcance curto sofre 1d8 pontos de dano de corte e 2d10 de trevas. (Reflexos CD 28 evita) Shirosaki continua girando a espada, causando dano em todos que encerrem seus turnos dentro de seu alcance curto, parando apenas se for atordoado, derrubado ou desarmado."
+      },
+      {
+        "nome": "Espada do Ressentimento",
+        "acao": null,
+        "texto": "Caso não esteja empunhando Lua de Sangue, Shirosaki sofre -15 na Defesa."
+      }
+    ],
+    "atributos": {
+      "for": 8,
+      "des": 4,
+      "con": 8,
+      "int": 2,
+      "sab": 2,
+      "car": 2
+    },
+    "pericias": "Acrobacia +13, Ofício (armeiro) +30",
+    "equipamento": "",
+    "tesouro": "Lua de Sangue",
+    "avisos": [
+      "conferir habilidades"
+    ],
+    "fonte": "Dragão Brasil #193",
+    "paginaPdf": 55,
+    "nivel": 2
+  }
+]

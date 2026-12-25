@@ -1,0 +1,631 @@
+[
+  {
+    "nome": "Mestre Mercador",
+    "nd": "5",
+    "tipo": "Humano 14, Médio",
+    "pagina": 3,
+    "iniciativa": 14,
+    "percepcao": 13,
+    "sentidos": "",
+    "defesa": 20,
+    "fort": 10,
+    "ref": 14,
+    "von": 13,
+    "defesas": "",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +8 (1d4, 19).",
+    "aDistancia": "Besta pesada +18 (3d6+4, 18).",
+    "habilidades": [
+      {
+        "nome": "Duro de Enrolar",
+        "acao": null,
+        "texto": "O mestre mercador recebe +5 em Vontade contra barganha."
+      },
+      {
+        "nome": "Estoque de Poções",
+        "acao": "Padrão",
+        "texto": "O mestre mercador saca e usa uma poção de suas vestes. A seguir estão as poções que ele normalmente carrega. Granada de Bola de Fogo: causa 10d6 pontos de dano de fogo num raio de 6m (Ref CD 21 reduz à metade). Poção de Invisibilidade: fica invisível por uma cena. O efeito termina se o mercador faz uma ação hostil. Poção de Visão Mística: detecta todas as auras mágicas em alcance médio e enxerga criaturas e objetos invisíveis."
+      },
+      {
+        "nome": "Pernas pra que te Quero",
+        "acao": null,
+        "texto": "O mestre mercador está acostumado a correr de bandidos para salvar sua pele e mercadorias. Sempre que se move na direção oposta de seus adversários, seu deslocamento aumenta para 15m."
+      }
+    ],
+    "atributos": {
+      "for": 10,
+      "des": 13,
+      "con": 16,
+      "int": 18,
+      "sab": 14,
+      "car": 17
+    },
+    "pericias": "Adestramento +14, Conhecimento +15, Diplomacia +14, Intuição +13, Ofício (mercador) +15",
+    "equipamento": "Adaga, besta pesada certeira e precisa, couro batido ajustado e reforçado, virotes de adamante x10",
+    "tesouro": "Dobro",
+    "avisos": [],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 4,
+    "nivel": 3
+  },
+  {
+    "nome": "Saqueador",
+    "nd": "1",
+    "tipo": "Humano 5, Médio",
+    "pagina": 4,
+    "iniciativa": 5,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 15,
+    "fort": 6,
+    "ref": 3,
+    "von": 1,
+    "defesas": "",
+    "pv": 20,
+    "pvTexto": "20",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Machado de guerra +8 (1d12+9, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Sadismo",
+        "acao": null,
+        "texto": "Se uma criatura em alcance curto for reduzida a 0 PV ou menos, o saqueador recebe +2 em testes de ataque até o fim do seu próximo turno. Esta habilidade se ativa mesmo que a criatura seja aliada do saqueador!"
+      }
+    ],
+    "atributos": {
+      "for": 19,
+      "des": 12,
+      "con": 14,
+      "int": 9,
+      "sab": 9,
+      "car": 7
+    },
+    "pericias": "",
+    "equipamento": "Brunea, machado de guerra",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 5,
+    "nivel": 3
+  },
+  {
+    "nome": "Escravagista",
+    "nd": "2",
+    "tipo": "Minotauro 8, Médio",
+    "pagina": 5,
+    "iniciativa": 9,
+    "percepcao": 8,
+    "sentidos": "faro",
+    "defesa": 17,
+    "fort": 11,
+    "ref": 5,
+    "von": 4,
+    "defesas": "",
+    "pv": 40,
+    "pvTexto": "40",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Tridente +13 (1d8+5) e chifres +13 (1d6+5).",
+    "aDistancia": "Rede +9 (enredar).",
+    "habilidades": [
+      {
+        "nome": "Algemar",
+        "acao": "Completa",
+        "texto": "O escravagista tenta algemar uma criatura adjacente. Para ser alvo desta habilidade, a criatura deve ser Grande ou menor e estar enredada, agarrada ou imóvel. O escravagista e a vítima fazem um teste de manobra. Se o escravagista vencer, algema a criatura, que fica sem poder usar ambas as mãos até se soltar das algemas (veja “algemas”, em Tormenta20, p. 150)."
+      },
+      {
+        "nome": "Enredar",
+        "acao": null,
+        "texto": "Se acertar a rede em uma criatura Grande ou menor, ela fica enredada (veja “rede”, em Tormenta20, p. 146)."
+      },
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o escravagista fica abalado."
+      },
+      {
+        "nome": "Valentão",
+        "acao": null,
+        "texto": "O escravagista recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, enredados, flanqueados ou indefesos."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 12,
+      "con": 16,
+      "int": 8,
+      "sab": 10,
+      "car": 10
+    },
+    "pericias": "Intimidação +8",
+    "equipamento": "Algemas, escudo leve, gibão de peles, rede, tridente",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 6,
+    "nivel": 3
+  },
+  {
+    "nome": "Besteiro Veterano",
+    "nd": "1",
+    "tipo": "Humano 6, Médio",
+    "pagina": 8,
+    "iniciativa": 6,
+    "percepcao": 6,
+    "sentidos": "",
+    "defesa": 18,
+    "fort": 6,
+    "ref": 6,
+    "von": 4,
+    "defesas": "",
+    "pv": 18,
+    "pvTexto": "18",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada longa +5 (1d8, 19).",
+    "aDistancia": "Besta pesada +10 (1d12+5, 19).",
+    "habilidades": [
+      {
+        "nome": "Besteiro Treinado",
+        "acao": null,
+        "texto": "O besteiro pode fazer ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade padrão de –5 no teste de ataque. Além disso, pode recarregar sua besta pesada como uma ação de movimento."
+      }
+    ],
+    "atributos": {
+      "for": 11,
+      "des": 16,
+      "con": 13,
+      "int": 10,
+      "sab": 12,
+      "car": 9
+    },
+    "pericias": "",
+    "equipamento": "Besta pesada, couraça, espada longa, virotes x10",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 9,
+    "nivel": 3
+  },
+  {
+    "nome": "Milícia de Valkaria",
+    "nd": "2",
+    "tipo": "Humano 6, Médio",
+    "pagina": 8,
+    "iniciativa": 6,
+    "percepcao": 8,
+    "sentidos": "",
+    "defesa": 19,
+    "fort": 6,
+    "ref": 4,
+    "von": 4,
+    "defesas": "",
+    "pv": 18,
+    "pvTexto": "18",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Espada longa +10 (1d8+3, 19)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Guardião Urbano",
+        "acao": null,
+        "texto": "Acostumada a lidar com o caos da grande cidade, a milícia de Valkaria recebe +2 em testes de ataque, Atletismo, Intuição e Percepção em ambientes urbanos (já contabilizados)."
+      },
+      {
+        "nome": "Manter a Ordem",
+        "acao": null,
+        "texto": "Treinada para neutralizar malfeitores sem violência, a milícia de Valkaria recebe +2 para agarrar, derrubar ou desarmar."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 12,
+      "con": 13,
+      "int": 10,
+      "sab": 12,
+      "car": 10
+    },
+    "pericias": "Atletismo +10, Intuição +8",
+    "equipamento": "Algemas, apito, cota de malha, espada longa, escudo leve, lampião",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 9,
+    "nivel": 3
+  },
+  {
+    "nome": "Cavaleiro da Luz",
+    "nd": "5",
+    "tipo": "Humano 13, Médio",
+    "pagina": 11,
+    "iniciativa": 10,
+    "percepcao": 7,
+    "sentidos": "",
+    "defesa": 29,
+    "fort": 15,
+    "ref": 8,
+    "von": 13,
+    "defesas": "",
+    "pv": 65,
+    "pvTexto": "65",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Espada bastarda +18 (1d10+9, 19) ou lança montada em investida +18 (1d8+9 mais 4d8, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Ataque Subjugante",
+        "acao": null,
+        "texto": "O poderio e a tradição da Ordem da Luz são materializados na espada do cavaleiro. Quando ele acerta um ataque corpo a corpo em uma criatura, ela deve fazer um teste de Vontade (CD 19). Se falhar, ficará atordoada por uma rodada."
+      },
+      {
+        "nome": "Carga de Cavalaria",
+        "acao": null,
+        "texto": "Quando faz uma investida montada, o cavaleiro da Luz causa +2d8 pontos de dano (já contabilizado) e pode continuar se movendo depois do ataque."
+      },
+      {
+        "nome": "Montaria Especial",
+        "acao": null,
+        "texto": "O cavaleiro da Luz possui um corcel especialmente treinado, que funciona como um aliado cavalo veterano (veja Tormenta20, página 248; já contabilizado)."
+      }
+    ],
+    "atributos": {
+      "for": 18,
+      "des": 10,
+      "con": 17,
+      "int": 11,
+      "sab": 13,
+      "car": 16
+    },
+    "pericias": "Cavalgar +10, Diplomacia +13, Guerra +10, Nobreza +10",
+    "equipamento": "Armadura completa reforçada e polida, escudo pesado, espada bastarda pungente, lança montada",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 12,
+    "nivel": 3
+  },
+  {
+    "nome": "Cavaleiro da Luz, veterano",
+    "nd": "9",
+    "tipo": "Humano 18, Médio",
+    "pagina": 11,
+    "iniciativa": 15,
+    "percepcao": 11,
+    "sentidos": "",
+    "defesa": 38,
+    "fort": 25,
+    "ref": 14,
+    "von": 22,
+    "defesas": "resistência a dano 5",
+    "pv": 176,
+    "pvTexto": "176",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Lâmina da luz x2 +22 (1d10+12, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Alcunha",
+        "acao": "Movimento",
+        "texto": "Muitos cavaleiros da Luz veteranos são conhecidos por uma alcunha ou apelido — como “o Jovem Ciclone”, “o Cavaleiro da Nuvem Negra” ou “o Paquiderme Galante”. Esses cavaleiros se orgulham de suas alcunhas e podem usá-las para assustar ou impressionar os outros. Uma vez por cena, o cavaleiro da Luz veterano declara seu nome e alcunha, gerando o efeito da magia Amedrontar ou Hipnotismo, à escolha dele, em alvos de qualquer ND e em alcance curto (Von CD 23)."
+      },
+      {
+        "nome": "Armadura da Integridade",
+        "acao": null,
+        "texto": "O cavaleiro da Luz veterano soma seu bônus de Carisma em Defesa (já contabilizado)."
+      },
+      {
+        "nome": "Ataque Subjugante",
+        "acao": null,
+        "texto": "O poderio e a tradição da Ordem da Luz são materializados na espada do cavaleiro. Quando ele acerta um ataque corpo a corpo em uma criatura, ela deve fazer um teste de Vontade (CD 23). Se falhar, ficará atordoada por uma rodada."
+      },
+      {
+        "nome": "Carga de Cavalaria",
+        "acao": null,
+        "texto": "Quando faz uma investida montada, o cavaleiro da Luz veterano causa +2d8 pontos de dano e pode continuar se movendo depois do ataque."
+      },
+      {
+        "nome": "Elite",
+        "acao": null,
+        "texto": "O cavaleiro da Luz veterano recebe +50 PV (já contabilizado)."
+      },
+      {
+        "nome": "Montaria Especial",
+        "acao": null,
+        "texto": "O cavaleiro da Luz veterano possui um corcel especialmente treinado, que funciona como um aliado cavalo veterano (veja Tormenta20, página 246; já contabilizado)."
+      }
+    ],
+    "atributos": {
+      "for": 20,
+      "des": 10,
+      "con": 20,
+      "int": 11,
+      "sab": 14,
+      "car": 18
+    },
+    "pericias": "Cavalgar +15, Diplomacia +21, Guerra +15, Nobreza +15",
+    "equipamento": "armadura completa reforçada guardiã, escudo pesado reforçado, lâmina da luz, túnica da Ordem da Luz (+2 em Diplomacia)",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 12,
+    "nivel": 3
+  },
+  {
+    "nome": "Cão de Guarda",
+    "nd": "1/3",
+    "tipo": "Animal 2, Médio",
+    "pagina": 12,
+    "iniciativa": 3,
+    "percepcao": 6,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 14,
+    "fort": 5,
+    "ref": 5,
+    "von": 2,
+    "defesas": "",
+    "pv": 12,
+    "pvTexto": "12",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +5 (1d6+2).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Se o cão de guarda acerta um ataque de mordida, pode fazer a manobra derrubar (bônus +5)."
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 15,
+      "con": 15,
+      "int": 2,
+      "sab": 12,
+      "car": 6
+    },
+    "pericias": "Sobrevivência +6",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 13,
+    "nivel": 3
+  },
+  {
+    "nome": "Urso",
+    "nd": "3",
+    "tipo": "Animal 8, Grande",
+    "pagina": 13,
+    "iniciativa": 5,
+    "percepcao": 9,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 15,
+    "fort": 13,
+    "ref": 9,
+    "von": 5,
+    "defesas": "",
+    "pv": 72,
+    "pvTexto": "72",
+    "pm": 0,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Mordida +16 (1d8+8) e 2 garras +16 (1d6+8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se o urso acerta um ataque de garra, pode fazer a manobra agarrar como ação livre (bônus +18)."
+      }
+    ],
+    "atributos": {
+      "for": 27,
+      "des": 13,
+      "con": 21,
+      "int": 2,
+      "sab": 12,
+      "car": 6
+    },
+    "pericias": "Atletismo +16",
+    "equipamento": "",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 14,
+    "nivel": 3
+  },
+  {
+    "nome": "Barba Branca",
+    "nd": "10",
+    "tipo": "Humanoide (raça desconhecida) 18, Médio",
+    "pagina": 14,
+    "iniciativa": 20,
+    "percepcao": 17,
+    "sentidos": "",
+    "defesa": 31,
+    "fort": 21,
+    "ref": 22,
+    "von": 17,
+    "defesas": "",
+    "pv": 180,
+    "pvTexto": "180",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada bastarda x2 +31 (1d12+26, 18).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Bloqueio Brutal",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é atingido por um ataque, Barba Branca pode fazer uma rolagem de dano e subtrair o resultado desta rolagem do dano causado pelo ataque."
+      },
+      {
+        "nome": "Coronel de Yuden",
+        "acao": null,
+        "texto": "Barba Branca é um militar de carreira, tendo galgado posições na hierarquia do Exército com uma Nação até chegar ao posto de coronel. Ele recebe +54 PV, +8 em Defesa, testes de ataque e rolagens de dano e, quando usa a ação atacar, pode fazer um ataque adicional (já contabilizado)."
+      },
+      {
+        "nome": "Voz de Comando",
+        "acao": "Movimento",
+        "texto": "Barba Branca grita ordens que fazem seus subordinados darem tudo de si — ao mesmo tempo que fazem seus inimigos hesitarem. Esta habilidade afeta todas as criaturas em alcance médio. Aliados de Barba Branca recebem +2 em testes de perícia e rolagens de dano até o fim da cena. Já os inimigos ficam pasmos por uma rodada (Von CD 22 anula; um inimigo só pode ser afetado por esta habilidade uma vez por dia)."
+      }
+    ],
+    "atributos": {
+      "for": 22,
+      "des": 21,
+      "con": 19,
+      "int": 15,
+      "sab": 14,
+      "car": 16
+    },
+    "pericias": "Atletismo +21, Cavalgar +20, Diplomacia +18, Guerra +17, Intimidação +18, Nobreza +17",
+    "equipamento": "Couraça ajustada, polida e reforçada, espada bastarda precisa e pungente",
+    "tesouro": "",
+    "avisos": [],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 15,
+    "nivel": 3
+  },
+  {
+    "nome": "Gwen",
+    "nd": "19",
+    "tipo": "",
+    "pagina": 15,
+    "iniciativa": 20,
+    "percepcao": 25,
+    "sentidos": "visão na penumbra",
+    "defesa": 46,
+    "fort": 25,
+    "ref": 21,
+    "von": 30,
+    "defesas": "imune a atordoamento, doenças, paralisia, petrificação, metamorfose e venenos, resistência a dano 20 Sobre as Fichas dos NPCs Os NPCs desta seção não usam as regras de personagens — não possuem níveis de classe, nem benefícios de origem. Embora você possa fazer seus NPCs usando as regras de personagens, escolhemos não fazer isso para manter as fichas mais simples e práticas para o mestre. Como dito na Introdução deste livro, o mestre precisa lidar com diversos fatores durante o jogo. Se cada ficha de NPC tivesse uma dúzia de habilidades, seria muito difícil usá-las. Assim, as fichas foram feitas com poucas habilidades (normalmente, três), mas que representam bem o que o NPC em questão faz nas histórias. Isso permite que o mestre use as fichas sem precisar gastar tempo estudando-as previamente. Muitas fichas possuem habilidades que fornecem bônus numéricos elevados, como a habilidade “Coronel de Yuden”, de Barba Branca, ou “Campeã da Liberdade”, de Gwen. Essas habilidades são uma simplificação de poderes aos quais os NPCs teriam acesso se possuíssem níveis de classe (como o Ataque Especial de um guerreiro, por exemplo).",
+    "pv": 160,
+    "pvTexto": "160",
+    "pm": 187,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Cajado de batalha x3 +26 (1d8+12 mais 1d8).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura Libertadora",
+        "acao": "Movimento",
+        "texto": "Aliados em alcance curto de Gwen são libertados de quaisquer condições de medo, paralisia ou petrificação que os estejam afetando."
+      },
+      {
+        "nome": "Campeã da Liberdade",
+        "acao": null,
+        "texto": "Antes de sua ascensão, a busca de Gwen por conhecimento a levou a enfrentar inúmeros perigos, o que aprimorou suas habilidades de clériga e combatente. Ela recebe +40 PV, +120 PM, +5 em Defesa, testes de ataque, rolagens de dano e CD das suas magias e habilidades e, quando usa a ação atacar, pode fazer um ataque adicional (já contabilizados)."
+      },
+      {
+        "nome": "Canalizar Energia Positiva",
+        "acao": "Padrão, 1 PM+",
+        "texto": "Gwen libera uma onda de energia positiva que afeta todas as criaturas em alcance curto, curando 1d6 pontos de dano em criaturas vivas a escolha de Gwen e causando 1d6 pontos de dano de luz em mortos-vivos. Uma criatura que sofra dano tem direito a um teste de Vontade (CD 30) para reduzi-lo à metade. Para cada 2 PM extras que Gwen gastar, o efeito aumenta em +1d6."
+      },
+      {
+        "nome": "Prece de Combate",
+        "acao": "Livre, 2 PM",
+        "texto": "Quando lança uma magia divina com tempo de conjuração de uma ação padrão em si própria, Gwen pode usar esta habilidade para lançá-la como uma ação de movimento. Marcelo Antonio Pereira Marcolino marceloapmarcolino@bol.com.br Guia de NPCs A Revolta da Lavoura Pouco antes da queda do Império de Tauron, um grupo de escravos lavradores se revoltou contra seus senhores. Historicamente, o episódio ficou conhecido como Revolta da Lavoura. Porém, entre si, os revoltosos chamavam-se Força de Libertação de Tapista. Eram liderados por Domitius, um minotauro escravizado por seus próprios conterrâneos. Organizavam-se como sociedade secreta e, sem muito planejamento, foram buscando novos aliados. Porém, esses aliados eram muito diferentes entre si, e rixas logo surgiram. Escravos que trabalhavam nas lavouras queriam a liberdade. Escravos que trabalhavam dentro das casas senhoris também queriam a liberdade, mas sem abrir mão de seus privilégios. Trabalhadores braçais livres queriam que os escravos fossem embora, para desocupar vagas de emprego. Guerrilhas mercenárias queriam ouro. Piratas mercenários queriam ouro e mulheres. Missionários de diversos deuses tinham objetivos conflitantes. Alguns dos rebeldes queriam ir embora de Tapista, outros queriam conquistar suas próprias terras dentro do reino e possuir seus próprios escravos. Gwen foi um dos membros da Força, atuando como conselheira de Domitius. Alguns senhores de escravos ofereceram ouro e terras em troca de sua rendição, mas ele era valente, honesto e incorruptível. Contudo, era também ingênuo. Por fim, a Força foi traída por um de seus aliados e esmagada pelas legiões do império. Gwen sobreviveu por pouco. Domitius foi esquartejado, seus restos mortais espalhados por Tapista para servir de exemplo. Porém, Gwen teve uma surpresa quando viu o companheiro exposto. Não era o couro duro e peludo de seu antigo líder, nem seus cascos de minotauro. Era um corpo de humano. Vitoriosos, os líderes do Império de Tauron haviam reescrito a história, para atribuir a revolta contra o sistema táurico a um membro de outra raça. Até hoje o paradeiro dos restos mortais de Domitius é desconhecido."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Arma Mágica, Curar Ferimentos, Escudo da Fé, Orientação; 2º — Dissipar Magia, Globo da Verdade de Gwen, Preparação de Batalha; 3º — Pele de Pedra, Potência Divina; 4º — Círculo da Restauração, Visão da Verdade; 5º — Aura Divina, Invulnerabilidade, Palavra Primordial. CD 32."
+      }
+    ],
+    "atributos": {
+      "for": 16,
+      "des": 18,
+      "con": 14,
+      "int": 20,
+      "sab": 25,
+      "car": 20
+    },
+    "pericias": "Conhecimento +21, Cura +23, Misticismo +23, Ofício (escriba) +21, Ofício (professora) +21, Religião +23",
+    "equipamento": "Cajado de batalha formidável piedoso, meia armadura delicada guardiã de mitral, organizador de pergaminhos (Gwen conta com até dez pergaminhos mágicos que pode sacar como ação livre). Nova Arma: Cajado de Batalha Um cajado de madeira forte, reforçado com chapas de metal nas pontas. É uma arma discreta, usada por andarilhos que não querem levantar suspeitas ou parecer ameaçadores. O cajado de batalha é uma arma dupla. Arma Marcial de Duas Mãos • T$ 10 • Dano 1d8/1d8 • Crítico x2 • 4kg • Impacto Nova Magia: Preparação de Batalha Universal 2 (Convocação) Execução: padrão; Alcance: toque; Alvo: até dois itens que você possua, entre armas, armaduras e escudos; Duração: permanente até ser descarregada; Custo Adicional: penalidade de 1 PM. Essa magia é muito utilizada por clérigos e bardos que não precisam (ou não podem) estar sempre com suas armas ou armaduras. A magia é lançada sobre até dois itens que você possua. A partir daí, em qualquer momento, você pode usar uma ação completa para convocar os itens, que aparecem sobre seu corpo e em suas mãos. O efeito é espalhafatoso, sendo praticamente impossível utilizá-lo sem chamar atenção. A magia funciona independentemente da distância dos itens, contanto que estejam no mesmo plano, mas termina se você perder a posse deles. +1 PM: aumenta o número de alvos em dois e o custo adicional em 1 PM. Novo Poder Concedido: Liberdade Irrestrita | Gwen Quando faz um teste para evitar condições de medo, paralisia e petrificação, você pode rolar esse teste novamente. Isso inclui testes de manobra contra agarrar, testes de resistência contra magias como Imobilizar etc. Se ainda assim falhar, no início de seus próximos turnos pode rolar novamente, até se libertar. Cada tentativa recebe um bônus cumulativo de +1",
+    "tesouro": "",
+    "avisos": [
+      "sem linha de tipo"
+    ],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 16,
+    "nivel": 3
+  },
+  {
+    "nome": "Vanessa",
+    "nd": "19",
+    "tipo": "",
+    "pagina": 22,
+    "iniciativa": 20,
+    "percepcao": 22,
+    "sentidos": "",
+    "defesa": 38,
+    "fort": 27,
+    "ref": 16,
+    "von": 24,
+    "defesas": "imune a efeitos de medo, resistência a dano 5, 50% de chance de ignorar o dano extra de acertos críticos e ataques furtivos",
+    "pv": 260,
+    "pvTexto": "260",
+    "pm": 86,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Maça de guerra x2 +32 (3d6+21, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Comandar o Medo",
+        "acao": "Movimento",
+        "texto": "Vanessa faz um teste de Intimidação oposto pela Vontade de todas as criaturas a escolha dela em alcance médio. Criaturas que falhem Guia de NPCs Marcelo Antonio Pereira Marcolino marceloapmarcolino@bol.com.br ficam abaladas e alquebradas pelo resto da cena. Uma criatura que passe sofre estas condições por uma roda da. Esta habilidade não pode afetar uma mesma criatura mais de uma vez no mesmo dia."
+      },
+      {
+        "nome": "Conjurar Arma",
+        "acao": "Livre, 1 PM",
+        "texto": "Vanessa invoca uma arma corpo a corpo ou de arremesso com a qual seja profi ciente. A arma surge na mão dela, recebe um bônus de +1 em testes de ataque e rolagens de dano e dura pela cena. Ela não pode criar armas de disparo, mas pode criar 20 projéteis (flechas, virotes etc.)."
+      },
+      {
+        "nome": "Sangue de Ferro",
+        "acao": "Livre, 2 PM",
+        "texto": "Vanessa recebe +2 em ro lagens de dano e resistência a dano 5 até o fim da cena."
+      },
+      {
+        "nome": "Passado Heroico",
+        "acao": null,
+        "texto": "Vanessa abriu mão de seu futuro, mas não antes de trilhar um passado de feitos memoráveis, que a tornaram uma clériga da guerra formidável. Ela recebe +40 PV, +66 PM, +5 em Defesa, Intimidação, testes de ataque, rolagens de dano e CD das suas magias e, quando usa a ação atacar, pode fazer um ataque adicio nal (já contabilizados)."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Curar Ferimentos, Escudo da Fé, Orientação; 2º — Dissipar Magia, Soco de Arsenal; 3º — Coluna de Chamas, Pele de Pedra, Potência Divina; 4º — Libertação;"
+      },
+      {
+        "nome": "NPCs Genéricos, Animais e Lendas de Arton por Nível de Desafio Criatura Grupo",
+        "acao": null,
+        "texto": "Camponês Povo Bandido Crime Menestrel Povo Mercador Povo Acólito Templo Cão de guarda Animais Falcão Animais Guarda de cidade Lei Capanga Crime Charlatão Crime Javali Animais Matuto Povo Punguista Crime Sábio Povo Trobo Animais Besteiro veterano Lei Cavalo de guerra Animais Chefe bandido Crime Cortesão Corte Ferreiro Povo Pirata Crime Saqueador Crime Sargento da guarda Lei Taverneiro Povo Crocodilo Animais Escravagista Crime Marcelo Antonio Pereira Marcolino marceloapmarcolino@bol.com.br ND 1/6 1/4 1/4 1/4 1/3 1/3 1/3 1/3 1/2 1/2 1/2 1/2 1/2 1/2 1/2 5º — Aura Divina, Invulnerabilidade. CD 31."
+      }
+    ],
+    "atributos": {
+      "for": 24,
+      "des": 19,
+      "con": 29,
+      "int": 14,
+      "sab": 22,
+      "car": 13
+    },
+    "pericias": "Diplomacia +17, Guerra +18, Intimidação +22, Misticismo +18, Religião +22",
+    "equipamento": "Armadura completa de adamante delicada fortificada guardiã, escudo leve reforçado, maça de guerra pungente de adamante magnífica trovejante veloz, símbolo sagrado. Nova Arma: Maça de Guerra Uma versão mais perigosa da maça comum, com uma cabeça formada por grandes placas de metal. O peso da maça de guerra torna seu golpe poderoso, mas desajeitado, impondo –2 em testes de ataque. Uma maça de guerra é muito pesada e desbalanceada para ser usada sem treinamento especial, por isso é uma arma exótica. Arma Exótica de Uma Mão • T$ 25 • Dano 1d12 • Crítico x3 • 6kg • Impacto Criatura Grupo ND Leão Animais Milícia de Valkaria Lei Sacerdote Templo Assassino Crime Guarda palaciano Lei Urso Animais Milícia arcana Lei Cavaleiro da Luz Corte Mestre mercador Povo Capitão da guarda Lei Golem guardião Lei Barão Corte Capitão pirata Crime Val Lenda Alto sacerdote Templo Guarda-costas real Corte Cavaleiro da Luz, veterano Corte Mestre assassino Crime Mago da corte Corte Coronel Barba Branca Lenda Klunc, o Bárbaro Lenda Lady Shivara Lenda Maryx Corta-Sangue Lenda Gwendolynn Libertadora Lenda Vanessa Drake Lenda Lisandra de Galrasia Lenda Guia de NPCs",
+    "tesouro": "",
+    "avisos": [
+      "sem linha de tipo",
+      "conferir habilidades"
+    ],
+    "fonte": "T20 - Guia de NPCs (1ª versão)",
+    "paginaPdf": 23,
+    "nivel": 3
+  }
+]

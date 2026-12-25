@@ -1,0 +1,202 @@
+[
+  {
+    "nome": "Escamas Vivas Inexperiente",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 71,
+    "iniciativa": null,
+    "percepcao": null,
+    "sentidos": "",
+    "defesa": 13,
+    "fort": 3,
+    "ref": 0,
+    "von": 5,
+    "defesas": "",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Lança x2 +9 (1d6+2).",
+    "aDistancia": "Lança +9 (1d6+2).",
+    "habilidades": [
+      {
+        "nome": "Sopro de Dragão",
+        "acao": "Padrão",
+        "texto": "Criaturas em um cone de 6m sofrem 2d6 pontos de dano de fogo, e ficam em chamas (Ref CD 13 reduz à metade e evita a condição). Recarga (um outro escama viva ser reduzido a 0 PV)."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 2,
+      "con": 1,
+      "int": 0,
+      "sab": 0,
+      "car": 2
+    },
+    "pericias": "",
+    "equipamento": "Lança cruel, armadura de couro",
+    "tesouro": "Padrão",
+    "avisos": [
+      "sem Iniciativa"
+    ],
+    "fonte": "Dragão Brasil #212",
+    "paginaPdf": 71,
+    "nivel": 2
+  },
+  {
+    "nome": "Dracofera da Água",
+    "nd": "2",
+    "tipo": "Monstro Grande",
+    "pagina": 71,
+    "iniciativa": 5,
+    "percepcao": 4,
+    "sentidos": "visão no escuro",
+    "defesa": 19,
+    "fort": 11,
+    "ref": 7,
+    "von": 4,
+    "defesas": "imunidade a frio, redução de dano 5, vulnerabilidade a fogo",
+    "pv": 70,
+    "pvTexto": "70",
+    "pm": 0,
+    "deslocamento": "12m (8q), natação 12m (8q)",
+    "corpoACorpo": "Mordida +12 (3d6+8, x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida (teste +17)."
+      },
+      {
+        "nome": "Sopro",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em uma linha de 6m sofrem 2d8 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 16 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao dano total do sopro. Recarga (movimento)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 5,
+      "int": -4,
+      "sab": 1,
+      "car": -4
+    },
+    "pericias": "Atletismo +10",
+    "equipamento": "",
+    "tesouro": "1 dose de éter elemental (frio) (CD 17 para extrair). Aplicar em uma arma corpo a corpo ou 20 munições é uma ação padrão e faz o item causar +1d4 pontos de dano de frio até o fim da cena",
+    "avisos": [],
+    "fonte": "Dragão Brasil #212",
+    "paginaPdf": 71,
+    "nivel": 2
+  },
+  {
+    "nome": "Quintus",
+    "nd": "2",
+    "tipo": "Humanoide (minotauro) Médio",
+    "pagina": 71,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "faro",
+    "defesa": 20,
+    "fort": 13,
+    "ref": 2,
+    "von": 7,
+    "defesas": "",
+    "pv": 60,
+    "pvTexto": "60",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Gládio +12 (1d6+5, 19/x3, corte) e chifres +12 (1d6+5).",
+    "aDistancia": "Lança +9 (1d6+5).",
+    "habilidades": [
+      {
+        "nome": "Golpe Esmagador",
+        "acao": "Livre",
+        "texto": "Quando Quintus acerta um ataque de chifres, pode usar a manobra derrubar (teste +17)."
+      },
+      {
+        "nome": "Ignorar os Covardes",
+        "acao": null,
+        "texto": "Quintus sofre metade do dano de ataques e efeitos de criaturas abaladas ou apavoradas."
+      },
+      {
+        "nome": "Medo de Altura",
+        "acao": null,
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), Quintus fica abalado."
+      },
+      {
+        "nome": "Prontidão",
+        "acao": "Reação",
+        "texto": "Sempre que um inimigo entra ou sai por conta própria do alcance pessoal de Quintus, o minotauro pode fazer um ataque adicional contra essa criatura. Se acertar, além de causar dano, deixa o alvo imóvel até o início de seu próximo turno."
+      }
+    ],
+    "atributos": {
+      "for": 4,
+      "des": 0,
+      "con": 3,
+      "int": 1,
+      "sab": -1,
+      "car": 0
+    },
+    "pericias": "Atletismo +8, Intimidação +5",
+    "equipamento": "Escudo pesado, gládio, lança, loriga segmentada",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #212",
+    "paginaPdf": 71,
+    "nivel": 2
+  },
+  {
+    "nome": "Lobo Ocular",
+    "nd": "1",
+    "tipo": "Monstro Médio (lacaio)",
+    "pagina": 78,
+    "iniciativa": 5,
+    "percepcao": 11,
+    "sentidos": "faro, visão na penumbra",
+    "defesa": 14,
+    "fort": 6,
+    "ref": 3,
+    "von": 1,
+    "defesas": "não pode ser flanqueado",
+    "pv": 14,
+    "pvTexto": "14",
+    "pm": 0,
+    "deslocamento": "15m (10q)",
+    "corpoACorpo": "Mordida +7 (1d6+5).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Derrubar",
+        "acao": "Livre",
+        "texto": "Se o lobo ocular acerta um ataque de mordida, pode fazer a manobra derrubar (teste +7)."
+      },
+      {
+        "nome": "Raio Ocular",
+        "acao": null,
+        "texto": "O lobo ocular causa 2d8 pontos de dano de eletricidade em todas as criaturas em uma linha de 15m (Reflexos CD 15 reduz à metade)."
+      },
+      {
+        "nome": "Táticas de Alcateia",
+        "acao": null,
+        "texto": "Quando flanqueia um inimigo, o lobo ocular recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano)."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 3,
+      "con": 3,
+      "int": -4,
+      "sab": 2,
+      "car": -2
+    },
+    "pericias": "Sobrevivência +6",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #212",
+    "paginaPdf": 78,
+    "nivel": 2
+  }
+]

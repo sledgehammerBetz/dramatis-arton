@@ -1,0 +1,409 @@
+[
+  {
+    "nome": "Cogumelo Andante -",
+    "nd": "1/2",
+    "tipo": "Monstro Pequeno",
+    "pagina": 20,
+    "iniciativa": 2,
+    "percepcao": 7,
+    "sentidos": "visão no escuro",
+    "defesa": 15,
+    "fort": 2,
+    "ref": 0,
+    "von": -1,
+    "defesas": "vulnerabilidade a corte",
+    "pv": 14,
+    "pvTexto": "14",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Pancada +9 (1d6+9)",
+    "aDistancia": "",
+    "habilidades": [],
+    "atributos": {
+      "for": -1,
+      "des": 1,
+      "con": 2,
+      "int": -3,
+      "sab": 3,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d4 porção de cogumelos (CD 15 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #199",
+    "paginaPdf": 20,
+    "nivel": 2
+  },
+  {
+    "nome": "Escorpião Enorme -",
+    "nd": "1",
+    "tipo": "Monstro minúsculo",
+    "pagina": 20,
+    "iniciativa": 3,
+    "percepcao": 1,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 11,
+    "ref": 5,
+    "von": 0,
+    "defesas": "",
+    "pv": 25,
+    "pvTexto": "25",
+    "pm": 0,
+    "deslocamento": "12m (8q), escalar 12m (8q)",
+    "corpoACorpo": "Duas pinças +11 (1d6+3 corte, 19/x3) e ferrão +11 (1d4 perfurante, mais veneno).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Pinça +12."
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 16 reduz a duração para 1 rodada)."
+      },
+      {
+        "nome": "Facilmente Provocado",
+        "acao": null,
+        "texto": "Enquanto o escorpião estiver agarrando um alvo, uma criatura pode gastar uma ação padrão para tentar pegá-lo pelo rabo. Para isso, deve fazer um teste da manobra agarrar (com uma penalidade de –2). Se vencer, o escorpião ficará indefeso e não poderá atacar com o ferrão até se soltar."
+      }
+    ],
+    "atributos": {
+      "for": 2,
+      "des": 0,
+      "con": 3,
+      "int": -3,
+      "sab": -2,
+      "car": -2
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Carne de monstro (CD 16 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #199",
+    "paginaPdf": 20,
+    "nivel": 2
+  },
+  {
+    "nome": "Slime –",
+    "nd": "1",
+    "tipo": "Monstro Pequeno",
+    "pagina": 20,
+    "iniciativa": 0,
+    "percepcao": 0,
+    "sentidos": "percepção às cegas",
+    "defesa": 10,
+    "fort": 0,
+    "ref": 2,
+    "von": -5,
+    "defesas": "imunidade a ácido",
+    "pv": 10,
+    "pvTexto": "10",
+    "pm": 0,
+    "deslocamento": "9m (6q), escalar 9m (6q)",
+    "corpoACorpo": "Pancada +11 (2d4+1 mais 2d4+1 ácido).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Pancada +13"
+      },
+      {
+        "nome": "Sufocar",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, o slime causa 2d4+1 pontos de dano de impacto na criatura que estiver agarrando. Enquanto estiver agarrada desta forma, a criatura não poderá falar nem respirar (veja “Sufocamento”, em Tormenta20, p. 319)"
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 2,
+      "con": 0,
+      "int": null,
+      "sab": -4,
+      "car": -5
+    },
+    "pericias": "Furtividade +4 (+6 no subterrâneo)",
+    "equipamento": "",
+    "tesouro": "Miúdos de slime (CD 16 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #199",
+    "paginaPdf": 20,
+    "nivel": 2
+  },
+  {
+    "nome": "Morcego Atroz",
+    "nd": "4",
+    "tipo": "Monstro Médio",
+    "pagina": 22,
+    "iniciativa": 9,
+    "percepcao": 7,
+    "sentidos": "percepção às cegas",
+    "defesa": 22,
+    "fort": 10,
+    "ref": 15,
+    "von": 5,
+    "defesas": "",
+    "pv": 30,
+    "pvTexto": "30",
+    "pm": 0,
+    "deslocamento": "Voo 12m (8q)",
+    "corpoACorpo": "Mordida + 17 (2d6+24)",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Enlouquecido",
+        "acao": null,
+        "texto": "O morcego atroz recebe +5 em testes de perícia e em rolagens de dano enquanto estiver agarrado."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 5,
+      "con": 1,
+      "int": -3,
+      "sab": 2,
+      "car": 0
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Carne de monstro (CD 19 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #199",
+    "paginaPdf": 22,
+    "nivel": 2
+  },
+  {
+    "nome": "Mandrágora -",
+    "nd": "1/4",
+    "tipo": "Monstro Pequeno",
+    "pagina": 22,
+    "iniciativa": 2,
+    "percepcao": 0,
+    "sentidos": "visão no escuro",
+    "defesa": 10,
+    "fort": 2,
+    "ref": -1,
+    "von": 0,
+    "defesas": "vulnerabilidade a corte",
+    "pv": 4,
+    "pvTexto": "4",
+    "pm": 0,
+    "deslocamento": "0m (0q)",
+    "corpoACorpo": "Pancada +9 (1d6+6).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Grito Desnorteante",
+        "acao": null,
+        "texto": "Criaturas em alcance curto ficam confusas (Fort CD 12 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. Criaturas com Sentidos Aguçados sofrem uma penalidade de –2 nesse teste."
+      }
+    ],
+    "atributos": {
+      "for": -1,
+      "des": -5,
+      "con": 1,
+      "int": -3,
+      "sab": 1,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Mandrágora (CD 16 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #199",
+    "paginaPdf": 22,
+    "nivel": 2
+  },
+  {
+    "nome": "Armadura Animada –",
+    "nd": "8",
+    "tipo": "Monstro Médio",
+    "pagina": 23,
+    "iniciativa": 4,
+    "percepcao": 6,
+    "sentidos": "percepção às cegas",
+    "defesa": 36,
+    "fort": 21,
+    "ref": 8,
+    "von": 15,
+    "defesas": "redução de dano 15, imune a efeitos mentais",
+    "pv": 320,
+    "pvTexto": "320",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "2 Espada longa +20 (3d8+26, 19).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Quebrar Superior",
+        "acao": "Livre",
+        "texto": "Quando a armadura animada acerta um ataque, pode usar a manobra quebrar contra uma arma visível da vítima (teste +24). Ela ignora 10 pontos da RD de objetos."
+      },
+      {
+        "nome": "Separar",
+        "acao": null,
+        "texto": "Uma armadura animada possui 5 partes com vida própria que formam uma grande colônia – porém é possível separá-las com a manobra desarmar. Uma parte separada causa uma penalidade de –1 cumulativo para a armadura animada. Cada parte da armadura possui RD 10, Defesa 22 e 28 PV, e pode ser destruída como um objeto inanimado. Se todas as partes da armadura animada forem separadas e destruídas, ela morre."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 0,
+      "con": 4,
+      "int": -3,
+      "sab": 2,
+      "car": -3
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "1d6 moluscos de armadura animada (CD 23 para extrair)",
+    "avisos": [],
+    "fonte": "Dragão Brasil #199",
+    "paginaPdf": 23,
+    "nivel": 2
+  },
+  {
+    "nome": "Recruta do Clã do Lótus",
+    "nd": "1/2",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 39,
+    "iniciativa": 5,
+    "percepcao": 1,
+    "sentidos": "",
+    "defesa": 13,
+    "fort": 3,
+    "ref": 5,
+    "von": 0,
+    "defesas": "evasão",
+    "pv": 6,
+    "pvTexto": "6",
+    "pm": 0,
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Clava +7 (1d6+1).",
+    "aDistancia": "Pistola +9 (2d6, 19/x3).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+1d6."
+      },
+      {
+        "nome": "Saque Rápido",
+        "acao": null,
+        "texto": "O recruta pode sacar ou guardar itens como uma ação livre e recarregar sua pistola como uma ação de movimento."
+      }
+    ],
+    "atributos": {
+      "for": 0,
+      "des": 3,
+      "con": 0,
+      "int": 0,
+      "sab": -1,
+      "car": 2
+    },
+    "pericias": "Enganação +5, Furtividade +5, Intimidação +5",
+    "equipamento": "Armadura acolchoada, balas x20, clava, pistola",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #199",
+    "paginaPdf": 39,
+    "nivel": 2
+  },
+  {
+    "nome": "Gabora, Ninja-Pesadelo",
+    "nd": "3",
+    "tipo": "Monstro (kaijin) Médio",
+    "pagina": 39,
+    "iniciativa": 9,
+    "percepcao": 6,
+    "sentidos": "visão no escuro",
+    "defesa": 14,
+    "fort": 10,
+    "ref": 13,
+    "von": 4,
+    "defesas": "evasão, redução de dano 2",
+    "pv": 74,
+    "pvTexto": "74",
+    "pm": 20,
+    "deslocamento": "12m (8q)",
+    "corpoACorpo": "Espada curta x2 +12 (1d6+4, 19).",
+    "aDistancia": "Besta leve +12 (1d8+8, 19).",
+    "habilidades": [
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "+2d6."
+      },
+      {
+        "nome": "Truques Ninja",
+        "acao": null,
+        "texto": "Gabora pode lançar as seguintes magias simuladas como um conjurador arcano de 5º nível (CD 19). • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Explosão de Chamas (Padrão, 4 PM) Gabora causa 5d6+6 pontos de dano de fogo a criaturas em um cone de 6m (Ref reduz à metade). • Imagem Espelhada (Padrão, 3 PM) Gabora cria 3 cópias ilusórias de si mesma que fornecem +6 na Defesa. Cada vez que um ataque contra ela erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada. • Teia (Padrão, 4 PM) Gabora cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo."
+      }
+    ],
+    "atributos": {
+      "for": 1,
+      "des": 4,
+      "con": 1,
+      "int": 2,
+      "sab": 1,
+      "car": -1
+    },
+    "pericias": "Acrobacia +7, Furtividade +9, Intimidação +6, Ladinagem +7",
+    "equipamento": "Espada curta certeira, gazua, manto camuflado aprimorado",
+    "tesouro": "Metade",
+    "avisos": [],
+    "fonte": "Dragão Brasil #199",
+    "paginaPdf": 39,
+    "nivel": 2
+  },
+  {
+    "nome": "Kazan Shaku, Samurai do Vulcão",
+    "nd": "4",
+    "tipo": "Humanoide (humano) Médio",
+    "pagina": 39,
+    "iniciativa": 6,
+    "percepcao": 5,
+    "sentidos": "",
+    "defesa": 23,
+    "fort": 14,
+    "ref": 4,
+    "von": 12,
+    "defesas": "imunidade a fogo, vulnerabilidade a frio",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "6m (4q)",
+    "corpoACorpo": "Nodachi +16 (2d6+10, 19, mais 1d6 fogo).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Aura de Calor",
+        "acao": null,
+        "texto": "Criaturas que comecem seu turno adjacentes à Shaku ficam em chamas. Shaku pode desativar essa habilidade com uma ação livre."
+      },
+      {
+        "nome": "Olhar Apavorante",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, Shaku encara um inimigo em alcance curto, que fica apavorado por 1 rodada e então abalado (Von CD 18 reduz para abalado por 1 rodada e o alvo fica imune a esta habilidade até o fim da cena)."
+      }
+    ],
+    "atributos": {
+      "for": 5,
+      "des": 2,
+      "con": 3,
+      "int": 0,
+      "sab": 1,
+      "car": 1
+    },
+    "pericias": "Atletismo +9, Intimidação +7",
+    "equipamento": "Nodachi (montante), meia armadura",
+    "tesouro": "Padrão",
+    "avisos": [],
+    "fonte": "Dragão Brasil #199",
+    "paginaPdf": 39,
+    "nivel": 2
+  }
+]

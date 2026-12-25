@@ -1,0 +1,54 @@
+[
+  {
+    "nome": "Enxame Cáustico",
+    "nd": "4",
+    "tipo": "Animal Grande",
+    "pagina": 46,
+    "iniciativa": 3,
+    "percepcao": 2,
+    "sentidos": "visão no escuro",
+    "defesa": 23,
+    "fort": 16,
+    "ref": 4,
+    "von": 10,
+    "defesas": "imunidade a ácido",
+    "pv": 140,
+    "pvTexto": "140",
+    "pm": 0,
+    "deslocamento": "9m (6q), escavação 6m (4q)",
+    "corpoACorpo": "",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "ENXAME",
+        "acao": null,
+        "texto": "O enxame cáustico age em conjunto. Ele pode entrar no espaço ocupado por um personagem e, no fim de seu turno, causa 3d8 pontos de dano de ácido a qualquer personagem em seu espaço automaticamente. O enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área, como Bola de Fogo. Além disso, sofre apenas metade do dano de ataques com armas. Estar dentro do enxame conta como condição ruim para lançar magias. BREVES JORNADAS"
+      },
+      {
+        "nome": "GOSMA CORROSIVA",
+        "acao": null,
+        "texto": "O dano de ácido do enxame persiste por mais 1 rodada após uma criatura deixar a área do enxame cáustico."
+      },
+      {
+        "nome": "SENTIDO SÍSMICO",
+        "acao": null,
+        "texto": "O enxame cáustico tem percepção às cegas em alcance médio, mas apenas para criaturas e objetos em contato com a mesma superfície que ele."
+      }
+    ],
+    "atributos": {
+      "for": 3,
+      "des": 1,
+      "con": 2,
+      "int": -5,
+      "sab": -2,
+      "car": -4
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "Dragão Brasil #228",
+    "paginaPdf": 46,
+    "nivel": 2
+  }
+]
