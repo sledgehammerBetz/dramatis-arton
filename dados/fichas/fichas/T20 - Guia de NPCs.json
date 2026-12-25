@@ -199,7 +199,7 @@
   {
     "nome": "Sábio",
     "nd": "1/2",
-    "tipo": "",
+    "tipo": "Humanoide (humano) Médio",
     "pagina": 67,
     "iniciativa": 1,
     "percepcao": 7,
@@ -238,9 +238,7 @@
     "pericias": "Conhecimento +10, Cura +10, Intuição +10, Misticismo +10, Nobreza +10, Ofício (alquimia) +10, Religião +10, Sobrevivência +10",
     "equipamento": "Bálsamo restaurador, bordão, gorro de ervas",
     "tesouro": "Padrão",
-    "avisos": [
-      "sem linha de tipo"
-    ],
+    "avisos": [],
     "fonte": "T20 - Guia de NPCs",
     "paginaPdf": 69,
     "nivel": 1
@@ -824,12 +822,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um clérigo de 9º nível (CD 30). • Comando (Padrão, 4 PM) O alto sacerdote ordena a duas criaturas em alcance curto que se ajoelhem no início de seus turnos. Cada criatura fica caída e não pode se levantar até o começo de seu próximo turno (Von evita). • Coluna de Chamas (Padrão, 9 PM) Um cilindro de fogo com 3m de raio e 15m de altura em alcance longo causa 8d6 pontos de dano de fogo e 7d6 pontos de dano de luz em criaturas e objetos livres na área (Ref reduz à metade). • Curar Ferimentos (Padrão, 9 PM) Uma criatura adjacente cura 10d8+10 PV."
-      },
-      {
-        "nome": "Machado de Lenha Arma Simples • Corpo a Corpo • Uma Mão T$ 15 • Dano 1d6 • Crítico x3 Corte • 1 Espaço Báculo da Fé Batina Consagrada",
-        "acao": null,
-        "texto": "Uma ferramenta comum. Sua lâmina projetada para cortar madeira rígida é capaz de ignorar 5 pontos de RD de objetos e construtos. Este bordão banhado a ouro formidável é dedicado a uma divindade específica, que pode ser identificada pelos símbolos em sua empunhadura e extremidades. Quando empunhado por um devoto dessa divindade, causa +1d6 pontos de dano de fogo (para divindades que canalizam energia positiva) ou +1d6 pontos de dano de frio (para divindades que canalizam energia negativa). Arma mágica específica maior, T$ 45.000. Esta armadura acolchoada guardiã refletora é dedicada a uma divindade específica, que pode ser identificada pelos símbolos bordados em seu peito e mangas. Conta como um manto eclesiástico aprimorado e, se vestida por um devoto da divindade à qual é dedicada, fornece redução de dano 5. Armadura específica maior, T$ 80.000. • Dissipar Magia (Padrão, 3 PM) O alto sacerdote escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o teste são dissipadas. Se lançada contra um item mágico, transforma-o em um item mundano por 1d6 rodadas (Von anula). • Orientação (Padrão, 8 PM) O alto sacerdote escolhe um atributo e qualquer número de criaturas em alcance curto. Até o fim da cena, sempre que uma das criaturas fizer um teste de perícia do atributo escolhido, rola dois dados e fica com o melhor resultado. • Santuário (Padrão, 1 PM) O alto sacerdote toca uma criatura. Até o fim da cena, ou até que a criatura faça uma ação hostil, qualquer criatura que tente fazer uma ação hostil contra ela perde a ação (Von evita)."
+        "texto": "Como um clérigo de 9º nível (CD 30). • Comando (Padrão, 4 PM) O alto sacerdote ordena a duas criaturas em alcance curto que se ajoelhem no início de seus turnos. Cada criatura fica caída e não pode se levantar até o começo de seu próximo turno (Von evita). • Coluna de Chamas (Padrão, 9 PM) Um cilindro de fogo com 3m de raio e 15m de altura em alcance longo causa 8d6 pontos de dano de fogo e 7d6 pontos de dano de luz em criaturas e objetos livres na área (Ref reduz à metade). • Curar Ferimentos (Padrão, 9 PM) Uma criatura adjacente cura 10d8+10 PV. • Dissipar Magia (Padrão, 3 PM) O alto sacerdote escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o teste são dissipadas. Se lançada contra um item mágico, transforma-o em um item mundano por 1d6 rodadas (Von anula). • Orientação (Padrão, 8 PM) O alto sacerdote escolhe um atributo e qualquer número de criaturas em alcance curto. Até o fim da cena, sempre que uma das criaturas fizer um teste de perícia do atributo escolhido, rola dois dados e fica com o melhor resultado. • Santuário (Padrão, 1 PM) O alto sacerdote toca uma criatura. Até o fim da cena, ou até que a criatura faça uma ação hostil, qualquer criatura que tente fazer uma ação hostil contra ela perde a ação (Von evita)."
       }
     ],
     "atributos": {
@@ -843,9 +836,7 @@
     "pericias": "Conhecimento +11, Cura +13, Diplomacia +14, Intuição +13, Misticismo +12, Religião +20",
     "equipamento": "Báculo da fé , batina consagrada , manto eclesiástico aprimorado, símbolo sagrado",
     "tesouro": "Dobro",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Guia de NPCs",
     "paginaPdf": 71,
     "nivel": 1
@@ -1577,7 +1568,7 @@
       {
         "nome": "Oferta Irrecusável",
         "acao": "Completa",
-        "texto": "Com um olhar, Paollus pode descobrir o que uma pessoa mais teme e então usar isso para chantageá-la. Ele pode usar esta habilidade contra qualquer criatura em alcance curto que possa escutá-lo e compreendê-lo. Ao usá-la, Paollus faz um teste de Inti- midação (+26) oposto pelo teste de Vontade da vítima. Se ele vencer, pode dar uma ordem qualquer a essa pessoa. Essa ordem será uma oferta irrecusável e a pessoa irá cumpri-la da melhor maneira que puder. Mesmo ordens extremas podem ser dadas — uma pessoa pode preferir morrer a ver sua família ser assassinada pela irmandade! No entanto, ordens extremas fornecem um bônus de +5 no teste de Vontade da vítima. Esta habilidade só pode ser usada uma vez por dia e dura uma semana, ou até a criatura executar a ordem (o que vier primeiro)."
+        "texto": "Com um olhar, Paollus pode descobrir o que uma pessoa mais teme e então usar isso para chantageá-la. Ele pode usar esta habilidade contra qualquer criatura em alcance curto que possa escutá-lo e compreendê-lo. Ao usá-la, Paollus faz um teste de Intimidação (+26) oposto pelo teste de Vontade da vítima. Se ele vencer, pode dar uma ordem qualquer a essa pessoa. Essa ordem será uma oferta irrecusável e a pessoa irá cumpri-la da melhor maneira que puder. Mesmo ordens extremas podem ser dadas — uma pessoa pode preferir morrer a ver sua família ser assassinada pela irmandade! No entanto, ordens extremas fornecem um bônus de +5 no teste de Vontade da vítima. Esta habilidade só pode ser usada uma vez por dia e dura uma semana, ou até a criatura executar a ordem (o que vier primeiro)."
       },
       {
         "nome": "Quebrar Pernas",
@@ -2470,7 +2461,7 @@
       {
         "nome": "Cura pelas Mãos",
         "acao": "Movimento, 3 PM",
-        "texto": "Gregor cura 3d8+3 pontos de vida de uma criatura adjacente. Quando usa esta habi- lidade, ele pode gastar +1 PM para anular uma condição do alvo entre abalado, apavorado, atordoado, cego, doente, exausto, fatigado ou surdo. e Dom da Imortalidade Gregor é imortal. Sempre que morre, não importando o motivo, ele volta à vida após 3d6 dias. e"
+        "texto": "Gregor cura 3d8+3 pontos de vida de uma criatura adjacente. Quando usa esta habilidade, ele pode gastar +1 PM para anular uma condição do alvo entre abalado, apavorado, atordoado, cego, doente, exausto, fatigado ou surdo. e Dom da Imortalidade Gregor é imortal. Sempre que morre, não importando o motivo, ele volta à vida após 3d6 dias. e"
       },
       {
         "nome": "Duro de Matar",
@@ -2666,7 +2657,7 @@
       {
         "nome": "Mecanotrono",
         "acao": null,
-        "texto": "Em seu mecanotrono, Von Krauser tem tamanho Grande, deslocamento 12m e não é afetado por terreno difícil (já contabilizado). No início de cada rodada, o engenho gera um campo de força que absorve os 200 primeiros pontos de dano sofridos pelo General Supremo na rodada. É possível tirar Von Krauser do mecanotrono, mas fazer isso exige causar pelo menos 200 pontos de dano nele na rodada (para eliminar o campo de força), agarrá-lo e então vencer outro teste de manobra para tirá-lo do engenho. Fora do mecanotrono, Von Krauser volta a ser uma criatura Média, fica per- manentemente caído, tem seu deslocamento reduzido a 1,5m e perde a habilidade Arsenal do Mecanotrono."
+        "texto": "Em seu mecanotrono, Von Krauser tem tamanho Grande, deslocamento 12m e não é afetado por terreno difícil (já contabilizado). No início de cada rodada, o engenho gera um campo de força que absorve os 200 primeiros pontos de dano sofridos pelo General Supremo na rodada. É possível tirar Von Krauser do mecanotrono, mas fazer isso exige causar pelo menos 200 pontos de dano nele na rodada (para eliminar o campo de força), agarrá-lo e então vencer outro teste de manobra para tirá-lo do engenho. Fora do mecanotrono, Von Krauser volta a ser uma criatura Média, fica permanentemente caído, tem seu deslocamento reduzido a 1,5m e perde a habilidade Arsenal do Mecanotrono."
       },
       {
         "nome": "Ordem Inquestionável",
@@ -2681,17 +2672,7 @@
       {
         "nome": "Táticas Supremas",
         "acao": "Movimento",
-        "texto": "Von Krauser grita ordens para seus aliados em alcance médio."
-      },
-      {
-        "nome": "Pistola-Tambor pistola-tambor",
-        "acao": null,
-        "texto": "é uma ação completa. Esta arma de fogo possui um tambor giratório que armazena 4 munições. Esse tambor é parte de um mecanismo complexo e por isso conta como uma melhoria para a arma. Recarregar uma"
-      },
-      {
-        "nome": "Arma de Fogo • À Distância • Uma Mão T$ 2.100 • Dano 2d6 • Crítico 19/x3 Perfuração • 1 Espaço",
-        "acao": null,
-        "texto": "Eles recebem +5 em testes de perícia, +1d8+5 em rolagens de dano e +2 em Defesa até o fim da cena."
+        "texto": "Von Krauser grita ordens para seus aliados em alcance médio. Eles recebem +5 em testes de perícia, +1d8+5 em rolagens de dano e +2 em Defesa até o fim da cena."
       }
     ],
     "atributos": {
@@ -2705,9 +2686,7 @@
     "pericias": "Conhecimento +22, Diplomacia +22, Enganação +22, Guerra +32, Intimidação +22, Intuição +22, Nobreza +22, Ofício (soldado) +22, Pilotagem +16",
     "equipamento": "Anel da liberdade, armadura completa sob medida abascanta, espada bastarda de adamante maciça magnífica veloz, medalhão de Lena, pistola-tambor de mitral precisa anti-humanoides caçadora magnífica (a pistola-tambor de Von Krauser é uma arma especial que armazena 12 munições, em vez das 4 normais)",
     "tesouro": "Dobro",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Guia de NPCs",
     "paginaPdf": 20,
     "nivel": 1
@@ -3008,9 +2987,9 @@
         "texto": "A irmã da Nova Escama gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entram na aura ficam abalados até o fim da cena (Von CD 37 evita e a criatura fica imune a esta habilidade por um dia). e Linhagem Dracônica Cada irmã herdou afinidade com um tipo de energia (fogo para Hemera, ácido para Acteia e eletricidade para Ilítia). Cada irmã tem imunidade a dano desse tipo e suas magias que causam dano desse tipo custam –1 PM e causam +1 ponto de dano por dado. Por fim, sempre que reduz um ou mais inimigos a 0 PV ou menos com uma magia do tipo escolhido, a irmã recebe uma quantidade de PM temporários igual ao círculo da magia."
       },
       {
-        "nome": "Serpentes Dracônicas Lendas de Arton Magia Acelerada",
+        "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando (Poder de Arcanista) Quando lança uma magia que causa dano do tipo de sua linhagem dracônica, você pode gastar +1 PM para aumentar o dano dessa magia em +1d12. Pré-requisitos: medusa, feiticeiro (linhagem dracônica). lança uma magia com execução de ação completa ou menor, a irmã muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, a irmã muda a execução dela para livre."
       },
       {
         "nome": "Olhar Atordoante",
@@ -3040,12 +3019,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma feiticeira de linhagem dracônica de 13º nível (CD 37, limite de PM 18). • Armadura Arcana (Reação, 2 PM) A irmã recebe +5 na Defesa contra o próximo ataque que sofrer. • Bola de Fogo (Padrão, 17 PM) Uma explosão causa 20d6 pontos de dano de fogo em criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 7 PM) Quando sofre dano, a irmã recebe RD 50 contra esse dano. • Dissipar Magia (Padrão, 3 PM) A irmã escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o teste são dissipadas. Se lançada contra um item mágico, transforma-o em um item mundano por 1d6 rodadas (Von anula). • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita). • Ferver Sangue (Padrão, 18 PM, sustentada) A irmã faz o sangue de uma criatura em alcance curto aquecer até entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 10d8 pontos de dano de fogo e fica enjoado por 1 rodada (Fort reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Ref reduz à metade). Não afeta criaturas sem sangue, como construtos ou mortos-vivos. • Flecha Ácida (Padrão, 6 PM) Uma criatura ou objeto em alcance médio sofre 10d6 pontos de dano de ácido e fica coberto por um muco corrosivo, que causa mais 8d6 pontos de dano de ácido no início de seus 2 próximos turnos e reduz permanentemente o bônus na Defesa de sua armadura e escudo em –2 (Ref reduz à metade e evita As Obras das Irmãs Como presente de Kallyadranoch por sua devoção, cada uma das irmãs recebeu o poder para criar um item mágico específico. Esses itens são algumas das diversas ferramentas que utilizam para atrair devotos à fé em seu pai. Os poderes mágicos desses itens só funcionam com devotos de Kallyanadroch."
-      },
-      {
-        "nome": "Punhal Escarlate Braceletes das Escamas Face Dracônica",
-        "acao": null,
-        "texto": "Criada por Hemera, esta adaga formidável causa +1d6 pontos de dano de essência. Além disso, conta como um orbe cristalino. Arma específica média, preço T$ 41.000. Criados por Acteia, estes braceletes de aço escurecido são entalhados de forma a parecer escamas de dragão. Fornecem redução de dano 5 e contam como uma luva de ferro. Acessório médio, preço T$ 21.000. Esta máscara dourada, semelhante ao rosto estilizado de um dragão, fortalece o poder arcano do usuário. Fruto do poder de Ilítia, fornece +2 na CD para resistir a suas habilidades mágicas (incluindo magias) e conta como um medalhão de prata. Acessório médio, preço T$ 25.000. o muco corrosivo). Contra objetos soltos, a magia causa dano dobrado e ignora RD. • Marca da Obediência (Padrão, 6 PM) A irmã ordena que uma criatura adjacente não ataque ela ou seus aliados até o fim da cena (Von evita). A criatura pode repetir o teste de Vontade em cada um de seus turnos subsequentes mas, se falhar, sofre 3d6 pontos de dano psíquico. • Pele de Pedra (Padrão, 10 PM) A irmã recebe redução de dano 10 até o fim da cena. • Relâmpago (Padrão, 7 PM) A irmã lança um relâmpago em cada criatura escolhida em alcance médio, causando 8d8 pontos de dano de eletricidade (Ref reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) A irmã pode executar uma ação padrão adicional por turno."
+        "texto": "Como uma feiticeira de linhagem dracônica de 13º nível (CD 37, limite de PM 18). • Armadura Arcana (Reação, 2 PM) A irmã recebe +5 na Defesa contra o próximo ataque que sofrer. • Bola de Fogo (Padrão, 17 PM) Uma explosão causa 20d6 pontos de dano de fogo em criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 7 PM) Quando sofre dano, a irmã recebe RD 50 contra esse dano. • Dissipar Magia (Padrão, 3 PM) A irmã escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o teste são dissipadas. Se lançada contra um item mágico, transforma-o em um item mundano por 1d6 rodadas (Von anula). • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita). • Ferver Sangue (Padrão, 18 PM, sustentada) A irmã faz o sangue de uma criatura em alcance curto aquecer até entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 10d8 pontos de dano de fogo e fica enjoado por 1 rodada (Fort reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Ref reduz à metade). Não afeta criaturas sem sangue, como construtos ou mortos-vivos. • Flecha Ácida (Padrão, 6 PM) Uma criatura ou objeto em alcance médio sofre 10d6 pontos de dano de ácido e fica coberto por um muco corrosivo, que causa mais 8d6 pontos de dano de ácido no início de seus 2 próximos turnos e reduz permanentemente o bônus na Defesa de sua armadura e escudo em –2 (Ref reduz à metade e evita o muco corrosivo). Contra objetos soltos, a magia causa dano dobrado e ignora RD. • Marca da Obediência (Padrão, 6 PM) A irmã ordena que uma criatura adjacente não ataque ela ou seus aliados até o fim da cena (Von evita). A criatura pode repetir o teste de Vontade em cada um de seus turnos subsequentes mas, se falhar, sofre 3d6 pontos de dano psíquico. • Pele de Pedra (Padrão, 10 PM) A irmã recebe redução de dano 10 até o fim da cena. • Relâmpago (Padrão, 7 PM) A irmã lança um relâmpago em cada criatura escolhida em alcance médio, causando 8d8 pontos de dano de eletricidade (Ref reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) A irmã pode executar uma ação padrão adicional por turno."
       }
     ],
     "atributos": {
@@ -3059,9 +3033,7 @@
     "pericias": "Conhecimento +14, Diplomacia +15, Intimidação +17, Intuição +13, Misticismo +14, Ofício (artesão) +14, Religião +13",
     "equipamento": "Braceletes das escamas , face dracônica , instrumentos de Ofício (artesão) aprimorados, punhal escarlate , símbolo sagrado de Kallyadranoch, veste de seda aprimorada",
     "tesouro": "Padrão",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Guia de NPCs",
     "paginaPdf": 27,
     "nivel": 1
@@ -3620,11 +3592,6 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Carthalkan, a Lâmina Cristalina Coroa Imperial",
-        "acao": null,
-        "texto": "Esta espada longa atroz e pungente é feita de um cristal translúcido. Empunhá-la traz uma sensação estranha, pois ela não tem o peso de materiais comuns, como metal ou madeira. Quando brandida por um herdeiro da família Sharpblade, a arma emite uma luz límpida e revela todos os seus poderes: torna-se uma espada longa atroz pungente ameaçadora magnífica, que tem dano base 4d8. Artefato. Símbolo do trono do Reinado, esta coroa é usada pelos Reis-Imperadores há séculos. Ao longo das gerações, foi imbuída pela força de cada um dos monarcas que a usou, até se tornar um artefato capaz de auxiliar o regente na tarefa de guiar a humanidade. O usuário da Coroa Imperial recebe +2 em Sabedoria e Carisma (cumulativo com outros itens), aplica seu Carisma na Defesa e em testes de resistência e recebe imunidade a encantamento. Como um artefato, a Coroa Imperial não pode ser danificada por meios mundanos. A única maneira de destruí-la é roubá-la e escondê-la em uma masmorra. Se nenhum herói resgatar a Coroa dentro de um ano e um dia, ela será reduzida a pó. Artefato."
-      },
-      {
         "nome": "Farejar Traição",
         "acao": "Reação",
         "texto": "Quando chega em alcance curto de uma criatura ofídica (como uma serpente ou nagah) ou de um sszzaazita, o molosso deheoni faz um teste de Intuição (CD 20). Se passar, percebe qualquer intenção ruim da criatura, caso haja. Ele late em aviso, alertando qualquer aliado próximo, e recebe +2 em testes de ataque e rolagens de dano contra a criatura até o fim da cena. Esta habilidade funciona uma vez por dia contra cada criatura específica."
@@ -3646,9 +3613,7 @@
     "pericias": "Atletismo +11, Intuição +8, Sobrevivência +8",
     "equipamento": "",
     "tesouro": "Nenhum",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Guia de NPCs",
     "paginaPdf": 47,
     "nivel": 1
@@ -4326,17 +4291,12 @@
       {
         "nome": "Prece de Combate",
         "acao": "+2 PM",
-        "texto": "Quando lança uma magia divina com tempo de conjuração de uma ação padrão em si mesma, Vanessa pode lançá- -la como uma ação de movimento."
+        "texto": "Quando lança uma magia divina com tempo de conjuração de uma ação padrão em si mesma, Vanessa pode lançá-la como uma ação de movimento."
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma clériga de Arsenal de 20º nível (CD 51, limite de PM 25). Vanessa pode lançar qualquer magia divina. • Arma Mágica (Padrão, 14 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +5 nos testes de ataque e rolagens de dano e +2d6 pontos de dano de eletricidade. • Aura Divina (Padrão, 21 PM) Vanessa emana uma aura brilhante com 9m de raio até o fim da cena. Ela e aliados devotos de Arsenal na área ficam imunes a encantamento e recebem +13 na Defesa e em testes de resistência (para aliados não devotos de Arsenal esse bônus é +8). Inimigos que entrem na área devem fazer um teste de Vontade; em caso de falha, recebem uma condição entre esmorecido, debilitado ou lento até o fim da cena. Esse teste deve ser Maça de Guerra Uma versão mais perigosa da maça comum, com uma cabeça formada por grandes placas de metal. O peso da maça de guerra torna seu golpe poderoso, mas desajeitado, fazendo com que ela seja uma arma desbalanceada. Além disso, uma maça de guerra é muito pesada e desequilibrada para ser usada sem treinamento especial, por isso é uma arma exótica."
-      },
-      {
-        "nome": "Arma Exótica de Uma Mão • T$ 25 • Dano 1d12 • Crítico x3 • 1 Espaço • Impacto magias",
-        "acao": null,
-        "texto": "nesse alvo com CD igual ou menor repetido cada vez que a criatura entra novamente na área. • Coluna de Chamas (Padrão, 24 PM) Um cilindro de fogo com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 15d6 pontos de dano de fogo mais 15d6 pontos de dano de luz nas criaturas e objetos livres na área. • Curar Ferimentos (Padrão, 25 PM) Uma criatura adjacente cura 26d8+26 PV ou criaturas escolhidas em alcance curto curam 21d8+21. • Dissipar Magia (Padrão, 3 PM) Vanessa escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as que o resultado do teste são dissipadas. • | Escudo da Fé (Reação, 7 PM) Quando uma criatura em alcance curto sofre um ataque, recebe +5 na Defesa por 1 turno. • Libertação (Padrão, 10 PM) Até o fim da cena, uma criatura em alcance curto fica imune a efeitos de movimento, ignora qualquer efeito que impeça ou restrinja seu deslocamento e pode usar habilidades que exigem liberdade de movimento mesmo se estiver usando armadura ou escudo. • | Pele de Pedra (Padrão, 10 PM) Vanessa re- cebe redução de dano 10 até o fim da cena. • Potência Divina (Padrão, 6 PM, sustentada) O tamanho de Vanessa aumenta uma categoria e ela recebe Força +4 e RD 10. Ela não pode lançar magias enquanto estiver sob efeito de Potência Divina. • Soco de Arsenal (Padrão, 25 PM) Uma criatura em alcance médio sofre 15d6+7 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão)."
+        "texto": "Como uma clériga de Arsenal de 20º nível (CD 51, limite de PM 25). Vanessa pode lançar qualquer magia divina. • Arma Mágica (Padrão, 14 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +5 nos testes de ataque e rolagens de dano e +2d6 pontos de dano de eletricidade. • Aura Divina (Padrão, 21 PM) Vanessa emana uma aura brilhante com 9m de raio até o fim da cena. Ela e aliados devotos de Arsenal na área ficam imunes a encantamento e recebem +13 na Defesa e em testes de resistência (para aliados não devotos de Arsenal esse bônus é +8). Inimigos que entrem na área devem fazer um teste de Vontade; em caso de falha, recebem uma condição entre esmorecido, debilitado ou lento até o fim da cena. Esse teste deve ser repetido cada vez que a criatura entra novamente na área. • Coluna de Chamas (Padrão, 24 PM) Um cilindro de fogo com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 15d6 pontos de dano de fogo mais 15d6 pontos de dano de luz nas criaturas e objetos livres na área. • Curar Ferimentos (Padrão, 25 PM) Uma criatura adjacente cura 26d8+26 PV ou criaturas escolhidas em alcance curto curam 21d8+21. • Dissipar Magia (Padrão, 3 PM) Vanessa escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Escudo da Fé (Reação, 7 PM) Quando uma criatura em alcance curto sofre um ataque, recebe +5 na Defesa por 1 turno. • Libertação (Padrão, 10 PM) Até o fim da cena, uma criatura em alcance curto fica imune a efeitos de movimento, ignora qualquer efeito que impeça ou restrinja seu deslocamento e pode usar habilidades que exigem liberdade de movimento mesmo se estiver usando armadura ou escudo. • Pele de Pedra (Padrão, 10 PM) Vanessa recebe redução de dano 10 até o fim da cena. • Potência Divina (Padrão, 6 PM, sustentada) O tamanho de Vanessa aumenta uma categoria e ela recebe Força +4 e RD 10. Ela não pode lançar magias enquanto estiver sob efeito de Potência Divina. • Soco de Arsenal (Padrão, 25 PM) Uma criatura em alcance médio sofre 15d6+7 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão)."
       }
     ],
     "atributos": {
@@ -4350,9 +4310,7 @@
     "pericias": "Diplomacia +17, Guerra +24, Intimidação +17, Intuição + 22, Misticismo +18, Nobreza +18, Religião +34",
     "equipamento": "Armadura completa de adamante delicada fortificada guardiã, escudo leve reforçado, maça de guerra de adamante maciça magnífica trovejante, manto eclesiástico aprimorado, símbolo sagrado de Arsenal",
     "tesouro": "Padrão",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Guia de NPCs",
     "paginaPdf": 65,
     "nivel": 1

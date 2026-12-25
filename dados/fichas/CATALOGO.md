@@ -4,10 +4,10 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 
 | Nível | Lidas | Valem | Já no módulo | Com aviso |
 |---|---|---|---|---|
-| 1. Oficial, Jogo do Ano | 1502 | 1357 | 506 | 23 |
-| 2. Extra, Jogo do Ano | 314 | 253 | 0 | 7 |
-| 3. Oficial, Tormenta20 | 195 | 31 | 0 | 2 |
-| 4. Extra, Tormenta20 | 144 | 120 | 0 | 9 |
+| 1. Oficial, Jogo do Ano | 1502 | 1357 | 506 | 0 |
+| 2. Extra, Jogo do Ano | 314 | 253 | 0 | 0 |
+| 3. Oficial, Tormenta20 | 195 | 31 | 0 | 0 |
+| 4. Extra, Tormenta20 | 144 | 120 | 0 | 0 |
 
 | Ficha | ND | Fonte | Nível | No módulo | Substitui | Avisos |
 |---|---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Alto Ceifeiro Sombrio | 12 | T20 - Bestiário de Arton (pág. 46) | 1 |  |  |  |
 | Alto Clérigo de Kally | 13 | T20 - Ameaças de Arton (pág. 146) | 1 | sim |  |  |
 | Alto Clérigo de Kallyadranoch | 13 | Revista T20 #17 - O Rei, A Rainha e O Intruso (pág. 18) | 1 |  |  |  |
-| Alto sacerdote | 9 | T20 - Guia de NPCs (pág. 69) | 1 |  | T20 - Guia de NPCs (1ª versão) (pág. 9), números diferentes | conferir habilidades |
+| Alto sacerdote | 9 | T20 - Guia de NPCs (pág. 69) | 1 |  | T20 - Guia de NPCs (1ª versão) (pág. 9), números diferentes |  |
 | Alto Sacerdote de Hyninn | 8 | T20 - Ameaças de Arton (pág. 47) | 1 | sim |  |  |
 | Alto Sacerdote Finntroll | 12 | T20 - Ameaças de Arton (pág. 347) | 1 | sim |  |  |
 | Alucard | 16 | Dragão Brasil #163 (pág. 48) | 4 |  |  |  |
@@ -137,7 +137,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Aspecto de Valkaria | 5 | T20 - Deuses de Arton (pág. 273) | 1 |  |  |  |
 | Assassino | 3 | T20 - Guia de NPCs (pág. 72) | 1 |  | T20 - Guia de NPCs (1ª versão) (pág. 6), números diferentes |  |
 | Assassino do Graath | 12 | T20 - Guerra Artoniana (pág. 245) | 1 |  |  |  |
-| Assassino Espinha | 12 | T20 - Guerra Artoniana (pág. 243) | 1 |  |  | conferir habilidades |
+| Assassino Espinha | 12 | T20 - Guerra Artoniana (pág. 243) | 1 |  |  |  |
 | Assassino Putrefato | 9 | T20 - Coração de Rubi (pág. 59) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 60), números diferentes |  |
 | Aster Arelor, a Lâmina Celeste | 15 | T20 - Uma Visita a Vectora (pág. 40) | 1 |  |  |  |
 | Astérios de Tauron | 2 | Dragão Brasil #171 (pág. 62) | 4 |  |  |  |
@@ -153,7 +153,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Avatar de Hyninn | 19 | T20 - Deuses de Arton (pág. 167) | 1 |  |  |  |
 | Avatar de Kallyadranoch | S | T20 - Ameaças de Arton (pág. 153) | 1 | sim |  |  |
 | Avatar de Kallyadranoch | 20 | T20 - Deuses de Arton (pág. 171) | 1 | sim |  |  |
-| Avatar de Khalmyr | S | T20 - Deuses de Arton (pág. 175) | 1 |  |  | conferir habilidades |
+| Avatar de Khalmyr | S | T20 - Deuses de Arton (pág. 175) | 1 |  |  |  |
 | Avatar de Lena | 20 | T20 - Deuses de Arton (pág. 179) | 1 |  |  |  |
 | Avatar de Lin-Wu | 19 | T20 - Deuses de Arton (pág. 183) | 1 |  |  |  |
 | Avatar de Marah | 19 | T20 - Deuses de Arton (pág. 187) | 1 |  |  |  |
@@ -166,7 +166,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Avatar de Thwor | 18 | T20 - Deuses de Arton (pág. 215) | 1 | sim |  |  |
 | Avatar de Thyatis | 19 | T20 - Deuses de Arton (pág. 219) | 1 | sim |  |  |
 | Avatar de Valkaria | S+ | T20 - Deuses de Arton (pág. 223) | 1 | sim |  |  |
-| Avatar de Valkaria | ? | T20 - A Libertação de Valkaria (pág. 175) | 1 | sim |  | sem ND |
+| Avatar de Valkaria | S | T20 - A Libertação de Valkaria (pág. 175) | 1 | sim |  |  |
 | Avatar de Wynna | S | T20 - Deuses de Arton (pág. 227) | 1 | sim |  |  |
 | Avatar do Oceano | S | T20 - Deuses de Arton (pág. 199) | 1 |  |  |  |
 | Axel | 4 | Dragão Brasil #233 (pág. 57) | 2 |  |  |  |
@@ -209,7 +209,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Barba Branca | 10 | T20 - Guia de NPCs (1ª versão) (pág. 14) | 3 |  |  |  |
 | Bárbaro Púrpura | 2 | Revista T20 #08 - Águas Turvas (pág. 24) | 1 |  |  |  |
 | Barcaça de Mercadores Rancorosos | 12 | T20 - Bestiário de Arton (pág. 121) | 1 |  |  |  |
-| Barnett | 5 | T20 - Fim dos Tempos Arco 2 (pág. 87) | 1 |  |  | conferir habilidades |
+| Barnett | 5 | T20 - Fim dos Tempos Arco 2 (pág. 87) | 1 |  |  |  |
 | Basilisco | 4 | T20 - Livro Básico (pág. 293) | 1 | sim | Dragão Brasil #199 (pág. 21), números diferentes; T20 - Livro Básico (1ª versão) (pág. 275), números diferentes |  |
 | Basilisco Ancestral | 9 | Dragão Brasil #229 (pág. 43) | 2 |  |  |  |
 | Bateria de Artilharia | 9 | T20 - Coração de Rubi (pág. 100) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 101), números diferentes |  |
@@ -247,7 +247,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Bruxa Goblin | 11 | T20 - Ameaças de Arton (pág. 79) | 1 | sim |  |  |
 | Bruxo da Tormenta | 6 | T20 - Ameaças de Arton (pág. 20) | 1 | sim | Dragão Brasil #189 (pág. 43) |  |
 | Bruxo Rural | 4 | T20 - Bestiário de Arton (pág. 36) | 1 |  |  |  |
-| Brys | 2 | Dragão Brasil #206 (pág. 87) | 2 |  |  | sem PV |
+| Brys | 2 | Dragão Brasil #206 (pág. 87) | 2 |  |  |  |
 | Búfalo Paladino de Bullton | 6 | T20 - Ameaças de Arton (pág. 302) | 1 | sim |  |  |
 | Búfalo-de-Guerra | 2 | T20 - Ameaças de Arton (pág. 297) | 1 | sim |  |  |
 | Bugbear Conquistador | 14 | T20 - Bestiário de Arton (pág. 37) | 1 |  |  |  |
@@ -364,11 +364,11 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Centauro combatente | 1 | T20 - Livro Básico (pág. 290) | 1 | sim |  |  |
 | Centauro Xamã | 3 | T20 - Livro Básico (pág. 290) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 276), números diferentes |  |
 | Centauro Xamã de Megalokk | 10 | T20 - Ameaças de Arton (pág. 105) | 1 | sim |  |  |
-| Centopeia-carniçal | ? | Dragão Brasil #160 (pág. 42) | 4 |  |  | sem ND |
+| Centopeia-carniçal | — | Dragão Brasil #160 (pág. 42) | 4 |  |  |  |
 | Centopeia-dragão | 7 | T20 - Livro Básico (pág. 287) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 272), números diferentes |  |
-| Centopeia-múmia | ? | Dragão Brasil #160 (pág. 43) | 4 |  |  | sem ND |
-| Centopeia-sombra | ? | Dragão Brasil #160 (pág. 43) | 4 |  |  | sem ND |
-| Centopeia-zumbi | ? | Dragão Brasil #160 (pág. 42) | 4 |  |  | sem ND |
+| Centopeia-múmia | — | Dragão Brasil #160 (pág. 43) | 4 |  |  |  |
+| Centopeia-sombra | — | Dragão Brasil #160 (pág. 43) | 4 |  |  |  |
+| Centopeia-zumbi | — | Dragão Brasil #160 (pág. 42) | 4 |  |  |  |
 | Centro Nervoso de Arquean | 10 | T20 - Torre dos Pesadelos (pág. 11) | 1 |  |  |  |
 | Centurião | 3 | T20 - Ameaças de Arton (pág. 170) | 1 | sim |  |  |
 | Centurião Condenado | 13 | T20 - Bestiário de Arton (pág. 106) | 1 |  |  |  |
@@ -387,7 +387,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Chefe Bandido | 1 | T20 - Livro Básico (pág. 289) | 1 | sim | T20 - Ameaças de Arton (pág. 45); T20 - Livro Básico (1ª versão) (pág. 275), números diferentes; T20 - Guia de NPCs (1ª versão) (pág. 4), números diferentes |  |
 | Chefe de Gangue | 2 | T20 - Ameaças de Arton (pág. 45) | 1 | sim |  |  |
 | Chefe de Quadrilha | 4 | T20 - Ameaças de Arton (pág. 45) | 1 | sim |  |  |
-| Chefe do Corredor | 4 | T20 - Fim dos Tempos Arco 2 (pág. 159) | 1 |  |  | conferir habilidades |
+| Chefe do Corredor | 4 | T20 - Fim dos Tempos Arco 2 (pág. 159) | 1 |  |  |  |
 | Chibi-Kabuto | 1/4 | T20 - Ameaças de Arton (pág. 154) | 1 | sim |  |  |
 | Chiisaku, o Ogro Mago | 1 | T20 - A Libertação de Valkaria (pág. 63) | 1 |  |  |  |
 | Chupacabra da Tormenta | 2 | T20 - Fim dos Tempos Arco 1 (pág. 82) | 1 |  | T20 - Fim dos Tempos Arco 1 (pág. 87) |  |
@@ -439,12 +439,12 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Couatl das Trevas | 12 | T20 - Bestiário de Arton (pág. 52) | 1 |  |  |  |
 | Crânio Fantasma | 3 | Dragão Brasil #180 (pág. 46) | 4 |  |  |  |
 | Crânio Negro | 20 | T20 - Guia de NPCs (pág. 9) | 1 |  |  |  |
-| Criança do Solo Mudo | 1/2 | Revista T20 #24 - O Jardim e o Tumor (pág. 28) | 1 |  |  | sem Iniciativa |
+| Criança do Solo Mudo | 1/2 | Revista T20 #24 - O Jardim e o Tumor (pág. 28) | 1 |  |  |  |
 | Crocodilo | 2 | T20 - Bestiário de Arton (pág. 54) | 1 |  | T20 - Guia de NPCs (1ª versão) (pág. 12), números diferentes |  |
 | Crocodilo Esqueleto | 2 | T20 - Bestiário de Arton (pág. 74) | 1 |  |  |  |
 | Cultista | 1/2 | Revista T20 #07 - Sombra do Deus Dragão (pág. 20) | 1 |  |  |  |
 | Cultista da Pureza Divina | 1/2 | Revista T20 #23 - Glória à Humanidade (pág. 29) | 1 |  |  |  |
-| Cultista de Castaria | 8 | Dragão Brasil #162 (pág. 33) | 4 |  |  | sem linha de tipo |
+| Cultista de Castaria | 8 | Dragão Brasil #162 (pág. 33) | 4 |  |  |  |
 | Cultista de Kallyadranoch | 1/2 | Revista T20 #02 - Uma Chama na Escarcha (pág. 19) | 1 |  |  |  |
 | Cultista de Sszzaas | 7 | T20 - Livro Básico (pág. 306) | 1 | sim | T20 - Ameaças de Arton (pág. 327); T20 - Livro Básico (1ª versão) (pág. 291), números diferentes |  |
 | Cultista do Devorador | 1/2 | Dragão Brasil #222 (pág. 74) | 2 |  |  |  |
@@ -551,7 +551,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Eco | 3 | Dragão Brasil #161 (pág. 43) | 4 |  |  |  |
 | Edauros, Sumo-Sacerdote de Kallyadranoch | 20 | Revista T20 #20 - Duelo de Dragões (pág. 27) | 1 |  |  |  |
 | Edmond Gillern | 1 | Dragão Brasil #215 (pág. 74) | 2 |  |  |  |
-| Edrinn Faraelin | ? | Dragão Brasil #164 (pág. 36) | 4 |  |  | sem ND, nome pela posição |
+| Edrinn Faraelin | 1 | Dragão Brasil #164 (pág. 36) | 4 |  |  |  |
 | Edrinn Rahel | 1/2 | Dragão Brasil #164 (pág. 36) | 4 |  |  |  |
 | Efígie Animada | 2 | T20 - Só Aventuras (pág. 155) | 1 |  | Dragão Brasil #173 (pág. 37) |  |
 | Eiradaan Guardião | 7 | T20 - Deuses de Arton (pág. 296) | 1 |  |  |  |
@@ -574,7 +574,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Elfo-do-Mar Chefe | 6 | T20 - Ameaças de Arton (pág. 316) | 1 | sim |  |  |
 | Elfo-do-Mar Druida | 10 | T20 - Ameaças de Arton (pág. 317) | 1 | sim |  |  |
 | Elfo-do-Mar Pescador | 2 | T20 - Ameaças de Arton (pág. 316) | 1 | sim |  |  |
-| Ellyn, a criatura | ? | Dragão Brasil #198 (pág. 45) | 2 |  |  | sem ND |
+| Ellyn, a criatura | — | Dragão Brasil #198 (pág. 45) | 2 |  |  |  |
 | Elyrionn | 8 | T20 - Fim dos Tempos Arco 2 (pág. 119) | 1 |  |  |  |
 | Emissária Deturpada | 4 | Revista T20 #24 - O Jardim e o Tumor (pág. 27) | 1 |  |  |  |
 | Empalhado Corvo | 1/4 | T20 - Bestiário de Arton (pág. 65) | 1 |  | Dragão Brasil #225 (pág. 71), números diferentes |  |
@@ -606,12 +606,12 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Enxame Taturana | 4 | T20 - Bestiário de Arton (pág. 73) | 1 |  |  |  |
 | Enxame Trilobita | 8 | Dragão Brasil #193 (pág. 49) | 2 |  |  |  |
 | Enxame Trog | 5 | Revista T20 #27 - Dia e Noite (pág. 19) | 1 |  |  |  |
-| Equidna Helicoide | 12 | T20 - Guerra Artoniana (pág. 205) | 1 |  |  | sem atributos |
+| Equidna Helicoide | 12 | T20 - Guerra Artoniana (pág. 205) | 1 |  |  |  |
 | Eridibus (Forma de Bisão da Montanha) | 20 | T20 - Coração de Rubi (1ª versão) (pág. 126) | 3 |  |  |  |
 | Eridibus (Forma de Lula Abissal) | 20 | T20 - Coração de Rubi (1ª versão) (pág. 126) | 3 |  |  |  |
 | Eridibus, Cardeal da Evolução | 20 | T20 - Coração de Rubi (1ª versão) (pág. 126) | 3 |  |  |  |
 | Eron do Martelo | 1 | Dragão Brasil #164 (pág. 36) | 4 |  |  |  |
-| Escamas Vivas Inexperiente | 1/2 | Dragão Brasil #212 (pág. 71) | 2 |  |  | sem Iniciativa |
+| Escamas Vivas Inexperiente | 1/2 | Dragão Brasil #212 (pág. 71) | 2 |  |  |  |
 | Escolta de Guardas de Elite | 12 | T20 - Guerra Artoniana (pág. 261) | 1 |  |  |  |
 | Escorpião Enorme - | 1 | Dragão Brasil #199 (pág. 20) | 2 |  |  |  |
 | Escorpião-de-Megalon | 3 | T20 - Bestiário de Arton (pág. 117) | 1 |  |  |  |
@@ -716,7 +716,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Gatuno | 1 | T20 - Ameaças de Arton (pág. 49) | 1 | sim |  |  |
 | Gatuno Mestre | 3 | T20 - Ameaças de Arton (pág. 49) | 1 | sim | Revista T20 #09 - O Último Sorriso (pág. 24) |  |
 | Gatzvalith, Lorde da Tormenta | S+ | T20 - Ameaças de Arton (pág. 29) | 1 | sim |  |  |
-| General Supremo | 20 | T20 - Guia de NPCs (pág. 18) | 1 |  |  | conferir habilidades |
+| General Supremo | 20 | T20 - Guia de NPCs (pág. 18) | 1 |  |  |  |
 | General Supremo Hermann Von Krauser | 19 | T20 - Guerra Artoniana (pág. 277) | 1 |  |  |  |
 | Geraktril | 6 | T20 - Livro Básico (pág. 314) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 299), números diferentes |  |
 | Ghorskander | 12 | T20 - Fim dos Tempos Arco 2 (pág. 67) | 1 |  |  |  |
@@ -801,9 +801,9 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Grakko Timont | 2 | Dragão Brasil #196 (pág. 34) | 2 |  |  |  |
 | Grande Battham | 12 | T20 - Ameaças de Arton (pág. 248) | 1 | sim |  |  |
 | Grande Tachygloss | 16 | T20 - Ameaças de Arton (pág. 308) | 1 | sim |  |  |
-| Graordek, o Fanático de Ragnar | 1 | T20 - A Libertação de Valkaria (pág. 63) | 1 |  |  | conferir habilidades |
+| Graordek, o Fanático de Ragnar | 1 | T20 - A Libertação de Valkaria (pág. 63) | 1 |  |  |  |
 | Gregor Vahn | 12 | T20 - Guia de NPCs (pág. 14) | 1 |  |  |  |
-| Greng | 1 | Dragão Brasil #190 (pág. 38) | 2 |  |  | sem Ref |
+| Greng | 1 | Dragão Brasil #190 (pág. 38) | 2 |  |  |  |
 | Grick | 2 | T20 - Bestiário de Arton (pág. 87) | 1 |  |  |  |
 | Grifilho | 1 | T20 - Bestiário de Arton (pág. 88) | 1 |  |  |  |
 | Grifo | 3 | T20 - Livro Básico (pág. 292) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 277), números diferentes |  |
@@ -841,7 +841,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Guerreiro de Chifres | 3 | T20 - Livro Básico (pág. 287) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 273), números diferentes |  |
 | Guerreiro Mumificado | 5 | Dragão Brasil #160 (pág. 45) | 4 |  |  |  |
 | Guerreiro Perpétuo | 7 | T20 - Ameaças de Arton (pág. 139) | 1 | sim |  |  |
-| Gwen | 19 | T20 - Guia de NPCs (1ª versão) (pág. 15) | 3 |  |  | sem linha de tipo |
+| Gwen | 19 | T20 - Guia de NPCs (1ª versão) (pág. 15) | 3 |  |  |  |
 | Gwen Haggenfar | 15 | T20 - Guia de NPCs (pág. 15) | 1 |  |  |  |
 | Gwendolynn | 18 | T20 - Guia de NPCs (pág. 17) | 1 |  |  |  |
 | Haku | 9 | Dragão Brasil #201 (pág. 38) | 2 |  |  |  |
@@ -857,7 +857,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Hayasha | 5 | T20 - A Libertação de Valkaria (pág. 92) | 1 |  |  |  |
 | Hellaron Danificado (Primeira forma) | 1 | Dragão Brasil #164 (pág. 36) | 4 |  |  |  |
 | Hellaron Danificado (segunda forma) | 1 | Dragão Brasil #164 (pág. 37) | 4 |  |  |  |
-| Hemera, Acteia e Ilítia | 13 | T20 - Guia de NPCs (pág. 25) | 1 |  |  | conferir habilidades |
+| Hemera, Acteia e Ilítia | 13 | T20 - Guia de NPCs (pág. 25) | 1 |  |  |  |
 | Hennd Kalamar | 2 | T20 - A Libertação de Valkaria (pág. 22) | 1 |  |  |  |
 | Hermann Von Krauser | 20 | T20 - Guerra Artoniana (pág. 355) | 1 |  |  |  |
 | Hermann Von Krauser com Shorder | 20 | T20 - Guerra Artoniana (pág. 355) | 1 |  |  |  |
@@ -875,7 +875,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Hipopótamo | 4 | T20 - Bestiário de Arton (pág. 95) | 1 |  |  |  |
 | Hippion | 16 | T20 - Guia de NPCs (pág. 20) | 1 |  |  |  |
 | Hippossauro | 3 | T20 - Ameaças de Arton (pág. 297) | 1 | sim |  |  |
-| Hit | 2 | Dragão Brasil #206 (pág. 86) | 2 |  |  | sem PV |
+| Hit | 2 | Dragão Brasil #206 (pág. 86) | 2 |  |  |  |
 | Hit, a guardiã de nimb | 2 | T20 - A Libertação de Valkaria (pág. 163) | 1 |  |  |  |
 | Hobgoblin Atirador | 5 | T20 - Ameaças de Arton (pág. 84) | 1 | sim |  |  |
 | Hobgoblin Comandante Tático | 11 | T20 - Ameaças de Arton (pág. 85) | 1 | sim |  |  |
@@ -937,6 +937,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Jagualle | 2 | Dragão Brasil #206 (pág. 88) | 2 |  |  |  |
 | Jagunço | 2 | T20 - Ameaças de Arton (pág. 43) | 1 | sim | Revista T20 #09 - O Último Sorriso (pág. 24) |  |
 | Jairuan | 6 | T20 - Deuses de Arton (pág. 300) | 1 |  |  |  |
+| Janara | 8 | T20 - Fim dos Tempos Arco 2 (pág. 119) | 1 |  |  |  |
 | Jaren | 5 | T20 - Coração de Rubi (pág. 43) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 43), números diferentes |  |
 | Javali | 1/2 | T20 - Bestiário de Arton (pág. 97) | 1 |  | T20 - Guia de NPCs (1ª versão) (pág. 13), números diferentes |  |
 | Javaporco Gigante | 1 | Dragão Brasil #183 (pág. 31) | 4 |  |  |  |
@@ -986,7 +987,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Kemooz | 9 | T20 - Deuses de Arton (pág. 304) | 1 |  |  |  |
 | Keylor | 9 | T20 - Ameaças de Arton (pág. 353) | 1 | sim |  |  |
 | Khaltass | 6 | Revista T20 #14 - Contos de Durtras (pág. 19) | 1 |  |  |  |
-| Khand Bierhoff III, Arquimago da Ordem Magibélica | 13 | T20 - Guerra Artoniana (pág. 221) | 1 |  |  | conferir habilidades |
+| Khand Bierhoff III, Arquimago da Ordem Magibélica | 13 | T20 - Guerra Artoniana (pág. 221) | 1 |  |  |  |
 | Kharad Mecanizado | 4 | Dragão Brasil #233 (pág. 58) | 2 |  |  |  |
 | Khelk’kar Bruto | 7 | T20 - Bestiário de Arton (pág. 98) | 1 |  |  |  |
 | Khelk’kar Chefe | 11 | T20 - Bestiário de Arton (pág. 98) | 1 |  |  |  |
@@ -1101,7 +1102,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Lorde Seyrus | 13 | Revista T20 #14 - Contos de Durtras (pág. 19) | 1 |  |  |  |
 | Lorde Vectorius | S | T20 - Guia de NPCs (pág. 34) | 1 |  |  |  |
 | Lorde Wynborn | 5 | T20 - Guerra Artoniana (pág. 184) | 1 |  |  |  |
-| Lorde Zayrrenn | 13 | Revista T20 #14 - Contos de Durtras (pág. 19) | 1 |  |  | conferir habilidades |
+| Lorde Zayrrenn | 13 | Revista T20 #14 - Contos de Durtras (pág. 19) | 1 |  |  |  |
 | Lula-Gigante | 7 | T20 - Bestiário de Arton (pág. 112) | 1 |  |  |  |
 | Luminescente | 10 | T20 - Só Aventuras (pág. 147) | 1 |  |  |  |
 | Lursh-Lyin Barão | 5 | Dragão Brasil #193 (pág. 48) | 2 |  |  |  |
@@ -1157,7 +1158,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Megapeia | 16 | T20 - Bestiário de Arton (pág. 119) | 1 |  |  |  |
 | Meio-Orc Bandoleiro | 1 | T20 - Ameaças de Arton (pág. 31) | 1 | sim |  |  |
 | Meio-Orc Capanga | 1 | T20 - Ameaças de Arton (pág. 31) | 1 | sim |  |  |
-| Meio-Orc Chefe | 5 | T20 - Ameaças de Arton (pág. 31) | 1 | sim |  | conferir habilidades |
+| Meio-Orc Chefe | 5 | T20 - Ameaças de Arton (pág. 31) | 1 | sim |  |  |
 | Meleys | 17 | Dragão Brasil #207 (pág. 41) | 2 |  |  |  |
 | Membros Importantes Astos Tivanor | 10 | T20 - Só Aventuras (pág. 115) | 1 |  |  |  |
 | Membros Importantes Taerir Hordiggard | 10 | T20 - Só Aventuras (pág. 112) | 1 |  |  |  |
@@ -1174,7 +1175,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Mesmerizador | 6 | Dragão Brasil #198 (pág. 42) | 2 |  | Dragão Brasil #179 (pág. 48), números diferentes |  |
 | Mestre Arsenal | 12 | Dragão Brasil #162 (pág. 54) | 4 |  |  |  |
 | Mestre Assassino | 9 | T20 - Guia de NPCs (pág. 73) | 1 |  | Revista T20 #16 - Coroa de Fogo (pág. 25); T20 - Guia de NPCs (1ª versão) (pág. 6), números diferentes |  |
-| Mestre da caça Haggar | 2 | Dragão Brasil #183 (pág. 32) | 4 |  |  | sem atributos, conferir habilidades |
+| Mestre da caça Haggar | 2 | Dragão Brasil #183 (pág. 32) | 4 |  |  |  |
 | Mestre da Feitiçaria Rubra | 13 | T20 - Bestiário de Arton (pág. 77) | 1 |  |  |  |
 | Mestre do Pesadelo | 15 | T20 - Bestiário de Arton (pág. 144) | 1 |  | Dragão Brasil #230 (pág. 18) |  |
 | Mestre Luriel | 5 | T20 - Guia de NPCs (pág. 37) | 1 |  | Dragão Brasil #209 (pág. 73) |  |
@@ -1202,10 +1203,10 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Mirminoide Trabalhador | 1 | T20 - Fim dos Tempos Arco 2 (pág. 304) | 1 |  |  |  |
 | Mithanar | 8 | Dragão Brasil #183 (pág. 35) | 4 |  |  |  |
 | Mizra | 17 | T20 - Guerra Artoniana (pág. 326) | 1 |  |  |  |
-| Moggo Navalha | 7 | Revista T20 #09 - O Último Sorriso (pág. 27) | 1 |  |  | conferir habilidades |
+| Moggo Navalha | 7 | Revista T20 #09 - O Último Sorriso (pág. 27) | 1 |  |  |  |
 | Mojo’sarindi, dragoa adulta das estrelas | 13 | Revista T20 #13 - Ninho Cálido (pág. 21) | 1 |  | Revista T20 #15 - Fortaleza Sanguinária (pág. 24) |  |
 | Molag, Campeão do Fosso | 2 | T20 - Só Aventuras (pág. 34) | 1 |  |  |  |
-| Molosso deheoni | 2 | T20 - Guia de NPCs (pág. 45) | 1 |  |  | conferir habilidades |
+| Molosso deheoni | 2 | T20 - Guia de NPCs (pág. 45) | 1 |  |  |  |
 | Monge do sonho | 7 | T20 - A Libertação de Valkaria (pág. 116) | 1 |  |  |  |
 | Monstro da Ferrugem | 2 | T20 - Fim dos Tempos Arco 1 (pág. 203) | 1 |  |  |  |
 | Morcego Atroz | 4 | Dragão Brasil #199 (pág. 22) | 2 |  |  |  |
@@ -1248,7 +1249,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Necrodraco Zumbi | 14 | T20 - Ameaças de Arton (pág. 238) | 1 | sim | T20 - Guerra Artoniana (pág. 337) |  |
 | Necromante | 7 | T20 - Livro Básico (pág. 298) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 284), números diferentes; Dragão Brasil #174 (pág. 38), números diferentes |  |
 | Necromante Veterano | 7 | T20 - Livro Básico (1ª versão) (pág. 284) | 3 |  |  |  |
-| Nereida | 12 | T20 - Ameaças de Arton (pág. 320) | 1 | sim |  | conferir habilidades |
+| Nereida | 12 | T20 - Ameaças de Arton (pág. 320) | 1 | sim |  |  |
 | Nerisha | 5 | T20 - Fim dos Tempos Arco 2 (pág. 160) | 1 |  |  |  |
 | Nezumi Brutamontes | 4 | T20 - Ameaças de Arton (pág. 162) | 1 | sim |  |  |
 | Nezumi Capanga | 1 | T20 - Ameaças de Arton (pág. 161) | 1 | sim |  |  |
@@ -1306,7 +1307,6 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Orion Drake | 20 | T20 - Guia de NPCs (pág. 40) | 1 |  |  |  |
 | Orquídea-Carnívora | 10 | T20 - Bestiário de Arton (pág. 128) | 1 |  |  |  |
 | Os Anões Mazynne | 4 | T20 - Fim dos Tempos Arco 2 (pág. 120) | 1 |  |  |  |
-| Os Humanos Janara | 8 | T20 - Fim dos Tempos Arco 2 (pág. 119) | 1 |  |  | conferir habilidades |
 | Ossada | 1/2 | Dragão Brasil #202 (pág. 80) | 2 |  |  |  |
 | Ossos Afogados | 10 | Dragão Brasil #172 (pág. 25) | 4 |  |  |  |
 | Otyugh | 5 | T20 - Livro Básico (pág. 315) | 1 | sim | T20 - Ameaças de Arton (pág. 299); T20 - Livro Básico (1ª versão) (pág. 300), números diferentes |  |
@@ -1431,7 +1431,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Rornagar, O Conquistador Esquecido | 2 | T20 - A Libertação de Valkaria (pág. 64) | 1 |  |  |  |
 | Rovert Naidr, Taverneiro Traiçoeiro | 12 | Dragão Brasil #198 (pág. 44) | 2 |  |  |  |
 | Ruschel Vodorov | 1 | T20 - Coração de Rubi (pág. 27) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 27), números diferentes |  |
-| Sábio | 1/2 | T20 - Guia de NPCs (pág. 67) | 1 |  | T20 - Guia de NPCs (1ª versão) (pág. 3) | sem linha de tipo |
+| Sábio | 1/2 | T20 - Guia de NPCs (pág. 67) | 1 |  | T20 - Guia de NPCs (1ª versão) (pág. 3) |  |
 | Sacerdote | 2 | T20 - Guia de NPCs (pág. 68) | 1 |  | T20 - Guia de NPCs (1ª versão) (pág. 9), números diferentes |  |
 | Sacerdote Caído | 5 | Dragão Brasil #230 (pág. 40) | 2 |  |  |  |
 | Sacerdote da Agonia | 9 | T20 - Ameaças de Arton (pág. 52) | 1 | sim |  |  |
@@ -1449,7 +1449,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Salamandra Plebeia | 4 | T20 - Bestiário de Arton (pág. 152) | 1 |  |  |  |
 | Salgueiro Chorão | 8 | T20 - Guerra Artoniana (pág. 102) | 1 |  |  |  |
 | Samurai visitante | 9 | T20 - A Libertação de Valkaria (pág. 118) | 1 |  |  |  |
-| Sandro Galtran, o “Ladrão” | ? | Dragão Brasil #162 (pág. 51) | 4 |  |  | sem ND |
+| Sandro Galtran, o “Ladrão” | — | Dragão Brasil #162 (pág. 51) | 4 |  |  |  |
 | Sandura Ninteles, raposa bucaneira | 2 | Dragão Brasil #218 (pág. 67) | 2 |  |  |  |
 | Sangue do Ayrrak | 19 | T20 - Ameaças de Arton (pág. 87) | 1 | sim |  |  |
 | Sapo Atroz | 2 | T20 - Ameaças de Arton (pág. 36) | 1 | sim |  |  |
@@ -1514,7 +1514,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Shinobi do “Clã da Lótus” | 1/2 | T20 - Guerra Artoniana (pág. 86) | 1 |  |  |  |
 | Shiradi | 7 | T20 - Deuses de Arton (pág. 277) | 1 |  |  |  |
 | Shiro Nomatsu | 14 | T20 - Guia de NPCs (pág. 50) | 1 |  |  |  |
-| Shirosaki Ichiro | 10 | Dragão Brasil #193 (pág. 55) | 2 |  |  | conferir habilidades |
+| Shirosaki Ichiro | 10 | Dragão Brasil #193 (pág. 55) | 2 |  |  |  |
 | Shivamp | 19 | T20 - Guerra Artoniana (pág. 337) | 1 |  |  |  |
 | Shou Lao | 11 | Dragão Brasil #201 (pág. 43) | 2 |  |  |  |
 | Sihnion & Sillion | 5 | T20 - Coração de Rubi (pág. 61) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 59), números diferentes |  |
@@ -1528,7 +1528,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Sir Androwe Heribran | 8 | T20 - Fim dos Tempos Arco 2 (pág. 120) | 1 |  |  |  |
 | Sir Daran Jamak | 14 | Revista T20 #14 - Contos de Durtras (pág. 22) | 1 |  | Revista T20 #15 - Fortaleza Sanguinária (pág. 24) |  |
 | Sir Duncan | 3 | Dragão Brasil #224 (pág. 102) | 2 |  |  |  |
-| Sir Jann Marlinor | 6 | Revista T20 #06 - Promessas Sopradas na Brisa (pág. 23) | 1 |  |  | conferir habilidades |
+| Sir Jann Marlinor | 6 | Revista T20 #06 - Promessas Sopradas na Brisa (pág. 23) | 1 |  |  |  |
 | Sir Robert Perish | 1 | Dragão Brasil #175 (pág. 36) | 4 |  |  |  |
 | Sir Thuranald | 6 | T20 - Guerra Artoniana (pág. 117) | 1 |  |  |  |
 | Sir Walthon Bronze | 5 | T20 - Guerra Artoniana (pág. 70) | 1 |  |  |  |
@@ -1572,7 +1572,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Suplicante | 1/4 | Dragão Brasil #215 (pág. 74) | 2 |  |  |  |
 | Symelle | 1/2 | Dragão Brasil #211 (pág. 65) | 2 |  |  |  |
 | Syrax | 13 | Dragão Brasil #207 (pág. 43) | 2 |  |  |  |
-| Syvarian | 5 | T20 - Fim dos Tempos Arco 1 (pág. 56) | 1 |  |  | conferir habilidades |
+| Syvarian | 5 | T20 - Fim dos Tempos Arco 1 (pág. 56) | 1 |  |  |  |
 | T’Peel | 1 | T20 - Ameaças de Arton (pág. 92) | 1 | sim |  |  |
 | Tabrachi Campeão | 3 | T20 - Ameaças de Arton (pág. 37) | 1 | sim |  |  |
 | Tabrachi Soldado | 1 | T20 - Ameaças de Arton (pág. 37) | 1 | sim |  |  |
@@ -1636,14 +1636,14 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Trishantyr | 9 | Revista T20 #11 - Bruma Ardente (pág. 27) | 1 |  |  |  |
 | Trobo | 1 | T20 - Ameaças de Arton (pág. 221) | 1 | sim | T20 - Guerra Artoniana (pág. 31); T20 - Guia de NPCs (1ª versão) (pág. 13), números diferentes |  |
 | Trog | 1 | T20 - Livro Básico (pág. 291) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 279), números diferentes |  |
-| Trog Anão Bruto | 1 | T20 - Ameaças de Arton (pág. 39) | 1 | sim |  | conferir habilidades |
+| Trog Anão Bruto | 1 | T20 - Ameaças de Arton (pág. 39) | 1 | sim |  |  |
 | Trog Anão Eremita | 8 | T20 - Ameaças de Arton (pág. 39) | 1 | sim |  |  |
 | Trog Caçador | 2 | T20 - Ameaças de Arton (pág. 38) | 1 | sim |  |  |
 | Trog Combatente | 1 | T20 - Ameaças de Arton (pág. 38) | 1 | sim |  |  |
 | Trog Encrenqueiro | 1 | Dragão Brasil #209 (pág. 67) | 2 |  |  |  |
 | Trog Rei dos Túneis | 5 | T20 - Ameaças de Arton (pág. 38) | 1 | sim |  |  |
 | Troggore | 3 | Revista T20 #27 - Dia e Noite (pág. 19) | 1 |  |  |  |
-| Troglodita do Pântano | 1 | Dragão Brasil #162 (pág. 56) | 4 |  |  | conferir habilidades |
+| Troglodita do Pântano | 1 | Dragão Brasil #162 (pág. 56) | 4 |  |  |  |
 | Troll | 5 | T20 - Livro Básico (pág. 308) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 294), números diferentes |  |
 | Troll da Ponte | 7 | T20 - Bestiário de Arton (pág. 158) | 1 |  |  |  |
 | Troll das Cavernas | 9 | T20 - Livro Básico (pág. 309) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 295), números diferentes |  |
@@ -1667,7 +1667,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Turba Zumbi | 2 | T20 - Livro Básico (pág. 297) | 1 | sim | Revista T20 #04 - Resposta Fria (pág. 16) |  |
 | Turukuto desu, guardião de keenn | 18 | T20 - A Libertação de Valkaria (pág. 150) | 1 |  |  |  |
 | Typhonn, Sacerdote Sahuagin | 10 | T20 - Guerra Artoniana (pág. 140) | 1 |  |  |  |
-| Tyrant | 10 | Dragão Brasil #226 (pág. 90) | 2 |  |  | conferir habilidades |
+| Tyrant | 10 | Dragão Brasil #226 (pág. 90) | 2 |  |  |  |
 | Tyraxes | 4 | Dragão Brasil #207 (pág. 42) | 2 |  |  |  |
 | Uktril | 3 | T20 - Livro Básico (pág. 314) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 299), números diferentes |  |
 | Ullgrivizztan | 15 | Revista T20 #15 - Fortaleza Sanguinária (pág. 21) | 1 |  |  |  |
@@ -1695,8 +1695,8 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Vampiro Fidalgo | 8 | T20 - Bestiário de Arton (pág. 161) | 1 |  | Dragão Brasil #220 (pág. 68) |  |
 | Vampiro Neófito | 5 | T20 - Bestiário de Arton (pág. 161) | 1 |  | Dragão Brasil #220 (pág. 68) |  |
 | Vampiro Príncipe da Noite | 16 | T20 - Bestiário de Arton (pág. 164) | 1 |  | Dragão Brasil #220 (pág. 70) |  |
-| Vanessa | 19 | T20 - Guia de NPCs (1ª versão) (pág. 22) | 3 |  |  | sem linha de tipo, conferir habilidades |
-| Vanessa Drake | 20 | T20 - Guia de NPCs (pág. 63) | 1 |  |  | conferir habilidades |
+| Vanessa | 19 | T20 - Guia de NPCs (1ª versão) (pág. 22) | 3 |  |  |  |
+| Vanessa Drake | 20 | T20 - Guia de NPCs (pág. 63) | 1 |  |  |  |
 | Varghar | 2 | T20 - Bestiário de Arton (pág. 165) | 1 |  |  |  |
 | Varu Amaldiçoada | 7 | Dragão Brasil #180 (pág. 46) | 4 |  |  |  |
 | Vecna | 7 | Dragão Brasil #181 (pág. 44) | 4 |  |  |  |

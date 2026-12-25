@@ -271,11 +271,6 @@
         "nome": "Tropas Dispensáveis",
         "acao": "reação",
         "texto": "Uma vez por rodada, quando é afetado por um ataque ou efeito, Moggo faz com que um aliado adjacente seja o alvo em seu lugar."
-      },
-      {
-        "nome": "O Último Sorriso",
-        "acao": null,
-        "texto": ""
       }
     ],
     "atributos": {
@@ -289,9 +284,7 @@
     "pericias": "Acrobacia +18, Atletismo +12, Diplomacia +12, Enganação +12, Furtividade +16, Intimidação +14, Ladinagem +12",
     "equipamento": "Navalha (conta como uma adaga veloz), sapatos de camurça aprimorados, tabardo aprimorado, traje da corte, mosquete preciso de adamante, 20 balas maciças",
     "tesouro": "Dobro",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "Revista T20 #09 - O Último Sorriso",
     "paginaPdf": 27,
     "nivel": 1

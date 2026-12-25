@@ -201,9 +201,7 @@
     "pericias": "Diplomacia +6, Religião +7, Vontade +7",
     "equipamento": "Escudo leve, maça, vestido colorido",
     "tesouro": "Metade",
-    "avisos": [
-      "sem PV"
-    ],
+    "avisos": [],
     "fonte": "Dragão Brasil #206",
     "paginaPdf": 86,
     "nivel": 2
@@ -236,7 +234,7 @@
       {
         "nome": "Marca da Presa",
         "acao": "Movimento, 1 PM",
-        "texto": ""
+        "texto": "Brys analisa uma criatura em alcance médio. Até o fim da cena, ela recebe +1d4 em rolagens de dano contra essa criatura."
       },
       {
         "nome": "Brys",
@@ -260,9 +258,7 @@
     "pericias": "Cura +5, Enganação +2, Furtividade +9, Sobrevivência +7",
     "equipamento": "Arco longo, armadura de couro, espada curta , flechas x20",
     "tesouro": "Metade",
-    "avisos": [
-      "sem PV"
-    ],
+    "avisos": [],
     "fonte": "Dragão Brasil #206",
     "paginaPdf": 87,
     "nivel": 2

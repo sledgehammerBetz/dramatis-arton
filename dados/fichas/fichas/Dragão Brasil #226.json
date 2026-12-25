@@ -298,19 +298,14 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "IMUNIDADE A MAGIA",
+        "nome": "Imunidade a Magia",
         "acao": null,
-        "texto": "Tyrant é imune a efeitos mágicos, com as seguintes exceções. Magias de fogo e frio deixam ele lento por 1d6 rodadas. Efeitos mágicos de Resident Evil Requiem:"
+        "texto": "Tyrant é imune a efeitos mágicos, com as seguintes exceções. Magias de fogo e frio deixam ele lento por 1d6 rodadas. Efeitos mágicos de eletricidade removem a condição lento e curam PV em quantidade igual à metade do dano que causariam."
       },
       {
-        "nome": "Quero ver o machado Spoiler: ele bloqueou SUPER TYRANT",
+        "nome": "Super Tyrant",
         "acao": null,
-        "texto": "Se estiver com a metade bloquear isso! eletricidade removem a condição lento e curam PV em quantidade igual à metade do dano que causariam. de seus PV, tyrant rompe seus limitadores. Ele recebe uma ação padrão extra, +1d10 em testes e rolagens de dano e, quando causa dano, deixa a vítima sangrando. Além disso, seu deslocamento muda para 18m (12q). Nesse estado, seu coração fica exposto; tentar atingi-lo é mais difícil (Defesa 41), mas se acertar, o ataque causa dano como se fosse um acerto crítico. Tentar atingi-lo com magia também é mais difícil (tyrant recebe +5 no teste de resistência), mas dano em área, como de uma bomba, causa +50% de dano no tyrant, por também atingir o coração exposto."
-      },
-      {
-        "nome": "PERÍCIAS",
-        "acao": null,
-        "texto": "Atletismo +22, Enganação +6."
+        "texto": "Se estiver com a metade de seus PV, tyrant rompe seus limitadores. Ele recebe uma ação padrão extra, +1d10 em testes e rolagens de dano e, quando causa dano, deixa a vítima sangrando. Além disso, seu deslocamento muda para 18m (12q). Nesse estado, seu coração fica exposto; tentar atingi-lo é mais difícil (Defesa 41), mas se acertar, o ataque causa dano como se fosse um acerto crítico. Tentar atingi-lo com magia também é mais difícil (tyrant recebe +5 no teste de resistência), mas dano em área, como de uma bomba, causa +50% de dano no tyrant, por também atingir o coração exposto."
       }
     ],
     "atributos": {
@@ -321,12 +316,10 @@
       "sab": 0,
       "car": -5
     },
-    "pericias": "",
+    "pericias": "Atletismo +22, Enganação +6",
     "equipamento": "",
     "tesouro": "Nenhum",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "Dragão Brasil #226",
     "paginaPdf": 90,
     "nivel": 2

@@ -2274,22 +2274,37 @@
     "pvTexto": "540",
     "pm": 0,
     "deslocamento": "voo 12m (8q)",
-    "corpoACorpo": "",
+    "corpoACorpo": "Hélices +36 (10d6+30 corte, x3).",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Ogro Caçador",
+        "nome": "Canhões Elétricos",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, a Equidna Helicoide dispara dois relâmpagos. Cada um atinge uma linha de 90m diferente; criaturas nessas áreas sofrem 8d6 pontos de dano de eletricidade (Ref CD 33 reduz à metade)."
+      },
+      {
+        "nome": "Hélices Hipnóticas",
         "acao": null,
-        "texto": "Ogro Caçador A Batalha de Hippiontar Os Equipamentos de Rark Rark é famoso não apenas por ser um poderoso clérigo de Megalokk, mas também por vestir e empunhar poderosos itens mágicos. Sua dupla de machados de batalha, Ódio e Violência, são dois machados de batalha atrozes maciços de adamante profanos sanguinários tumulares capazes de instalar o medo no coração de qualquer um que cruzar seu caminho. Além disso, Rark veste Muralha, uma armadura completa reforçada selada sob medida assustadora fortificada invulnerável, que cobre todo seu corpo, permitindo ver apenas seus olhos brilhando vermelhos dentro do elmo. Alguns especulam a origem de itens de tamanho poder. Uns dizem que foram um presente de Megalokk por sua dedicação incansável. Outros, que o próprio Rark teria imbuído seus itens com a força do ódio em seu coração. Há ainda quem acredite na hipótese de os itens terem sido feitos por Rhond, o Deus Menor das Armas, dada sua extrema qualidade, embora a hipótese seja considerada absurda pela maioria. Os que afirmam isso, dizem que talvez os itens não"
+        "texto": "Uma vez por rodada, quando a Equidna acerta um ataque corpo a corpo, todas as criaturas capazes de vê-la ficam fascinadas (Von CD 33 evita)."
+      },
+      {
+        "nome": "Turbilhão de Hélices",
+        "acao": null,
+        "texto": "O ataque de hélices da Equidna atinge todas as criaturas ao seu redor. Ela faz um teste de ataque e compara o resultado com a Defesa de cada criatura adjacente. Ela faz uma rolagem de dano e aplica-a em cada criatura atingida."
       }
     ],
-    "atributos": {},
+    "atributos": {
+      "for": 10,
+      "des": 0,
+      "con": 10,
+      "int": null,
+      "sab": 0,
+      "car": 0
+    },
     "pericias": "",
     "equipamento": "",
-    "tesouro": "",
-    "avisos": [
-      "sem atributos"
-    ],
+    "tesouro": "Padrão, mais 1d4 engrenagens (CD 28 para extrair; cada engrenagem conta como T$ 1.000 em matéria-prima para fabricar engenhocas)",
+    "avisos": [],
     "fonte": "T20 - Guerra Artoniana",
     "paginaPdf": 209,
     "nivel": 1
@@ -2575,12 +2590,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um mago de 13º nível (CD 37). • Açoite Flamejante (Movimento, 7 PM, sustentada) Um açoite de fogo surge na mão de Khand. Ele pode gastar uma ação padrão para açoitar uma criatura em alcance curto, que sofre 6d8 pontos de dano de fogo e fica em chamas e enredada enquanto estiver em chamas (Ref reduz à metade e evita as condições). • Campo de Força (Reação, 7 PM) Quando sofre dano, o Khand recebe RD 50 contra esse dano. • Desintegrar (Padrão, 10 PM) Khand dispara um raio fino e esverdeado que causa 10d12 pontos de dano de essência. Se o alvo passar em um teste de Fortitude, em vez disso sofre 2d12 pontos de dano. Independentemente do resultado do teste de resistência, se os PV do alvo forem reduzidos a 0 ou menos, ele será completamente desintegrado, restando apenas pó. • Muralha Elemental (Padrão, 9 PM) Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos do arcano. Atravessar a muralha causa 12d8 pontos de dano de fogo. • Relâmpago (Padrão, 9 PM) Khand lança um relâmpago em cada criatura escolhida em alcance médio, causando 10d8 pontos de dano de eletricidade (Ref reduz à metade)."
-      },
-      {
-        "nome": "A Batalha de Zakharin Açoite Flamejante Arcana 1",
-        "acao": "convocação",
-        "texto": "Execução: padrão; Alcance: pessoal; Efeito: açoite de chamas criado em sua mão (veja texto); Duração: sustentada; Resistência: Reflexos reduz parcial. Um açoite de fogo surge em uma de suas mãos com a qual possa empunhar uma arma (essa mão fica ocupada pela duração da magia). Você pode usar uma ação padrão para causar 2d6 pontos de dano de fogo com o açoite em uma criatura em alcance curto e deixá-la em chamas e enredada enquanto estiver em chamas dessa forma. Passar na resistência reduz o dano à metade e evita as chamas. +2 PM: muda a execução para movimento. +2 PM: muda o dano para 4d6. Requer 2° círculo. +5 PM: muda o dano para 6d6. Requer 3° círculo. • Sopro das Uivantes (Padrão, 9 PM) Criaturas em um cone de 9m sofrem 10d8 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Velocidade (Padrão, 3 PM, sustentada) Khand pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+        "texto": "Como um mago de 13º nível (CD 37). • Açoite Flamejante (Movimento, 7 PM, sustentada) Um açoite de fogo surge na mão de Khand. Ele pode gastar uma ação padrão para açoitar uma criatura em alcance curto, que sofre 6d8 pontos de dano de fogo e fica em chamas e enredada enquanto estiver em chamas (Ref reduz à metade e evita as condições). • Campo de Força (Reação, 7 PM) Quando sofre dano, o Khand recebe RD 50 contra esse dano. • Desintegrar (Padrão, 10 PM) Khand dispara um raio fino e esverdeado que causa 10d12 pontos de dano de essência. Se o alvo passar em um teste de Fortitude, em vez disso sofre 2d12 pontos de dano. Independentemente do resultado do teste de resistência, se os PV do alvo forem reduzidos a 0 ou menos, ele será completamente desintegrado, restando apenas pó. • Muralha Elemental (Padrão, 9 PM) Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos do arcano. Atravessar a muralha causa 12d8 pontos de dano de fogo. • Relâmpago (Padrão, 9 PM) Khand lança um relâmpago em cada criatura escolhida em alcance médio, causando 10d8 pontos de dano de eletricidade (Ref reduz à metade). • Sopro das Uivantes (Padrão, 9 PM) Criaturas em um cone de 9m sofrem 10d8 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Velocidade (Padrão, 3 PM, sustentada) Khand pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
       }
     ],
     "atributos": {
@@ -2594,9 +2604,7 @@
     "pericias": "Conhecimento +18, Guerra +18, Misticismo +20",
     "equipamento": "Adaga, armadura completa reforçada, tomo de guerra",
     "tesouro": "Padrão",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Guerra Artoniana",
     "paginaPdf": 225,
     "nivel": 1
@@ -2825,11 +2833,6 @@
     "aDistancia": "Duas pistolas +37 (4d8+25, 15/x3).",
     "habilidades": [
       {
-        "nome": "Entre o Cetro e a Fogueira",
-        "acao": null,
-        "texto": ""
-      },
-      {
         "nome": "À Queima-Roupa",
         "acao": null,
         "texto": "Quando faz um ataque de pistola contra um oponente adjacente, Espinha recebe um bônus de +5 em seu teste de ataque e +2 na margem de ameaça. Se errar, o ataque ainda causa metade do dano."
@@ -2876,9 +2879,7 @@
     "pericias": "Acrobacia +20, Atletismo +14, Enganação + 18, Intimidação +18, Pilotagem +22",
     "equipamento": "Balas x20, casaco de capitão pirata, florete de mitral, pistola atroz, certeira e precisa x2",
     "tesouro": "Dobro",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Guerra Artoniana",
     "paginaPdf": 247,
     "nivel": 1

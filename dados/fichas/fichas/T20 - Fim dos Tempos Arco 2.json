@@ -196,11 +196,6 @@
     "aDistancia": "Besta leve +17 (1d8+12, 18).",
     "habilidades": [
       {
-        "nome": "Valkaria armada até os dentes Medalhão da Gárgula",
-        "acao": null,
-        "texto": "A magia deste medalhão mágico se esgota quando Barnett usa-o na perseguição para encantar a gárgula da metrópole, e não pode ser recuperada. Entretanto, as energias místicas remanescentes podem ser aproveitadas por conhecedores de magia. Um personagem treinado em Misticismo pode usar o medalhão como um item vestido que ocupa 1 espaço; se fizer isso, quando usar uma habilidade mágica com custo em PM, pode gastar 1 carga do medalhão para pagar por 1 PM desse custo. O medalhão tem 3 cargas e, uma vez que elas sejam gastas, ele se torna uma bijuteria mundana que vale T$ 50."
-      },
-      {
         "nome": "Ataque Furtivo",
         "acao": null,
         "texto": "+3d6."
@@ -227,9 +222,7 @@
     "pericias": "Acrobacia +10, Atletismo +7, Furtividade +9, Intimidação +6",
     "equipamento": "Besta leve, couro batido, espada curta, sapatos de camurça, virotes (20)",
     "tesouro": "Metade mais medalhão da gárgula",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 91,
     "nivel": 1
@@ -703,7 +696,7 @@
     "nivel": 1
   },
   {
-    "nome": "Os Humanos Janara",
+    "nome": "Janara",
     "nd": "8",
     "tipo": "Humanoide (humana) Médio",
     "pagina": 119,
@@ -722,11 +715,6 @@
     "corpoACorpo": "Florete x2 +26 (2d8+13, 15).",
     "aDistancia": "Adaga +26 (2d4+12, 19).",
     "habilidades": [
-      {
-        "nome": "Conexão Vectora",
-        "acao": null,
-        "texto": ""
-      },
       {
         "nome": "Audácia",
         "acao": "Reação",
@@ -764,9 +752,7 @@
     "pericias": "Acrobacia +12, Atletismo +9, Guerra +10, Investigação +10, Intuição +10, Nobreza +10",
     "equipamento": "Couraça sob medida, florete preciso, enfeite de elmo",
     "tesouro": "Nenhum",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 123,
     "nivel": 1
@@ -982,7 +968,7 @@
     "pm": 0,
     "deslocamento": "6m (4q)",
     "corpoACorpo": "Lança montada x2 +19 (2d6+12, x3, alcance 3m) ou espada longa x2 +19 (2d6+12, 19).",
-    "aDistancia": "enquanto montado. Além disso, quando faz uma investida montada, ele causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "Ataque Furtivo",
@@ -992,7 +978,7 @@
       {
         "nome": "Cavaleiro Experiente",
         "acao": null,
-        "texto": "O cavaleiro corrompido passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar"
+        "texto": "O cavaleiro corrompido passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento."
       },
       {
         "nome": "Duelo",
@@ -1193,9 +1179,9 @@
         "texto": "Uma criatura que veja o chefe do corredor pela primeira vez em uma cena fica abalada por 1 rodada (Von CD 18 evita)."
       },
       {
-        "nome": "Fuga da Rocha Cinzenta Parceiros na Rocha Cinzenta Estocada nos Rins",
+        "nome": "Estocada nos Rins",
         "acao": null,
-        "texto": "Uma criatura desprevenida que seja atingida Use as estatísticas a seguir caso os aventureiros consigam a amizade de alguns prisioneiros, tornando-os parceiros (Tormenta20, p. 260) durante o combate. Cremildhe: fortona veterana. Imnek: destruidor (ácido) iniciante. Borislav: ajudante veterano (Conhecimento, Nobreza e Religião). Sakrizi: ajudante veterana (Furtividade, Ladinagem e Misticismo). Yngri: assassina veterana. Jaydill: assassino mestre. Tryphne: médica veterana. Farhuk: adepto iniciante e ajudante veterano (Enganação, Intuição e Investigação). por um ataque do chefe fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 18 evita)."
+        "texto": "Uma criatura desprevenida que seja atingida por um ataque do chefe fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 18 evita)."
       }
     ],
     "atributos": {
@@ -1209,9 +1195,7 @@
     "pericias": "Furtividade +8, Intuição +7, Ladinagem +8",
     "equipamento": "",
     "tesouro": "Nenhum",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 163,
     "nivel": 1
@@ -1881,12 +1865,12 @@
     "pm": 0,
     "deslocamento": "9m (6q)",
     "corpoACorpo": "Adaga +24 x2 (2d4+12, 19, mais 3d6 eletricidade).",
-    "aDistancia": ": ataque +25 x2 (4d12 impacto, 19/x3, alcance curto). Granada Ocular (Padrão). O replicoide projeta um de seus globos oculares, que explode em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 6d6 pontos de dano de impacto (Ref CD 24 reduz à metade). Criaturas surpreendidas que falhem no teste de Reflexos sofrem também o dano de Ataque Furtivo do replicoide. O replicoide tem duas granadas oculares. Usar as granadas oculares não prejudica a visão do replicoide. Mandíbula de Ferro. O replicoide possui um ataque natural de mordida (ataque +25, 1d6+12 mais 3d6 eletricidade) que se soma aos seus ataques corpo a corpo. Mão a Jato (Padrão). O replicoide dispara sua mão inábil contra a garganta de uma criatura em alcance curto. A criatura sofre 3d6 pontos de dano de impacto mais 3d6 pontos de dano de eletricidade e fica agarrada pela mão (Ref CD 24 reduz à metade e evita o agarrão). Uma criatura agarrada dessa forma pode se mover normalmente, mas estará sufocando enquanto estiver agarrada. A criatura pode se libertar da mão vencendo um teste oposto de agarrar (teste +22). Recarga (movimento; isso faz a mão soltar qualquer criatura que já esteja agarrando). Sopro Cáustico (Movimento). O replicoide expele uma nuvem de gás venenoso que preenche um cubo de 3m de lado. Criaturas dentro da área perdem 2d12 pontos de vida e ficam enjoadas (Fort CD 24 reduz à metade e evita a condição). Recarga (movimento), veneno.",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "Armamento Embutido",
         "acao": null,
-        "texto": "Cada replicoide convidado possui um armamento embutido entre os descritos a seguir. Na Aventura Seis primeira vez em cada cena em que ele usa esse armamento, seus alvos ficam surpreendidos contra o armamento. Canhão Peitoral (Padrão). O replicoide possui o seguinte"
+        "texto": "Cada replicoide convidado possui um armamento embutido entre os descritos a seguir. Na Aventura Seis primeira vez em cada cena em que ele usa esse armamento, seus alvos ficam surpreendidos contra o armamento. Canhão Peitoral (Padrão). O replicoide possui o seguinte ataque à distância: ataque +25 x2 (4d12 impacto, 19/x3, alcance curto). Granada Ocular (Padrão). O replicoide projeta um de seus globos oculares, que explode em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 6d6 pontos de dano de impacto (Ref CD 24 reduz à metade). Criaturas surpreendidas que falhem no teste de Reflexos sofrem também o dano de Ataque Furtivo do replicoide. O replicoide tem duas granadas oculares. Usar as granadas oculares não prejudica a visão do replicoide. Mandíbula de Ferro. O replicoide possui um ataque natural de mordida (ataque +25, 1d6+12 mais 3d6 eletricidade) que se soma aos seus ataques corpo a corpo. Mão a Jato (Padrão). O replicoide dispara sua mão inábil contra a garganta de uma criatura em alcance curto. A criatura sofre 3d6 pontos de dano de impacto mais 3d6 pontos de dano de eletricidade e fica agarrada pela mão (Ref CD 24 reduz à metade e evita o agarrão). Uma criatura agarrada dessa forma pode se mover normalmente, mas estará sufocando enquanto estiver agarrada. A criatura pode se libertar da mão vencendo um teste oposto de agarrar (teste +22). Recarga (movimento; isso faz a mão soltar qualquer criatura que já esteja agarrando). Sopro Cáustico (Movimento). O replicoide expele uma nuvem de gás venenoso que preenche um cubo de 3m de lado. Criaturas dentro da área perdem 2d12 pontos de vida e ficam enjoadas (Fort CD 24 reduz à metade e evita a condição). Recarga (movimento), veneno."
       },
       {
         "nome": "Ataque Furtivo",

@@ -17,13 +17,8 @@
     "pm": 9,
     "deslocamento": "9m (6q)",
     "corpoACorpo": "Toque da Ruína +14 (1d8+14 trevas, x3). Uma criatura atingida precisa fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e o Eco recebe 10 PV e 5 PM temporários.",
-    "aDistancia": "",
+    "aDistancia": "Disparo Sombrio +11 (1d10+11 trevas 19, x2). Uma criatura atingida precisa fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e o Eco recebe 10 PV e 5 PM temporários.",
     "habilidades": [
-      {
-        "nome": "Á Distância",
-        "acao": null,
-        "texto": "Disparo Sombrio +11 (1d10+11 trevas 19, x2). Uma criatura atingida precisa fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e o Eco recebe 10 PV e 5 PM temporários."
-      },
       {
         "nome": "Movimentação Sombria",
         "acao": "movimento, 1 PM",

@@ -112,31 +112,13 @@
         "nome": "Marca da Presa",
         "acao": "Movimento",
         "texto": "Haggar analisa uma criatura em alcance curto. Até o final da cena, ele recebe +1d4 em rolagens de dano contra essa criatura. Ele só pode ter uma presa marcada desta forma por vez."
-      },
-      {
-        "nome": "Perícias",
-        "acao": null,
-        "texto": "Sobrevivência +10."
-      },
-      {
-        "nome": "Equipamento",
-        "acao": null,
-        "texto": "Tiro Certo (arco longo pungente), couro batido reforçado, duas machadinhas. Tesouro Padrão. Aliado Veterano Um caçador experiente, Haggar ensinou gerações dos jovens locais. Como aliado, ele concede +2 em Percepção e Sobrevivência, e a habilidade de caçador Marca da Presa. Caso o personagem já a possua, seu dano progride em um grau (veja a progressão desta habilidade no caçador). DANIEL DURAN"
-      },
-      {
-        "nome": "Legado do Ódio, campanha canônica Rosa no nosso canal na Twitch, e depois",
-        "acao": null,
-        "texto": "Esta coluna traz o resumo mensal de de Tormenta20, mestrada por Thiago"
       }
     ],
     "atributos": {},
-    "pericias": "",
-    "equipamento": "",
-    "tesouro": "",
-    "avisos": [
-      "sem atributos",
-      "conferir habilidades"
-    ],
+    "pericias": "Sobrevivência +10",
+    "equipamento": "Tiro Certo (arco longo pungente), couro batido reforçado, duas machadinhas",
+    "tesouro": "Padrão",
+    "avisos": [],
     "fonte": "Dragão Brasil #183",
     "paginaPdf": 32,
     "nivel": 4

@@ -37,7 +37,7 @@
   },
   {
     "nome": "Edrinn Faraelin",
-    "nd": null,
+    "nd": "1",
     "tipo": "Elfa 8, Médio",
     "pagina": 36,
     "iniciativa": 5,
@@ -72,10 +72,7 @@
     "pericias": "Intuição +9, Ofício (taverneiro) +9",
     "equipamento": "Arco curto, caneco de cerveja, espada de madeira, flechas x20",
     "tesouro": "Padrão",
-    "avisos": [
-      "sem ND",
-      "nome pela posição"
-    ],
+    "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 36,
     "nivel": 4
@@ -192,7 +189,7 @@
       {
         "nome": "Mudança de Forma",
         "acao": "Reação",
-        "texto": "Quando chega a 0 PVs, o Hellaron danificado assume a sua segunda forma, recuperando to- dos os PVs e PMs."
+        "texto": "Quando chega a 0 PVs, o Hellaron danificado assume a sua segunda forma, recuperando todos os PVs e PMs."
       }
     ],
     "atributos": {
@@ -287,8 +284,8 @@
       "sab": 12,
       "car": 18
     },
-    "pericias": "Diplomacia +12, Intimidação +12, Intuição +9, No- breza +9",
-    "equipamento": "Espada longa certeira e precisa, traje de corte- são",
+    "pericias": "Diplomacia +12, Intimidação +12, Intuição +9, Nobreza +9",
+    "equipamento": "Espada longa certeira e precisa, traje de cortesão",
     "tesouro": "Dobro",
     "avisos": [],
     "fonte": "Dragão Brasil #164",
@@ -318,7 +315,7 @@
       {
         "nome": "Autoridade Eclesiástica",
         "acao": null,
-        "texto": "Lavih recebe +5 em Diplomacia e Inti- midação com devotos do Panteão."
+        "texto": "Lavih recebe +5 em Diplomacia e Intimidação com devotos do Panteão."
       },
       {
         "nome": "Paróquia",
@@ -328,12 +325,12 @@
       {
         "nome": "Maldição Prisão",
         "acao": null,
-        "texto": "Lavih está presa à vila do Mago. Caso saia de lá, começa a perder 1d6 pontos de vida por dia. Nenhum tipo de cura normal ou mágica consegue reverter essa per- da. Lavih só se recupera se voltar à vila."
+        "texto": "Lavih está presa à vila do Mago. Caso saia de lá, começa a perder 1d6 pontos de vida por dia. Nenhum tipo de cura normal ou mágica consegue reverter essa perda. Lavih só se recupera se voltar à vila."
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "1º — Abençoar alimentos, Consagrar, Curar Ferimen- tos, Santuário; 2º — Augúrio. CD 17."
+        "texto": "1º — Abençoar alimentos, Consagrar, Curar Ferimentos, Santuário; 2º — Augúrio. CD 17."
       }
     ],
     "atributos": {
@@ -344,7 +341,7 @@
       "sab": 17,
       "car": 16
     },
-    "pericias": "Conhecimento +6, Cura +7, Diplomacia +7, Misticis- mo +6, Religião +7",
+    "pericias": "Conhecimento +6, Cura +7, Diplomacia +7, Misticismo +6, Religião +7",
     "equipamento": "Bordão, símbolo sagrado do Panteão, túnica eclesiástica (conta como armadura acolchoada)",
     "tesouro": "Padrão",
     "avisos": [],
@@ -481,7 +478,7 @@
       "car": 8
     },
     "pericias": "Intimidação +7, Ofício (culinária) +2",
-    "equipamento": "Amassador de carne (conta como um tacape), avental de cheff (conta como uma arrmadura de couro bati- do)",
+    "equipamento": "Amassador de carne (conta como um tacape), avental de cheff (conta como uma arrmadura de couro batido)",
     "tesouro": "Poção das Fadas",
     "avisos": [],
     "fonte": "Dragão Brasil #164",
@@ -511,17 +508,17 @@
       {
         "nome": "Utensílios de Cozinha",
         "acao": "Padrão",
-        "texto": "Os kobolds cozinheiros arre- messam variados utensílios de cozinha em uma criatura em alcance curto. A vítima sofre 2d4 pontos de dano de corte (Ref CD 12 reduz o dano à metade)."
+        "texto": "Os kobolds cozinheiros arremessam variados utensílios de cozinha em uma criatura em alcance curto. A vítima sofre 2d4 pontos de dano de corte (Ref CD 12 reduz o dano à metade)."
       },
       {
         "nome": "Seletiva da Cozinha",
         "acao": null,
-        "texto": "Os kobolds cozinheiros são uma aglome- ração de criaturas que agem em conjunto. Em termos de regras, podem entrar no espaço ocupado por um persona- gem. No fim de seu turno, os kobolds cozinheiros causam 2d4 pontos de dano de corte a qualquer personagem em seu espaço, automaticamente. Os kobolds cozinheiros são imunes a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofrem apenas metade do dano de ataques com armas. Porém, sofrem 50% a mais de dano por efeitos de área."
+        "texto": "Os kobolds cozinheiros são uma aglomeração de criaturas que agem em conjunto. Em termos de regras, podem entrar no espaço ocupado por um personagem. No fim de seu turno, os kobolds cozinheiros causam 2d4 pontos de dano de corte a qualquer personagem em seu espaço, automaticamente. Os kobolds cozinheiros são imunes a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofrem apenas metade do dano de ataques com armas. Porém, sofrem 50% a mais de dano por efeitos de área."
       },
       {
         "nome": "Inscrições Abertas",
         "acao": null,
-        "texto": "Periodicamente, novos kobolds se juntam aos kobolds cozinheiros. No início de cada rodada, os ko- bolds cozinheiros ganham +10 PV (até um limite máximo de 50 PV). Os kobolds cozinheiros recebem +1 em rolagens de dano para cada 10 PV que possui."
+        "texto": "Periodicamente, novos kobolds se juntam aos kobolds cozinheiros. No início de cada rodada, os kobolds cozinheiros ganham +10 PV (até um limite máximo de 50 PV). Os kobolds cozinheiros recebem +1 em rolagens de dano para cada 10 PV que possui."
       }
     ],
     "atributos": {
@@ -579,7 +576,7 @@
       "sab": 14,
       "car": 12
     },
-    "pericias": "Acrobacia +33, Atletismo +51, Sobrevivência +33. Mutantes & Malfeitores NP 12 Habilidades: For 16, Vig 16, Agi 4, Des 4, Lut 8, Int -2, Pro 2, Pre 1. Vantagens: Ambiente Favorito (selva), Agarrar Aprimorado, Assustar, Ataque Dominó, . Perícias: Acrobacia +8 (4), Atletismo +25 (9), Espe- cialidade (sobrevivência) +10 (12), Furtividade +8 (20), Intimidação +10 (1). Poderes: Crescimento 17 (Inato, Permanente), Sentidos (faro aguçado, audição acurada) 3, Velocidade 2. Ataque: Iniciativa +4, desarmado +8 corpo-a-corpo, dano 16, arremesso +8 à distância, dano pela arma. Defesa: Esquiva +8, Fortitude +16, Aparar +8, Re- sistência +16, Vontade +8. Total: Habilidades 34 + Vantagens 4 +",
+    "pericias": "Acrobacia +33, Atletismo +51, Sobrevivência +33. Mutantes & Malfeitores NP 12 Habilidades: For 16, Vig 16, Agi 4, Des 4, Lut 8, Int -2, Pro 2, Pre 1. Vantagens: Ambiente Favorito (selva), Agarrar Aprimorado, Assustar, Ataque Dominó, . Perícias: Acrobacia +8 (4), Atletismo +25 (9), Especialidade (sobrevivência) +10 (12), Furtividade +8 (20), Intimidação +10 (1). Poderes: Crescimento 17 (Inato, Permanente), Sentidos (faro aguçado, audição acurada) 3, Velocidade 2. Ataque: Iniciativa +4, desarmado +8 corpo-a-corpo, dano 16, arremesso +8 à distância, dano pela arma. Defesa: Esquiva +8, Fortitude +16, Aparar +8, Resistência +16, Vontade +8. Total: Habilidades 34 + Vantagens 4 +",
     "equipamento": "",
     "tesouro": "",
     "avisos": [],

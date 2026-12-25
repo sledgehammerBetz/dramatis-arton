@@ -545,9 +545,6 @@
    "defesa": 31,
    "pv": 250,
    "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ],
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -1607,10 +1604,7 @@
    "nivel": 1,
    "defesa": 46,
    "pv": 390,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Assassino Putrefato",
@@ -1799,10 +1793,7 @@
    "nivel": 1,
    "defesa": 66,
    "pv": 2500,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Avatar de Lena",
@@ -1941,7 +1932,7 @@
   },
   {
    "nome": "Avatar de Valkaria",
-   "nd": null,
+   "nd": "S",
    "tipo": "Espirito Médio",
    "fonte": "T20 - A Libertação de Valkaria",
    "pagina": 175,
@@ -1949,10 +1940,7 @@
    "defesa": 63,
    "pv": 3800,
    "noModulo": true,
-   "mesmoNome": 2,
-   "avisos": [
-    "sem ND"
-   ]
+   "mesmoNome": 2
   },
   {
    "nome": "Avatar de Wynna",
@@ -2495,10 +2483,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 98,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Basilisco",
@@ -2975,10 +2960,7 @@
    "nivel": 2,
    "defesa": 17,
    "pv": null,
-   "noModulo": false,
-   "avisos": [
-    "sem PV"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Búfalo Paladino de Bullton",
@@ -4516,17 +4498,14 @@
   },
   {
    "nome": "Centopeia-carniçal",
-   "nd": null,
+   "nd": "—",
    "tipo": "Morto-vivo 13, Enorme",
    "fonte": "Dragão Brasil #160",
    "pagina": 42,
    "nivel": 4,
    "defesa": 26,
    "pv": 169,
-   "noModulo": false,
-   "avisos": [
-    "sem ND"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Centopeia-dragão",
@@ -4550,45 +4529,36 @@
   },
   {
    "nome": "Centopeia-múmia",
-   "nd": null,
+   "nd": "—",
    "tipo": "Morto-vivo 13, Enorme",
    "fonte": "Dragão Brasil #160",
    "pagina": 43,
    "nivel": 4,
    "defesa": 26,
    "pv": 169,
-   "noModulo": false,
-   "avisos": [
-    "sem ND"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Centopeia-sombra",
-   "nd": null,
+   "nd": "—",
    "tipo": "Morto-vivo 13, Enorme",
    "fonte": "Dragão Brasil #160",
    "pagina": 43,
    "nivel": 4,
    "defesa": 26,
    "pv": 169,
-   "noModulo": false,
-   "avisos": [
-    "sem ND"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Centopeia-zumbi",
-   "nd": null,
+   "nd": "—",
    "tipo": "Morto-vivo 13, Enorme",
    "fonte": "Dragão Brasil #160",
    "pagina": 42,
    "nivel": 4,
    "defesa": 26,
    "pv": 16,
-   "noModulo": false,
-   "avisos": [
-    "sem ND"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Centro Nervoso de Arquean",
@@ -4838,10 +4808,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 36,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Chibi-Kabuto",
@@ -5528,10 +5495,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 6,
-   "noModulo": false,
-   "avisos": [
-    "sem Iniciativa"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Crocodilo",
@@ -5589,16 +5553,13 @@
   {
    "nome": "Cultista de Castaria",
    "nd": "8",
-   "tipo": "",
+   "tipo": "Humano 14",
    "fonte": "Dragão Brasil #162",
    "pagina": 33,
    "nivel": 4,
    "defesa": 22,
    "pv": 84,
-   "noModulo": false,
-   "avisos": [
-    "sem linha de tipo"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Cultista de Kallyadranoch",
@@ -6942,18 +6903,14 @@
   },
   {
    "nome": "Edrinn Faraelin",
-   "nd": null,
+   "nd": "1",
    "tipo": "Elfa 8, Médio",
    "fonte": "Dragão Brasil #164",
    "pagina": 36,
    "nivel": 4,
    "defesa": 11,
    "pv": 24,
-   "noModulo": false,
-   "avisos": [
-    "sem ND",
-    "nome pela posição"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Edrinn Rahel",
@@ -7247,17 +7204,14 @@
   },
   {
    "nome": "Ellyn, a criatura",
-   "nd": null,
+   "nd": "—",
    "tipo": "Construto Grande",
    "fonte": "Dragão Brasil #198",
    "pagina": 45,
    "nivel": 2,
    "defesa": 43,
    "pv": 620,
-   "noModulo": false,
-   "avisos": [
-    "sem ND"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Elyrionn",
@@ -7645,10 +7599,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 540,
-   "noModulo": false,
-   "avisos": [
-    "sem atributos"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Eridibus (Forma de Bisão da Montanha)",
@@ -7703,10 +7654,7 @@
    "nivel": 2,
    "defesa": 13,
    "pv": 6,
-   "noModulo": false,
-   "avisos": [
-    "sem Iniciativa"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Escolta de Guardas de Elite",
@@ -9060,10 +9008,7 @@
    "nivel": 1,
    "defesa": 65,
    "pv": 750,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "General Supremo Hermann Von Krauser",
@@ -10240,10 +10185,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 35,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Gregor Vahn",
@@ -10265,10 +10207,7 @@
    "nivel": 2,
    "defesa": 12,
    "pv": 20,
-   "noModulo": false,
-   "avisos": [
-    "sem Ref"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Grick",
@@ -10795,16 +10734,13 @@
   {
    "nome": "Gwen",
    "nd": "19",
-   "tipo": "",
+   "tipo": "Elfa deusa menor 20, Média",
    "fonte": "T20 - Guia de NPCs (1ª versão)",
    "pagina": 15,
    "nivel": 3,
    "defesa": 46,
    "pv": 160,
-   "noModulo": false,
-   "avisos": [
-    "sem linha de tipo"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Gwen Haggenfar",
@@ -10998,10 +10934,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 390,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Hennd Kalamar",
@@ -11226,10 +11159,7 @@
    "nivel": 2,
    "defesa": 17,
    "pv": null,
-   "noModulo": false,
-   "avisos": [
-    "sem PV"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Hit, a guardiã de nimb",
@@ -11986,6 +11916,17 @@
    "noModulo": false
   },
   {
+   "nome": "Janara",
+   "nd": "8",
+   "tipo": "Humanoide (humana) Médio",
+   "fonte": "T20 - Fim dos Tempos Arco 2",
+   "pagina": 119,
+   "nivel": 1,
+   "defesa": 33,
+   "pv": 290,
+   "noModulo": false
+  },
+  {
    "nome": "Jaren",
    "nd": "5",
    "tipo": "Humanoide (humano) Médio",
@@ -12628,10 +12569,7 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 420,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Kharad Mecanizado",
@@ -14080,10 +14018,7 @@
    "nivel": 1,
    "defesa": 46,
    "pv": 650,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Lula-Gigante",
@@ -14888,10 +14823,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 190,
-   "noModulo": true,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": true
   },
   {
    "nome": "Meleys",
@@ -15123,11 +15055,7 @@
    "nivel": 4,
    "defesa": 19,
    "pv": 72,
-   "noModulo": false,
-   "avisos": [
-    "sem atributos",
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Mestre da Feitiçaria Rubra",
@@ -15471,10 +15399,7 @@
    "nivel": 1,
    "defesa": 29,
    "pv": 200,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Mojo’sarindi, dragoa adulta das estrelas",
@@ -15516,10 +15441,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 80,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Monge do sonho",
@@ -16062,10 +15984,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 412,
-   "noModulo": true,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": true
   },
   {
    "nome": "Nerisha",
@@ -16772,20 +16691,6 @@
    "defesa": 20,
    "pv": 80,
    "noModulo": false
-  },
-  {
-   "nome": "Os Humanos Janara",
-   "nd": "8",
-   "tipo": "Humanoide (humana) Médio",
-   "fonte": "T20 - Fim dos Tempos Arco 2",
-   "pagina": 119,
-   "nivel": 1,
-   "defesa": 33,
-   "pv": 290,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
   },
   {
    "nome": "Ossada",
@@ -18426,16 +18331,13 @@
   {
    "nome": "Sábio",
    "nd": "1/2",
-   "tipo": "",
+   "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - Guia de NPCs",
    "pagina": 67,
    "nivel": 1,
    "defesa": 9,
    "pv": 9,
    "noModulo": false,
-   "avisos": [
-    "sem linha de tipo"
-   ],
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -18680,17 +18582,14 @@
   },
   {
    "nome": "Sandro Galtran, o “Ladrão”",
-   "nd": null,
+   "nd": "—",
    "tipo": "Humano 3, Médio",
    "fonte": "Dragão Brasil #162",
    "pagina": 51,
    "nivel": 4,
    "defesa": 20,
    "pv": 36,
-   "noModulo": false,
-   "avisos": [
-    "sem ND"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Sandura Ninteles, raposa bucaneira",
@@ -19502,10 +19401,7 @@
    "nivel": 2,
    "defesa": 41,
    "pv": 550,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Shivamp",
@@ -19695,10 +19591,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 240,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Sir Robert Perish",
@@ -20335,10 +20228,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 180,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "T’Peel",
@@ -21193,10 +21083,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 35,
-   "noModulo": true,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": true
   },
   {
    "nome": "Trog Anão Eremita",
@@ -21273,10 +21160,7 @@
    "nivel": 4,
    "defesa": 13,
    "pv": 26,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Troll",
@@ -21585,10 +21469,7 @@
    "nivel": 2,
    "defesa": 36,
    "pv": 400,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Tyraxes",
@@ -21962,17 +21843,13 @@
   {
    "nome": "Vanessa",
    "nd": "19",
-   "tipo": "",
+   "tipo": "Humanoide (humana) Médio",
    "fonte": "T20 - Guia de NPCs (1ª versão)",
    "pagina": 22,
    "nivel": 3,
    "defesa": 38,
    "pv": 260,
-   "noModulo": false,
-   "avisos": [
-    "sem linha de tipo",
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Vanessa Drake",
@@ -21983,10 +21860,7 @@
    "nivel": 1,
    "defesa": 60,
    "pv": 860,
-   "noModulo": false,
-   "avisos": [
-    "conferir habilidades"
-   ]
+   "noModulo": false
   },
   {
    "nome": "Varghar",

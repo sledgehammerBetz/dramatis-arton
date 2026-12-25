@@ -64,12 +64,12 @@
     "pm": 56,
     "deslocamento": "9m (6q)",
     "corpoACorpo": "Florete x2 +36 (4d6+46, 18, x3).",
-    "aDistancia": "em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, Hassaram/Kazirim causa +6d6 pontos de dano com ataques corpo a corpo, ou"
+        "texto": "Uma vez por rodada, Hassaram/Kazirim causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
       },
       {
         "nome": "“Preparem-se",
@@ -268,11 +268,6 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Contos de Durtras",
-        "acao": null,
-        "texto": ""
-      },
-      {
         "nome": "Ciclone de Mitral",
         "acao": "Livre",
         "texto": "Zayrrenn recebe +2 na margem de ameaça com cimitarras (já contabilizado). Uma vez por rodada, quando faz um acerto crítico com cimitarra, Zayrrenn pode fazer outro ataque com cimitarra ou percorrer seu deslocamento."
@@ -294,9 +289,7 @@
     "pericias": "Acrobacia +14, Atletismo +14, Enganação +13, Furtividade +14, Intimidação +13, Jogatina +14",
     "equipamento": "Cimitarra de mitral x2, couraça de mitral sob medida, traje de corte",
     "tesouro": "Padrão",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "Revista T20 #14 - Contos de Durtras",
     "paginaPdf": 19,
     "nivel": 1

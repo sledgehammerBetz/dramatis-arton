@@ -1431,7 +1431,7 @@
     "fort": 38,
     "ref": 25,
     "von": 33,
-    "defesas": "imunidade a encan- tamento e fogo, redução de dano 20, resistência a magia +5, vulnerabilidade a frio",
+    "defesas": "imunidade a encantamento e fogo, redução de dano 20, resistência a magia +5, vulnerabilidade a frio",
     "pv": 4000,
     "pvTexto": "4.000",
     "pm": 287,
@@ -1442,7 +1442,7 @@
       {
         "nome": "Aqui Está, Aqui Pertence",
         "acao": null,
-        "texto": "Uma criatura em alcance longo que use habilidades de transporte planar (como Tele- transporte) deve fazer um teste de Vontade (CD 55). Se falhar a habilidade não tem efeito, mas os PM são gastos mesmo assim."
+        "texto": "Uma criatura em alcance longo que use habilidades de transporte planar (como Teletransporte) deve fazer um teste de Vontade (CD 55). Se falhar a habilidade não tem efeito, mas os PM são gastos mesmo assim."
       },
       {
         "nome": "Aura Aterradora",
@@ -1457,7 +1457,7 @@
       {
         "nome": "Ego",
         "acao": "Reação, 5 PM",
-        "texto": "Uma vez por rodada, quando Sckhar faz um teste de perícia (exceto de ataque), passa automati- camente nesse teste."
+        "texto": "Uma vez por rodada, quando Sckhar faz um teste de perícia (exceto de ataque), passa automaticamente nesse teste."
       },
       {
         "nome": "Escamas Supremas",
@@ -1467,7 +1467,7 @@
       {
         "nome": "Fluxo de Mana",
         "acao": null,
-        "texto": "Sckhar pode manter dois efeitos sustenta- dos simultaneamente com apenas uma ação livre (mas pagando o custo de cada um)."
+        "texto": "Sckhar pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um)."
       },
       {
         "nome": "Imposição Real",
@@ -2889,12 +2889,12 @@
       {
         "nome": "Aura Congelante",
         "acao": "Padrão",
-        "texto": "Uma vez por cena, o golem de Nor grande recebe 50 PV temporários. Se uma criatura acertar um ataque corpo a corpo contra o golem enquanto ele tem estes PV temporá- rios, fica enredada (Fort CD 24 evita)."
+        "texto": "Uma vez por cena, o golem de Nor grande recebe 50 PV temporários. Se uma criatura acertar um ataque corpo a corpo contra o golem enquanto ele tem estes PV temporários, fica enredada (Fort CD 24 evita)."
       },
       {
         "nome": "Imunidade a Magia",
         "acao": null,
-        "texto": "O golem é imune a efeitos mági- cos, com a seguinte exceção. Efeitos mágicos de frio curam PV em quantidade igual à metade do dano que causariam."
+        "texto": "O golem é imune a efeitos mágicos, com a seguinte exceção. Efeitos mágicos de frio curam PV em quantidade igual à metade do dano que causariam."
       }
     ],
     "atributos": {
@@ -2993,7 +2993,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um mago de 9º nível (CD 33). • Açoite Flamejante (Movi- mento, 7 PM, sustentada) Um açoite de fogo surge na mão do arcano. Ele pode gastar uma ação padrão para açoitar uma criatura em alcance curto, que sofre 6d8 pontos de dano de fogo e fica em chamas e enredada enquanto estiver em chamas (Ref reduz à metade e evita as condições). • Campo de Força (Reação, 4 PM) Quando sofre dano, o arcano de guerra recebe RD 30 contra esse dano. • Muralha Elemental (Padrão, 9 PM) Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos do arcano. Atravessar a muralha causa 12d8 pontos de dano de fogo. • Relâmpago (Padrão, 7 PM) O arcano lança um relâmpago em cada criatura escolhida em alcance médio, causando 8d8 pontos de dano de eletri- cidade (Ref reduz à metade). • Sopro das Uivantes (Padrão, 6 PM) Criaturas em um cone de 9m sofrem 8d8 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Velocidade (Padrão, 3 PM, sustentada) O arcano pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+        "texto": "Como um mago de 9º nível (CD 33). • Açoite Flamejante (Movimento, 7 PM, sustentada) Um açoite de fogo surge na mão do arcano. Ele pode gastar uma ação padrão para açoitar uma criatura em alcance curto, que sofre 6d8 pontos de dano de fogo e fica em chamas e enredada enquanto estiver em chamas (Ref reduz à metade e evita as condições). • Campo de Força (Reação, 4 PM) Quando sofre dano, o arcano de guerra recebe RD 30 contra esse dano. • Muralha Elemental (Padrão, 9 PM) Uma muralha de fogo de até 30m de comprimento e 3m de altura se eleva da terra em alcance médio. Um lado da muralha emite ondas de calor, que causam 2d8 pontos de dano de fogo em criaturas a até 6m quando a magia é lançada e no início dos turnos do arcano. Atravessar a muralha causa 12d8 pontos de dano de fogo. • Relâmpago (Padrão, 7 PM) O arcano lança um relâmpago em cada criatura escolhida em alcance médio, causando 8d8 pontos de dano de eletricidade (Ref reduz à metade). • Sopro das Uivantes (Padrão, 6 PM) Criaturas em um cone de 9m sofrem 8d8 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Velocidade (Padrão, 3 PM, sustentada) O arcano pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
       }
     ],
     "atributos": {
@@ -3838,11 +3838,6 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Meio-Orc: Habilidades de Raça Força +2, +1 em outro atributo",
-        "acao": null,
-        "texto": "(exceto Carisma). Adaptável. Você recebe +2 em Intimidação e se torna treinado em uma perícia a sua escolha. Criatura das Profundezas. Você recebe visão no escuro e +2 em testes de Percepção e Sobrevivência realizados no subterrâneo. Sangue Orc. Você recebe +1 em rolagens de dano com armas corpo a corpo e de arremesso e é considera- do um orc para efeitos relacionados a raça. Longevidade. Normal. Devotos. Qualquer."
-      },
-      {
         "nome": "Ataque Furtivo",
         "acao": null,
         "texto": "+3d6."
@@ -3869,9 +3864,7 @@
     "pericias": "Intimidação +7, Sobrevivência +6 (+8 em subterrâneo)",
     "equipamento": "Gibão de peles, machado de batalha",
     "tesouro": "Padrão",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Ameaças de Arton",
     "paginaPdf": 33,
     "nivel": 1
@@ -4324,9 +4317,9 @@
         "texto": "Fortitude CD 14 evita."
       },
       {
-        "nome": "Habilidades de Trogs Raça Variante: Trog Anão Sobrevivente",
+        "nome": "Sobrevivente",
         "acao": null,
-        "texto": "Quando faz um teste de resistência, o trog anão Todos os trogs possuem as seguintes habilidades. Mau Cheiro (Padrão). O trog expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fortitude evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno. Sangue Frio. O trog sofre 1 ponto de dano adicional por dado de dano de frio. Trog anão é uma variante da raça trog. Para criar um personagem desta raça, use as habilidades de trog, mas reduza a Destreza em –1 e substitua Reptiliano pela seguinte habilidade. Quase Anão. Você é uma criatura do tipo monstro e recebe visão no escuro e +1 PV por nível. Além disso, seu deslocamento é 6m (em vez de 9m), mas não é reduzido por uso de armadura ou excesso de carga. bruto rola dois dados e usa o melhor resultado."
+        "texto": "Quando faz um teste de resistência, o trog anão bruto rola dois dados e usa o melhor resultado."
       }
     ],
     "atributos": {
@@ -4340,9 +4333,7 @@
     "pericias": "Sobrevivência +7",
     "equipamento": "Loriga segmentada, machado de guerra",
     "tesouro": "Metade",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Ameaças de Arton",
     "paginaPdf": 41,
     "nivel": 1
@@ -4885,7 +4876,7 @@
       {
         "nome": "No Bolso Dói Mais",
         "acao": null,
-        "texto": "Quando acerta um ataque em corpo a corpo, para cada 1 ponto de dano causado, o devoto rouba T$ 1 da vítima. Mesmo que o devoto seja derro- tado, há 90% de chance de que esses tibares tenham desaparecido para sempre, pois é grande a mão de Hyninn. e"
+        "texto": "Quando acerta um ataque em corpo a corpo, para cada 1 ponto de dano causado, o devoto rouba T$ 1 da vítima. Mesmo que o devoto seja derrotado, há 90% de chance de que esses tibares tenham desaparecido para sempre, pois é grande a mão de Hyninn. e"
       },
       {
         "nome": "Truque de Espelhos",
@@ -4902,7 +4893,7 @@
       "car": 3
     },
     "pericias": "Enganação +10, Furtividade +10, Kaijin, Kappa, Ladinagem +10. Matrona Gnoll,",
-    "equipamento": "Adaga precisa, capa esvoaçan- te, gazua",
+    "equipamento": "Adaga precisa, capa esvoaçante, gazua",
     "tesouro": "Metade. Meio-Orc, Nezumi, Ogro, Orc, Orc Xamã, Tabrachi, Trog, Trog Anão",
     "avisos": [],
     "fonte": "T20 - Ameaças de Arton",
@@ -4989,7 +4980,7 @@
       {
         "nome": "Detectar Pensamentos",
         "acao": null,
-        "texto": "O duplo detecta constantemente os pensamentos superficiais de todas as criaturas inteli- gentes em alcance curto. Ele não pode ser surpreendido por criaturas cujos pensamentos esteja detectando dessa forma, e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 20). Se passar, esconde seus pensamentos até o fim da cena. e"
+        "texto": "O duplo detecta constantemente os pensamentos superficiais de todas as criaturas inteligentes em alcance curto. Ele não pode ser surpreendido por criaturas cujos pensamentos esteja detectando dessa forma, e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 20). Se passar, esconde seus pensamentos até o fim da cena. e"
       },
       {
         "nome": "Mudar Forma",
@@ -5006,7 +4997,7 @@
       "car": 4
     },
     "pericias": "Enganação +14, Furtividade +11, Intuição +10",
-    "equipamento": "Duplos geralmente não usam equipamento, mas podem portar armas, ferramentas e roupas adequa- das ao seu disfarce atual",
+    "equipamento": "Duplos geralmente não usam equipamento, mas podem portar armas, ferramentas e roupas adequadas ao seu disfarce atual",
     "tesouro": "Padrão",
     "avisos": [],
     "fonte": "T20 - Ameaças de Arton",
@@ -6193,7 +6184,7 @@
       {
         "nome": "Raio Conspurcado",
         "acao": "Padrão, 1 PM",
-        "texto": "A bruxa dispara um raio em uma criatura em alcance médio. A vítima sofre 4d12 pontos de dano de trevas e fica abalada (Von CD 33 reduz à metade e evita a condição). e Bruxa Goblin Magias Como uma bruxa de 13º nível (CD 33). Seu foco arcano é seu pilão conspurcado (–1 no custo e +2 na CD de encantamento* e necromancia*). • Amedrontar* (Padrão, 9 PM) Criaturas à escolha da bruxa em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas). • Crânio Voador de Vladislav* (Padrão, 10 PM) Um crânio de energia negativa causa 8d8+8 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Ferver Sangue* (Padrão, 11 PM, sustentada) A bruxa faz o sangue de uma criatura em alcance curto aquecer até entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 7d8 pontos de dano de fogo e fica enjoado por 1 rodada (Fort reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Ref reduz à metade). Não afeta criaturas sem sangue, como construtos ou mortos-vivos. • Marionete* (Padrão, 9 PM, sustentada) A bru- xa controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada. • Raio do Enfraquecimento* (Padrão, 7 PM) Criaturas à escolha da bruxa em alcance curto ficam exaustas (Fort reduz para fatigada). • Sussurros Insanos* (Padrão, 3 PM) Palavras desconexas proferidas pela bruxa deixam um humanoide em alcance curto confuso (Von anula). • Tentáculos de Trevas* (Padrão, 6 PM) Até o fim da cena, tentáculos surgem em uma esfera de 6m em alcance médio e tentam agarrar todas as criaturas na área. Ao lançar a magia e no início de cada um de seus turnos, a bruxa faz um teste da manobra agarrar (usando Misticismo) contra cada criatura na área. Se ela passar, a criatura é agarrada; se a vítima já está agarrada, é esmagada, sofrendo 4d6 pontos de dano de trevas. A área conta como terreno difícil e os tentáculos são imunes a dano."
+        "texto": "A bruxa dispara um raio em uma criatura em alcance médio. A vítima sofre 4d12 pontos de dano de trevas e fica abalada (Von CD 33 reduz à metade e evita a condição). e Bruxa Goblin Magias Como uma bruxa de 13º nível (CD 33). Seu foco arcano é seu pilão conspurcado (–1 no custo e +2 na CD de encantamento* e necromancia*). • Amedrontar* (Padrão, 9 PM) Criaturas à escolha da bruxa em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada por 1d4 rodadas). • Crânio Voador de Vladislav* (Padrão, 10 PM) Um crânio de energia negativa causa 8d8+8 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Ferver Sangue* (Padrão, 11 PM, sustentada) A bruxa faz o sangue de uma criatura em alcance curto aquecer até entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 7d8 pontos de dano de fogo e fica enjoado por 1 rodada (Fort reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Ref reduz à metade). Não afeta criaturas sem sangue, como construtos ou mortos-vivos. • Marionete* (Padrão, 9 PM, sustentada) A bruxa controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada. • Raio do Enfraquecimento* (Padrão, 7 PM) Criaturas à escolha da bruxa em alcance curto ficam exaustas (Fort reduz para fatigada). • Sussurros Insanos* (Padrão, 3 PM) Palavras desconexas proferidas pela bruxa deixam um humanoide em alcance curto confuso (Von anula). • Tentáculos de Trevas* (Padrão, 6 PM) Até o fim da cena, tentáculos surgem em uma esfera de 6m em alcance médio e tentam agarrar todas as criaturas na área. Ao lançar a magia e no início de cada um de seus turnos, a bruxa faz um teste da manobra agarrar (usando Misticismo) contra cada criatura na área. Se ela passar, a criatura é agarrada; se a vítima já está agarrada, é esmagada, sofrendo 4d6 pontos de dano de trevas. A área conta como terreno difícil e os tentáculos são imunes a dano."
       }
     ],
     "atributos": {
@@ -6339,7 +6330,7 @@
       {
         "nome": "Granadas a Granel",
         "acao": "Padrão",
-        "texto": "O goblin-bomba arremessa uma granada em alcance médio. Estas criaturas raramente pensam antes de arremessar uma de suas granadas, e suas bandoleiras são totalmente desor- ganizadas! Quando o goblin-bomba acertar uma granada em um alvo, role 1d4 e use um dos efeitos a seguir. 1) O alvo e criaturas adjacentes sofrem 3d6+8 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição). 2) O alvo e criaturas adjacentes sofrem 2d4+10 pontos de dano de ácido, mais 2d4 na rodada seguinte (Ref CD 18 reduz à metade e evita o dano secundário). 3) O alvo perde 1d12 pontos de vida por veneno e fica fraco (Fort CD 18 reduz a perda à metade e evita a condição). 4) Gera um efeito semelhante ao da magia Névoa, centrada no alvo, com o aprimoramento de cheiro horrível (Fort CD 18 evita)."
+        "texto": "O goblin-bomba arremessa uma granada em alcance médio. Estas criaturas raramente pensam antes de arremessar uma de suas granadas, e suas bandoleiras são totalmente desorganizadas! Quando o goblin-bomba acertar uma granada em um alvo, role 1d4 e use um dos efeitos a seguir. 1) O alvo e criaturas adjacentes sofrem 3d6+8 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição). 2) O alvo e criaturas adjacentes sofrem 2d4+10 pontos de dano de ácido, mais 2d4 na rodada seguinte (Ref CD 18 reduz à metade e evita o dano secundário). 3) O alvo perde 1d12 pontos de vida por veneno e fica fraco (Fort CD 18 reduz a perda à metade e evita a condição). 4) Gera um efeito semelhante ao da magia Névoa, centrada no alvo, com o aprimoramento de cheiro horrível (Fort CD 18 evita)."
       },
       {
         "nome": "Grand Finale",
@@ -7008,7 +6999,7 @@
       {
         "nome": "Olho da Tempestade",
         "acao": null,
-        "texto": "Se estiver na área de um efeito mágico que altera o clima, o hallus’tir fica atordoado por 1 ro- dada (Fort CD do efeito, se houver, evita). Ele só pode ser atordoado dessa forma uma vez por cena."
+        "texto": "Se estiver na área de um efeito mágico que altera o clima, o hallus’tir fica atordoado por 1 rodada (Fort CD do efeito, se houver, evita). Ele só pode ser atordoado dessa forma uma vez por cena."
       }
     ],
     "atributos": {
@@ -7021,7 +7012,7 @@
     },
     "pericias": "",
     "equipamento": "",
-    "tesouro": "1d4+2 doses de éter elemental (eletri- cidade) (CD 30 para extrair) e 1d4+2 doses de raio cristalizado (CD 30 para extrair)",
+    "tesouro": "1d4+2 doses de éter elemental (eletricidade) (CD 30 para extrair) e 1d4+2 doses de raio cristalizado (CD 30 para extrair)",
     "avisos": [],
     "fonte": "T20 - Ameaças de Arton",
     "paginaPdf": 96,
@@ -7044,7 +7035,7 @@
     "pvTexto": "9",
     "pm": 0,
     "deslocamento": "voo 12m (8q)",
-    "corpoACorpo": "Queima- dura +11 (4d6 fogo).",
+    "corpoACorpo": "Queimadura +11 (4d6 fogo).",
     "aDistancia": "",
     "habilidades": [
       {
@@ -7824,13 +7815,13 @@
     "pvTexto": "685",
     "pm": 0,
     "deslocamento": "0m (0q)",
-    "corpoACorpo": "contra a fera-mãe sofre 2d8+10 pontos de dano de perfuração mais veneno (Ref CD 35 evita).",
+    "corpoACorpo": "",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Corpo Espinhoso",
         "acao": null,
-        "texto": "Qualquer criatura que erre um ataque"
+        "texto": "Qualquer criatura que erre um ataque corpo a corpo contra a fera-mãe sofre 2d8+10 pontos de dano de perfuração mais veneno (Ref CD 35 evita)."
       },
       {
         "nome": "Saraivada de Espinhos",
@@ -8016,7 +8007,7 @@
       {
         "nome": "Fraqueza Variável",
         "acao": null,
-        "texto": "O Rhandomm é suscetível a um tipo de dano, que muda sempre que ele desperta de sua hibernação. Para determinar esse tipo de dano, role 1d10 e consulte a tabela a seguir. Efeitos que causem esse tipo de dano ignoram a imunidade a dano do Rhandomm. 1) 6) Ácido Frio 2) 7) Corte Impacto 3) 8) Eletricidade Luz 4) 9) Essência Perfuração 5) 10) Trevas Fogo Montanha Viva Um personagem pode gastar uma ação padrão e fazer um teste de Atletismo (CD 30) para escalar o Rhan- domm. Se falhar por 5 ou mais, cai na frente do monstro e sofre 8d6 pontos de dano da queda. Se passar em três desses testes, chega nos ombros do monstro. Um perso- nagem nos ombros do Rhandomm recebe camuflagem leve contra os ataques da criatura e faz ataques como se o Rhandomm estivesse desprevenido."
+        "texto": "O Rhandomm é suscetível a um tipo de dano, que muda sempre que ele desperta de sua hibernação. Para determinar esse tipo de dano, role 1d10 e consulte a tabela a seguir. Efeitos que causem esse tipo de dano ignoram a imunidade a dano do Rhandomm. 1) 6) Ácido Frio 2) 7) Corte Impacto 3) 8) Eletricidade Luz 4) 9) Essência Perfuração 5) 10) Trevas Fogo Montanha Viva Um personagem pode gastar uma ação padrão e fazer um teste de Atletismo (CD 30) para escalar o Rhandomm. Se falhar por 5 ou mais, cai na frente do monstro e sofre 8d6 pontos de dano da queda. Se passar em três desses testes, chega nos ombros do monstro. Um personagem nos ombros do Rhandomm recebe camuflagem leve contra os ataques da criatura e faz ataques como se o Rhandomm estivesse desprevenido."
       }
     ],
     "atributos": {
@@ -9318,7 +9309,7 @@
     "pm": 0,
     "deslocamento": "15m (10q), voo 12m (8q)",
     "corpoACorpo": "Armamento adaptativo x3 +59.",
-    "aDistancia": "impossíveis e a área conta como condição terrível para lançar magia. Além disso, inimigos na área têm visibilidade reduzida (como a magia Névoa). Uma vez por turno, até 6 inimigos sofrem 10d8 pontos de dano de eletricidade (Ref reduz à metade). • Soco de Arsenal Quando desarmado, o Kishinauros causa 12d6+16 pontos de dano de impacto em uma criatura em alcance médio e a empurra até 3m na direção oposta (Fort reduz à metade e evita o empurrão). • Terremoto Uma vez por rodada, quando o Kishinauros erra um ataque corpo a corpo, tremores rasgam o solo em alcance médio. Cada criatura na área fica atordoada (apenas uma vez por cena) e precisa rolar um dado; com resultado ímpar, uma fenda se abre, a criatura cai dentro (Ref evita) e é considerada agarrada; pode se soltar e sair gastando uma ação completa e passando em um teste de Atletismo (CD 51). No início de cada turno da criatura agarrada, ela sofre 8d8 pontos de dano de impacto.",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "À Ddistância",
@@ -9348,7 +9339,7 @@
       {
         "nome": "Protocolos de Emergência",
         "acao": "Reação",
-        "texto": "O Kishinauros aumenta sua sobrecarga em 1 e lança uma das magias a seguir, em reação a uma condição específica, como um clérigo de Arsenal de 20° nível (CD 51, limite de PM 20) sem pagar PM. • Deflagração de Mana Quando o Kishinauros é reduzido a 200 PV ou menos, todas as outras criaturas numa esfera de 15m ao redor dele sofrem 200 pontos de dano de essência e todos os itens mágicos (exceto artefatos) tornam- -se mundanos permanentemente (Fort reduz à metade e itens recuperam sua magia após 1 dia). • Fúria do Panteão Quando reduzido a 700 PV ou menos, o Kishinauros cria uma nuvem de tempestade num cubo de 90m em alcance longo até o fim da cena. Os ventos tornam ataques"
+        "texto": "O Kishinauros aumenta sua sobrecarga em 1 e lança uma das magias a seguir, em reação a uma condição específica, como um clérigo de Arsenal de 20° nível (CD 51, limite de PM 20) sem pagar PM. • Deflagração de Mana Quando o Kishinauros é reduzido a 200 PV ou menos, todas as outras criaturas numa esfera de 15m ao redor dele sofrem 200 pontos de dano de essência e todos os itens mágicos (exceto artefatos) tornam-se mundanos permanentemente (Fort reduz à metade e itens recuperam sua magia após 1 dia). • Fúria do Panteão Quando reduzido a 700 PV ou menos, o Kishinauros cria uma nuvem de tempestade num cubo de 90m em alcance longo até o fim da cena. Os ventos tornam ataques à distância impossíveis e a área conta como condição terrível para lançar magia. Além disso, inimigos na área têm visibilidade reduzida (como a magia Névoa). Uma vez por turno, até 6 inimigos sofrem 10d8 pontos de dano de eletricidade (Ref reduz à metade). • Soco de Arsenal Quando desarmado, o Kishinauros causa 12d6+16 pontos de dano de impacto em uma criatura em alcance médio e a empurra até 3m na direção oposta (Fort reduz à metade e evita o empurrão). • Terremoto Uma vez por rodada, quando o Kishinauros erra um ataque corpo a corpo, tremores rasgam o solo em alcance médio. Cada criatura na área fica atordoada (apenas uma vez por cena) e precisa rolar um dado; com resultado ímpar, uma fenda se abre, a criatura cai dentro (Ref evita) e é considerada agarrada; pode se soltar e sair gastando uma ação completa e passando em um teste de Atletismo (CD 51). No início de cada turno da criatura agarrada, ela sofre 8d8 pontos de dano de impacto."
       },
       {
         "nome": "Titânico",
@@ -10569,7 +10560,7 @@
     "fort": 24,
     "ref": 15,
     "von": 28,
-    "defesas": "imunidade a ele- tricidade, redução de dano 10, resistência a magia +3, vulnerabilidade a ácido",
+    "defesas": "imunidade a eletricidade, redução de dano 10, resistência a magia +3, vulnerabilidade a ácido",
     "pv": 825,
     "pvTexto": "825",
     "pm": 108,
@@ -10611,7 +10602,7 @@
     "fort": 28,
     "ref": 21,
     "von": 34,
-    "defesas": "imunidade a ele- tricidade, redução de dano 20, resistência a magia +4, vulnerabilidade a ácido",
+    "defesas": "imunidade a eletricidade, redução de dano 20, resistência a magia +4, vulnerabilidade a ácido",
     "pv": 1300,
     "pvTexto": "1.300",
     "pm": 143,
@@ -10684,7 +10675,7 @@
       {
         "nome": "Disparo Preciso",
         "acao": null,
-        "texto": "O arqueiro escravo faz ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalida- de de –5 no teste de ataque."
+        "texto": "O arqueiro escravo faz ataques à distância contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade de –5 no teste de ataque."
       },
       {
         "nome": "Flecha Amiga",
@@ -13725,7 +13716,7 @@
       {
         "nome": "Garras Destruidoras Ossos Pontiagudos",
         "acao": null,
-        "texto": "No início Quando causa dano com suas garras, o urso pardo esqueleto pode rolar novamen- te qualquer resultado 1 ou 2 na rolagem de dano. de cada um de seus turnos, o urso causa 2d6+7 pontos de dano de perfuração em uma criatura Média ou menor que esteja agarrando. Se a criatura sofrer dano desta forma, ela fica sangrando (Fort CD 18 evita o sangramento)."
+        "texto": "No início Quando causa dano com suas garras, o urso pardo esqueleto pode rolar novamente qualquer resultado 1 ou 2 na rolagem de dano. de cada um de seus turnos, o urso causa 2d6+7 pontos de dano de perfuração em uma criatura Média ou menor que esteja agarrando. Se a criatura sofrer dano desta forma, ela fica sangrando (Fort CD 18 evita o sangramento)."
       }
     ],
     "atributos": {
@@ -13819,7 +13810,7 @@
       {
         "nome": "Monte de Ossos",
         "acao": null,
-        "texto": "Quando sofre um acerto crítico, o mamute se desfaz em uma pilha de ossos. Ele fica caído e vulne- rável, falha automaticamente em testes de Reflexos e precisa gastar uma ação de movimento para se remontar e encerrar estes efeitos."
+        "texto": "Quando sofre um acerto crítico, o mamute se desfaz em uma pilha de ossos. Ele fica caído e vulnerável, falha automaticamente em testes de Reflexos e precisa gastar uma ação de movimento para se remontar e encerrar estes efeitos."
       }
     ],
     "atributos": {
@@ -14644,7 +14635,7 @@
       {
         "nome": "Fluxo de Mana",
         "acao": null,
-        "texto": "Tarso pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um). em seu templo dizem apenas que ele estaria aborrecido com a época de monstros em que vivia. É possível que tanto poder e selvageria o tenham cansado. Talvez Tarso quisesse viver em um mundo como a Arton atual. Um mundo de coisas para ver, pessoas a conhecer, sorvetes e brinquedos a experimentar! “Se ele é tão forte, por que não destrói os vilões de Arton?”, alguém logo se apressará em perguntar. Tarso não é exatamente um benfeitor. Ele se comporta mais como um observador, um andarilho curioso, reagindo apenas quando incomodado (e pouca coisa consegue incomodá- -lo), realizando pequenos favores para aqueles por quem ocasionalmente se afeiçoa. O Dragão-Rei dos Mortos pode dominar Arton no momento em que desejar! Sumo-sacerdotes, Dragões- -Reais, talvez até mesmo Lordes da Tormenta… nenhum deles seria adversário. Talvez seja justamente a razão de sua postura tão passiva, segura e sossegada. Tarso pode conquistar (ou destruir) o mundo quando quiser. Até se tornar um deus maior. Mas ele não quer. Simples assim. ND S+"
+        "texto": "Tarso pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um). em seu templo dizem apenas que ele estaria aborrecido com a época de monstros em que vivia. É possível que tanto poder e selvageria o tenham cansado. Talvez Tarso quisesse viver em um mundo como a Arton atual. Um mundo de coisas para ver, pessoas a conhecer, sorvetes e brinquedos a experimentar! “Se ele é tão forte, por que não destrói os vilões de Arton?”, alguém logo se apressará em perguntar. Tarso não é exatamente um benfeitor. Ele se comporta mais como um observador, um andarilho curioso, reagindo apenas quando incomodado (e pouca coisa consegue incomodá-lo), realizando pequenos favores para aqueles por quem ocasionalmente se afeiçoa. O Dragão-Rei dos Mortos pode dominar Arton no momento em que desejar! Sumo-sacerdotes, Dragões- -Reais, talvez até mesmo Lordes da Tormenta… nenhum deles seria adversário. Talvez seja justamente a razão de sua postura tão passiva, segura e sossegada. Tarso pode conquistar (ou destruir) o mundo quando quiser. Até se tornar um deus maior. Mas ele não quer. Simples assim. ND S+"
       },
       {
         "nome": "Metamorfose Dracônica",
@@ -14936,7 +14927,7 @@
       {
         "nome": "Adaptado ao Ambiente",
         "acao": null,
-        "texto": "Quando em florestas, o espada- -da-floresta recebe camuflagem leve contra ataques à distância e ignora terreno difícil natural."
+        "texto": "Quando em florestas, o espada-da-floresta recebe camuflagem leve contra ataques à distância e ignora terreno difícil natural."
       },
       {
         "nome": "Dínamo Vegetal",
@@ -15690,7 +15681,7 @@
       "sab": 4,
       "car": -1
     },
-    "pericias": "Acrobacia +5, Atletismo +9, Religião +8, Sobrevi- vência +8",
+    "pericias": "Acrobacia +5, Atletismo +9, Religião +8, Sobrevivência +8",
     "equipamento": "Clava, escudo leve, símbolo sagrado de Megalokk",
     "tesouro": "Metade",
     "avisos": [],
@@ -15939,7 +15930,7 @@
       {
         "nome": "Mão Firme",
         "acao": null,
-        "texto": "O chapéu-preto pode fazer ataques de pistola contra oponentes envolvidos em combate corpo a corpo sem sofrer a pe- nalidade padrão de –5 no teste de ataque e, quando faz um ataque de pistola, rola dois dados e usa o melhor resultado."
+        "texto": "O chapéu-preto pode fazer ataques de pistola contra oponentes envolvidos em combate corpo a corpo sem sofrer a penalidade padrão de –5 no teste de ataque e, quando faz um ataque de pistola, rola dois dados e usa o melhor resultado."
       },
       {
         "nome": "Reputação",
@@ -16027,7 +16018,7 @@
       "sab": 2,
       "car": 4
     },
-    "pericias": "Acrobacia +23, Atletismo +17, Inti- midação +21, Jogatina +20, Pilotagem +23",
+    "pericias": "Acrobacia +23, Atletismo +17, Intimidação +21, Jogatina +20, Pilotagem +23",
     "equipamento": "Adaga precisa x3, bandana, florete formidável preciso",
     "tesouro": "Dobro",
     "avisos": [],
@@ -16479,7 +16470,7 @@
       {
         "nome": "Placidez",
         "acao": null,
-        "texto": "O totem gera uma aura de paz em um raio de 30m. Qualquer outra criatura dentro da aura que tente realizar uma ação hostil deve fazer um teste de Vontade Através de rituais sagrados executados por uma tribo inteira ou da súplica de um único devoto em um momento de urgência extrema, os povos-trovão são capazes de invocar aspectos de seus deuses — criaturas divinas temporárias com a missão de realizar uma tarefa simples, como lutar, proteger ou curar. Sua aparência exata reflete a crença de seus devotos: muitas vezes será um lagarto-trovão primevo, remetendo a seus ancestrais, mas também pode combinar com a forma mais conhecida da divindade. Desnecessário dizer, totens são muitas vezes invocados para enfrentar inimigos que demons- trem ser poderosos demais para a tribo. Isso inclui aventureiros. ND 10 (CD 32). Se falhar, perde a ação. Se passar, pode agir normalmente, mas perde 1d4 PM ao fim de seu turno. Caso os PM da criatura sejam reduzidos a 0 por esta habilidade, ela fica enfeitiçada e perde a vontade de lutar por um dia. e"
+        "texto": "O totem gera uma aura de paz em um raio de 30m. Qualquer outra criatura dentro da aura que tente realizar uma ação hostil deve fazer um teste de Vontade Através de rituais sagrados executados por uma tribo inteira ou da súplica de um único devoto em um momento de urgência extrema, os povos-trovão são capazes de invocar aspectos de seus deuses — criaturas divinas temporárias com a missão de realizar uma tarefa simples, como lutar, proteger ou curar. Sua aparência exata reflete a crença de seus devotos: muitas vezes será um lagarto-trovão primevo, remetendo a seus ancestrais, mas também pode combinar com a forma mais conhecida da divindade. Desnecessário dizer, totens são muitas vezes invocados para enfrentar inimigos que demonstrem ser poderosos demais para a tribo. Isso inclui aventureiros. ND 10 (CD 32). Se falhar, perde a ação. Se passar, pode agir normalmente, mas perde 1d4 PM ao fim de seu turno. Caso os PM da criatura sejam reduzidos a 0 por esta habilidade, ela fica enfeitiçada e perde a vontade de lutar por um dia. e"
       },
       {
         "nome": "Toque Gentil",
@@ -16603,7 +16594,7 @@
       {
         "nome": "Engolir",
         "acao": "Padrão",
-        "texto": "No início de cada um dos turnos do totem do Rei-Tirano, a criatura engo- lida sofre 4d8+8 pontos de dano Totem do Pai-de-Tudo (Aspecto de Azgher) Espírito Enorme"
+        "texto": "No início de cada um dos turnos do totem do Rei-Tirano, a criatura engolida sofre 4d8+8 pontos de dano Totem do Pai-de-Tudo (Aspecto de Azgher) Espírito Enorme"
       }
     ],
     "atributos": {
@@ -17060,7 +17051,7 @@
     "pvTexto": "378",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Duas garras +27 (1d8+18, 19) e tripas-tentá- culos +27 (1d6+18 perfuração, 19).",
+    "corpoACorpo": "Duas garras +27 (1d8+18, 19) e tripas-tentáculos +27 (1d6+18 perfuração, 19).",
     "aDistancia": "",
     "habilidades": [
       {
@@ -17379,7 +17370,7 @@
       {
         "nome": "Contramágica Superior Dança da Morte",
         "acao": "Livre",
-        "texto": "No início de seu turno, Ferren refaz (Reação) Uma vez por rodada, quando vê uma magia ser conjurada, Ferren faz uma contra- mágica. Se usar Dissi- par Magia para isso, ele rola dois dados e usa o melhor resultado. os testes de resistência de cada condição que o esteja afetando. Se ele passar, o efeito se encerra."
+        "texto": "No início de seu turno, Ferren refaz (Reação) Uma vez por rodada, quando vê uma magia ser conjurada, Ferren faz uma contramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado. os testes de resistência de cada condição que o esteja afetando. Se ele passar, o efeito se encerra."
       },
       {
         "nome": "Despertar dos Mortos",
@@ -18474,7 +18465,7 @@
       {
         "nome": "Ginete de Selako",
         "acao": null,
-        "texto": "O elfo-do-mar possui um selako como parceiro montaria Grande. Se estiver montado, seu deslo- camento muda para 15m, ele recebe +2d6 em uma rolagem de dano corpo a corpo uma vez por rodada e, quando acerta um ataque corpo a corpo, o alvo fica sangrando."
+        "texto": "O elfo-do-mar possui um selako como parceiro montaria Grande. Se estiver montado, seu deslocamento muda para 15m, ele recebe +2d6 em uma rolagem de dano corpo a corpo uma vez por rodada e, quando acerta um ataque corpo a corpo, o alvo fica sangrando."
       },
       {
         "nome": "Investida Aquática",
@@ -18841,11 +18832,6 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Nereida",
-        "acao": null,
-        "texto": ""
-      },
-      {
         "nome": "Convocação Marinha",
         "acao": "Movimento",
         "texto": "A nereida convoca 2d6 redemoinhos em alcance curto. Os redemoinhos agem a partir da próxima rodada dela. Eles têm deslocamento 9m (normal e de natação) e podem gastar uma ação padrão para causar 2d6 pontos de dano de frio em uma criatura adjacente. Os redemoinhos têm For –1, Des 2, Defesa 26, 1 PV e falham automaticamente em qualquer teste de resistência ou oposto. Eles desaparecem quando morrem ou no fim da cena. Recarga (movimento)."
@@ -18877,9 +18863,7 @@
     "pericias": "Atuação +19, Diplomacia +19, Intimidação +19",
     "equipamento": "",
     "tesouro": "2d6 doses de éter elemental (frio) (CD 27 para extrair)",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Ameaças de Arton",
     "paginaPdf": 322,
     "nivel": 1
@@ -19909,7 +19893,7 @@
       "sab": 2,
       "car": 1
     },
-    "pericias": "Enganação +15, Furtividade +17, Intimi- dação +13",
+    "pericias": "Enganação +15, Furtividade +17, Intimidação +13",
     "equipamento": "Cimitarra de mitral x4",
     "tesouro": "Metade",
     "avisos": [],
@@ -20054,7 +20038,7 @@
       {
         "nome": "Engolir",
         "acao": "Padrão",
-        "texto": "No início de cada um dos turnos do Nas- tarrath, a criatura engolida sofre 4d8+21 pontos de dano de perfuração e perde 4d12 pontos de vida por veneno. Ela pode escapar causando um total de 200 pontos de dano a ele (Defesa 25) ou, se for Minúscula, gastando uma ação de movimento. A criatura engolida não fica cega nem tem cobertura contra efeitos do lado de fora (e vice-versa)."
+        "texto": "No início de cada um dos turnos do Nastarrath, a criatura engolida sofre 4d8+21 pontos de dano de perfuração e perde 4d12 pontos de vida por veneno. Ela pode escapar causando um total de 200 pontos de dano a ele (Defesa 25) ou, se for Minúscula, gastando uma ação de movimento. A criatura engolida não fica cega nem tem cobertura contra efeitos do lado de fora (e vice-versa)."
       },
       {
         "nome": "Mastigar",

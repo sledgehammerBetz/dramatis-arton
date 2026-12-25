@@ -27,7 +27,9 @@ export const numero = s => {
 };
 
 /** Junta linhas quebradas pela diagramação num texto corrido. */
-export const juntar = linhas => linhas.map(l => l.trim()).filter(Boolean).join(" ").replace(/\s+/g, " ").trim();
+// Palavra partida no fim da linha: "inteli- gentes" volta a ser uma só, "mortos- -vivos" mantém o hífen.
+export const juntar = linhas => linhas.map(l => l.trim()).filter(Boolean).join(" ").replace(/\s+/g, " ")
+  .replace(/([A-Za-zÀ-ú])- -(?=[a-zà-ú])/g, "$1-").replace(/\b(mortos|morto)- (?=vivos?\b)/gi, "$1-").replace(/([a-zà-ú])- (?=[a-zà-ú]{2})/g, "$1").trim();
 
 const chave = s => s.normalize("NFC").replace(/[\s\u00ad\-–−‑]/g, "").toLowerCase();
 
@@ -214,7 +216,7 @@ function tituloPorPosicao(dados, linha) {
 
 const ROTULOS = [
   ["iniciativa", /^(?:Sentidos\s+)?Iniciativa\b/i], ["defesa", /^Defesa\.?\s*\d/i], ["pv", /^(?:Pontos? de Vida|PVs?(?=\s*\d))\b/i], ["deslocamento", /^Deslocamento\b/i],
-  ["pm", /^Pontos de Mana\b/i], ["corpoACorpo", /^(?:Ataques?\s+)?Corpo a Corpo\b/i], ["aDistancia", /^(?:Ataques?\s+)?[ÀA] Distância\b/i]
+  ["pm", /^Pontos de Mana\b/i], ["corpoACorpo", /^(?:A(?:taques?|TAQUES?)\s+[Cc]|C)(?:orpo a [Cc]orpo|ORPO A CORPO)\b/], ["aDistancia", /^(?:A(?:taques?|TAQUES?)\s+[ÀÁAàáa]|[ÀÁA])\s+(?:[Dd]istância|DISTÂNCIA)(?![a-zà-ú])/]
 ];
 
 function lerAtributos(texto) {

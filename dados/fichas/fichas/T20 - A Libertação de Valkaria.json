@@ -400,9 +400,9 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Helendira e os Prisioneiros Destruidor de Infiéis",
+        "nome": "Destruidor de Infiéis",
         "acao": null,
-        "texto": "Contra devotos de outras divindades, Como tudo na masmorra de Ragnar, o futuro que espera a clériga e os outros prisioneiros é algo cruel: servir de sacrifício, ou condenação a mais torturas no plano da divindade. Mas nem tudo precisa ser tão final nesta história. Caso os jogadores se compadeçam da situação e tenham algum plano mirabolante para resgatá-los da masmorra, a clériga agradece e jura lealdade ao grupo, a quem afeiçoadamente chamará de Libertadores. Passará então a residir em Candeh’ssa, prestando serviços no Templo. Quaisquer outros prisioneiros resgatados também passam a viver em Candeh’ssa. Seus relatos sobre o esforço dos aventureiros para libertá-los se espalha pelos habitantes da cidade, reforçando ainda mais a reputação dos Libertadores. Para cada prisioneiro libertado, cada personagem recebe 1 Ponto de Afinidade com um habitante da cidade à sua escolha e aprovado pelo mestre. Graordek causa um dado extra de dano e a CD de suas habilidades aumenta em +2."
+        "texto": "Contra devotos de outras divindades, Graordek causa um dado extra de dano e a CD de suas habilidades aumenta em +2."
       },
       {
         "nome": "Saborear o Medo",
@@ -426,9 +426,7 @@
     "pericias": "Intimidação +5, Misticismo +3, Religião +8",
     "equipamento": "Brunea, maça precisa, manto eclesiástico, pergaminho de Dissipar Magia x2, poção de Curar Ferimentos (2d8+2) x2, símbolo sagrado de Ragnar",
     "tesouro": "Nenhum",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - A Libertação de Valkaria",
     "paginaPdf": 67,
     "nivel": 1
@@ -1335,7 +1333,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um mago de 5º nível (CD 20, limite de PM 5). Ele pode lançar magias de armadura sem necessidade de testes de Misticismo. • Área Escorregadia (Padrão, 1 PM) Criaturas na área devem passar em um teste de Reflexos para não cair. Nas rodadas seguintes, criaturas que tentem mo- vimentar-se na área devem fazer testes de Acrobacia para equilíbrio (CD 10). • Imagem Espelhada (Padrão, 5 PM) Quatro cópias ilusórias de Ravarimm surgem ao seu redor, concedendo +8 na Defesa. Cada vez que um ataque erra Ravarimm, uma das cópias desaparece e o bônus na Defesa diminui em 2. • Sussurros Insanos (Padrão, 3 PM) Um humanoide em alcance curto fica confuso (Von anula). • Toque Vampírico (Padrão, 4 PM) Ravarimm faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 6d6 pontos de dano de trevas e recupera pontos de vida em valor igual à metade desse dano de trevas."
+        "texto": "Como um mago de 5º nível (CD 20, limite de PM 5). Ele pode lançar magias de armadura sem necessidade de testes de Misticismo. • Área Escorregadia (Padrão, 1 PM) Criaturas na área devem passar em um teste de Reflexos para não cair. Nas rodadas seguintes, criaturas que tentem movimentar-se na área devem fazer testes de Acrobacia para equilíbrio (CD 10). • Imagem Espelhada (Padrão, 5 PM) Quatro cópias ilusórias de Ravarimm surgem ao seu redor, concedendo +8 na Defesa. Cada vez que um ataque erra Ravarimm, uma das cópias desaparece e o bônus na Defesa diminui em 2. • Sussurros Insanos (Padrão, 3 PM) Um humanoide em alcance curto fica confuso (Von anula). • Toque Vampírico (Padrão, 4 PM) Ravarimm faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 6d6 pontos de dano de trevas e recupera pontos de vida em valor igual à metade desse dano de trevas."
       },
       {
         "nome": "Sensibilidade ao Sol",
@@ -1429,7 +1427,7 @@
       {
         "nome": "Aura de Luz",
         "acao": null,
-        "texto": "No início dos turnos de Al-khab, criaturas adja- centes à escolha dele sofrem 2d6+8 pontos de dano de luz."
+        "texto": "No início dos turnos de Al-khab, criaturas adjacentes à escolha dele sofrem 2d6+8 pontos de dano de luz."
       },
       {
         "nome": "Domínio da Luz",
@@ -1439,7 +1437,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um conjurador divino de 10º nível (CD 32). • Amarras Etéreas (Padrão, 10 PM) Três laços de energia sur- gem e enroscam em uma criatura em alcance médio, dei- xando-a agarrada (Ref evita). A vítima pode se livrar com uma ação padrão e um teste de Atletismo. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos superando a CD. Cada laço também pode ser atacado e destruído (Defesa 10, 5 PV, RD 5 e imunidade a dano mágico). Um laço destruído causa 1d8+1 pontos de dano de essência na criatura amarrada. Se todos os laços são destruídos, a magia é dissipada. Os laços afetam criaturas incorpóreas. • Coluna de Chamas (Padrão, 10 PM) Um cilindro com 3m de raio e 30m de altura desce dos céus em um ponto em alcance longo, causando 8d6 pontos de dano de fogo mais 8d6 pontos de dano de luz nas criaturas e objetos livres na área (Ref reduz à metade). • Dispersar as Trevas (Padrão, 6 PM) Magias de até 3º círculo em uma área de 6m de raio são dissipadas se Al-khab passa em um teste de Religião contra a CD de cada uma. Aliados na área recebem +4 em testes de resistência e redução de trevas 10 até o fim da cena. Inimigos na área ficam cegos por 1d4 rodadas (apenas uma vez por cena). • Dissipar Magia (Padrão, 3 PM) Al-khab esco- lhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo com CD igual ou menor que o resultado do teste são dissipadas."
+        "texto": "Como um conjurador divino de 10º nível (CD 32). • Amarras Etéreas (Padrão, 10 PM) Três laços de energia surgem e enroscam em uma criatura em alcance médio, deixando-a agarrada (Ref evita). A vítima pode se livrar com uma ação padrão e um teste de Atletismo. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos superando a CD. Cada laço também pode ser atacado e destruído (Defesa 10, 5 PV, RD 5 e imunidade a dano mágico). Um laço destruído causa 1d8+1 pontos de dano de essência na criatura amarrada. Se todos os laços são destruídos, a magia é dissipada. Os laços afetam criaturas incorpóreas. • Coluna de Chamas (Padrão, 10 PM) Um cilindro com 3m de raio e 30m de altura desce dos céus em um ponto em alcance longo, causando 8d6 pontos de dano de fogo mais 8d6 pontos de dano de luz nas criaturas e objetos livres na área (Ref reduz à metade). • Dispersar as Trevas (Padrão, 6 PM) Magias de até 3º círculo em uma área de 6m de raio são dissipadas se Al-khab passa em um teste de Religião contra a CD de cada uma. Aliados na área recebem +4 em testes de resistência e redução de trevas 10 até o fim da cena. Inimigos na área ficam cegos por 1d4 rodadas (apenas uma vez por cena). • Dissipar Magia (Padrão, 3 PM) Al-khab escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo com CD igual ou menor que o resultado do teste são dissipadas."
       }
     ],
     "atributos": {
@@ -1450,7 +1448,7 @@
       "sab": 5,
       "car": 1
     },
-    "pericias": "Conhecimento +11, Diploma- cia +10, Intuição +14, Misticismo +13, Religião +16",
+    "pericias": "Conhecimento +11, Diplomacia +10, Intuição +14, Misticismo +13, Religião +16",
     "equipamento": "",
     "tesouro": "Dobro",
     "avisos": [],
@@ -2453,7 +2451,7 @@
       {
         "nome": "Esmiuçar a Alma",
         "acao": null,
-        "texto": "Quando uma criatura fica abalada por Coriphena, ele enxerga seus segredos mais profundos. Além de obter quaisquer informações que o mestre julgue adequadas, até o fim da cena Coriphena recebe +2 em testes de perícia contra aquela criatura e passa automa- ticamente em testes de Intuição contra ela."
+        "texto": "Quando uma criatura fica abalada por Coriphena, ele enxerga seus segredos mais profundos. Além de obter quaisquer informações que o mestre julgue adequadas, até o fim da cena Coriphena recebe +2 em testes de perícia contra aquela criatura e passa automaticamente em testes de Intuição contra ela."
       },
       {
         "nome": "Guelras Místicas",
@@ -2463,7 +2461,7 @@
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quan- do lança uma magia com execução de ação completa ou menor, Coriphena muda a execução para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Coriphena muda a execução para livre."
       },
       {
         "nome": "Profunda Paixão",
@@ -2473,7 +2471,7 @@
       {
         "nome": "Senhora da Voragem",
         "acao": null,
-        "texto": "A câmara de Coriphena tem um re- demoinho que ocupa uma área de 3m de lado no centro. No final de cada rodada, cada personagem deve passar em um teste de Atletismo ou Reflexos (CD 25) ou é puxado 9m na direção do redemoinho. Um personagem que seja puxado para dentro do redemoinho fica agarrado por ele e sofre 6d6 pontos de dano de impacto no fim de cada rodada. Um personagem agarrado dessa forma pode gastar uma ação padrão e fazer um teste de Atletismo (CD 30) para se soltar."
+        "texto": "A câmara de Coriphena tem um redemoinho que ocupa uma área de 3m de lado no centro. No final de cada rodada, cada personagem deve passar em um teste de Atletismo ou Reflexos (CD 25) ou é puxado 9m na direção do redemoinho. Um personagem que seja puxado para dentro do redemoinho fica agarrado por ele e sofre 6d6 pontos de dano de impacto no fim de cada rodada. Um personagem agarrado dessa forma pode gastar uma ação padrão e fazer um teste de Atletismo (CD 30) para se soltar."
       },
       {
         "nome": "Sopro",
@@ -2483,7 +2481,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "como um conjurador de 13º nível (CD 37). • Campo de Força (Reação, 7 PM) Quando sofre dano, Cori- phena recebe redução de dano 50 contra esse dano. • Compreensão (Padrão, 4 PM) Coriphena vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula). • Dissipar Magia (Padrão, 3 PM) Coriphena escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. • Enfeitiçar (Padrão, 6 PM) Um espírito, humanoide ou mons- tro em alcance curto fica enfeitiçado (Von evita). • Velocidade (Padrão, 3 PM, sustentada) Coriphena pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+        "texto": "como um conjurador de 13º nível (CD 37). • Campo de Força (Reação, 7 PM) Quando sofre dano, Coriphena recebe redução de dano 50 contra esse dano. • Compreensão (Padrão, 4 PM) Coriphena vasculha os pensamentos de um alvo em alcance curto para extrair informações (Von anula). • Dissipar Magia (Padrão, 3 PM) Coriphena escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. • Enfeitiçar (Padrão, 6 PM) Um espírito, humanoide ou monstro em alcance curto fica enfeitiçado (Von evita). • Velocidade (Padrão, 3 PM, sustentada) Coriphena pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
       }
     ],
     "atributos": {
@@ -2951,12 +2949,12 @@
     "pm": 0,
     "deslocamento": "9m (6q)",
     "corpoACorpo": "ou À Distância Excelência Marcial +37.",
-    "aDistancia": "para criaturas caídas ou engajadas em combate corpo a corpo. • Duas armas (machado de batalha x2, 2d8+20, x3) Se o candidato acerta os dois ataques na mesma criatura no mesmo turno, causa mais +2d8+10 pontos de dano. • Duas mãos (marreta, 4d12+50) Quando acerta um ataque, o candidato pode usar a manobra derrubar como ação livre (teste +39). • Uma arma (espada longa, 2d8+62, 19) Uma vez por rodada, quando é alvo de um ataque corpo a corpo, o candidato pode fazer um teste de ataque e reduzir o resultado deste teste do dano sofrido.",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "Excelência Marcial",
         "acao": null,
-        "texto": "Cada candidato do Torneio possui uma das habilidades a seguir. • Arma longa (alabarda 4d10+55, x3) Quando um inimigo entra ou sai por conta própria de seu alcance pessoal, o candidato pode fazer um ataque contra ele. • Disparo (arco curto 6d6+45, x3) Ignora penalidades de"
+        "texto": "Cada candidato do Torneio possui uma das habilidades a seguir. • Arma longa (alabarda 4d10+55, x3) Quando um inimigo entra ou sai por conta própria de seu alcance pessoal, o candidato pode fazer um ataque contra ele. • Disparo (arco curto 6d6+45, x3) Ignora penalidades de ataque à distância para criaturas caídas ou engajadas em combate corpo a corpo. • Duas armas (machado de batalha x2, 2d8+20, x3) Se o candidato acerta os dois ataques na mesma criatura no mesmo turno, causa mais +2d8+10 pontos de dano. • Duas mãos (marreta, 4d12+50) Quando acerta um ataque, o candidato pode usar a manobra derrubar como ação livre (teste +39). • Uma arma (espada longa, 2d8+62, 19) Uma vez por rodada, quando é alvo de um ataque corpo a corpo, o candidato pode fazer um teste de ataque e reduzir o resultado deste teste do dano sofrido."
       },
       {
         "nome": "Investida Implacável",
@@ -3622,7 +3620,7 @@
   },
   {
     "nome": "Avatar de Valkaria",
-    "nd": null,
+    "nd": "S",
     "tipo": "Espirito Médio",
     "pagina": 175,
     "iniciativa": 31,
@@ -3692,9 +3690,7 @@
     "pericias": "Acrobacia +33, Atletismo +29, Atuação +41, Diplomacia +36, Intuição + 30",
     "equipamento": "Desbravador (p. 184). O avatar também usa trajes mágicos com as mesmas propriedades de uma cota de malha fortificada guardiã que não reduz seu deslocamento e não tem penalidade de armadura",
     "tesouro": "Nenhum",
-    "avisos": [
-      "sem ND"
-    ],
+    "avisos": [],
     "fonte": "T20 - A Libertação de Valkaria",
     "paginaPdf": 179,
     "nivel": 1

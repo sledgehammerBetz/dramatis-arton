@@ -69,17 +69,17 @@
       {
         "nome": "Evasão Blindada",
         "acao": null,
-        "texto": "Quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, Syvarian não sofre dano al- gum se passar, mas ainda sofre dano nor- mal se falhar. Ele não pode usar esta habilidade se esti- ver imóvel."
+        "texto": "Quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, Syvarian não sofre dano algum se passar, mas ainda sofre dano normal se falhar. Ele não pode usar esta habilidade se estiver imóvel."
       },
       {
         "nome": "Forma Final",
         "acao": "Reação",
-        "texto": "Se for reduzido a 60 PV ou menos, Syvarian se transforma, adquirindo tentáculos que emergem de todo o seu corpo. Seu escafandro se adapta a essa transformação horrenda, abrindo dutos para os novos apêndices. Nesta forma final, Syvarian adquire as características a seguir. Monstro Seu tipo de criatura muda para monstro."
+        "texto": "Se for reduzido a 60 PV ou menos, Syvarian se transforma, adquirindo tentáculos que emergem de todo o seu corpo. Seu escafandro se adapta a essa transformação horrenda, abrindo dutos para os novos apêndices. Nesta forma final, Syvarian adquire as características a seguir. Monstro Seu tipo de criatura muda para monstro. Corpo a Corpo: três pancadas +17 (1d8+9, alcance 3m). Ele perde todos os outros ataques e habilidades."
       },
       {
-        "nome": "Corpo a corpo",
+        "nome": "Transformação Enlouquecedora",
         "acao": null,
-        "texto": "Três pancadas +17 (1d8+9, alcance 3m). Transformação Enlouquecedora Uma criatura que testemunhe a transformação de Syvarian fica alquebrada até o fim da cena (Von CD 20 evita). Ele perde todos os outros ataques e habilidades."
+        "texto": "Uma criatura que testemunhe a transformação de Syvarian fica alquebrada até o fim da cena (Von CD 20 evita)."
       },
       {
         "nome": "Granada Sônica",
@@ -87,9 +87,14 @@
         "texto": "Syvarian arremessa uma granada em um ponto em alcance médio. Criaturas a até 3 m desse ponto sofrem 4d6 pontos de dano de impacto e ficam atordoadas por 1 rodada (Ref CD 20 reduz à metade e evita a condição atordoado)."
       },
       {
-        "nome": "Torgo, assim como o Lançador de Arpões Serra Giratória",
+        "nome": "Lançador de Arpões",
         "acao": null,
-        "texto": "Quando ataca com sua homem macaco, não tem alma e nem coração. Uma criatura atin- gida pelo lançador de arpões é empur- rada 4,5 m para trás (Fort CD 20 evita). Se for empurrada até um objeto como uma árvore ou parede, a criatura fica imóvel, presa pelo arpão. Uma criatura presa desta forma pode gastar uma ação padrão e fa- zer um teste de Força (CD 15). Se passar, se solta. Recarregar o lançador de arpões é uma ação de movimento. serra giratória, Syvarian rola dois dados e usa o melhor resultado. Se o ataque exceder a Defesa do alvo por 10 ou mais, a serra causa +2d6 pontos de dano."
+        "texto": "Uma criatura atingida pelo lançador de arpões é empurrada 4,5 m para trás (Fort CD 20 evita). Se for empurrada até um objeto como uma árvore ou parede, a criatura fica imóvel, presa pelo arpão. Uma criatura presa desta forma pode gastar uma ação padrão e fazer um teste de Força (CD 15). Se passar, se solta. Recarregar o lançador de arpões é uma ação de movimento."
+      },
+      {
+        "nome": "Serra Giratória",
+        "acao": null,
+        "texto": "Quando ataca com sua serra giratória, Syvarian rola dois dados e usa o melhor resultado. Se o ataque exceder a Defesa do alvo por 10 ou mais, a serra causa +2d6 pontos de dano."
       },
       {
         "nome": "Ossos Frágeis",
@@ -107,10 +112,8 @@
     },
     "pericias": "Atletismo +5, Furtividade +7, Ofício (armeiro) +11, Pilotagem +10",
     "equipamento": "Granada sônica x3",
-    "tesouro": "As armas e o es- cafandro de Syvarian são engenhocas que apenas ele sabe usar. Entretanto, se desmontadas, contam como T$ 1.000 em matérias primas para armas, armaduras e engenhocas. Se todas elas forem empregadas em um mesmo item, a CD do teste de Ofício (armeiro) para fabricá-lo ou aprimorá-lo será reduzida em 5",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "tesouro": "As armas e o escafandro de Syvarian são engenhocas que apenas ele sabe usar. Entretanto, se desmontadas, contam como T$ 1.000 em matérias primas para armas, armaduras e engenhocas. Se todas elas forem empregadas em um mesmo item, a CD do teste de Ofício (armeiro) para fabricá-lo ou aprimorá-lo será reduzida em 5",
+    "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 60,
     "nivel": 1

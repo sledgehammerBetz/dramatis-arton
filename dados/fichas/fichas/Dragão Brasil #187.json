@@ -58,7 +58,7 @@
       {
         "nome": "Falange",
         "acao": "Movimento",
-        "texto": "Se o legionário inexperiente estiver usan- do um escudo e adjacente a um aliado com esta habilidade, ele pode formar uma falange com esse aliado. Enquanto estiverem adjacentes um ao outro, os participantes da falange recebem +2 na Defesa e em testes de resistência."
+        "texto": "Se o legionário inexperiente estiver usando um escudo e adjacente a um aliado com esta habilidade, ele pode formar uma falange com esse aliado. Enquanto estiverem adjacentes um ao outro, os participantes da falange recebem +2 na Defesa e em testes de resistência."
       }
     ],
     "atributos": {
@@ -110,7 +110,7 @@
       {
         "nome": "Falange",
         "acao": "Movimento",
-        "texto": "Se a decúria estiver usando escudo, pode formar uma falange consigo mesma e com aliados adja- centes com esta habilidade. Enquanto estiver em falange, recebem +2 na Defesa e em testes de resistência."
+        "texto": "Se a decúria estiver usando escudo, pode formar uma falange consigo mesma e com aliados adjacentes com esta habilidade. Enquanto estiver em falange, recebem +2 na Defesa e em testes de resistência."
       },
       {
         "nome": "Forma Coletiva",
@@ -219,7 +219,7 @@
       {
         "nome": "Fitopoções",
         "acao": null,
-        "texto": "Uma fitoquimera tem 1d6 fitopoções, frutos que funcionam como poções. O efeito de cada fitpopo- ção é idêntido ao de uma poção normal, determinado aleatoriamente rolando na tabela 8-12: Poções no livro básico de Tormenta20. Um fruto pode ser removido da fitoquimera com uma manobra de desarme (contra o ataque de pancada da fitoquimera)."
+        "texto": "Uma fitoquimera tem 1d6 fitopoções, frutos que funcionam como poções. O efeito de cada fitpopoção é idêntido ao de uma poção normal, determinado aleatoriamente rolando na tabela 8-12: Poções no livro básico de Tormenta20. Um fruto pode ser removido da fitoquimera com uma manobra de desarme (contra o ataque de pancada da fitoquimera)."
       }
     ],
     "atributos": {
@@ -261,7 +261,7 @@
       {
         "nome": "Celeridade",
         "acao": null,
-        "texto": "Lestat realiza uma ação padrão ou de movi- mento extra por rodada."
+        "texto": "Lestat realiza uma ação padrão ou de movimento extra por rodada."
       },
       {
         "nome": "Dominação Vampírica",
@@ -281,12 +281,12 @@
       {
         "nome": "Escolha que Nunca Tive",
         "acao": "Completa",
-        "texto": "Lestat pode erguer uma criatura que tenha sido morta por sua habilidade dre- nar sangue como um vampiro causando 10d6 pontos de dano a si mesmo. O novo vampiro estará abalado até o dia seguinte."
+        "texto": "Lestat pode erguer uma criatura que tenha sido morta por sua habilidade drenar sangue como um vampiro causando 10d6 pontos de dano a si mesmo. O novo vampiro estará abalado até o dia seguinte."
       },
       {
         "nome": "Presença Majestosa",
         "acao": "Reação",
-        "texto": "Quando uma criatura ataca Lestat, deve passar em um teste de Vontade (CD 46) ou não conseguirá machucá-lo e perderá a ação. Uma cria- tura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena."
+        "texto": "Quando uma criatura ataca Lestat, deve passar em um teste de Vontade (CD 46) ou não conseguirá machucá-lo e perderá a ação. Uma criatura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena."
       },
       {
         "nome": "Telepatia",

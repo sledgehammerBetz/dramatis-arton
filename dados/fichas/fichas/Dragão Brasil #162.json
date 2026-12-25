@@ -59,7 +59,7 @@
   {
     "nome": "Cultista de Castaria",
     "nd": "8",
-    "tipo": "",
+    "tipo": "Humano 14",
     "pagina": 33,
     "iniciativa": 12,
     "percepcao": 12,
@@ -87,9 +87,7 @@
     "pericias": "Enganação +16, Intimidação +17, Intuição +17. Benção das Trevas (movimento, 2 PM) A graça de Lamashtu dobra o total de pontos de vida dos cultistas para 168. Além disso, sempre que fazem ataques, causam 1d8 pontos de dano adicionais com seus machados de batalha e 1d6 pontos de dano adicionais com suas machadinhas. Corte Cruel (reação, 1 PM) Quando um inimigo dentro do alcance do cultista é atingido pelo ataque de um aliado dele, o cultista pode fazer um ataque com machado de batalha como reação. Sem Piedade (passiva) Sempre que o cultista ataca uma criatura atordoada ou cega com uma arma corpo-a-corpo, causa 1d12 pontos de dano adicionais",
     "equipamento": "Armadura completa, escudo pesado, machado de batalha, 2 machadinhas. 3D&T | 12N Kits: Cultista do Mal (Benção das Trevas), Guerreiro (Armadura Completa). F3, H2, R3, A4, PdF1, 15 PVs, 15 PMs. Vantagens: Patrono (culto de Lamashtu). Perícias: Manipulação. Desvantagens: Dependência (seguir as ordens de Lamashtu), Segredo (cultista)",
     "tesouro": "",
-    "avisos": [
-      "sem linha de tipo"
-    ],
+    "avisos": [],
     "fonte": "Dragão Brasil #162",
     "paginaPdf": 33,
     "nivel": 4
@@ -168,7 +166,7 @@
   },
   {
     "nome": "Sandro Galtran, o “Ladrão”",
-    "nd": null,
+    "nd": "—",
     "tipo": "Humano 3, Médio",
     "pagina": 51,
     "iniciativa": 7,
@@ -208,9 +206,7 @@
     "pericias": "",
     "equipamento": "",
     "tesouro": "",
-    "avisos": [
-      "sem ND"
-    ],
+    "avisos": [],
     "fonte": "Dragão Brasil #162",
     "paginaPdf": 51,
     "nivel": 4
@@ -653,11 +649,6 @@
     "aDistancia": "Azagaia +2 (1d6+3).",
     "habilidades": [
       {
-        "nome": "TESOUROS ANCESTRAIS",
-        "acao": null,
-        "texto": ""
-      },
-      {
         "nome": "Mau Cheiro",
         "acao": "Padrão, 2 PM",
         "texto": "O troglodita do pântano expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto devem passar em um teste de Fortitude contra veneno (CD 14) ou ficarão enjoadas durante 1d6 rodadas. Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia."
@@ -678,10 +669,8 @@
     },
     "pericias": "Furtividade +6",
     "equipamento": "Azagaias x2, escudo leve, machado de batalha",
-    "tesouro": "Metade Esqueleto demônio Um esqueleto demoníaco com um único chifre na testa, oriundo dos planos inferiores. Ele está preso para sempre no quadro, onde tortura as suas vítimas",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "tesouro": "Metade",
+    "avisos": [],
     "fonte": "Dragão Brasil #162",
     "paginaPdf": 56,
     "nivel": 4

@@ -321,7 +321,7 @@
   },
   {
     "nome": "Ellyn, a criatura",
-    "nd": null,
+    "nd": "—",
     "tipo": "Construto Grande",
     "pagina": 45,
     "iniciativa": 11,
@@ -350,9 +350,7 @@
     "pericias": "Conhecimento +12, Cura +9, Furtividade +11, Guerra +12, Investigação +12, Ladinagem +11, Ofício (alquimista) +12, Sobrevivência +9",
     "equipamento": "Diário, manto pesado",
     "tesouro": "Nenhum",
-    "avisos": [
-      "sem ND"
-    ],
+    "avisos": [],
     "fonte": "Dragão Brasil #198",
     "paginaPdf": 45,
     "nivel": 2

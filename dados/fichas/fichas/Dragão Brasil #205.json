@@ -162,7 +162,7 @@
     "pvTexto": "196",
     "pm": 41,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "nesta rodada, ele pode usar uma reação para causar este dano ao atacante. • Despedaçar (Padrão, 7 PM) Um alvo em alcance curto sofre 4d8+8 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoada (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena. • Físico Divino (Padrão, 3 PM) Uma criatura adjacente recebe +2 em Força, Destreza ou Constituição até o fim da cena. Esse aumento não fornece PV ou PM adicionais. • Soco de Arsenal (Padrão, 7 PM) Uma criatura em alcance médio sofre 6d6+3 pontos de dano de impacto e é empurrada 3m na direção oposta a ela (Fort reduz à metade e evita o empurrão).",
+    "corpoACorpo": "",
     "aDistancia": "",
     "habilidades": [
       {
@@ -173,7 +173,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma clériga de Tenebra de 7º nível (CD 26). • Arma Espiritual (Padrão, 5 PM sustentada) Uma vez por rodada, como uma ação livre, Leanan causa 3d6 pontos de dano de impacto automaticamente a uma criatura adjacente. Se não fizer isso e sofrer um"
+        "texto": "Como uma clériga de Tenebra de 7º nível (CD 26). • Arma Espiritual (Padrão, 5 PM sustentada) Uma vez por rodada, como uma ação livre, Leanan causa 3d6 pontos de dano de impacto automaticamente a uma criatura adjacente. Se não fizer isso e sofrer um ataque corpo a corpo nesta rodada, ele pode usar uma reação para causar este dano ao atacante. • Despedaçar (Padrão, 7 PM) Um alvo em alcance curto sofre 4d8+8 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoada (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena. • Físico Divino (Padrão, 3 PM) Uma criatura adjacente recebe +2 em Força, Destreza ou Constituição até o fim da cena. Esse aumento não fornece PV ou PM adicionais. • Soco de Arsenal (Padrão, 7 PM) Uma criatura em alcance médio sofre 6d6+3 pontos de dano de impacto e é empurrada 3m na direção oposta a ela (Fort reduz à metade e evita o empurrão)."
       }
     ],
     "atributos": {

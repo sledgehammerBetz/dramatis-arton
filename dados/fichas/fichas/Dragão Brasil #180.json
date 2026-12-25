@@ -16,13 +16,13 @@
     "pvTexto": "6",
     "pm": 0,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": ".",
+    "corpoACorpo": "",
     "aDistancia": "Arco Curto +6 (1d6+3, x3)",
     "habilidades": [
       {
         "nome": "Arqueiro",
         "acao": null,
-        "texto": "Experiente O elfo saqueador não sofre a penalidade de –5 em testes de ataque por atacar oponentes envolvidos em combate"
+        "texto": "Experiente O elfo saqueador não sofre a penalidade de –5 em testes de ataque por atacar oponentes envolvidos em combate corpo a corpo."
       }
     ],
     "atributos": {
@@ -95,7 +95,7 @@
     "fort": 20,
     "ref": 14,
     "von": 4,
-    "defesas": "imunidade a ator- doado, resistência a fogo e frio 5",
+    "defesas": "imunidade a atordoado, resistência a fogo e frio 5",
     "pv": 280,
     "pvTexto": "280",
     "pm": 0,

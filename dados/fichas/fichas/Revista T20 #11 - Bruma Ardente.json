@@ -225,12 +225,12 @@
     "pm": 0,
     "deslocamento": "9m (6q), voo 9m (6q)",
     "corpoACorpo": "Gadanho x2 +27 (2d4+20, x4) e mordida +27 (1d6+20).",
-    "aDistancia": "em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "ATAQUE FURTIVO",
         "acao": null,
-        "texto": "Uma vez por rodada, o kallyanach ceifador causa +4d6 pontos de dano com ataques corpo a corpo, ou"
+        "texto": "Uma vez por rodada, o kallyanach ceifador causa +4d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
       },
       {
         "nome": "FINTA APRIMORADA",

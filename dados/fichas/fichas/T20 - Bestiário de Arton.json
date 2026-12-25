@@ -760,7 +760,7 @@
       {
         "nome": "Detectar Pensamentos",
         "acao": null,
-        "texto": "O aspecto detecta constantemente os pensamentos superficiais de todas as criaturas inteli- gentes em alcance curto. Ele não pode ser surpreendido por criaturas cujos pensamentos esteja detectando dessa forma e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 22). Se passar, esconde seus pensamentos até o fim da cena. e Falso Amigo Quando usa Mudar Forma, o aspecto recebe um bônus adicional de +10 nos testes de Enganação. Alternativamente, se você tiver o suplemento Ameaças de Arton, ele pode agir como um falso amigo veterano de qualquer tipo (p. 327)."
+        "texto": "O aspecto detecta constantemente os pensamentos superficiais de todas as criaturas inteligentes em alcance curto. Ele não pode ser surpreendido por criaturas cujos pensamentos esteja detectando dessa forma e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 22). Se passar, esconde seus pensamentos até o fim da cena. e Falso Amigo Quando usa Mudar Forma, o aspecto recebe um bônus adicional de +10 nos testes de Enganação. Alternativamente, se você tiver o suplemento Ameaças de Arton, ele pode agir como um falso amigo veterano de qualquer tipo (p. 327)."
       },
       {
         "nome": "Mudar Forma",
@@ -776,8 +776,8 @@
       "sab": 3,
       "car": 7
     },
-    "pericias": "Acrobacia +10, Conhe- cimento +11, Diplomacia +11, Enganação +16, Furtividade +10, Intuição +12, Investiga- ção +9, Ladinagem +10, Misticismo +9",
-    "equipamento": "O aspecto geralmente não usa equipamento, mas pode portar armas, ferramentas e roupas adequadas ao seu dis- farce atual",
+    "pericias": "Acrobacia +10, Conhecimento +11, Diplomacia +11, Enganação +16, Furtividade +10, Intuição +12, Investigação +9, Ladinagem +10, Misticismo +9",
+    "equipamento": "O aspecto geralmente não usa equipamento, mas pode portar armas, ferramentas e roupas adequadas ao seu disfarce atual",
     "tesouro": "Nenhum",
     "avisos": [],
     "fonte": "T20 - Bestiário de Arton",
@@ -1590,7 +1590,7 @@
     "pm": 44,
     "deslocamento": "9m (6q)",
     "corpoACorpo": "Gadanho profano +20 (4d4+4, x4, mais 4d8 frio).",
-    "aDistancia": "e +4 na Defesa até seu próximo turno. • Escuridão (Padrão, 4 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 9m, bloqueando a visão na área e através dela. • Toque Vampírico (Padrão, 7 PM) O ceifeiro faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 8d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado.",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "Conjuração Inabalável",
@@ -1620,7 +1620,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um clérigo de Tenebra de 7º nível (CD 26, –1 PM para Escuridão). • Curar Ferimentos (Padrão, 7 PM) Uma criatura adjacente cura 8d8+8 PV. • Escudo da Fé (Reação, 6 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe camuflagem contra"
+        "texto": "Como um clérigo de Tenebra de 7º nível (CD 26, –1 PM para Escuridão). • Curar Ferimentos (Padrão, 7 PM) Uma criatura adjacente cura 8d8+8 PV. • Escudo da Fé (Reação, 6 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe camuflagem contra ataques à distância e +4 na Defesa até seu próximo turno. • Escuridão (Padrão, 4 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 9m, bloqueando a visão na área e através dela. • Toque Vampírico (Padrão, 7 PM) O ceifeiro faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 8d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado."
       }
     ],
     "atributos": {
@@ -1657,7 +1657,7 @@
     "pm": 73,
     "deslocamento": "9m (6q)",
     "corpoACorpo": "Gadanho da morte +34 (6d4+6, x5, mais 6d8 frio).",
-    "aDistancia": "e +5 na Defesa até seu próximo turno. • Escuridão (Padrão, 4 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 9m, bloqueando a visão na área e através dela. • Manto de Sombras (Padrão, 6 PM, sustentada) O alto ceifeiro se torna incorpóreo. Ele pode gastar uma ação de movimento e 1 PM para “entrar” em uma sombra de seu tamanho ou maior e se teletransportar para outra sombra, também de seu tamanho ou maior, em alcance médio. Além disso, torna-se vulnerável a luz direta: se for exposto a uma fonte de luz, sofre 1 ponto de dano por rodada. • Toque Vampírico (Padrão, 9 PM) O ceifeiro faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 10d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado.",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "Armadura de Ossos",
@@ -1692,7 +1692,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um clérigo de Tenebra de 12º nível (CD 35, –1 PM para Escuridão). • Curar Ferimentos (Padrão, 12 PM) Uma criatura adjacente cura 13d8+13 PV. • Escudo da Fé (Reação, 8 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe camuflagem contra"
+        "texto": "Como um clérigo de Tenebra de 12º nível (CD 35, –1 PM para Escuridão). • Curar Ferimentos (Padrão, 12 PM) Uma criatura adjacente cura 13d8+13 PV. • Escudo da Fé (Reação, 8 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe camuflagem contra ataques à distância e +5 na Defesa até seu próximo turno. • Escuridão (Padrão, 4 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 9m, bloqueando a visão na área e através dela. • Manto de Sombras (Padrão, 6 PM, sustentada) O alto ceifeiro se torna incorpóreo. Ele pode gastar uma ação de movimento e 1 PM para “entrar” em uma sombra de seu tamanho ou maior e se teletransportar para outra sombra, também de seu tamanho ou maior, em alcance médio. Além disso, torna-se vulnerável a luz direta: se for exposto a uma fonte de luz, sofre 1 ponto de dano por rodada. • Toque Vampírico (Padrão, 9 PM) O ceifeiro faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 10d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado."
       }
     ],
     "atributos": {
@@ -4599,7 +4599,7 @@
       {
         "nome": "Olhar Amedrontador",
         "acao": "Movimento",
-        "texto": "O ginete lança Amedrontar, como um clérigo de Ragnar de 17º nível, sem gastar PM (CD 44, limite de PM 17). e Passo Fantasmagórico Sempre que o ginete se desloca, ele e sua montaria se tornam incorpóreos até o fim do deslocamento. Qualquer criatura nos espaços pelos quais ele passar enquanto incorpóreo sofre 4d8 pontos de dano de frio e 4d8 pontos de dano de trevas e fica alquebrada (Von CD 44 reduz à metade e evita a condição). e Warg Espectral O ginete cavalga um warg espectral, um parceiro montaria (Grande) que não reduz sua Furtividade. Enquanto o ginete está montado, seu deslocamento se torna voo 15m (10q), ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e +1d6 em rola- gens de dano corpo a corpo e, uma vez por rodada, quando acerta um ataque corpo a corpo, pode fazer a manobra derrubar como uma ação livre (teste +49)."
+        "texto": "O ginete lança Amedrontar, como um clérigo de Ragnar de 17º nível, sem gastar PM (CD 44, limite de PM 17). e Passo Fantasmagórico Sempre que o ginete se desloca, ele e sua montaria se tornam incorpóreos até o fim do deslocamento. Qualquer criatura nos espaços pelos quais ele passar enquanto incorpóreo sofre 4d8 pontos de dano de frio e 4d8 pontos de dano de trevas e fica alquebrada (Von CD 44 reduz à metade e evita a condição). e Warg Espectral O ginete cavalga um warg espectral, um parceiro montaria (Grande) que não reduz sua Furtividade. Enquanto o ginete está montado, seu deslocamento se torna voo 15m (10q), ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e +1d6 em rolagens de dano corpo a corpo e, uma vez por rodada, quando acerta um ataque corpo a corpo, pode fazer a manobra derrubar como uma ação livre (teste +49)."
       },
       {
         "nome": "Inimigo da Luz",
@@ -5790,7 +5790,7 @@
       {
         "nome": "Engolir",
         "acao": "Padrão",
-        "texto": "No início de cada um dos turnos do leão- -de-Keenn, a criatura engolida sofre 4d8+18 pontos de dano de impacto mais 4d8+18 pontos de dano de ácido. Ela pode escapar causando um total de 75 pontos de dano a ele (Defesa 20)."
+        "texto": "No início de cada um dos turnos do leão-de-Keenn, a criatura engolida sofre 4d8+18 pontos de dano de impacto mais 4d8+18 pontos de dano de ácido. Ela pode escapar causando um total de 75 pontos de dano a ele (Defesa 20)."
       },
       {
         "nome": "Rugido Aterrorizante",
@@ -6097,7 +6097,7 @@
       {
         "nome": "Empatia com Lobos",
         "acao": null,
-        "texto": "O lobisomem pode usar Adestramento para mudar atitude e persuasão com lobos e lobos-das- -cavernas."
+        "texto": "O lobisomem pode usar Adestramento para mudar atitude e persuasão com lobos e lobos-das-cavernas."
       },
       {
         "nome": "Fúria",
@@ -6159,7 +6159,7 @@
       {
         "nome": "Empatia com Lobos",
         "acao": null,
-        "texto": "O lobisomem pode usar Adestramento para mudar atitude e persuasão com lobos e lobos-das- -cavernas."
+        "texto": "O lobisomem pode usar Adestramento para mudar atitude e persuasão com lobos e lobos-das-cavernas."
       },
       {
         "nome": "Jogo da Corte",
@@ -6700,7 +6700,7 @@
     "pv": 800,
     "pvTexto": "800",
     "pm": 0,
-    "deslocamento": "18m (12q), sem redu- ção por terreno difícil",
+    "deslocamento": "18m (12q), sem redução por terreno difícil",
     "corpoACorpo": "Mordida +47 (6d20+40 mais veneno).",
     "aDistancia": "",
     "habilidades": [
@@ -8198,7 +8198,7 @@
     "fort": 11,
     "ref": 24,
     "von": 18,
-    "defesas": "redução de eletri- cidade 20",
+    "defesas": "redução de eletricidade 20",
     "pv": 550,
     "pvTexto": "550",
     "pm": 0,
@@ -8261,12 +8261,12 @@
       {
         "nome": "Emergir",
         "acao": "Completa",
-        "texto": "O rodrocentar emerge à su- perfície da água, atingindo todas as criaturas em um quadrado de 6m imediatamente acima dele. nessa área sofrem 6d12 pontos de dano de impacto e são arremessadas 1d4 x 1,5m em direção oposta ao peixe (Fort CD 44 reduz à metade e evita o arremesso). Cada vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada."
+        "texto": "O rodrocentar emerge à superfície da água, atingindo todas as criaturas em um quadrado de 6m imediatamente acima dele. nessa área sofrem 6d12 pontos de dano de impacto e são arremessadas 1d4 x 1,5m em direção oposta ao peixe (Fort CD 44 reduz à metade e evita o arremesso). Cada vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada."
       },
       {
         "nome": "Engolir",
         "acao": "Padrão",
-        "texto": "No início de cada um dos turnos do rodro- centar, a criatura engolida sofre 6d6+25 pontos de dano de impacto mais 6d6+25 pontos de dano de ácido. Ela pode escapar causando um total de 200 pontos de dano a ele (Defesa 25, redução de dano 0)."
+        "texto": "No início de cada um dos turnos do rodrocentar, a criatura engolida sofre 6d6+25 pontos de dano de impacto mais 6d6+25 pontos de dano de ácido. Ela pode escapar causando um total de 200 pontos de dano a ele (Defesa 25, redução de dano 0)."
       },
       {
         "nome": "Soçobrar",
@@ -8289,7 +8289,7 @@
     },
     "pericias": "Atletismo +20",
     "equipamento": "",
-    "tesouro": "Âmbar dourado (CD 32 para extrair, vale 1 PM para fabricar um item mágico que forneça bônus em Consti- tuição ou cure pontos de vida)",
+    "tesouro": "Âmbar dourado (CD 32 para extrair, vale 1 PM para fabricar um item mágico que forneça bônus em Constituição ou cure pontos de vida)",
     "avisos": [],
     "fonte": "T20 - Bestiário de Arton",
     "paginaPdf": 154,

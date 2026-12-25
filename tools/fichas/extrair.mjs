@@ -89,6 +89,38 @@ function deslocamentoDePagina(texto) {
 const listar = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => (e.isDirectory() ? listar(path.join(d, e.name)) : e.name.endsWith(".md") && !e.name.startsWith("_") ? [path.join(d, e.name)] : []));
 
 const todas = [], excluidas = [], usadas = new Set();
+/**
+ * Acerta habilidades que o PDF misturou com caixas e legendas da página.
+ * `acertos`: { "nome lido (ou o começo dele)": null | acerto | [acertos] }. null tira a habilidade.
+ * Acerto: { nome, acao, texto, cortar: [[de, até]], trocar: [[de, para]], juntar }. `cortar` tira do trecho "de" até
+ * antes do "até" ("" é o começo ou o fim do texto); `juntar` leva o resultado para o fim da habilidade citada.
+ * Uma lista no lugar do objeto substitui todas as habilidades da ficha.
+ */
+function acertarHabilidades(lidas, acertos, id) {
+  if (Array.isArray(acertos)) return acertos;
+  const saida = [], usados = new Set();
+  for (const h of lidas) {
+    const k = Object.keys(acertos).find(k => !usados.has(k) && h.nome.startsWith(k));
+    if (k === undefined) { saida.push({ ...h }); continue; }
+    usados.add(k);
+    for (const a of [acertos[k] ?? []].flat()) {
+      let texto = a.texto ?? h.texto;
+      const achar = (t, de = 0) => { const p = texto.indexOf(t, de); if (p < 0) console.warn(`Trecho não achado em ${id}, ${h.nome}: ${t}`); return p; };
+      for (const [de, ate] of a.cortar ?? []) {
+        const p = de ? achar(de) : 0, q = p < 0 ? -1 : ate ? achar(ate, p) : texto.length;
+        if (q >= 0) texto = texto.slice(0, p) + texto.slice(q);
+      }
+      for (const [de, para] of a.trocar ?? []) if (achar(de) >= 0) texto = texto.replaceAll(de, para);
+      texto = texto.replace(/\s+/g, " ").trim();
+      const alvo = a.juntar && saida.find(s => s.nome === a.juntar);
+      if (alvo) alvo.texto = `${alvo.texto} ${texto}`.trim();
+      else saida.push({ nome: a.nome ?? h.nome, acao: "acao" in a ? a.acao : h.acao, texto });
+    }
+  }
+  for (const k of Object.keys(acertos)) if (!usados.has(k)) console.warn(`Habilidade não achada em ${id}: ${k}`);
+  return saida;
+}
+
 for (const arq of listar(pastaTexto).sort()) {
   const rel = path.relative(pastaTexto, arq).split(path.sep).join("/");
   const fonte = fonteDe(rel);
@@ -107,11 +139,12 @@ for (const arq of listar(pastaTexto).sort()) {
     if (c) usadas.add(id);
     const motivo = excluirFonte ?? c?.excluir;
     // nomeDoTexto: a linha de cima do título era de outra seção, não parte do nome.
-    const { excluir, aceitar, nomeDoTexto, ...mudancas } = c ?? {};
+    const { excluir, aceitar, nomeDoTexto, habilidades, ...mudancas } = c ?? {};
     const { nomeNoTexto, ...lida } = f;
     const ficha = { ...lida, nome: arrumarNome(nomeDoTexto ? nomeNoTexto : f.nome), ...mudancas };
+    if (habilidades) ficha.habilidades = acertarHabilidades(f.habilidades, habilidades, id);
     if (FRACOES[ficha.nd]) ficha.nd = FRACOES[ficha.nd];
-    if (c) ficha.avisos = ficha.avisos.filter(a => !(a === "nome pela posição" || (a === "sem nome" && c.nome) || (a === "sem ND" && "nd" in c) || (a === "sem linha de tipo" && c.tipo) || (a === "sem atributos" && c.atributos) || (a === "atributos incompletos" && c.atributos) || (a === "sem PV" && ("pv" in c || c.pvTexto)) || (c.aceitar ?? []).includes(a)));
+    if (c) ficha.avisos = ficha.avisos.filter(a => !(a === "nome pela posição" || (a === "sem nome" && c.nome) || (a === "sem ND" && "nd" in c) || (a === "sem linha de tipo" && c.tipo) || (a === "sem atributos" && c.atributos) || (a === "atributos incompletos" && c.atributos) || (a === "conferir habilidades" && habilidades) || (a === "sem PV" && ("pv" in c || c.pvTexto)) || (c.aceitar ?? []).includes(a)));
     const pagina = f.pagina - desloc;
     Object.assign(ficha, { id, fonte: fonte.nome, paginaPdf: f.pagina, pagina, nivel: fonte.nivel, ordem: fonte.ordem });
     if (motivo) excluidas.push({ nome: ficha.nome, fonte: `${fonte.nome} (pág. ${pagina})`, motivo });

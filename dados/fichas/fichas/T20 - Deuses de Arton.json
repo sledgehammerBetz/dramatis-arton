@@ -377,7 +377,7 @@
       {
         "nome": "Forma Natural",
         "acao": "Completa",
-        "texto": "O Avatar assume a forma de um ani- mal ou planta a sua escolha de tamanho entre Pequeno e Enorme. Ele recebe +10 em testes de Enganação para se passar por essa criatura, mas seu Arsenal Natural fica limitado às armas compatíveis com a forma escolhida. Suas demais estatísticas não mudam. e Voz da Natureza O Avatar pode falar com animais (como o efeito da magia Voz Divina). e"
+        "texto": "O Avatar assume a forma de um animal ou planta a sua escolha de tamanho entre Pequeno e Enorme. Ele recebe +10 em testes de Enganação para se passar por essa criatura, mas seu Arsenal Natural fica limitado às armas compatíveis com a forma escolhida. Suas demais estatísticas não mudam. e Voz da Natureza O Avatar pode falar com animais (como o efeito da magia Voz Divina). e"
       }
     ],
     "atributos": {
@@ -625,12 +625,22 @@
       {
         "nome": "Cura Pelas Mãos",
         "acao": "Movimento",
-        "texto": "O Avatar cura 10d6+10 pontos de vida por luz de uma criatura em alcance curto e remove dela as condições abalado, apavorado, atordoado, cego, doente, exausto, fatigado e surdo. e “Eu Tenho o Tabuleiro.” O Avatar emana uma aura de ordem de 30m de raio. Cada criatura que comece seu turno dentro da aura deve fazer um teste de Vontade (CD 52). Se falhar, até o fim do seu turno todas as suas rolagens de d20 para testes de perícia são automaticamente 10. Se passar no teste de Vontade, a criatura fica imune a esta habilidade pelo resto da cena."
+        "texto": "O Avatar cura 10d6+10 pontos de vida por luz de uma criatura em alcance curto e remove dela as condições abalado, apavorado, atordoado, cego, doente, exausto, fatigado e surdo."
       },
       {
-        "nome": "Outras Armas do Avatar Julgamento dos Culpados",
+        "nome": "“Eu Tenho o Tabuleiro”",
         "acao": null,
-        "texto": "Uma criatura culpada de crimes Nem sempre o avatar do Deus da Justiça decide usar sua arma mais poderosa, o artefato Rhumnam (veja p. 248), guardando-a apenas para os julgamentos mais severos. Em outras ocasiões, o avatar pode ser visto portando uma montante mágica. Para representar isso, use as mesmas estatísticas de combate corpo a corpo do avatar, mas sem o ataque à distância e os efeitos de Rhumnam. graves ou maligna (a critério do mestre) que comece seu turno na aura de ordem do Avatar fica paralisada (Vont CD 52 muda para apavorada e a criatura não pode mais ser paralisada por esta habilidade pelo resto da cena). Esta habilidade afeta mesmo criaturas imunes a efeitos de medo e de movimento. e Julgamento dos Inocentes Uma criatura que, a critério do mestre, seja bondosa ou inocente que comece seu turno na aura de ordem do Avatar recebe +6 em testes de ataque e na Defesa, e redução de dano 10. e"
+        "texto": "O Avatar emana uma aura de ordem de 30m de raio. Cada criatura que comece seu turno dentro da aura deve fazer um teste de Vontade (CD 52). Se falhar, até o fim do seu turno todas as suas rolagens de d20 para testes de perícia são automaticamente 10. Se passar no teste de Vontade, a criatura fica imune a esta habilidade pelo resto da cena."
+      },
+      {
+        "nome": "Julgamento dos Culpados",
+        "acao": null,
+        "texto": "Uma criatura culpada de crimes graves ou maligna (a critério do mestre) que comece seu turno na aura de ordem do Avatar fica paralisada (Vont CD 52 muda para apavorada e a criatura não pode mais ser paralisada por esta habilidade pelo resto da cena). Esta habilidade afeta mesmo criaturas imunes a efeitos de medo e de movimento."
+      },
+      {
+        "nome": "Julgamento dos Inocentes",
+        "acao": null,
+        "texto": "Uma criatura que, a critério do mestre, seja bondosa ou inocente que comece seu turno na aura de ordem do Avatar recebe +6 em testes de ataque e na Defesa, e redução de dano 10."
       },
       {
         "nome": "Pilar da Criação",
@@ -659,9 +669,7 @@
     "pericias": "Cavalgar +24, Conhecimento +30, Diplomacia +38, Guerra +34, Intuição +40, Investigação +34, Nobreza +34, Religião +40",
     "equipamento": "Balas x20, baluarte anão, Rhumnam",
     "tesouro": "Nenhum",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Deuses de Arton",
     "paginaPdf": 177,
     "nivel": 1
@@ -797,7 +805,7 @@
     "fort": 29,
     "ref": 36,
     "von": 42,
-    "defesas": "imunidade a atordoa- mento, efeitos mentais e medo, maior que a morte, redução de dano 10, resistência a magia +5",
+    "defesas": "imunidade a atordoamento, efeitos mentais e medo, maior que a morte, redução de dano 10, resistência a magia +5",
     "pv": 789,
     "pvTexto": "789",
     "pm": 0,
@@ -2830,7 +2838,7 @@
     "fort": 24,
     "ref": 16,
     "von": 30,
-    "defesas": "imunidade a eletricidade e encantamento, redu- ção de dano 20, resistência a magia +5",
+    "defesas": "imunidade a eletricidade e encantamento, redução de dano 20, resistência a magia +5",
     "pv": 400,
     "pvTexto": "400",
     "pm": 0,

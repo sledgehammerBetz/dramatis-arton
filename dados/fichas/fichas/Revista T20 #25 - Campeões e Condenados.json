@@ -125,7 +125,7 @@
     "fort": 10,
     "ref": 15,
     "von": 5,
-    "defesas": "imunidade a acertos críticos, atordoamento, caído, cansaço, efeitos de meta- bolismo, eletricidade e paralisia, vulnerabilidade a ácido",
+    "defesas": "imunidade a acertos críticos, atordoamento, caído, cansaço, efeitos de metabolismo, eletricidade e paralisia, vulnerabilidade a ácido",
     "pv": 45,
     "pvTexto": "45",
     "pm": 0,
@@ -146,7 +146,7 @@
       {
         "nome": "Núcleos Reluzentes",
         "acao": null,
-        "texto": "Uma criatura pode realizar um ata- que corpo a corpo contra as proles de Ceret’th com uma penalidade de –5 para atingir seus núcleos, causando o dobro do dano."
+        "texto": "Uma criatura pode realizar um ataque corpo a corpo contra as proles de Ceret’th com uma penalidade de –5 para atingir seus núcleos, causando o dobro do dano."
       }
     ],
     "atributos": {
@@ -188,7 +188,7 @@
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quan- do lança uma magia com execução de ação completa ou menor, Irina muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Irina muda a execução dela para livre."
       },
       {
         "nome": "Magias",
@@ -205,7 +205,7 @@
       "car": 2
     },
     "pericias": "",
-    "equipamento": "Baga-de-fogo x5, cetro elemental (fogo), es- sência de mana x5",
+    "equipamento": "Baga-de-fogo x5, cetro elemental (fogo), essência de mana x5",
     "tesouro": "Metade",
     "avisos": [],
     "fonte": "Revista T20 #25 - Campeões e Condenados",

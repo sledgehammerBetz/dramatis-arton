@@ -244,13 +244,13 @@
     "pvTexto": "625",
     "pm": 0,
     "deslocamento": "3m (2q)",
-    "corpoACorpo": "contra alvos desprevenidos ou que estejam flanqueando. A mimicasa sempre tenta posicio nar as réplicas de modo a receber bônus por flanquear e causar seu dano adicional por ataque furtivo.",
+    "corpoACorpo": "",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, cada réplica da mimicasa (veja abaixo) causa +8d6 pontos de dano com"
+        "texto": "Uma vez por rodada, cada réplica da mimicasa (veja abaixo) causa +8d6 pontos de dano com ataques corpo a corpo contra alvos desprevenidos ou que estejam flanqueando. A mimicasa sempre tenta posicio nar as réplicas de modo a receber bônus por flanquear e causar seu dano adicional por ataque furtivo."
       },
       {
         "nome": "Corpo-Armadilha",

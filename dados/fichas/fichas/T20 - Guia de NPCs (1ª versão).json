@@ -497,7 +497,7 @@
   {
     "nome": "Gwen",
     "nd": "19",
-    "tipo": "",
+    "tipo": "Elfa deusa menor 20, Média",
     "pagina": 15,
     "iniciativa": 20,
     "percepcao": 25,
@@ -551,9 +551,7 @@
     "pericias": "Conhecimento +21, Cura +23, Misticismo +23, Ofício (escriba) +21, Ofício (professora) +21, Religião +23",
     "equipamento": "Cajado de batalha formidável piedoso, meia armadura delicada guardiã de mitral, organizador de pergaminhos (Gwen conta com até dez pergaminhos mágicos que pode sacar como ação livre). Nova Arma: Cajado de Batalha Um cajado de madeira forte, reforçado com chapas de metal nas pontas. É uma arma discreta, usada por andarilhos que não querem levantar suspeitas ou parecer ameaçadores. O cajado de batalha é uma arma dupla. Arma Marcial de Duas Mãos • T$ 10 • Dano 1d8/1d8 • Crítico x2 • 4kg • Impacto Nova Magia: Preparação de Batalha Universal 2 (Convocação) Execução: padrão; Alcance: toque; Alvo: até dois itens que você possua, entre armas, armaduras e escudos; Duração: permanente até ser descarregada; Custo Adicional: penalidade de 1 PM. Essa magia é muito utilizada por clérigos e bardos que não precisam (ou não podem) estar sempre com suas armas ou armaduras. A magia é lançada sobre até dois itens que você possua. A partir daí, em qualquer momento, você pode usar uma ação completa para convocar os itens, que aparecem sobre seu corpo e em suas mãos. O efeito é espalhafatoso, sendo praticamente impossível utilizá-lo sem chamar atenção. A magia funciona independentemente da distância dos itens, contanto que estejam no mesmo plano, mas termina se você perder a posse deles. +1 PM: aumenta o número de alvos em dois e o custo adicional em 1 PM. Novo Poder Concedido: Liberdade Irrestrita | Gwen Quando faz um teste para evitar condições de medo, paralisia e petrificação, você pode rolar esse teste novamente. Isso inclui testes de manobra contra agarrar, testes de resistência contra magias como Imobilizar etc. Se ainda assim falhar, no início de seus próximos turnos pode rolar novamente, até se libertar. Cada tentativa recebe um bônus cumulativo de +1",
     "tesouro": "",
-    "avisos": [
-      "sem linha de tipo"
-    ],
+    "avisos": [],
     "fonte": "T20 - Guia de NPCs (1ª versão)",
     "paginaPdf": 16,
     "nivel": 3
@@ -561,7 +559,7 @@
   {
     "nome": "Vanessa",
     "nd": "19",
-    "tipo": "",
+    "tipo": "Humanoide (humana) Médio",
     "pagina": 22,
     "iniciativa": 20,
     "percepcao": 22,
@@ -601,12 +599,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "1º — Curar Ferimentos, Escudo da Fé, Orientação; 2º — Dissipar Magia, Soco de Arsenal; 3º — Coluna de Chamas, Pele de Pedra, Potência Divina; 4º — Libertação;"
-      },
-      {
-        "nome": "NPCs Genéricos, Animais e Lendas de Arton por Nível de Desafio Criatura Grupo",
-        "acao": null,
-        "texto": "Camponês Povo Bandido Crime Menestrel Povo Mercador Povo Acólito Templo Cão de guarda Animais Falcão Animais Guarda de cidade Lei Capanga Crime Charlatão Crime Javali Animais Matuto Povo Punguista Crime Sábio Povo Trobo Animais Besteiro veterano Lei Cavalo de guerra Animais Chefe bandido Crime Cortesão Corte Ferreiro Povo Pirata Crime Saqueador Crime Sargento da guarda Lei Taverneiro Povo Crocodilo Animais Escravagista Crime Marcelo Antonio Pereira Marcolino marceloapmarcolino@bol.com.br ND 1/6 1/4 1/4 1/4 1/3 1/3 1/3 1/3 1/2 1/2 1/2 1/2 1/2 1/2 1/2 5º — Aura Divina, Invulnerabilidade. CD 31."
+        "texto": "1º — Curar Ferimentos, Escudo da Fé, Orientação; 2º — Dissipar Magia, Soco de Arsenal; 3º — Coluna de Chamas, Pele de Pedra, Potência Divina; 4º — Libertação; 5º — Aura Divina, Invulnerabilidade. CD 31."
       }
     ],
     "atributos": {
@@ -620,10 +613,7 @@
     "pericias": "Diplomacia +17, Guerra +18, Intimidação +22, Misticismo +18, Religião +22",
     "equipamento": "Armadura completa de adamante delicada fortificada guardiã, escudo leve reforçado, maça de guerra pungente de adamante magnífica trovejante veloz, símbolo sagrado. Nova Arma: Maça de Guerra Uma versão mais perigosa da maça comum, com uma cabeça formada por grandes placas de metal. O peso da maça de guerra torna seu golpe poderoso, mas desajeitado, impondo –2 em testes de ataque. Uma maça de guerra é muito pesada e desbalanceada para ser usada sem treinamento especial, por isso é uma arma exótica. Arma Exótica de Uma Mão • T$ 25 • Dano 1d12 • Crítico x3 • 6kg • Impacto Criatura Grupo ND Leão Animais Milícia de Valkaria Lei Sacerdote Templo Assassino Crime Guarda palaciano Lei Urso Animais Milícia arcana Lei Cavaleiro da Luz Corte Mestre mercador Povo Capitão da guarda Lei Golem guardião Lei Barão Corte Capitão pirata Crime Val Lenda Alto sacerdote Templo Guarda-costas real Corte Cavaleiro da Luz, veterano Corte Mestre assassino Crime Mago da corte Corte Coronel Barba Branca Lenda Klunc, o Bárbaro Lenda Lady Shivara Lenda Maryx Corta-Sangue Lenda Gwendolynn Libertadora Lenda Vanessa Drake Lenda Lisandra de Galrasia Lenda Guia de NPCs",
     "tesouro": "",
-    "avisos": [
-      "sem linha de tipo",
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "T20 - Guia de NPCs (1ª versão)",
     "paginaPdf": 23,
     "nivel": 3

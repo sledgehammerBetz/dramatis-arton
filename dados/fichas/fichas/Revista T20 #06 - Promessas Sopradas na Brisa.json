@@ -151,12 +151,12 @@
     "pm": 0,
     "deslocamento": "6m (4q)",
     "corpoACorpo": "Espada longa x2 +12 (1d8+6, 19).",
-    "aDistancia": "enquanto montado.",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "Cavaleiro Iniciante",
         "acao": null,
-        "texto": "O cavaleiro iniciante passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar"
+        "texto": "O cavaleiro iniciante passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montado."
       },
       {
         "nome": "Corcel de Batalha",
@@ -307,7 +307,7 @@
     "pm": 0,
     "deslocamento": "9m (6q).",
     "corpoACorpo": "Lança montada +20 (6d8+14, x3, alcance 3m) ou espada longa +20 (1d8+14, 19).",
-    "aDistancia": "enquanto montado. Além disso, quando faz uma investida montada, causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "Poder Usurpado",
@@ -317,7 +317,7 @@
       {
         "nome": "Prodígio da Cavalaria",
         "acao": null,
-        "texto": "Sir Jann Marlinor passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar"
+        "texto": "Sir Jann Marlinor passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento."
       },
       {
         "nome": "Montaria Sem Nome",
@@ -325,9 +325,9 @@
         "texto": "Sir Jann Marlinor cavalga uma serpe (Tormenta20, p. 293). Enquanto está montado tem deslocamento de voo 18m e recebe +1d12 em rolagens de dano corpo a corpo."
       },
       {
-        "nome": "Nova arma: espada enigma Arma Exótica • Uma Mão • T$ 750 Dano 1d6 • Crítico 19 • Corte • 1 Espaço Habilidade de arma: híbrida Promessas Sopradas na Brisa Novo item: Cetro Versátil",
+        "nome": "Versátil",
         "acao": null,
-        "texto": "Sir Jann Marlinor pode trocar entre seus itens Essa espada segmentada é capaz de assumir várias formas dependendo de como é empunhada. A arma é um verdadeiro quebra-cabeças marcial e exige uma mente tão afiada quanto a lâmina. A espada enigma é uma arma híbrida, mas mudar de uma forma para a outra é mais complexo: uma ação padrão em vez de uma ação de movimento. A mudança pode ser feita como uma ação de movimento com sucesso em um teste de Conhecimento (CD 20). Se tiver Saque Rápido, você pode mudar as formas com uma ação de movimento ou uma ação livre com o teste de Conhecimento. Todas as formas são ágeis e desbalanceadas. Serpente. A forma básica da espada enigma é uma arma ágil e alongada. Escudo. A lâmina se enrola em formato de círculo, funcionando como um escudo leve. Você perde o bônus na Defesa do escudo por uma rodada se atacar com a espada enigma. Mesmo nesta forma, a arma não pode receber melhorias e encantos específicos para escudos. Lua. A lâmina fica na forma de uma letra C. Nesta forma, pode ser arremessada em alcance curto. Se fizer um acerto crítico, ela ricocheteia e volta para a sua mão. Pilar. Todos os segmentos ficam travados na forma de uma haste pontiaguda; é uma arma adaptável e alongada. Uma arma híbrida possui dois ou mais modos de uso. Quando usa a arma, você considera apenas as características do modo que está usando e aplica apenas habilidades e efeitos que afetem este modo. Trocar de modo normalmente é uma ação de movimento (ou livre, se você tiver Saque Rápido). Aplicar melhorias e encantos em uma arma híbrida custa o dobro do preço em tibares. do Poder Usurpado Esse cetro se parece com a pata de um dragão segurando um orbe em sua extremidade. Quando o empunha, você pode usar o poder Raio Arcano (CD seu atributo-chave de magias ou Car); se já o possuir, em vez disso cada dado de dano aumenta em um passo. O cetro concede habilidades adicionais conforme sua ligação com dragões. Se você for um devoto de Kallyadranoch, pode usar também o poder Raio Elemental; se já o possuir, em vez disso seu custo é reduzido a 0 PM. Se for um kallyanach, o dano do seu Raio Arcano aumenta em 1 passo adicional e, se você for um feiticeiro de linhagem dracônica, a CD para resistir ao seu Raio aumenta em +2. Acessório menor, T$ 9.000. empunhados como uma ação livre."
+        "texto": "Sir Jann Marlinor pode trocar entre seus itens empunhados como uma ação livre."
       }
     ],
     "atributos": {
@@ -341,9 +341,7 @@
     "pericias": "Guerra +22, Intimidação +18",
     "equipamento": "Armadura completa, cetro do poder usurpado, escudo pesado, espada longa, lança montada",
     "tesouro": "Padrão",
-    "avisos": [
-      "conferir habilidades"
-    ],
+    "avisos": [],
     "fonte": "Revista T20 #06 - Promessas Sopradas na Brisa",
     "paginaPdf": 23,
     "nivel": 1
