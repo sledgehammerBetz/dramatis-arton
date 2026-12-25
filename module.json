@@ -1,0 +1,76 @@
+{
+  "id": "bestiario-de-arton",
+  "title": "Dramatis Arton",
+  "description": "Fichas de criaturas e NPCs de Tormenta20 (Livro Básico, Ameaças de Arton, Deuses de Arton e Guia de NPCs) para o Foundry VTT. Projeto pessoal, sem fins lucrativos, derivado do Bestiário de Arton (mobguilherme e equipe).",
+  "version": "0.8.6",
+  "authors": [
+    {
+      "name": "Betzfer"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "tormenta20",
+        "type": "system",
+        "compatibility": {
+          "verified": "1.5.013"
+        }
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "bestiario-de-arton",
+      "label": "Bestiário de Arton",
+      "type": "Actor",
+      "path": "./packs/bestiario-de-arton",
+      "system": "tormenta20",
+      "locked": true,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "habilidades-do-bestiario",
+      "label": "Habilidades do Bestiário",
+      "type": "Item",
+      "path": "./packs/habilidades-do-bestiario",
+      "system": "tormenta20",
+      "locked": true,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "ameacas-livro-basico",
+      "label": "Ameaças (Livro Básico)",
+      "type": "Actor",
+      "path": "./packs/ameacas-livro-basico",
+      "system": "tormenta20",
+      "locked": true,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Bestiário de Arton",
+      "sorting": "m",
+      "color": "#5c3d2b",
+      "packs": [
+        "bestiario-de-arton",
+        "habilidades-do-bestiario",
+        "ameacas-livro-basico"
+      ]
+    }
+  ]
+}

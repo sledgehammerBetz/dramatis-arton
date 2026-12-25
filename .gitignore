@@ -1,0 +1,16 @@
+# Dependências e saídas do build
+node_modules/
+/dist/
+*.zip
+
+# Packs compilados: são gerados do src/packs pelo GitHub Actions
+/packs/
+
+# Backups e arquivos de trabalho locais
+/backup/
+/Claude outputs/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
