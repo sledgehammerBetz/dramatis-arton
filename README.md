@@ -16,7 +16,7 @@ As 181 criaturas do livro *Bestiário de Arton* ficam na pasta `Bestiário de Ar
 
 ## Instalação
 
-**Pelo link de manifesto** (quando o repositório estiver público): no Foundry, em **Módulos › Instalar Módulo**, cole em **URL do Manifesto** `https://github.com/sledgehammerBetz/dramatis-arton/releases/latest/download/module.json`.
+**Pelo link de manifesto:** no Foundry, em **Módulos › Instalar Módulo**, cole em **URL do Manifesto** `https://github.com/sledgehammerBetz/dramatis-arton/releases/latest/download/module.json`.
 
 **Manual:** baixe o `module.zip` da [última versão](https://github.com/sledgehammerBetz/dramatis-arton/releases/latest) e extraia em `Data/modules/`. A pasta tem que se chamar `dramatis-arton`.
 

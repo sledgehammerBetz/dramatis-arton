@@ -10,6 +10,7 @@ Da versão mais nova para a mais antiga.
 - `dados/fichas`: Duelo de Dragões, Fulgor dos Deuses e Guerra Artoniana relidos direto do PDF. Em 47 fichas a lista de habilidades mudou, porque a primeira leitura tinha perdido habilidades e magias ou misturado texto da página.
 - `dados/fichas`: nomes de criaturas com as maiúsculas no padrão dos livros.
 - `tools/fichas`: `npm run atores` aceita o nome da campanha e não repete ficha que já está no compêndio.
+- Publicação: publicar pelo site disparava duas gerações ao mesmo tempo, e uma falhava. Agora uma espera a outra.
 
 ## 1.0.0
 
