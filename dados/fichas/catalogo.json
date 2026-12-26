@@ -2622,7 +2622,7 @@
   },
   {
    "nome": "Benthos",
-   "nd": "s",
+   "nd": "S",
    "tipo": "Monstro (dragão, deus menor) Colossal",
    "fonte": "T20 - Guia de NPCs",
    "pagina": 6,
@@ -6847,17 +6847,6 @@
    "noModulo": true
   },
   {
-   "nome": "Duquesa Alfraye",
-   "nd": "10",
-   "tipo": "Construto Médio",
-   "fonte": "T20 - Fim dos Tempos Arco 2",
-   "pagina": 226,
-   "nivel": 1,
-   "defesa": 33,
-   "pv": 250,
-   "noModulo": false
-  },
-  {
    "nome": "Durgalinn Trança-Castanha",
    "nd": "4",
    "tipo": "Humanoide (anão) Médio",
@@ -10540,17 +10529,6 @@
    ]
   },
   {
-   "nome": "Guardião",
-   "nd": "3",
-   "tipo": "Humanoide (humano) Médio",
-   "fonte": "T20 - Encartes",
-   "pagina": 3,
-   "nivel": 1,
-   "defesa": 21,
-   "pv": 20,
-   "noModulo": false
-  },
-  {
    "nome": "Guardião das Cinzas",
    "nd": "1/2",
    "tipo": "Morto-vivo Médio",
@@ -10633,6 +10611,17 @@
    "defesa": 54,
    "pv": 750,
    "noModulo": true
+  },
+  {
+   "nome": "Guardião do Exército do Reinado",
+   "nd": "3",
+   "tipo": "Humanoide (humano) Médio",
+   "fonte": "T20 - Encartes",
+   "pagina": 3,
+   "nivel": 1,
+   "defesa": 21,
+   "pv": 20,
+   "noModulo": false
   },
   {
    "nome": "Guardião do Lamento Abissal",
@@ -13157,6 +13146,17 @@
      "igual": false
     }
    ]
+  },
+  {
+   "nome": "Lakshrimi, Replicoide da Duquesa Alfraye",
+   "nd": "10",
+   "tipo": "Construto Médio",
+   "fonte": "T20 - Fim dos Tempos Arco 2",
+   "pagina": 226,
+   "nivel": 1,
+   "defesa": 33,
+   "pv": 250,
+   "noModulo": false
   },
   {
    "nome": "Lamashtu",
@@ -19709,17 +19709,6 @@
    "noModulo": false
   },
   {
-   "nome": "Soldado",
-   "nd": "1",
-   "tipo": "Humanoide (humano) Médio",
-   "fonte": "T20 - Encartes",
-   "pagina": 3,
-   "nivel": 1,
-   "defesa": 17,
-   "pv": 15,
-   "noModulo": false
-  },
-  {
    "nome": "Soldado Blindado",
    "nd": "5",
    "tipo": "Humanoide (humano) Médio",
@@ -19770,6 +19759,17 @@
    "nivel": 2,
    "defesa": 15,
    "pv": 9,
+   "noModulo": false
+  },
+  {
+   "nome": "Soldado do Exército do Reinado",
+   "nd": "1",
+   "tipo": "Humanoide (humano) Médio",
+   "fonte": "T20 - Encartes",
+   "pagina": 3,
+   "nivel": 1,
+   "defesa": 17,
+   "pv": 15,
    "noModulo": false
   },
   {

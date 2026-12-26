@@ -58,5 +58,55 @@
  "Revista T20 #27 - Dia e Noite": [{"fichas": ["Cassiella Fullgori"], "pagina": 18, "defesas": "imunidade a acertos críticos, cansaço, metabolismo, metamorfose e paralisia", "habilidades": [{"nome": "Teofagia", "texto": "Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas."}]}],
  "Revista T20 #28 - Aço e Arcano": [{"fichas": ["Rashid, Fullgori"], "pagina": 21, "defesas": "imunidade a acertos críticos, cansaço, metabolismo, metamorfose e paralisia", "habilidades": [{"nome": "Teofagia", "texto": "Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas."}]}],
  "T20 - Guerra Artoniana": [{"tipo": "purista", "comHabilidade": "Ódio Puro", "pagina": 164, "habilidades": [{"nome": "Ódio Puro", "texto": "Puristas passam por um processo de doutrinação no qual aprendem a obedecer ordens sem questionar e a odiar todas as raças não humanas. Um purista recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."}]},
-  {"fichas": ["Avatar de Nimb", "Conselho Finntroll"], "pagina": 118, "habilidades": [{"nome": "Maior que a Morte", "texto": "Enquanto tiver pelo menos metade de seus PV, a criatura é imune a habilidades de “morte instantânea”. Isto inclui efeitos que reduzem seus PV a 0 ou menos instantaneamente (como Assassino Fantasmagórico), que aprisionam ou destroem sua alma ou corpo (como Roubar a Alma e Buraco Negro) ou similares. O mestre tem a palavra final se um efeito é ou não de morte instantânea. A criatura ainda pode ser reduzida a 0 PV ou menos por dano ou perda de vida."}]}]
+  {"fichas": ["Avatar de Nimb", "Conselho Finntroll"], "pagina": 118, "habilidades": [{"nome": "Maior que a Morte", "texto": "Enquanto tiver pelo menos metade de seus PV, a criatura é imune a habilidades de “morte instantânea”. Isto inclui efeitos que reduzem seus PV a 0 ou menos instantaneamente (como Assassino Fantasmagórico), que aprisionam ou destroem sua alma ou corpo (como Roubar a Alma e Buraco Negro) ou similares. O mestre tem a palavra final se um efeito é ou não de morte instantânea. A criatura ainda pode ser reduzida a 0 PV ou menos por dano ou perda de vida."}]}],
+ "T20 - Guia de NPCs": [
+  {
+   "comHabilidade": "Punição Divina", "pagina": 32,
+   "habilidades": [
+    {"nome": "Proteção Divina", "acao": null, "texto": "O sumo-sacerdote é automaticamente bem-sucedido em testes de resistência contra magias divinas lançadas por devotos de sua divindade."},
+    {"nome": "Punição Divina", "acao": "Padrão", "texto": "O sumo-sacerdote cancela as magias divinas e os poderes concedidos de um devoto de sua divindade em sua linha de visão (Von evita e o devoto não pode mais ser punido por 24 horas). A punição pode ser revertida com uma ação padrão do sumo-sacerdote ou com uma missão sagrada realizada como parte de um rito (veja Religião em Tormenta20, p. 122)."}
+   ]
+  }
+ ],
+ "T20 - A Libertação de Valkaria": [
+  {
+   "fichas": ["Nandira, Nandara e Nandora"], "pagina": 83,
+   "habilidades": [
+    {"nome": "Aura de Paz", "acao": null, "texto": "A criatura emite uma aura de 9m de raio. Um inimigo dentro da aura que tente fazer uma ação hostil deve fazer um teste de Vontade (CD 19). Se falhar, perde sua ação. Mesmo passando no teste, o inimigo não fica imune a esta habilidade e deve fazer um novo teste a cada ato hostil."},
+    {"nome": "Drenar Motivação", "acao": null, "texto": "Se um inimigo falha em um teste de resistência contra uma habilidade da criatura, perde 1 PM. Caso os PM do inimigo sejam reduzidos a 0 por esta habilidade, até o fim do dia ele fica enfeitiçado e perde a vontade de lutar."}
+   ]
+  },
+  {
+   "fichas": ["Sílfide Bardo"], "pagina": 83,
+   "habilidades": [
+    {"nome": "Aura de Paz", "acao": null, "texto": "A criatura emite uma aura de 9m de raio. Um inimigo dentro da aura que tente fazer uma ação hostil deve fazer um teste de Vontade (CD 19). Se falhar, perde sua ação. Mesmo passando no teste, o inimigo não fica imune a esta habilidade e deve fazer um novo teste a cada ato hostil."},
+    {"nome": "Drenar Motivação", "acao": null, "texto": "Se um inimigo falha em um teste de resistência contra uma habilidade da criatura, perde 1 PM. Caso os PM do inimigo sejam reduzidos a 0 por esta habilidade, até o fim do dia ele fica enfeitiçado e perde a vontade de lutar."}
+   ]
+  },
+  {
+   "fichas": ["Prislanya"], "pagina": 83,
+   "habilidades": [
+    {"nome": "Aura de Paz", "acao": null, "texto": "A criatura emite uma aura de 9m de raio. Um inimigo dentro da aura que tente fazer uma ação hostil deve fazer um teste de Vontade (CD 21). Se falhar, perde sua ação. Mesmo passando no teste, o inimigo não fica imune a esta habilidade e deve fazer um novo teste a cada ato hostil."},
+    {"nome": "Drenar Motivação", "acao": null, "texto": "Se um inimigo falha em um teste de resistência contra uma habilidade da criatura, perde 1 PM. Caso os PM do inimigo sejam reduzidos a 0 por esta habilidade, até o fim do dia ele fica enfeitiçado e perde a vontade de lutar."}
+   ]
+  }
+ ],
+ "T20 - Deuses de Arton": [
+  {
+   "tipo": "(gênio)", "pagina": 299,
+   "habilidades": [
+    {"nome": "Dentro de uma Lampadazinha", "acao": null, "texto": "Para cada dia sem um pacto ativo, o total de PM do gênio é reduzido em 1; se for reduzido a 0 PM dessa forma, ele sofre um efeito debilitante, diferente para cada gênio; alguns diminuem de tamanho e se tornam Minúsculos; outros sofrem algo parecido com a magia Aprisionamento, ficando contidos em algum objeto mundano, como um anel ou lâmpada. O mestre determina esse efeito para cada gênio. O efeito debilitante e a perda de PM são revertidos quando o gênio firma um pacto com um amo."},
+    {"nome": "Poderes Cósmicos Fenomenais", "acao": "Completa", "texto": "O gênio estabelece um pacto com uma criatura inteligente (Int –3 ou maior) voluntária em alcance curto, que se torna seu amo. O gênio se torna um parceiro iniciante do amo e, enquanto estiver presente na cena, o custo de suas próprias habilidades mágicas é reduzido em –1 PM. Um gênio só pode ter um amo por vez, podendo encerrar o pacto a qualquer momento com uma ação completa."},
+    {"nome": "Servo dos Deuses", "acao": null, "texto": "O gênio pode lançar a magia Viagem Planar, sem necessidade de componente material, mas apenas em si mesmo."}
+   ]
+  }
+ ],
+ "T20 - Fim dos Tempos Arco 2": [
+  {
+   "fichas": ["Lakshrimi, Replicoide da Duquesa Alfraye", "Replicoide Convidado", "Replicoide Paollus"], "pagina": 226,
+   "habilidades": [
+    {"nome": "Cópia Programada", "acao": null, "texto": "O replicoide é programado para emular de forma quase perfeita uma vítima específica. Ele recebe +10 em Diplomacia, Enganação e Nobreza e +10 adicional em testes de Enganação para se passar por essa vítima (já contabilizados). A critério do mestre, um replicoide pode receber esses bônus em perícias diferentes que representem as habilidades da criatura que ele está replicando."}
+   ]
+  }
+ ]
 }

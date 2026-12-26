@@ -22,6 +22,8 @@ const id = texto => [...crypto.createHash("sha256").update(texto).digest()].slic
   .map(b => "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"[b % 62]).join("");
 
 const TIPOS = { animal: "ani", construto: "con", espirito: "esp", humanoide: "hum", monstro: "mon", "morto-vivo": "mor" };
+/** Os livros variam a escrita: "Morta-viva", "Morto Vivo", "Constructo", e "Gigante" no lugar de humanoide (gigante). */
+const tipoDe = tipo => TIPOS[tipo.replace(/^mort[oa][- ]viv[oa]/, "morto-vivo").replace(/^constructo/, "construto").replace(/^gigante/, "humanoide").match(/^[a-z-]+/)[0]];
 const TAMANHOS = { minusculo: ["min", 0.5], pequeno: ["peq", 1], medio: ["med", 1], grande: ["gra", 2], enorme: ["eno", 3], colossal: ["col", 6] };
 const EXECUCOES = { padrao: "action", movimento: "move", completa: "full", completo: "full", reacao: "reaction", livre: "free" };
 const ALCANCES = { curto: "short", medio: "medium", longo: "long" };
@@ -165,7 +167,7 @@ function gerar(ficha, pasta) {
   s.attributes.sentidos.custom = [ficha.sentidos?.match(/percepção às cegas \([^)]*\)/)?.[0], ficha.sentidos?.match(/^\(([^)]*)\)/)?.[1]?.replace(/^/, "Percepção ")].filter(Boolean).join("; ");
 
   Object.assign(s.detalhes, {
-    tipo: TIPOS[tipo.match(/^[a-z-]+/)[0]], raca: ficha.tipo.match(/\(([^)]*)\)/)?.[1] ?? "", role: ficha.papel ?? "",
+    tipo: tipoDe(tipo), raca: ficha.tipo.match(/\(([^)]*)\)/)?.[1] ?? "", role: ficha.papel ?? "",
     equipamento: ficha.equipamento ?? "", tesouro: ficha.tesouro ?? "", resistencias: ficha.defesas ?? "", ataquescac: ficha.corpoACorpo ?? "", ataquesad: ficha.aDistancia ?? "",
     movimento: ficha.deslocamento
   });
@@ -220,8 +222,10 @@ function gerar(ficha, pasta) {
   juntar(porHabilidade(cac)).forEach(a => arma(a, "luta"));
   juntar(ad).forEach(a => arma(a, "pont"));
 
+  // Lista de magias, também com outro nome ("Cavaleiro Místico"): todos os itens têm execução e custo, e o sistema conhece algum.
+  const ehMagia = i => /^.+? \([^)]*\d+ PM[^)]*\)/.test(i), conhecida = i => { const n = semAcento(i.split(" (")[0]); return Object.keys(INDICE.magias).some(k => semAcento(k) === n); };
   for (const h of ficha.habilidades) {
-    const comMagias = h.nome === "Magias" && h.itens?.length;
+    const comMagias = h.itens?.length && (h.nome === "Magias" || (h.itens.every(ehMagia) && h.itens.some(conhecida)));
     item("poder", ator, h.nome, (i, p) => {
       i.img = icone(h.nome, "poder");
       p.source = fonte;
@@ -291,7 +295,9 @@ for (const [nome, grupo] of iguais) {
   for (const f of grupo) f.nome = `${nome} (${porNd ? `ND ${f.nd}` : f.fonte.match(/#\d+/)?.[0] ?? `pág. ${f.pagina}`})`;
 }
 // Fichas que já vieram do módulo original, em outra pasta do compêndio.
-const jaTem = new Set(listJson(path.join(SRC, PACK)).filter(a => path.dirname(a) !== dir).map(a => JSON.parse(fs.readFileSync(a, "utf8"))).filter(d => d.type === "npc").map(d => `${semAcento(d.name)}|${d.system.attributes.nd}`));
+const { noModulo } = ler("./correcoes.json"), outros = listJson(SRC).filter(a => path.dirname(a) !== dir).map(a => JSON.parse(fs.readFileSync(a, "utf8"))).filter(d => d.type === "npc");
+const chaveNome = nome => semAcento(nome).replace(/[^a-z0-9]+/g, " ").trim();
+const jaTem = f => outros.some(d => chaveNome(d.name) === chaveNome(noModulo[`${f.fonte}|${f.nome}`] ?? f.nome) && (d.system.attributes.nd === f.nd || (d.system.attributes.pv.max === f.pv && f.pv > 100)));
 
 fs.mkdirSync(dir, { recursive: true });
 const doc = { type: "Actor", folder: null, name: nomePasta, color: COR, sorting: "a", _id: pasta, description: "", sort: 0, flags: {}, _stats: copia(MODELO._stats), _key: `!folders!${pasta}` };
@@ -299,7 +305,9 @@ fs.writeFileSync(path.join(dir, "_Folder.json"), `${JSON.stringify(doc, null, 2)
 let feitos = 0, mantidos = 0;
 const deFora = [];
 for (const f of fichas) {
-  if (jaTem.has(`${semAcento(f.nome)}|${f.nd}`)) { deFora.push(f.nome); continue; }
+  if (jaTem(f)) { deFora.push(f.nome); continue; }
+  // Outra versão da mesma criatura já está no compêndio: o ND separa uma da outra.
+  if (outros.some(d => chaveNome(d.name) === chaveNome(f.nome))) f.nome += ` (ND ${f.nd})`;
   const ator = gerar(f, pasta), arquivo = path.join(dir, `${safeName(ator.name)}_${ator._id}.json`);
   if (fs.existsSync(arquivo) && !opcoes.includes("--refazer")) { mantidos++; continue; }
   fs.writeFileSync(arquivo, `${JSON.stringify(ator, null, 2)}\n`);

@@ -22,17 +22,20 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+4d6."
+        "texto": "+4d6.",
+        "html": "<p>+4d6.</p>"
       },
       {
         "nome": "Capuz das Profundezas",
         "acao": "Livre",
-        "texto": "Uma vez por cena, o capanga da Sangue Sombrio fica invisível por uma rodada."
+        "texto": "Uma vez por cena, o capanga da Sangue Sombrio fica invisível por uma rodada.",
+        "html": "<p>Uma vez por cena, o capanga da Sangue Sombrio fica invisível por uma rodada.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha comum (perde 1d12 PV)."
+        "texto": "Peçonha comum (perde 1d12 PV).",
+        "html": "<p>Peçonha comum (perde 1d12 PV).</p>"
       }
     ],
     "atributos": {
@@ -49,7 +52,8 @@
     "avisos": [],
     "fonte": "T20 - Uma Visita a Vectora",
     "paginaPdf": 40,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Vigilante",
@@ -74,12 +78,14 @@
       {
         "nome": "Ataque Coordenado",
         "acao": "Padrão",
-        "texto": "Dois ou mais guardas podem atacar em conjunto. Use as mesmas estatísticas do ataque escolhido (corpo a corpo ou à distância), com um bônus de +4 no teste de ataque e de +1d8+10 na rolagem de dano para cada guarda além do primeiro."
+        "texto": "Dois ou mais guardas podem atacar em conjunto. Use as mesmas estatísticas do ataque escolhido (corpo a corpo ou à distância), com um bônus de +4 no teste de ataque e de +1d8+10 na rolagem de dano para cada guarda além do primeiro.",
+        "html": "<p>Dois ou mais guardas podem atacar em conjunto. Use as mesmas estatísticas do ataque escolhido (corpo a corpo ou à distância), com um bônus de +4 no teste de ataque e de +1d8+10 na rolagem de dano para cada guarda além do primeiro.</p>"
       },
       {
         "nome": "Ginete de Baleote",
         "acao": null,
-        "texto": "Alguns vigilantes possuem um baleote, um parceiro montaria Grande (veja Ameaças de Arton, p. 210). Enquanto estiver montado, ele recebe deslocamento de voo 12m e pode usar uma ação de movimento para causar 2d6 pontos de dano de eletricidade em uma linha de 9m."
+        "texto": "Alguns vigilantes possuem um baleote, um parceiro montaria Grande (veja Ameaças de Arton, p. 210). Enquanto estiver montado, ele recebe deslocamento de voo 12m e pode usar uma ação de movimento para causar 2d6 pontos de dano de eletricidade em uma linha de 9m.",
+        "html": "<p>Alguns vigilantes possuem um baleote, um parceiro montaria Grande (veja <em>Ameaças de Arton</em>, p. 210). Enquanto estiver montado, ele recebe deslocamento de voo 12m e pode usar uma ação de movimento para causar 2d6 pontos de dano de eletricidade em uma linha de 9m.</p>"
       }
     ],
     "atributos": {
@@ -96,7 +102,8 @@
     "avisos": [],
     "fonte": "T20 - Uma Visita a Vectora",
     "paginaPdf": 39,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Comissário Vigílico",
@@ -121,17 +128,26 @@
       {
         "nome": "Conjurador Encouraçado",
         "acao": null,
-        "texto": "O comissário vigílico pode lançar magias arcanas cavalgando e/ou de armadura sem precisar de testes de Misticismo."
+        "texto": "O comissário vigílico pode lançar magias arcanas cavalgando e/ou de armadura sem precisar de testes de Misticismo.",
+        "html": "<p>O comissário vigílico pode lançar magias arcanas cavalgando e/ou de armadura sem precisar de testes de Misticismo.</p>"
       },
       {
         "nome": "Visão do Oficial",
         "acao": null,
-        "texto": "O oficial está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis e soma sua Inteligência aos seus testes de Intuição e Percepção (já contabilizado)."
+        "texto": "O oficial está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis e soma sua Inteligência aos seus testes de Intuição e Percepção (já contabilizado).",
+        "html": "<p>O oficial está permanentemente sob efeito da magia <em>Visão Mística</em> com o aprimoramento que permite enxergar criaturas e objetos invisíveis e soma sua Inteligência aos seus testes de Intuição e Percepção (já contabilizado).</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um mago de 11º nível (CD 37). • Amarras Etéreas (Padrão, 5 PM) Quatro laços de energia surgem e se enroscam em uma criatura em alcance médio, deixando-a agarrada (Ref evita). A vítima pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos pelos quais superou a CD. Os laços podem ser atacados: cada um tem Def 10, 10 PV, RD 5 e imunidade a dano mágico. Se todos forem destruídos, a magia é dissipada. O oficial pode gastar +2 PM para afetar +1 alvo (até um total de 11 PM para 4 alvos). • Arma Mágica (Padrão, 10 PM) Uma arma empunhada em alcance de toque se torna mágica até o fim da cena. Ela fornece +3 em testes de ataque e rolagens de dano e causa +2d6 pontos de dano de fogo. Se estiver empunhando a arma, o oficial usa sua Inteligência no lugar da Força nos testes de ataque (ataque total +40). • Dissipar Magia (Padrão, 3 PM) Escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o teste são dissipadas. Se lançada contra um item mágico, transforma-o em um item mundano por 1d6 rodadas (Von anula). • Seta Infalível Daquele Professor Mequetrefe (Padrão, 7 PM) Projeta cinco lanças de energia distribuídas em até cinco criaturas em alcance médio. Cada lança causa 1d8+1 pontos de dano de essência (uma delas recebe +4 na rolagem de dano)."
+        "texto": "Como um mago de 11º nível (CD 37). • Amarras Etéreas (Padrão, 5 PM) Quatro laços de energia surgem e se enroscam em uma criatura em alcance médio, deixando-a agarrada (Ref evita). A vítima pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos pelos quais superou a CD. Os laços podem ser atacados: cada um tem Def 10, 10 PV, RD 5 e imunidade a dano mágico. Se todos forem destruídos, a magia é dissipada. O oficial pode gastar +2 PM para afetar +1 alvo (até um total de 11 PM para 4 alvos). • Arma Mágica (Padrão, 10 PM) Uma arma empunhada em alcance de toque se torna mágica até o fim da cena. Ela fornece +3 em testes de ataque e rolagens de dano e causa +2d6 pontos de dano de fogo. Se estiver empunhando a arma, o oficial usa sua Inteligência no lugar da Força nos testes de ataque (ataque total +40). • Dissipar Magia (Padrão, 3 PM) Escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o teste são dissipadas. Se lançada contra um item mágico, transforma-o em um item mundano por 1d6 rodadas (Von anula). • Seta Infalível Daquele Professor Mequetrefe (Padrão, 7 PM) Projeta cinco lanças de energia distribuídas em até cinco criaturas em alcance médio. Cada lança causa 1d8+1 pontos de dano de essência (uma delas recebe +4 na rolagem de dano).",
+        "html": "<p>Como um mago de 11º nível (CD 37).</p><ul><li><em>Amarras Etéreas (Padrão, 5 PM)</em> Quatro laços de energia surgem e se enroscam em uma criatura em alcance médio, deixando-a agarrada (Ref evita). A vítima pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos pelos quais superou a CD. Os laços podem ser atacados: cada um tem Def 10, 10 PV, RD 5 e imunidade a dano mágico. Se todos forem destruídos, a magia é dissipada. O oficial pode gastar +2 PM para afetar +1 alvo (até um total de 11 PM para 4 alvos).</li><li><em>Arma Mágica (Padrão, 10 PM)</em> Uma arma empunhada em alcance de toque se torna mágica até o fim da cena. Ela fornece +3 em testes de ataque e rolagens de dano e causa +2d6 pontos de dano de fogo. Se estiver empunhando a arma, o oficial usa sua Inteligência no lugar da Força nos testes de ataque (ataque total +40).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o teste são dissipadas. Se lançada contra um item mágico, transforma-o em um item mundano por 1d6 rodadas (Von anula).</li><li><em>Seta Infalível Daquele Professor Mequetrefe (Padrão, 7 PM)</em> Projeta cinco lanças de energia distribuídas em até cinco criaturas em alcance médio. Cada lança causa 1d8+1 pontos de dano de essência (uma delas recebe +4 na rolagem de dano).</li></ul>",
+        "itens": [
+          "Amarras Etéreas (Padrão, 5 PM) Quatro laços de energia surgem e se enroscam em uma criatura em alcance médio, deixando-a agarrada (Ref evita). A vítima pode tentar se livrar, gastando uma ação padrão para fazer um teste de Atletismo. Se passar, destrói um laço, mais um laço adicional para cada 5 pontos pelos quais superou a CD. Os laços podem ser atacados: cada um tem Def 10, 10 PV, RD 5 e imunidade a dano mágico. Se todos forem destruídos, a magia é dissipada. O oficial pode gastar +2 PM para afetar +1 alvo (até um total de 11 PM para 4 alvos).",
+          "Arma Mágica (Padrão, 10 PM) Uma arma empunhada em alcance de toque se torna mágica até o fim da cena. Ela fornece +3 em testes de ataque e rolagens de dano e causa +2d6 pontos de dano de fogo. Se estiver empunhando a arma, o oficial usa sua Inteligência no lugar da Força nos testes de ataque (ataque total +40).",
+          "Dissipar Magia (Padrão, 3 PM) Escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o teste são dissipadas. Se lançada contra um item mágico, transforma-o em um item mundano por 1d6 rodadas (Von anula).",
+          "Seta Infalível Daquele Professor Mequetrefe (Padrão, 7 PM) Projeta cinco lanças de energia distribuídas em até cinco criaturas em alcance médio. Cada lança causa 1d8+1 pontos de dano de essência (uma delas recebe +4 na rolagem de dano)."
+        ]
       }
     ],
     "atributos": {
@@ -148,7 +164,8 @@
     "avisos": [],
     "fonte": "T20 - Uma Visita a Vectora",
     "paginaPdf": 39,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Aster Arelor, a Lâmina Celeste",
@@ -173,27 +190,32 @@
       {
         "nome": "Aura de Disciplina",
         "acao": null,
-        "texto": "Aster emana uma aura de disciplina com 9m de raio. Criaturas que comecem seu turno dentro da aura sofrem –5 em Enganação, Furtividade e Ladinagem. Além disso, aliados de Aster dentro da aura recebem +5 em testes de ataque e de Vontade."
+        "texto": "Aster emana uma aura de disciplina com 9m de raio. Criaturas que comecem seu turno dentro da aura sofrem –5 em Enganação, Furtividade e Ladinagem. Além disso, aliados de Aster dentro da aura recebem +5 em testes de ataque e de Vontade.",
+        "html": "<p>Aster emana uma aura de disciplina com 9m de raio. Criaturas que comecem seu turno dentro da aura sofrem –5 em Enganação, Furtividade e Ladinagem. Além disso, aliados de Aster dentro da aura recebem +5 em testes de ataque e de Vontade.</p>"
       },
       {
         "nome": "Golpe da Ascensão",
         "acao": "Completa",
-        "texto": "Aster voa ao redor de uma criatura Grande ou menor, que deve fazer um teste de Fortitude (CD 45). Se o alvo falhar, a lufada de vento gerada pelo bater das asas de Aster o ergue alguns metros acima do solo, deixando-o desprevenido. Nesse momento, Aster golpeia, fazendo seus ataques corpo a corpo com um bônus de +2 na margem de ameaça, +1 no multiplicador de crítico e ignorando 20 pontos de redução de dano. Por fim, a criatura despenca no chão, sofrendo 4d6 pontos de dano de impacto e ficando caída. Se a criatura passar no teste de resistência, Aster ainda pode fazer seus ataques, mas sem nenhum dos bônus fornecidos por esta habilidade. Recarga (movimento)."
+        "texto": "Aster voa ao redor de uma criatura Grande ou menor, que deve fazer um teste de Fortitude (CD 45). Se o alvo falhar, a lufada de vento gerada pelo bater das asas de Aster o ergue alguns metros acima do solo, deixando-o desprevenido. Nesse momento, Aster golpeia, fazendo seus ataques corpo a corpo com um bônus de +2 na margem de ameaça, +1 no multiplicador de crítico e ignorando 20 pontos de redução de dano. Por fim, a criatura despenca no chão, sofrendo 4d6 pontos de dano de impacto e ficando caída. Se a criatura passar no teste de resistência, Aster ainda pode fazer seus ataques, mas sem nenhum dos bônus fornecidos por esta habilidade. Recarga (movimento).",
+        "html": "<p>Aster voa ao redor de uma criatura Grande ou menor, que deve fazer um teste de Fortitude (CD 45). Se o alvo falhar, a lufada de vento gerada pelo bater das asas de Aster o ergue alguns metros acima do solo, deixando-o desprevenido. Nesse momento, Aster golpeia, fazendo seus ataques corpo a corpo com um bônus de +2 na margem de ameaça, +1 no multiplicador de crítico e ignorando 20 pontos de redução de dano. Por fim, a criatura despenca no chão, sofrendo 4d6 pontos de dano de impacto e ficando caída. Se a criatura passar no teste de resistência, Aster ainda pode fazer seus ataques, mas sem nenhum dos bônus fornecidos por esta habilidade. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Graça Aérea",
         "acao": null,
-        "texto": "Se tiver gasto uma ação de movimento para se deslocar voando, Aster recebe +5 na Defesa e evasão aprimorada."
+        "texto": "Se tiver gasto uma ação de movimento para se deslocar voando, Aster recebe +5 na Defesa e evasão aprimorada.",
+        "html": "<p>Se tiver gasto uma ação de movimento para se deslocar voando, Aster recebe +5 na Defesa e evasão aprimorada.</p>"
       },
       {
         "nome": "Olhar Dourado",
         "acao": "Movimento",
-        "texto": "Uma criatura em alcance médio sofre 6d12+6 pontos de dano de luz e fica cega por 1d4+1 rodadas (Fort CD 45 reduz para ofuscado por 1 rodada). Como alternativa, esta habilidade gera o efeito básico de Dissipar Magia, exceto que só dissipa efeitos de encantamento, ilusão ou trevas e que Aster faz um teste de Intuição contra a CD da magia, em vez de Misticismo."
+        "texto": "Uma criatura em alcance médio sofre 6d12+6 pontos de dano de luz e fica cega por 1d4+1 rodadas (Fort CD 45 reduz para ofuscado por 1 rodada). Como alternativa, esta habilidade gera o efeito básico de Dissipar Magia, exceto que só dissipa efeitos de encantamento, ilusão ou trevas e que Aster faz um teste de Intuição contra a CD da magia, em vez de Misticismo.",
+        "html": "<p>Uma criatura em alcance médio sofre 6d12+6 pontos de dano de luz e fica cega por 1d4+1 rodadas (Fort CD 45 reduz para ofuscado por 1 rodada). Como alternativa, esta habilidade gera o efeito básico de <em>Dissipar Magia</em>, exceto que só dissipa efeitos de encantamento, ilusão ou trevas e que Aster faz um teste de Intuição contra a CD da magia, em vez de Misticismo.</p>"
       },
       {
         "nome": "Visão do Oficial",
         "acao": null,
-        "texto": "Aster está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis e soma sua Inteligência aos seus testes de Intuição e Percepção (já contabilizado)."
+        "texto": "Aster está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis e soma sua Inteligência aos seus testes de Intuição e Percepção (já contabilizado).",
+        "html": "<p>Aster está permanentemente sob efeito da magia <em>Visão Mística</em> com o aprimoramento que permite enxergar criaturas e objetos invisíveis e soma sua Inteligência aos seus testes de Intuição e Percepção (já contabilizado).</p>"
       }
     ],
     "atributos": {
@@ -210,7 +232,8 @@
     "avisos": [],
     "fonte": "T20 - Uma Visita a Vectora",
     "paginaPdf": 40,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Executor",
@@ -235,27 +258,32 @@
       {
         "nome": "Ataque Furtivo Letal",
         "acao": null,
-        "texto": "+6d8. O executor da Sangue Sombrio pode fazer até dois ataques furtivos por rodada. Além disso, sempre que rola um 7 ou 8 em um dado de dano da habilidade, rola um dado extra."
+        "texto": "+6d8. O executor da Sangue Sombrio pode fazer até dois ataques furtivos por rodada. Além disso, sempre que rola um 7 ou 8 em um dado de dano da habilidade, rola um dado extra.",
+        "html": "<p>+6d8. O executor da Sangue Sombrio pode fazer até dois ataques furtivos por rodada. Além disso, sempre que rola um 7 ou 8 em um dado de dano da habilidade, rola um dado extra.</p>"
       },
       {
-        "nome": "Uma visita a Vectora Capuz das Profundezas",
+        "nome": "Capuz das Profundezas",
         "acao": "Livre",
-        "texto": "Uma vez por cena, o executor da Sangue Sombrio fica invisível por uma rodada."
+        "texto": "Uma vez por cena, o executor da Sangue Sombrio fica invisível por uma rodada.",
+        "html": "<p>Uma vez por cena, o executor da Sangue Sombrio fica invisível por uma rodada.</p>"
       },
       {
         "nome": "Frasco de Sombras Drenantes",
         "acao": "Padrão",
-        "texto": "Uma vez por cena, o executor pode sacar e atirar um frasco de vidro em um ponto qualquer em alcance curto. O frasco se quebra, liberando tentáculos de sombra. Quando o executor usa esta habilidade, e novamente na rodada seguinte, criaturas a até 3m desse ponto perdem 4d8+4 PV e ficam debilitadas (Fort CD 30 reduz a condição para fraco). Esta habilidade não afeta membros da Sangue Sombrio."
+        "texto": "Uma vez por cena, o executor pode sacar e atirar um frasco de vidro em um ponto qualquer em alcance curto. O frasco se quebra, liberando tentáculos de sombra. Quando o executor usa esta habilidade, e novamente na rodada seguinte, criaturas a até 3m desse ponto perdem 4d8+4 PV e ficam debilitadas (Fort CD 30 reduz a condição para fraco). Esta habilidade não afeta membros da Sangue Sombrio.",
+        "html": "<p>Uma vez por cena, o executor pode sacar e atirar um frasco de vidro em um ponto qualquer em alcance curto. O frasco se quebra, liberando tentáculos de sombra. Quando o executor usa esta habilidade, e novamente na rodada seguinte, criaturas a até 3m desse ponto perdem 4d8+4 PV e ficam debilitadas (Fort CD 30 reduz a condição para fraco). Esta habilidade não afeta membros da Sangue Sombrio.</p>"
       },
       {
         "nome": "Truque das Profundezas",
         "acao": null,
-        "texto": "O executor pode sacar ou guardar itens como uma ação livre. Uma vez por cena, se ele sacar sua espada-gadanho e usá-la para atacar no mesmo turno, o oponente fica desprevenido contra esse ataque."
+        "texto": "O executor pode sacar ou guardar itens como uma ação livre. Uma vez por cena, se ele sacar sua espada-gadanho e usá-la para atacar no mesmo turno, o oponente fica desprevenido contra esse ataque.",
+        "html": "<p>O executor pode sacar ou guardar itens como uma ação livre. Uma vez por cena, se ele sacar sua espada-gadanho e usá-la para atacar no mesmo turno, o oponente fica desprevenido contra esse ataque.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha concentrada (perde 1d12 PV por rodada durante 3 rodadas, Fort CD 32 reduz para perde 1d12 PV)."
+        "texto": "Peçonha concentrada (perde 1d12 PV por rodada durante 3 rodadas, Fort CD 32 reduz para perde 1d12 PV).",
+        "html": "<p>Peçonha concentrada (perde 1d12 PV por rodada durante 3 rodadas, Fort CD 32 reduz para perde 1d12 PV).</p>"
       }
     ],
     "atributos": {
@@ -272,7 +300,8 @@
     "avisos": [],
     "fonte": "T20 - Uma Visita a Vectora",
     "paginaPdf": 40,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Zordoelaram",
@@ -297,47 +326,65 @@
       {
         "nome": "Dominação Vampírica",
         "acao": "Padrão",
-        "texto": "Zordoelaram sussurra palavras de controle para um humanoide em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha do vampiro (Von CD 49 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. e"
+        "texto": "Zordoelaram sussurra palavras de controle para um humanoide em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha do vampiro (Von CD 49 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena.",
+        "html": "<p>Zordoelaram sussurra palavras de controle para um humanoide em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha do vampiro (Von CD 49 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena.</p>",
+        "magica": true
       },
       {
         "nome": "Drenar Sangue",
         "acao": "Padrão",
-        "texto": "Zordoelaram drena sangue de uma criatura viva que esteja agarrando; ele causa 6d10 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta pelo vampiro desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Zordoelaram ou ficará sob o controle dele até que ele a liberte ou seja destruído."
+        "texto": "Zordoelaram drena sangue de uma criatura viva que esteja agarrando; ele causa 6d10 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta pelo vampiro desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Zordoelaram ou ficará sob o controle dele até que ele a liberte ou seja destruído.",
+        "html": "<p>Zordoelaram drena sangue de uma criatura viva que esteja agarrando; ele causa 6d10 pontos de dano de perfuração e recupera a mesma quantidade de PV. Uma criatura morta pelo vampiro desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Zordoelaram ou ficará sob o controle dele até que ele a liberte ou seja destruído.</p>"
       },
       {
         "nome": "Forma de Morcego",
         "acao": "Padrão",
-        "texto": "Zordoelaram se transforma em um morcego. Ele se torna Minúsculo (+5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de voo 12m. Seu equipamento é absorvido (retornando quando ele volta ao normal) e suas outras estatísticas não são alteradas. A transformação dura quanto tempo ele desejar, mas termina caso faça um ataque, use uma habilidade mágica ou sofra dano. e"
+        "texto": "Zordoelaram se transforma em um morcego. Ele se torna Minúsculo (+5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de voo 12m. Seu equipamento é absorvido (retornando quando ele volta ao normal) e suas outras estatísticas não são alteradas. A transformação dura quanto tempo ele desejar, mas termina caso faça um ataque, use uma habilidade mágica ou sofra dano.",
+        "html": "<p>Zordoelaram se transforma em um morcego. Ele se torna Minúsculo (+5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de voo 12m. Seu equipamento é absorvido (retornando quando ele volta ao normal) e suas outras estatísticas não são alteradas. A transformação dura quanto tempo ele desejar, mas termina caso faça um ataque, use uma habilidade mágica ou sofra dano.</p>",
+        "magica": true
       },
       {
         "nome": "Manipular as Sombras",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando é alvo de um efeito hostil, Zordoelaram pode redirecionar este efeito a qualquer outra criatura em alcance curto — inclusive à própria criatura que fez o efeito. A criatura tem direito a um teste de Reflexos (CD 49) para evitar esta habilidade."
+        "texto": "Uma vez por rodada, quando é alvo de um efeito hostil, Zordoelaram pode redirecionar este efeito a qualquer outra criatura em alcance curto — inclusive à própria criatura que fez o efeito. A criatura tem direito a um teste de Reflexos (CD 49) para evitar esta habilidade.",
+        "html": "<p>Uma vez por rodada, quando é alvo de um efeito hostil, Zordoelaram pode redirecionar este efeito a qualquer outra criatura em alcance curto — inclusive à própria criatura que fez o efeito. A criatura tem direito a um teste de Reflexos (CD 49) para evitar esta habilidade.</p>"
       },
       {
         "nome": "Orgulho",
         "acao": "Reação",
-        "texto": "Uma vez por cena, quando faz um teste de perícia, Zordoelaram soma o dobro de seu Carisma (+14) nesse teste."
+        "texto": "Uma vez por cena, quando faz um teste de perícia, Zordoelaram soma o dobro de seu Carisma (+14) nesse teste.",
+        "html": "<p>Uma vez por cena, quando faz um teste de perícia, Zordoelaram soma o dobro de seu Carisma (+14) nesse teste.</p>"
       },
       {
         "nome": "Presença Majestosa",
         "acao": "Reação",
-        "texto": "Quando uma criatura ataca Zordoelaram, deve passar em um teste de Vontade (CD 49) ou não conseguirá machucá-lo e perderá a ação. Uma criatura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena."
+        "texto": "Quando uma criatura ataca Zordoelaram, deve passar em um teste de Vontade (CD 49) ou não conseguirá machucá-lo e perderá a ação. Uma criatura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena.",
+        "html": "<p>Quando uma criatura ataca Zordoelaram, deve passar em um teste de Vontade (CD 49) ou não conseguirá machucá-lo e perderá a ação. Uma criatura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena.</p>"
       },
       {
         "nome": "Sensibilidade ao Sol",
         "acao": null,
-        "texto": "Quando exposto a luz solar direta, Zordoelaram fica ofuscado e perde 6d10 PV por rodada."
+        "texto": "Quando exposto a luz solar direta, Zordoelaram fica ofuscado e perde 6d10 PV por rodada.",
+        "html": "<p>Quando exposto a luz solar direta, Zordoelaram fica ofuscado e perde 6d10 PV por rodada.</p>"
       },
       {
         "nome": "Sombras Sedentas",
         "acao": "Padrão",
-        "texto": "Zordoelaram conjura tentáculos com presas em uma área com 6m de raio em alcance médio. Todas as criaturas na área perdem 10d10+10 PV (Fort CD 49 reduz à metade) e 6d8+6 PM (Von CD 49 reduz à metade). Recarga (usar Drenar Sangue). e Velocidade Ancestral Uma vez por rodada, Zordoelaram pode usar Dominação Vampírica, Drenar Sangue ou Sombras Sedentas como uma ação livre."
+        "texto": "Zordoelaram conjura tentáculos com presas em uma área com 6m de raio em alcance médio. Todas as criaturas na área perdem 10d10+10 PV (Fort CD 49 reduz à metade) e 6d8+6 PM (Von CD 49 reduz à metade). Recarga (usar Drenar Sangue).",
+        "html": "<p>Zordoelaram conjura tentáculos com presas em uma área com 6m de raio em alcance médio. Todas as criaturas na área perdem 10d10+10 PV (Fort CD 49 reduz à metade) e 6d8+6 PM (Von CD 49 reduz à metade). <em>Recarga (usar Drenar Sangue)</em>.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Velocidade Ancestral",
+        "acao": null,
+        "texto": "Uma vez por rodada, Zordoelaram pode usar Dominação Vampírica, Drenar Sangue ou Sombras Sedentas como uma ação livre.",
+        "html": "<p>Uma vez por rodada, Zordoelaram pode usar Dominação Vampírica, Drenar Sangue ou Sombras Sedentas como uma ação livre.</p>"
       },
       {
         "nome": "Visão da Verdade",
         "acao": null,
-        "texto": "Zordoelaram está permanentemente sob o efeito da magia Visão da Verdade, com os modificadores de +10 em Percepção e Intuição."
+        "texto": "Zordoelaram está permanentemente sob o efeito da magia Visão da Verdade, com os modificadores de +10 em Percepção e Intuição.",
+        "html": "<p>Zordoelaram está permanentemente sob o efeito da magia <em>Visão da Verdade</em>, com os modificadores de +10 em Percepção e Intuição.</p>"
       }
     ],
     "atributos": {
@@ -354,6 +401,7 @@
     "avisos": [],
     "fonte": "T20 - Uma Visita a Vectora",
     "paginaPdf": 41,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   }
 ]

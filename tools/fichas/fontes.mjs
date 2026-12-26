@@ -53,8 +53,12 @@ const html = seq => seq.filter(s => s[1] !== "m").map(([t, e]) => {
 /** Uma leitura por fontes vira { nome, papel, campos em texto, habilidades: [{nome, acao, texto, html, magica, itens}] }. */
 export function montarFicha(leitura, emendar) {
   const partes = [];
-  let tipo = "";
-  for (const { t } of leitura.linhas) {
+  let tipo = "", anterior;
+  for (const l of leitura.linhas) {
+    const { t } = l, longe = anterior && (l.p !== anterior.p || l.c !== anterior.c || l.y - anterior.y > 16);
+    anterior = l;
+    // Depois do tesouro, um salto na página já é outra coisa (caixa, legenda ou a ficha seguinte sem título).
+    if (longe && partes.at(-1)?.campo === "tesouro" && partes.at(-1).linhas.length && partes.some(p => p.campo === "atributos") && !t.some(s => s[1] === "r" && rotulo(s[0].trim()))) break;
     const linha = [];
     for (const s of t.filter(s => s[1] === "m" || s[0].trim())) {
       const u = linha.at(-1);
@@ -80,9 +84,14 @@ export function montarFicha(leitura, emendar) {
     guardar();
   }
   const ficha = { nome: leitura.nome.replace(/\s+/g, " "), papel: leitura.papel, pagina: leitura.linhas[0].p, tipo: tipo.trim().replace(/\s+/g, " "), habilidades: [] };
-  for (const p of partes) {
+  // O tesouro (e o parceiro) fecham a ficha: habilidade depois deles é de uma caixa ou da seção seguinte.
+  const fim = partes.findIndex(p => p.campo === "tesouro");
+  const fechou = fim > 0 && partes.slice(0, fim).some(p => p.campo === "atributos");
+  if (fechou && process.env.DEPURAR) for (const p of partes.slice(fim + 1).filter(p => !p.campo)) console.warn(`Depois do tesouro: ${leitura.nome} (${leitura.linhas[0].p}): ${p.nome}`);
+  for (const p of partes.filter((p, i) => !fechou || i <= fim || p.campo)) {
     const seq = sequencia(p.linhas, emendar);
     if (/\[Bando\]/i.test(p.nome)) seq.unshift(["[Bando] ", "n"]);
+    if (p.campo === "tesouro") { ficha.tesouro ??= plano(seq).replace(/^[.\s]+/, "").replace(/\.?\s*\*\s*(?=Veja|Durante|Antes).*$|\.$/, ""); continue; }
     if (p.campo) { ficha[p.campo] ??= plano(seq).replace(/\.$/, p.campo.startsWith("corpo") || p.campo.startsWith("aDist") ? "." : ""); continue; }
     const cab = p.nome.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
     const itens = [];
@@ -94,7 +103,7 @@ export function montarFicha(leitura, emendar) {
     }
     const lista = itens.map(html).filter(Boolean);
     ficha.habilidades.push({
-      nome: (cab ? cab[1] : p.nome).replace(/[.\s]+$/, ""), acao: cab ? cab[2] : null, texto: plano(seq),
+      nome: (cab ? cab[1] : p.nome).replace(/[.\s]+$/, "").replace(/\s+/g, " "), acao: cab ? cab[2] : null, texto: plano(seq),
       html: `${html(intro) ? `<p>${html(intro)}</p>` : ""}${lista.length ? `<ul>${lista.map(i => `<li>${i}</li>`).join("")}</ul>` : ""}`,
       ...(seq.some(s => s[1] === "m") ? { magica: true } : {}), ...(lista.length ? { itens: itens.map(plano).filter(Boolean) } : {})
     });

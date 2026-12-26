@@ -1,6 +1,6 @@
 [
   {
-    "nome": "Soldado",
+    "nome": "Soldado do Exército do Reinado",
     "nd": "1",
     "tipo": "Humanoide (humano) Médio",
     "pagina": 3,
@@ -22,7 +22,8 @@
       {
         "nome": "Valentia",
         "acao": null,
-        "texto": "Se um aliado do soldado em alcance curto for reduzido a 0 PV ou menos, o soldado recebe +2 em testes de ataque e rolagens de dano em seu próximo turno."
+        "texto": "Se um aliado do soldado em alcance curto for reduzido a 0 PV ou menos, o soldado recebe +2 em testes de ataque e rolagens de dano em seu próximo turno.",
+        "html": "<p>Se um aliado do soldado em alcance curto for reduzido a 0 PV ou menos, o soldado recebe +2 em testes de ataque e rolagens de dano em seu próximo turno.</p>"
       }
     ],
     "atributos": {
@@ -39,10 +40,11 @@
     "avisos": [],
     "fonte": "T20 - Encartes",
     "paginaPdf": 3,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
-    "nome": "Guardião",
+    "nome": "Guardião do Exército do Reinado",
     "nd": "3",
     "tipo": "Humanoide (humano) Médio",
     "pagina": 3,
@@ -64,7 +66,8 @@
       {
         "nome": "Valentia",
         "acao": null,
-        "texto": "Se um aliado do guardião em alcance curto for reduzido a 0 PV ou menos, o guardião recebe +2 em testes de ataque e rolagens de dano em seu próximo turno."
+        "texto": "Se um aliado do guardião em alcance curto for reduzido a 0 PV ou menos, o guardião recebe +2 em testes de ataque e rolagens de dano em seu próximo turno.",
+        "html": "<p>Se um aliado do guardião em alcance curto for reduzido a 0 PV ou menos, o guardião recebe +2 em testes de ataque e rolagens de dano em seu próximo turno.</p>"
       }
     ],
     "atributos": {
@@ -81,7 +84,8 @@
     "avisos": [],
     "fonte": "T20 - Encartes",
     "paginaPdf": 3,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Shatrur",
@@ -90,7 +94,7 @@
     "pagina": 12,
     "iniciativa": 8,
     "percepcao": 4,
-    "sentidos": "(+8 no subterrâneo), sensibilidade a luz, visão no escuro",
+    "sentidos": "sensibilidade a luz, visão no escuro",
     "defesa": 27,
     "fort": 16,
     "ref": 12,
@@ -100,28 +104,32 @@
     "pvTexto": "252",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Lança +21 x2 (2d8+12, x3) e escudo pesado +21 (1d6+12).",
+    "corpoACorpo": "Lança +21 x2 (2d8+12, x3) e escudo pesado",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Bando do Rosnado",
         "acao": null,
-        "texto": "Shatrur está sempre acompanhado de quatro orcs do Rosnado (veja abaixo), que não contam para o cálculo de XP e tesouro do encontro."
+        "texto": "Shatrur está sempre acompanhado de",
+        "html": "<p>Shatrur está sempre acompanhado de</p>"
       },
       {
         "nome": "Grito de Guerra",
         "acao": "Padrão",
-        "texto": "Shatrur rosna e xinga seus comandados para que sejam mais cruéis e eficazes. Todos os orcs sob seu comando em alcance médio recebem +5 em testes de perícia e +1d10 em rolagens de dano por 1 rodada."
+        "texto": "Shatrur rosna e xinga seus co-",
+        "html": "<p>Shatrur rosna e xinga seus co-</p>"
       },
       {
         "nome": "Escudo Atordoante",
         "acao": null,
-        "texto": "Uma criatura atingida por um ataque de escudo pesado de Shatrur fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita)."
+        "texto": "Uma criatura atingida por um ataque",
+        "html": "<p>Uma criatura atingida por um ataque</p>"
       },
       {
         "nome": "Estocada Atroz",
         "acao": null,
-        "texto": "Uma criatura atingida por um ataque de lança de Shatrur fica sangrando (Fort CD 22 evita)."
+        "texto": "Uma criatura atingida por um ataque de lança",
+        "html": "<p>Uma criatura atingida por um ataque de lança</p>"
       }
     ],
     "atributos": {
@@ -138,7 +146,8 @@
     "avisos": [],
     "fonte": "T20 - Encartes",
     "paginaPdf": 12,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Orc do Rosnado",
@@ -170,10 +179,11 @@
     },
     "pericias": "",
     "equipamento": "Couro batido, espada curta",
-    "tesouro": "Nenhum",
+    "tesouro": "Nenhum. a luz, visão no escuro e cansaço, resistência a medo e mental +2 +21 (1d6+12). quatro orcs do Rosnado (veja abaixo), que não contam para o cálculo de XP e tesouro do encontro. mandados para que sejam mais cruéis e eficazes. Todos os orcs sob seu comando em alcance médio recebem +5 em testes de perícia e +1d10 em rolagens de dano por 1 rodada. de escudo pesado de Shatrur fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 22 evita). de Shatrur fica sangrando (Fort CD 22 evita)",
     "avisos": [],
     "fonte": "T20 - Encartes",
     "paginaPdf": 12,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   }
 ]

@@ -220,7 +220,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Beluhga, a Dragoa-Rainha do Gelo | S | Revista T20 #20 - Duelo de Dragões (pág. 23) | 1 | sim |  |  |
 | Beluhga, a Dragoa-Rainha do Gelo e da Luz | S+ | Revista T20 #20 - Duelo de Dragões (pág. 25) | 1 | sim |  |  |
 | Beluhga, a Voz de Kallyadranoch | S+ | Revista T20 #20 - Duelo de Dragões (pág. 24) | 1 | sim |  |  |
-| Benthos | s | T20 - Guia de NPCs (pág. 6) | 1 |  |  |  |
+| Benthos | S | T20 - Guia de NPCs (pág. 6) | 1 |  |  |  |
 | Benthos, Dragão-Rei dos Mares | S | Revista T20 #18 - Das Nuvens Para o Mar (pág. 19) | 1 | sim |  |  |
 | Ber-baram | 8 | T20 - Ameaças de Arton (pág. 95) | 1 | sim | T20 - Coração de Rubi (pág. 101); T20 - Coração de Rubi (1ª versão) (pág. 101), números diferentes |  |
 | Besouro do Óleo | 11 | T20 - Só Aventuras (pág. 145) | 1 |  |  |  |
@@ -546,7 +546,6 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Duendes da Fortaleza do Baú | 1/2 | Dragão Brasil #164 (pág. 36) | 4 |  |  |  |
 | Duplo | 4 | T20 - Ameaças de Arton (pág. 50) | 1 | sim |  |  |
 | Duplo Cultista | 10 | Revista T20 #10 - Castelo Escarlate (pág. 22) | 1 | sim |  |  |
-| Duquesa Alfraye | 10 | T20 - Fim dos Tempos Arco 2 (pág. 226) | 1 |  |  |  |
 | Durgalinn Trança-Castanha | 4 | Revista T20 #05 - Víbora Enjaulada (pág. 18) | 1 | sim |  |  |
 | Eco | 3 | Dragão Brasil #161 (pág. 43) | 4 |  |  |  |
 | Edauros, Sumo-Sacerdote de Kallyadranoch | 20 | Revista T20 #20 - Duelo de Dragões (pág. 27) | 1 | sim |  |  |
@@ -826,13 +825,13 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Guarda Palaciano | 3 | T20 - Guia de NPCs (pág. 71) | 1 |  | T20 - Guerra Artoniana (pág. 183); T20 - Guia de NPCs (1ª versão) (pág. 7), números diferentes |  |
 | Guarda-costas de Elite | — | T20 - Guia de NPCs (pág. 19) | 1 |  |  |  |
 | Guarda-costas Real | 8 | T20 - Guia de NPCs (pág. 75) | 1 |  | T20 - Guia de NPCs (1ª versão) (pág. 10), números diferentes |  |
-| Guardião | 3 | T20 - Encartes (pág. 3) | 1 |  |  |  |
 | Guardião das Cinzas | 1/2 | Revista T20 #21 - A Cripta de Keenn (pág. 26) | 1 | sim |  |  |
 | Guardião de Aço | 4 | T20 - Coração de Rubi (pág. 43) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 43), números diferentes |  |
 | Guardião de Palha | 2 | T20 - Bestiário de Arton (pág. 90) | 1 | sim |  |  |
 | Guardião de Portal | 2 | Dragão Brasil #177 (pág. 30) | 4 |  |  |  |
 | Guardião de Rubi | 5 | T20 - Coração de Rubi (pág. 43) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 44), números diferentes |  |
 | Guardião do Equilíbrio | 18 | T20 - Bestiário de Arton (pág. 91) | 1 | sim |  |  |
+| Guardião do Exército do Reinado | 3 | T20 - Encartes (pág. 3) | 1 |  |  |  |
 | Guardião do Lamento Abissal | 9 | Revista T20 #29 - Dor Profunda (pág. 20) | 1 | sim |  |  |
 | Guardião Espectral | 3 | Dragão Brasil #190 (pág. 38) | 2 |  |  |  |
 | Guepardo | 2 | Dragão Brasil #197 (pág. 28) | 2 |  |  |  |
@@ -1032,6 +1031,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Lagarto-de-Megalon | 16 | T20 - Bestiário de Arton (pág. 118) | 1 | sim |  |  |
 | Lagarto-Elétrico | 1 | T20 - Bestiário de Arton (pág. 100) | 1 | sim |  |  |
 | Lagash | 13 | T20 - Livro Básico (pág. 306) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 292), números diferentes |  |
+| Lakshrimi, Replicoide da Duquesa Alfraye | 10 | T20 - Fim dos Tempos Arco 2 (pág. 226) | 1 |  |  |  |
 | Lamashtu | S | T20 - Deuses de Arton (pág. 263) | 1 |  | Dragão Brasil #162 (pág. 34), números diferentes |  |
 | Lâmia | 6 | T20 - Bestiário de Arton (pág. 101) | 1 | sim |  |  |
 | Lâmia Mercadora de Futuros | 12 | T20 - Bestiário de Arton (pág. 102) | 1 | sim |  |  |
@@ -1538,11 +1538,11 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Slark | 1 | T20 - Ameaças de Arton (pág. 206) | 1 | sim | Revista T20 #22 - Promessa de Cinzas (pág. 24); Dragão Brasil #228 (pág. 46), números diferentes |  |
 | Slark Fullgori | 1 | Revista T20 #22 - Promessa de Cinzas (pág. 25) | 1 | sim |  |  |
 | Slime – | 1 | Dragão Brasil #199 (pág. 20) | 2 |  |  |  |
-| Soldado | 1 | T20 - Encartes (pág. 3) | 1 |  |  |  |
 | Soldado Blindado | 5 | T20 - Ameaças de Arton (pág. 280) | 1 | sim | T20 - Guerra Artoniana (pág. 165) |  |
 | Soldado da Fortuna | 1 | T20 - Guia de NPCs (pág. 78) | 1 |  |  |  |
 | Soldado de Ahlen | 2 | T20 - Só Aventuras (pág. 119) | 1 |  |  |  |
 | Soldado Devotado | 1 | Dragão Brasil #206 (pág. 69) | 2 |  |  |  |
+| Soldado do Exército do Reinado | 1 | T20 - Encartes (pág. 3) | 1 |  |  |  |
 | Soldado Mecânico | 3 | T20 - Ameaças de Arton (pág. 133) | 1 | sim | T20 - Guerra Artoniana (pág. 243); Dragão Brasil #189 (pág. 45) |  |
 | Soldado Mercenário | 1 | Dragão Brasil #157 (pág. 80) | 4 |  |  |  |
 | Soldado Minotauro | 1/3 | Dragão Brasil #178 (pág. 59) | 4 |  |  |  |

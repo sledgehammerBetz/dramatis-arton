@@ -33,7 +33,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 12,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Sargento da Guarda",
@@ -58,7 +59,8 @@
       {
         "nome": "Autoridade Local",
         "acao": null,
-        "texto": "Em Yuvalin, o Sargento fornece +2 em testes de perícia e rolagens de dano para aliados em alcance curto."
+        "texto": "Em Yuvalin, o Sargento fornece +2 em testes de perícia e rolagens de dano para aliados em alcance curto.",
+        "html": "<p>Em Yuvalin, o Sargento fornece +2 em testes de perícia e rolagens de dano para aliados em alcance curto.</p>"
       }
     ],
     "atributos": {
@@ -75,7 +77,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 12,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Estátua Animada",
@@ -100,7 +103,8 @@
       {
         "nome": "Golpe Atordoante",
         "acao": null,
-        "texto": "Uma criatura que sofra dano da pancada da estátua animada fica atordoada (Fort CD 16 evita). Uma criatura só pode ser atordoada por essa habilidade uma vez por cena."
+        "texto": "Uma criatura que sofra dano da pancada da estátua animada fica atordoada (Fort CD 16 evita). Uma criatura só pode ser atordoada por essa habilidade uma vez por cena.",
+        "html": "<p>Uma criatura que sofra dano da pancada da estátua animada fica atordoada (Fort CD 16 evita). Uma criatura só pode ser atordoada por essa habilidade uma vez por cena.</p>"
       }
     ],
     "atributos": {
@@ -117,7 +121,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 27,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Zelin Alexevich",
@@ -142,12 +147,14 @@
       {
         "nome": "Ímpeto",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, Zelin aumenta seu deslocamento em +6m até o fim do turno. Recarga (reduzir uma criatura a 0 PV)."
+        "texto": "Uma vez por rodada, Zelin aumenta seu deslocamento em +6m até o fim do turno. Recarga (reduzir uma criatura a 0 PV).",
+        "html": "<p>Uma vez por rodada, Zelin aumenta seu deslocamento em +6m até o fim do turno. <em>Recarga (reduzir uma criatura a 0 PV)</em>.</p>"
       },
       {
         "nome": "Marca da Presa",
         "acao": "Movimento",
-        "texto": "Zelin analisa uma criatura em alcance curto. Até o fim da cena, ele recebe +1d8 nas rolagens de dano contra essa criatura. Se a criatura for um humanoide não humano, esse bônus aumenta para +2d8."
+        "texto": "Zelin analisa uma criatura em alcance curto. Até o fim da cena, ele recebe +1d8 nas rolagens de dano contra essa criatura. Se a criatura for um humanoide não humano, esse bônus aumenta para +2d8.",
+        "html": "<p>Zelin analisa uma criatura em alcance curto. Até o fim da cena, ele recebe +1d8 nas rolagens de dano contra essa criatura. Se a criatura for um humanoide não humano, esse bônus aumenta para +2d8.</p>"
       }
     ],
     "atributos": {
@@ -164,7 +171,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 27,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Milla Hofforva",
@@ -189,17 +197,20 @@
       {
         "nome": "Arcano de Batalha",
         "acao": null,
-        "texto": "Milla soma sua Inteligência nas rolagens de dano com magias e com seu raio arcano (já contabilizado)."
+        "texto": "Milla soma sua Inteligência nas rolagens de dano com magias e com seu raio arcano (já contabilizado).",
+        "html": "<p>Milla soma sua Inteligência nas rolagens de dano com magias e com seu raio arcano (já contabilizado).</p>"
       },
       {
         "nome": "Raio Arcano",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance curto sofre 2d6+4 pontos de dano de essência (Ref CD 16 reduz à metade."
+        "texto": "Uma criatura em alcance curto sofre 2d6+4 pontos de dano de essência (Ref CD 16 reduz à metade.",
+        "html": "<p>Uma criatura em alcance curto sofre 2d6+4 pontos de dano de essência (Ref CD 16 reduz à metade.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Milla lança magias como uma maga de 5º nível (CD 16). 1º — Armadura Arcana, Seta Infalível; 2º — Bola de Fogo, Dissipar Magia."
+        "texto": "Milla lança magias como uma maga de 5º nível (CD 16). 1º — Armadura Arcana, Seta Infalível; 2º — Bola de Fogo, Dissipar Magia.",
+        "html": "<p>Milla lança magias como uma maga de 5º nível (CD 16). <em>1º — Armadura Arcana, Seta Infalível; 2º — Bola de Fogo, Dissipar Magia</em>.</p>"
       }
     ],
     "atributos": {
@@ -216,7 +227,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 28,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Ruschel Vodorov",
@@ -241,12 +253,14 @@
       {
         "nome": "Mira Apurada",
         "acao": null,
-        "texto": "Quando usa a ação mirar, Ruschel recebe +2 em testes de ataque e na margem de ameaça com ataques à distância até o fim do turno."
+        "texto": "Quando usa a ação mirar, Ruschel recebe +2 em testes de ataque e na margem de ameaça com ataques à distância até o fim do turno.",
+        "html": "<p>Quando usa a ação mirar, Ruschel recebe +2 em testes de ataque e na margem de ameaça com ataques à distância até o fim do turno.</p>"
       },
       {
         "nome": "Recarga Rápida",
         "acao": "Movimento",
-        "texto": "Ruschel recarrega sua besta pesada."
+        "texto": "Ruschel recarrega sua besta pesada.",
+        "html": "<p>Ruschel recarrega sua besta pesada.</p>"
       }
     ],
     "atributos": {
@@ -263,7 +277,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 28,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Igor Raitter",
@@ -288,7 +303,8 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Igor lança magias como um clérigo de 5º nível (CD 18). 1º — Arma Espiritual, Curar Ferimentos, Escudo da Fé; 2º — Oração, Soco de Arsenal."
+        "texto": "Igor lança magias como um clérigo de 5º nível (CD 18). 1º — Arma Espiritual, Curar Ferimentos, Escudo da Fé; 2º — Oração, Soco de Arsenal.",
+        "html": "<p>Igor lança magias como um clérigo de 5º nível (CD 18). <em>1º — Arma Espiritual, Curar Ferimentos, Escudo da Fé; 2º — Oração, Soco de Arsenal</em>.</p>"
       }
     ],
     "atributos": {
@@ -305,7 +321,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 28,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Anão Capanga",
@@ -341,7 +358,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 45,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Anão Veterano",
@@ -377,7 +395,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 45,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Humano Mercenário",
@@ -402,7 +421,8 @@
       {
         "nome": "Golpe Covarde",
         "acao": null,
-        "texto": "Contra alvos flanqueados, o humano mercenário recebe +2 em testes de ataque corpo a corpo (para um total de +4) e causa +2d6 pontos de dano com esses ataques."
+        "texto": "Contra alvos flanqueados, o humano mercenário recebe +2 em testes de ataque corpo a corpo (para um total de +4) e causa +2d6 pontos de dano com esses ataques.",
+        "html": "<p>Contra alvos flanqueados, o humano mercenário recebe +2 em testes de ataque corpo a corpo (para um total de +4) e causa +2d6 pontos de dano com esses ataques.</p>"
       }
     ],
     "atributos": {
@@ -419,7 +439,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 45,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Zhura",
@@ -444,12 +465,14 @@
       {
         "nome": "Ferreira Elemental",
         "acao": "Movimento",
-        "texto": "Os ataques de Zhura causam +1d6 de dano de ácido, eletricidade, fogo ou frio, a sua escolha."
+        "texto": "Os ataques de Zhura causam +1d6 de dano de ácido, eletricidade, fogo ou frio, a sua escolha.",
+        "html": "<p>Os ataques de Zhura causam +1d6 de dano de ácido, eletricidade, fogo ou frio, a sua escolha.</p>"
       },
       {
         "nome": "Ordens",
         "acao": "Movimento",
-        "texto": "Zhura grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena."
+        "texto": "Zhura grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena.",
+        "html": "<p>Zhura grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena.</p>"
       }
     ],
     "atributos": {
@@ -462,11 +485,12 @@
     },
     "pericias": "",
     "equipamento": "Escudo pesado reforçado, machado de guerra cruel, meia armadura",
-    "tesouro": "Nenhum Troll Rubi Na fase final de seus experimentos, Tallaka começou a testar suas ideias em criaturas vivas, começando por trolls capturados na guerra. Essas criaturas possuem pedaços de aço-rubi incrustados no corpo, sendo mais resistentes e perigosas. Enlouquecidos pelos experimentos, os trolls rubi atacam qualquer ser vivo que se aproxime deles. O aspecto avermelhado dos trolls, causado pelo aço-rubi, pode fazer com que sejam confundidos com demônios da Tormenta",
+    "tesouro": "Nenhum",
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 46,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Humano Matador",
@@ -491,7 +515,8 @@
       {
         "nome": "Golpe Covarde",
         "acao": null,
-        "texto": "Contra alvos flanqueados, o humano mercenário recebe +2 em testes de ataque corpo a corpo (para um total de +4) e causa +3d6 pontos de dano com esses ataques."
+        "texto": "Contra alvos flanqueados, o humano mercenário recebe +2 em testes de ataque corpo a corpo (para um total de +4) e causa +3d6 pontos de dano com esses ataques.",
+        "html": "<p>Contra alvos flanqueados, o humano mercenário recebe +2 em testes de ataque corpo a corpo (para um total de +4) e causa +3d6 pontos de dano com esses ataques.</p>"
       }
     ],
     "atributos": {
@@ -508,7 +533,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 43,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Jaren",
@@ -533,7 +559,8 @@
       {
         "nome": "Bomba de Ácido",
         "acao": "Padrão",
-        "texto": "Jaren dispara um frasco de ácido em um ponto em alcance curto. Criaturas num raio de 3m sofrem 6d4+6 pontos de dano de ácido e ficam vulneráveis (Ref CD 23 reduz o dano à metade e evita a condição). Recarga (movimento)."
+        "texto": "Jaren dispara um frasco de ácido em um ponto em alcance curto. Criaturas num raio de 3m sofrem 6d4+6 pontos de dano de ácido e ficam vulneráveis (Ref CD 23 reduz o dano à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Jaren dispara um frasco de ácido em um ponto em alcance curto. Criaturas num raio de 3m sofrem 6d4+6 pontos de dano de ácido e ficam vulneráveis (Ref CD 23 reduz o dano à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -550,7 +577,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 44,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Guardião de Aço",
@@ -575,7 +603,8 @@
       {
         "nome": "Pancada Atordoante",
         "acao": null,
-        "texto": "Uma criatura atingida pela pancada do guardião de aço fica atordoada por uma rodada (Fort CD 17 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+        "texto": "Uma criatura atingida pela pancada do guardião de aço fica atordoada por uma rodada (Fort CD 17 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.",
+        "html": "<p>Uma criatura atingida pela pancada do guardião de aço fica atordoada por uma rodada (Fort CD 17 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.</p>"
       }
     ],
     "atributos": {
@@ -592,7 +621,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 44,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Guardião de Rubi",
@@ -617,12 +647,14 @@
       {
         "nome": "Pancada Rubi",
         "acao": null,
-        "texto": "As pancadas do guardião ignoram 10 pontos de redução de dano. Além disso, uma criatura atingida pela pancada do guardião de rubi fica sangrando (Fort CD 20 evita)."
+        "texto": "As pancadas do guardião ignoram 10 pontos de redução de dano. Além disso, uma criatura atingida pela pancada do guardião de rubi fica sangrando (Fort CD 20 evita).",
+        "html": "<p>As pancadas do guardião ignoram 10 pontos de redução de dano. Além disso, uma criatura atingida pela pancada do guardião de rubi fica sangrando (Fort CD 20 evita).</p>"
       },
       {
         "nome": "Sensores",
         "acao": "Movimento",
-        "texto": "O guardião lança Visão da Verdade com alcance de 9m e duração de uma rodada."
+        "texto": "O guardião lança Visão da Verdade com alcance de 9m e duração de uma rodada.",
+        "html": "<p>O guardião lança <em>Visão da Verdade</em> com alcance de 9m e duração de uma rodada.</p>"
       }
     ],
     "atributos": {
@@ -639,7 +671,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 44,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Troll Rubi",
@@ -664,22 +697,20 @@
       {
         "nome": "Dilacerar",
         "acao": null,
-        "texto": "Se o troll rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+10 pontos de dano."
-      },
-      {
-        "nome": "Pisando no Freio O Segredo das Minas",
-        "acao": null,
-        "texto": "é a aventura mais linear de Coração de Rubi. É uma “exploração de masmorras”, o tipo de aventura mais antigo de todos, e queríamos que os jogadores da primeira Jornada Heroica tivessem essa experiência clássica em pelo menos um ponto da campanha. Um grupo iniciante pode levar várias sessões de jogo explorando as diversas salas da câmara anã, especialmente se tiver que voltar várias vezes a Yuvalin para descansar. Porém, um grupo veterano pode terminar os andares mais rapidamente — talvez até mesmo um andar por sessão, o que faria com que subissem de nível ao fim de cada jogo! Se você achar isso demais, pode inserir cenas ou mesmo uma aventura para o grupo resolver entre os andares. Dentro da campanha, este é um ótimo momento para resolver tramas pessoais dos personagens. Os heróis já não são iniciantes a ponto de não conseguirem fazer muita coisa, mas ainda não são poderosos a ponto das questões de seus históricos terem se tornado irrelevants. Você pode inserir cenas novas sempre que o grupo voltar à Yuvalin, de confrontos com bandidos ou guardas corruptos a cenas de interpretação — afinal, a cidade não para apenas porque os heróis estão explorando o subterrâneo! Uma inspiração para isso são as missões da primeira aventura. Outra opção é adicionar mais um andar na câmara, com salas e desafios de sua criação. Por fim, se quiser inserir uma aventura inteira, o melhor momento é após o grupo terminar o segundo andar e antes de começar o terceiro. O desafio do segundo andar tem um certo limite de tempo — Jaren não ficaria esperando para sempre! Porém, todas as coisas que estão no terceiro andar em diante estão paradas, e continuarão assim até que alguém (no caso, o grupo de personagens) chegue para perturbá-las..."
+        "texto": "Se o troll rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+10 pontos de dano.",
+        "html": "<p>Se o troll rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+10 pontos de dano.</p>"
       },
       {
         "nome": "Garras Rubi",
         "acao": null,
-        "texto": "As garras do troll ignoram 10 pontos de redução de dano."
+        "texto": "As garras do troll ignoram 10 pontos de redução de dano.",
+        "html": "<p>As garras do troll ignoram 10 pontos de redução de dano.</p>"
       },
       {
         "nome": "Organismo Metálico",
         "acao": null,
-        "texto": "Uma vez por rodada, quando sofre dano de fogo, o troll recebe uma ação de movimento adicional em seu próximo turno."
+        "texto": "Uma vez por rodada, quando sofre dano de fogo, o troll recebe uma ação de movimento adicional em seu próximo turno.",
+        "html": "<p>Uma vez por rodada, quando sofre dano de fogo, o troll recebe uma ação de movimento adicional em seu próximo turno.</p>"
       }
     ],
     "atributos": {
@@ -696,7 +727,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 46,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Abominação Rubi",
@@ -721,22 +753,26 @@
       {
         "nome": "Dilacerar",
         "acao": null,
-        "texto": "Se a abominação rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+12 pontos de dano."
+        "texto": "Se a abominação rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+12 pontos de dano.",
+        "html": "<p>Se a abominação rubi acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+12 pontos de dano.</p>"
       },
       {
         "nome": "Mordida Esmagadora",
         "acao": null,
-        "texto": "Uma criatura atingida pela mordida da abominação fica atordoada por uma rodada (Fort CD 26 evita). Uma mesma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+        "texto": "Uma criatura atingida pela mordida da abominação fica atordoada por uma rodada (Fort CD 26 evita). Uma mesma criatura só pode ser atordoada por esta habilidade uma vez por cena.",
+        "html": "<p>Uma criatura atingida pela mordida da abominação fica atordoada por uma rodada (Fort CD 26 evita). Uma mesma criatura só pode ser atordoada por esta habilidade uma vez por cena.</p>"
       },
       {
         "nome": "Pancada Rubi",
         "acao": null,
-        "texto": "As pancadas da abominação ignoram 15 pontos de redução de dano. Além disso, uma criatura atingida pela pancada fica sangrando (Fort CD 26 evita)."
+        "texto": "As pancadas da abominação ignoram 15 pontos de redução de dano. Além disso, uma criatura atingida pela pancada fica sangrando (Fort CD 26 evita).",
+        "html": "<p>As pancadas da abominação ignoram 15 pontos de redução de dano. Além disso, uma criatura atingida pela pancada fica sangrando (Fort CD 26 evita).</p>"
       },
       {
         "nome": "Sensores",
         "acao": "Movimento",
-        "texto": "A abominação lança Visão da Verdade com alcance de 9m e duração de uma rodada."
+        "texto": "A abominação lança Visão da Verdade com alcance de 9m e duração de uma rodada.",
+        "html": "<p>A abominação lança <em>Visão da Verdade</em> com alcance de 9m e duração de uma rodada.</p>"
       }
     ],
     "atributos": {
@@ -753,7 +789,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 43,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Sihnion & Sillion",
@@ -778,7 +815,14 @@
       {
         "nome": "Prepare-se para a encrenca…",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando é atingido por um ataque, Sillion (ou Sihnion) pode fazer um teste de ataque (modificador +27). Se o resultado do seu teste for maior que o do oponente, ele evita o ataque. … em dobro (Reação) Uma vez por rodada, quando Sihnion (ou Sillion) acerta um ataque corpo a corpo, seu irmão pode fazer um ataque corpo contra o mesmo alvo."
+        "texto": "Uma vez por rodada, quando é atingido por um ataque, Sillion (ou Sihnion) pode fazer um teste de ataque (modificador +27). Se o resultado do seu teste for maior que o do oponente, ele evita o ataque.",
+        "html": "<p>Uma vez por rodada, quando é atingido por um ataque, Sillion (ou Sihnion) pode fazer um teste de ataque (modificador +27). Se o resultado do seu teste for maior que o do oponente, ele evita o ataque.</p>"
+      },
+      {
+        "nome": "… em dobro",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando Sihnion (ou Sillion) acerta um ataque corpo a corpo, seu irmão pode fazer um ataque corpo contra o mesmo alvo.",
+        "html": "<p>Uma vez por rodada, quando Sihnion (ou Sillion) acerta um ataque corpo a corpo, seu irmão pode fazer um ataque corpo contra o mesmo alvo.</p>"
       }
     ],
     "atributos": {
@@ -795,7 +839,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 62,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Siora",
@@ -820,7 +865,8 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Siora lança magias como uma maga de 9º nível (CD 25, limite de PM 10). 1º — Amedrontar; 2º — Crânio Voador de Vladislav; 3º — Manto de Sombras, Tentáculos de Trevas."
+        "texto": "Siora lança magias como uma maga de 9º nível (CD 25, limite de PM 10). 1º — Amedrontar; 2º — Crânio Voador de Vladislav; 3º — Manto de Sombras, Tentáculos de Trevas.",
+        "html": "<p>Siora lança magias como uma maga de 9º nível (CD 25, limite de PM 10). <em>1º — Amedrontar; 2º — Crânio Voador de Vladislav; 3º — Manto de Sombras, Tentáculos de Trevas</em>.</p>"
       }
     ],
     "atributos": {
@@ -837,7 +883,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 62,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Enxame de Papa-dim",
@@ -862,17 +909,26 @@
       {
         "nome": "Enxame",
         "acao": null,
-        "texto": "8d8+20 pontos de dano de perfuração."
+        "texto": "8d8+20 pontos de dano de perfuração.",
+        "html": "<p>8d8+20 pontos de dano de perfuração.</p>"
       },
       {
         "nome": "Ganância",
         "acao": null,
-        "texto": "Quando um personagem sofre dano do enxame de papa-dim, perde T$ 1 por ponto de dano. Se um personagem jogar moedas ou objetos no valor de T$ 100 ou mais no enxame, os papa-dim se concentram em devorar os objetos, ficando atordoados por uma rodada."
+        "texto": "Quando um personagem sofre dano do enxame de papa-dim, perde T$ 1 por ponto de dano. Se um personagem jogar moedas ou objetos no valor de T$ 100 ou mais no enxame, os papa-dim se concentram em devorar os objetos, ficando atordoados por uma rodada.",
+        "html": "<p>Quando um personagem sofre dano do enxame de papa-dim, perde T$ 1 por ponto de dano. Se um personagem jogar moedas ou objetos no valor de T$ 100 ou mais no enxame, os papa-dim se concentram em devorar os objetos, ficando atordoados por uma rodada.</p>"
       },
       {
         "nome": "Mordida Trituradora",
         "acao": null,
-        "texto": "Uma criatura que sofra dano do enxame fica atordoada por uma rodada e sangrando (Fort CD 24). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+        "texto": "Uma criatura que sofra dano do enxame fica atordoada por uma rodada e sangrando (Fort CD 24). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.",
+        "html": "<p>Uma criatura que sofra dano do enxame fica atordoada por uma rodada e sangrando (Fort CD 24). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.</p>"
+      },
+      {
+        "nome": "For 5 Des 1 Con 5 Int -2 Sab 0 Car 0",
+        "acao": null,
+        "texto": "",
+        "html": ""
       }
     ],
     "atributos": {
@@ -889,7 +945,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 61,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Assassino Putrefato",
@@ -914,17 +971,20 @@
       {
         "nome": "Emanação de Trevas",
         "acao": "Padrão",
-        "texto": "O assassino putrefato emana tentáculos de energia negativa que envolvem uma criatura viva em alcance médio; a vítima sofre 6d8+6 pontos de dano de trevas e fica fatigada (Fort CD 24 reduz o dano à metade e evita a condição)."
+        "texto": "O assassino putrefato emana tentáculos de energia negativa que envolvem uma criatura viva em alcance médio; a vítima sofre 6d8+6 pontos de dano de trevas e fica fatigada (Fort CD 24 reduz o dano à metade e evita a condição).",
+        "html": "<p>O assassino putrefato emana tentáculos de energia negativa que envolvem uma criatura viva em alcance médio; a vítima sofre 6d8+6 pontos de dano de trevas e fica fatigada (Fort CD 24 reduz o dano à metade e evita a condição).</p>"
       },
       {
         "nome": "Espada Púrpura",
         "acao": null,
-        "texto": "O sangramento causado pela arma do assassino é cumulativo. Cada espada púrpura funciona apenas com o assassino putrefato para o qual foi feita; caso a criatura morra, a espada se desfaz em poeira."
+        "texto": "O sangramento causado pela arma do assassino é cumulativo. Cada espada púrpura funciona apenas com o assassino putrefato para o qual foi feita; caso a criatura morra, a espada se desfaz em poeira.",
+        "html": "<p>O sangramento causado pela arma do assassino é cumulativo. Cada espada púrpura funciona apenas com o assassino putrefato para o qual foi feita; caso a criatura morra, a espada se desfaz em poeira.</p>"
       },
       {
         "nome": "Vulto Mortal",
         "acao": "Movimento",
-        "texto": "O assassino se cobre em sombras até o fim da cena. Ele recebe camuflagem leve, +10 em Furtividade e pode fintar como ação de movimento."
+        "texto": "O assassino se cobre em sombras até o fim da cena. Ele recebe camuflagem leve, +10 em Furtividade e pode fintar como ação de movimento.",
+        "html": "<p>O assassino se cobre em sombras até o fim da cena. Ele recebe camuflagem leve, +10 em Furtividade e pode fintar como ação de movimento.</p>"
       }
     ],
     "atributos": {
@@ -941,7 +1001,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 60,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Rà",
@@ -966,17 +1027,20 @@
       {
         "nome": "Distração",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando é atingida por um ataque, Rà pode fazer um teste de Atuação. Se o resultado do teste for maior que o ataque do oponente, ela evita o ataque."
+        "texto": "Uma vez por rodada, quando é atingida por um ataque, Rà pode fazer um teste de Atuação. Se o resultado do teste for maior que o ataque do oponente, ela evita o ataque.",
+        "html": "<p>Uma vez por rodada, quando é atingida por um ataque, Rà pode fazer um teste de Atuação. Se o resultado do teste for maior que o ataque do oponente, ela evita o ataque.</p>"
       },
       {
         "nome": "Espetáculo Mortal",
         "acao": "Livre, 1 PM",
-        "texto": "Quando usa a ação agredir ou lança uma magia com execução de uma ação padrão, Rà faz um ataque adicional com seu florete."
+        "texto": "Quando usa a ação agredir ou lança uma magia com execução de uma ação padrão, Rà faz um ataque adicional com seu florete.",
+        "html": "<p>Quando usa a ação agredir ou lança uma magia com execução de uma ação padrão, Rà faz um ataque adicional com seu florete.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Rà lança magias como uma barda de 12º nível (CD 30). 1º — Amedrontar, Criar Ilusão, Disfarce Ilusório, Imagem Espelhada, Leque Cromático; 2º — Bola de Fogo, Toque Vampírico, Velocidade."
+        "texto": "Rà lança magias como uma barda de 12º nível (CD 30). 1º — Amedrontar, Criar Ilusão, Disfarce Ilusório, Imagem Espelhada, Leque Cromático; 2º — Bola de Fogo, Toque Vampírico, Velocidade.",
+        "html": "<p>Rà lança magias como uma barda de 12º nível (CD 30). <em>1º — Amedrontar, Criar Ilusão, Disfarce Ilusório, Imagem Espelhada, Leque Cromático; 2º — Bola de Fogo, Toque Vampírico, Velocidade</em>.</p>"
       }
     ],
     "atributos": {
@@ -993,7 +1057,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 62,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Kaminari & Raijin",
@@ -1016,14 +1081,10 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Bandos",
-        "acao": null,
-        "texto": "Um bando é uma criatura formada por um grupo de indivíduos. Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas tem vulnerabilidade a dano de área. Um personagem com o poder Trespassar que acerte o bando pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno). Criaturas com essa habilidade possuem o ícone em sua linha de tipo."
-      },
-      {
         "nome": "Espadachim da Tempestade",
         "acao": "Completa",
-        "texto": "O suraggel percorre até o dobro de seu deslocamento voando, e faz até três ataques contra criaturas diferentes em seu caminho."
+        "texto": "O suraggel percorre até o dobro de seu deslocamento voando, e faz até três ataques contra criaturas diferentes em seu caminho.",
+        "html": "<p>O suraggel percorre até o dobro de seu deslocamento voando, e faz até três ataques contra criaturas diferentes em seu caminho.</p>"
       }
     ],
     "atributos": {
@@ -1040,7 +1101,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 82,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Turba de Zumbis do Pântano",
@@ -1059,18 +1121,20 @@
     "pvTexto": "280",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "[bando] Pancada +26 (4d6+36).",
+    "corpoACorpo": "[Bando] Pancada +26 (4d6+36).",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Inchaço da Turba",
         "acao": null,
-        "texto": "Quando a turba de zumbis do pântano sofre 20 ou mais pontos de dano de um só ataque, o corpo inchado de um zumbi explode em pústula necromântica. Todas as criaturas vivas adjacentes sofrem 10d6 de pontos de dano de trevas e ficam enjoadas até o final de seu próximo turno (Fort CD 19 reduz o dano à metade e evita o enjoo)."
+        "texto": "Quando a turba de zumbis do pântano sofre 20 ou mais pontos de dano de um só ataque, o corpo inchado de um zumbi explode em pústula necromântica. Todas as criaturas vivas adjacentes sofrem 10d6 de pontos de dano de trevas e ficam enjoadas até o final de seu próximo turno (Fort CD 19 reduz o dano à metade e evita o enjoo).",
+        "html": "<p>Quando a turba de zumbis do pântano sofre 20 ou mais pontos de dano de um só ataque, o corpo inchado de um zumbi explode em pústula necromântica. Todas as criaturas vivas adjacentes sofrem 10d6 de pontos de dano de trevas e ficam enjoadas até o final de seu próximo turno (Fort CD 19 reduz o dano à metade e evita o enjoo).</p>"
       },
       {
         "nome": "Vômito Corrosivo",
         "acao": "Movimento",
-        "texto": "Todas as criaturas vivas em alcance curto sofrem 8d6+20 pontos de dano de ácido (Ref CD 19 reduz à metade)."
+        "texto": "Todas as criaturas vivas em alcance curto sofrem 8d6+20 pontos de dano de ácido (Ref CD 19 reduz à metade).",
+        "html": "<p>Todas as criaturas vivas em alcance curto sofrem 8d6+20 pontos de dano de ácido (Ref CD 19 reduz à metade).</p>"
       }
     ],
     "atributos": {
@@ -1087,7 +1151,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 84,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Pudim Alvinegro",
@@ -1105,24 +1170,27 @@
     "pv": 650,
     "pvTexto": "650",
     "pm": 0,
-    "deslocamento": "9m (6q), escalar 9m (6q), natação 9m (6q).",
+    "deslocamento": "9m (6q), escalar 9m (6q), natação 9m (6q)",
     "corpoACorpo": "Pancada +37 (4d8+10 mais 4d8 ácido) e protuberâncias ósseas +37 (4d12+26 perfuração mais 4d8 ácido).",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Pancada (teste +39)."
+        "texto": "Pancada (teste +39).",
+        "html": "<p>Pancada (teste +39).</p>"
       },
       {
         "nome": "Corpo Ácido",
         "acao": null,
-        "texto": "Um personagem que acerte um ataque desarmado ou com uma arma natural contra o pudim alvinegro, ou que inicie seu turno agarrado a ele, sofre 6d6 pontos de dano de ácido. Uma arma de metal ou madeira não mágica que acerte o monstro é destruída (Ref CD 30 evita)."
+        "texto": "Um personagem que acerte um ataque desarmado ou com uma arma natural contra o pudim alvinegro, ou que inicie seu turno agarrado a ele, sofre 6d6 pontos de dano de ácido. Uma arma de metal ou madeira não mágica que acerte o monstro é destruída (Ref CD 30 evita).",
+        "html": "<p>Um personagem que acerte um ataque desarmado ou com uma arma natural contra o pudim alvinegro, ou que inicie seu turno agarrado a ele, sofre 6d6 pontos de dano de ácido. Uma arma de metal ou madeira não mágica que acerte o monstro é destruída (Ref CD 30 evita).</p>"
       },
       {
         "nome": "Cuspe Ácido",
         "acao": "Movimento",
-        "texto": "O pudim arremessa uma bola de muco em uma criatura em alcance médio. A criatura sofre 10d12 pontos de dano de ácido e fica vulnerável (Ref CD 30 reduz o dano à metade e evita a condição). Recarga (movimento)."
+        "texto": "O pudim arremessa uma bola de muco em uma criatura em alcance médio. A criatura sofre 10d12 pontos de dano de ácido e fica vulnerável (Ref CD 30 reduz o dano à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>O pudim arremessa uma bola de muco em uma criatura em alcance médio. A criatura sofre 10d12 pontos de dano de ácido e fica vulnerável (Ref CD 30 reduz o dano à metade e evita a condição). Recarga (movimento).</p>"
       }
     ],
     "atributos": {
@@ -1139,7 +1207,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 83,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Aaron Sauer",
@@ -1164,22 +1233,26 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+8d6."
+        "texto": "+8d6.",
+        "html": "<p>+8d6.</p>"
       },
       {
         "nome": "Espião de Elite",
         "acao": null,
-        "texto": "Aaron pode fazer uma ação de movimento extra por turno e, uma vez por rodada quando sofre dano, pode reduzir esse dano à metade."
+        "texto": "Aaron pode fazer uma ação de movimento extra por turno e, uma vez por rodada quando sofre dano, pode reduzir esse dano à metade.",
+        "html": "<p>Aaron pode fazer uma ação de movimento extra por turno e, uma vez por rodada quando sofre dano, pode reduzir esse dano à metade.</p>"
       },
       {
         "nome": "Ódio Puro",
         "acao": null,
-        "texto": "Aaron recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."
+        "texto": "Aaron recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos.",
+        "html": "<p>Aaron recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos.</p>"
       },
       {
         "nome": "Saque Rápido",
         "acao": null,
-        "texto": "Aaron pode sacar itens como uma ação livre e recarregar sua pistola como uma ação de movimento."
+        "texto": "Aaron pode sacar itens como uma ação livre e recarregar sua pistola como uma ação de movimento.",
+        "html": "<p>Aaron pode sacar itens como uma ação livre e recarregar sua pistola como uma ação de movimento.</p>"
       }
     ],
     "atributos": {
@@ -1196,7 +1269,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 80,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Capitã Alurra",
@@ -1221,22 +1295,26 @@
       {
         "nome": "Andar na Prancha",
         "acao": "Padrão",
-        "texto": "Quando faz um acerto crítico com uma pistola, Alurra empurra o alvo 6m na direção oposta."
+        "texto": "Quando faz um acerto crítico com uma pistola, Alurra empurra o alvo 6m na direção oposta.",
+        "html": "<p>Quando faz um acerto crítico com uma pistola, Alurra empurra o alvo 6m na direção oposta.</p>"
       },
       {
         "nome": "Movam-se, Sacripantas!",
         "acao": "Movimento",
-        "texto": "Alurra grita ordens para seus subalternos. Seus aliados em alcance médio recebem +4 em testes de perícia e rolagens de dano até o fim da cena."
+        "texto": "Alurra grita ordens para seus subalternos. Seus aliados em alcance médio recebem +4 em testes de perícia e rolagens de dano até o fim da cena.",
+        "html": "<p>Alurra grita ordens para seus subalternos. Seus aliados em alcance médio recebem +4 em testes de perícia e rolagens de dano até o fim da cena.</p>"
       },
       {
         "nome": "Pernas do Mar",
         "acao": null,
-        "texto": "Quando está se equilibrando ou escalando, Alurra não fica desprevenida e seu deslocamento não é reduzido à metade."
+        "texto": "Quando está se equilibrando ou escalando, Alurra não fica desprevenida e seu deslocamento não é reduzido à metade.",
+        "html": "<p>Quando está se equilibrando ou escalando, Alurra não fica desprevenida e seu deslocamento não é reduzido à metade.</p>"
       },
       {
         "nome": "Pistoleira dos Céus",
         "acao": null,
-        "texto": "Os ataques de pistola de Alurra têm alcance médio e não sofrem penalidade contra oponentes envolvidos em combate corpo a corpo. Além disso, ela consegue recarregar as duas pistolas com uma única ação de movimento."
+        "texto": "Os ataques de pistola de Alurra têm alcance médio e não sofrem penalidade contra oponentes envolvidos em combate corpo a corpo. Além disso, ela consegue recarregar as duas pistolas com uma única ação de movimento.",
+        "html": "<p>Os ataques de pistola de Alurra têm alcance médio e não sofrem penalidade contra oponentes envolvidos em combate corpo a corpo. Além disso, ela consegue recarregar as duas pistolas com uma única ação de movimento.</p>"
       }
     ],
     "atributos": {
@@ -1253,7 +1331,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 81,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Goblin",
@@ -1278,7 +1357,8 @@
       {
         "nome": "Soldado de Lenórienn",
         "acao": null,
-        "texto": "Quando faz um ataque, Goblin rola dois dados e usa o melhor resultado."
+        "texto": "Quando faz um ataque, Goblin rola dois dados e usa o melhor resultado.",
+        "html": "<p>Quando faz um ataque, Goblin rola dois dados e usa o melhor resultado.</p>"
       }
     ],
     "atributos": {
@@ -1295,7 +1375,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 82,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Bando Pirata",
@@ -1314,13 +1395,14 @@
     "pvTexto": "56",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "[bando] Cimitarra x2 +24 (2d6+16, 18).",
+    "corpoACorpo": "[Bando] Cimitarra x2 +24 (2d6+16, 18).",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Pernas do Mar",
         "acao": null,
-        "texto": "Quando está se equilibrando ou escalando, o bando pirata não fica desprevenido e seu deslocamento não é reduzido à metade."
+        "texto": "Quando está se equilibrando ou escalando, o bando pirata não fica desprevenido e seu deslocamento não é reduzido à metade.",
+        "html": "<p>Quando está se equilibrando ou escalando, o bando pirata não fica desprevenido e seu deslocamento não é reduzido à metade.</p>"
       }
     ],
     "atributos": {
@@ -1337,7 +1419,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 80,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Thalliathos",
@@ -1362,17 +1445,20 @@
       {
         "nome": "Herdeiro de Sckhar",
         "acao": null,
-        "texto": "Thalliathos pode lançar duas magias com uma ação padrão, desde que cada uma tenha tempo de execução de uma ação padrão ou menos. Além disso, cada dado de dano de suas magias aumenta em dois passos."
+        "texto": "Thalliathos pode lançar duas magias com uma ação padrão, desde que cada uma tenha tempo de execução de uma ação padrão ou menos. Além disso, cada dado de dano de suas magias aumenta em dois passos.",
+        "html": "<p>Thalliathos pode lançar duas magias com uma ação padrão, desde que cada uma tenha tempo de execução de uma ação padrão ou menos. Além disso, cada dado de dano de suas magias aumenta em dois passos.</p>"
       },
       {
         "nome": "Transformação em Dragão",
         "acao": "Reação",
-        "texto": "Quando é reduzido a 0 PV, Thalliathos se transforma em um dragão adulto (Tormenta20, p. 311), com PV e PM restaurados."
+        "texto": "Quando é reduzido a 0 PV, Thalliathos se transforma em um dragão adulto (Tormenta20, p. 311), com PV e PM restaurados.",
+        "html": "<p>Quando é reduzido a 0 PV, Thalliathos se transforma em um dragão adulto (Tormenta20, p. 311), com PV e PM restaurados.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Thalliathos lança magias como um conjurador arcano de 15º nível (CD 40). 1º — Amedrontar, Armadura Arcana, Enfeitiçar; 2º — Bola de Fogo, Campo de Força; 3º — Vidência; 4º — Mão Poderosa de Talude, Talho Invisível de Edauros."
+        "texto": "Thalliathos lança magias como um conjurador arcano de 15º nível (CD 40). 1º — Amedrontar, Armadura Arcana, Enfeitiçar; 2º — Bola de Fogo, Campo de Força; 3º — Vidência; 4º — Mão Poderosa de Talude, Talho Invisível de Edauros.",
+        "html": "<p>Thalliathos lança magias como um conjurador arcano de 15º nível (CD 40). <em>1º — Amedrontar, Armadura Arcana, Enfeitiçar; 2º — Bola de Fogo, Campo de Força; 3º — Vidência; 4º — Mão Poderosa de Talude, Talho Invisível de Edauros</em>.</p>"
       }
     ],
     "atributos": {
@@ -1383,13 +1469,14 @@
       "sab": -1,
       "car": 4
     },
-    "pericias": "",
+    "pericias": "Conhecimento +18, Intimidação +15, Misticismo +20, Nobreza +20",
     "equipamento": "",
-    "tesouro": "",
+    "tesouro": "Padrão",
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 83,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Bhalorg",
@@ -1414,17 +1501,20 @@
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, 4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Bhalorg muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Bhalorg muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Bhalorg muda a execução dela para livre.</p>"
       },
       {
         "nome": "Trespassar",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando Bhalorg faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode fazer um ataque adicional contra outra criatura dentro do seu alcance."
+        "texto": "Uma vez por rodada, quando Bhalorg faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode fazer um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando Bhalorg faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode fazer um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Bhalrog lança magias como um druida de Megalokk de 14º nível (CD 38, limite de PM 21). 1º — Curar Ferimentos, Despedaçar; 2º — Dissipar Magia, Tempestade Divina; 3º — Erupção Glacial; 4º — Conjurar Elemental (somente água), Raio Polar."
+        "texto": "Bhalrog lança magias como um druida de Megalokk de 14º nível (CD 38, limite de PM 21). 1º — Curar Ferimentos, Despedaçar; 2º — Dissipar Magia, Tempestade Divina; 3º — Erupção Glacial; 4º — Conjurar Elemental (somente água), Raio Polar.",
+        "html": "<p>Bhalrog lança magias como um druida de Megalokk de 14º nível (CD 38, limite de PM 21). <em>1º — Curar Ferimentos, Despedaçar; 2º — Dissipar Magia, Tempestade Divina; 3º — Erupção Glacial; 4º — Conjurar Elemental</em> (somente água)<em>, Raio Polar</em>.</p>"
       }
     ],
     "atributos": {
@@ -1441,7 +1531,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 81,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Hidra Helicoide",
@@ -1466,22 +1557,26 @@
       {
         "nome": "Canhões Elétricos",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, a Hidra Helicoide pode disparar dois relâmpagos. Cada um causa 12d6 pontos de dano de eletricidade numa linha com alcance longo (Ref CD 38 reduz à metade)."
+        "texto": "Uma vez por rodada, a Hidra Helicoide pode disparar dois relâmpagos. Cada um causa 12d6 pontos de dano de eletricidade numa linha com alcance longo (Ref CD 38 reduz à metade).",
+        "html": "<p>Uma vez por rodada, a Hidra Helicoide pode disparar dois relâmpagos. Cada um causa 12d6 pontos de dano de eletricidade numa linha com alcance longo (Ref CD 38 reduz à metade).</p>"
       },
       {
         "nome": "Hélices Hipnóticas",
         "acao": null,
-        "texto": "Uma vez por rodada, quando a Hidra acerta um ataque corpo a corpo, todas as criaturas que sejam capazes de vê-la ficam fascinadas (Von CD 38 evita)."
+        "texto": "Uma vez por rodada, quando a Hidra acerta um ataque corpo a corpo, todas as criaturas que sejam capazes de vê-la ficam fascinadas (Von CD 38 evita).",
+        "html": "<p>Uma vez por rodada, quando a Hidra acerta um ataque corpo a corpo, todas as criaturas que sejam capazes de vê-la ficam fascinadas (Von CD 38 evita).</p>"
       },
       {
         "nome": "Invisibilidade Noturna",
         "acao": null,
-        "texto": "Durante a noite, a Hidra recebe camuflagem total e +20 em Furtividade."
+        "texto": "Durante a noite, a Hidra recebe camuflagem total e +20 em Furtividade.",
+        "html": "<p>Durante a noite, a Hidra recebe camuflagem total e +20 em Furtividade.</p>"
       },
       {
         "nome": "Mil Hélices",
         "acao": null,
-        "texto": "O ataque de hélices da Hidra atinge todas as criaturas ao seu redor. Ela faz uma única jogada de ataque e compara o resultado com a Defesa de cada criatura adjacente."
+        "texto": "O ataque de hélices da Hidra atinge todas as criaturas ao seu redor. Ela faz uma única jogada de ataque e compara o resultado com a Defesa de cada criatura adjacente.",
+        "html": "<p>O ataque de hélices da Hidra atinge todas as criaturas ao seu redor. Ela faz uma única jogada de ataque e compara o resultado com a Defesa de cada criatura adjacente.</p>"
       }
     ],
     "atributos": {
@@ -1498,7 +1593,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 104,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Diligência Dracocérbera",
@@ -1523,27 +1619,32 @@
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Uma criatura que comece seu turno em alcance longo da Diligência Dracocérbera fica abalada até o fim da cena (Von CD 38 evita e a criatura não pode mais ser abalada por esta habilidade até o fim da cena)."
+        "texto": "Uma criatura que comece seu turno em alcance longo da Diligência Dracocérbera fica abalada até o fim da cena (Von CD 38 evita e a criatura não pode mais ser abalada por esta habilidade até o fim da cena).",
+        "html": "<p>Uma criatura que comece seu turno em alcance longo da Diligência Dracocérbera fica abalada até o fim da cena (Von CD 38 evita e a criatura não pode mais ser abalada por esta habilidade até o fim da cena).</p>"
       },
       {
         "nome": "Canhões",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, a Diligência dispara seus canhões em uma criatura em alcance longo. O alvo sofre 6d6 pontos de dano de impacto (Ref CD 38 reduz à metade) e criaturas adjacentes a ele sofrem metade desse dano (Ref CD 38 evita)."
+        "texto": "Uma vez por rodada, a Diligência dispara seus canhões em uma criatura em alcance longo. O alvo sofre 6d6 pontos de dano de impacto (Ref CD 38 reduz à metade) e criaturas adjacentes a ele sofrem metade desse dano (Ref CD 38 evita).",
+        "html": "<p>Uma vez por rodada, a Diligência dispara seus canhões em uma criatura em alcance longo. O alvo sofre 6d6 pontos de dano de impacto (Ref CD 38 reduz à metade) e criaturas adjacentes a ele sofrem metade desse dano (Ref CD 38 evita).</p>"
       },
       {
         "nome": "Escudo Humanoide",
         "acao": null,
-        "texto": "A blindagem da Diligência ostenta 10d10 não humanos acorrentados e expostos a ataques externos (role no início da cena). Sempre que ela sofre mais de 20 pontos de dano letal, 1d10 reféns morrem. Dano não letal não mata reféns."
+        "texto": "A blindagem da Diligência ostenta 10d10 não humanos acorrentados e expostos a ataques externos (role no início da cena). Sempre que ela sofre mais de 20 pontos de dano letal, 1d10 reféns morrem. Dano não letal não mata reféns.",
+        "html": "<p>A blindagem da Diligência ostenta 10d10 não humanos acorrentados e expostos a ataques externos (role no início da cena). Sempre que ela sofre mais de 20 pontos de dano letal, 1d10 reféns morrem. Dano não letal não mata reféns.</p>"
       },
       {
         "nome": "Invisibilidade Noturna",
         "acao": null,
-        "texto": "Durante a noite, a Diligência recebe camuflagem total e +20 em Furtividade."
+        "texto": "Durante a noite, a Diligência recebe camuflagem total e +20 em Furtividade.",
+        "html": "<p>Durante a noite, a Diligência recebe camuflagem total e +20 em Furtividade.</p>"
       },
       {
         "nome": "Sopro Triplo",
         "acao": "Completa",
-        "texto": "Todas as criaturas em um cone de 24m sofrem 18d12 pontos de dano de trevas e ficam enjoadas por 1d4 rodadas (Ref CD 38 reduz o dano à metade e evita a condição). Recarga (padrão)."
+        "texto": "Todas as criaturas em um cone de 24m sofrem 18d12 pontos de dano de trevas e ficam enjoadas por 1d4 rodadas (Ref CD 38 reduz o dano à metade e evita a condição). Recarga (padrão).",
+        "html": "<p>Todas as criaturas em um cone de 24m sofrem 18d12 pontos de dano de trevas e ficam enjoadas por 1d4 rodadas (Ref CD 38 reduz o dano à metade e evita a condição). <em>Recarga (padrão</em>).</p>"
       }
     ],
     "atributos": {
@@ -1560,7 +1661,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 103,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Corvo de Krauser",
@@ -1585,32 +1687,38 @@
       {
         "nome": "Brilhantismo Bélico",
         "acao": null,
-        "texto": "Quando faz um ataque, o Corvo de Krauser rola dois dados e usa o melhor resultado."
+        "texto": "Quando faz um ataque, o Corvo de Krauser rola dois dados e usa o melhor resultado.",
+        "html": "<p>Quando faz um ataque, o Corvo de Krauser rola dois dados e usa o melhor resultado.</p>"
       },
       {
         "nome": "Goblins Consertadores",
         "acao": null,
-        "texto": "Goblins engenhoqueiros rastejam por dentro da aeronave, o que fornece ao Corvo cura acelerada 20. Por estarem dentro da estrutura, eles são imunes a dano, mas ainda podem ser afetados por efeitos mentais. Eles têm Vontade +4 (mas recebem a resistência a magia da aeronave) e, se forem afetados por qualquer condição, a cura acelerada deixa de funcionar."
+        "texto": "Goblins engenhoqueiros rastejam por dentro da aeronave, o que fornece ao Corvo cura acelerada 20. Por estarem dentro da estrutura, eles são imunes a dano, mas ainda podem ser afetados por efeitos mentais. Eles têm Vontade +4 (mas recebem a resistência a magia da aeronave) e, se forem afetados por qualquer condição, a cura acelerada deixa de funcionar.",
+        "html": "<p>Goblins engenhoqueiros rastejam por dentro da aeronave, o que fornece ao Corvo cura acelerada 20. Por estarem dentro da estrutura, eles são imunes a dano, mas ainda podem ser afetados por efeitos mentais. Eles têm Vontade +4 (mas recebem a resistência a magia da aeronave) e, se forem afetados por qualquer condição, a cura acelerada deixa de funcionar.</p>"
       },
       {
         "nome": "Invisibilidade Noturna",
         "acao": null,
-        "texto": "Durante a noite, o Corvo recebe camuflagem total e +20 em Furtividade."
+        "texto": "Durante a noite, o Corvo recebe camuflagem total e +20 em Furtividade.",
+        "html": "<p>Durante a noite, o Corvo recebe camuflagem total e +20 em Furtividade.</p>"
       },
       {
         "nome": "Ordem Inquestionável",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, o Corvo gera um efeito igual ao da magia Comando (CD 40). Esta não é uma habilidade mágica, e provém da autoridade militar do capitão da aeronave."
+        "texto": "Uma vez por rodada, o Corvo gera um efeito igual ao da magia Comando (CD 40). Esta não é uma habilidade mágica, e provém da autoridade militar do capitão da aeronave.",
+        "html": "<p>Uma vez por rodada, o Corvo gera um efeito igual ao da magia Comando (CD 40). Esta não é uma habilidade mágica, e provém da autoridade militar do capitão da aeronave.</p>"
       },
       {
         "nome": "Saraivada",
         "acao": "Completa",
-        "texto": "O Corvo dispara todos os seus canhões. Todas as criaturas em alcance médio sofrem 16d12 pontos de dano de impacto (Ref CD 40 reduz à metade). Recarga (padrão)."
+        "texto": "O Corvo dispara todos os seus canhões. Todas as criaturas em alcance médio sofrem 16d12 pontos de dano de impacto (Ref CD 40 reduz à metade). Recarga (padrão).",
+        "html": "<p>O Corvo dispara todos os seus canhões. Todas as criaturas em alcance médio sofrem 16d12 pontos de dano de impacto (Ref CD 40 reduz à metade). <em>Recarga (padrão)</em>.</p>"
       },
       {
         "nome": "Tiro Livre",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, o Corvo faz dois ataques de canhão."
+        "texto": "Uma vez por rodada, o Corvo faz dois ataques de canhão.",
+        "html": "<p>Uma vez por rodada, o Corvo faz dois ataques de canhão.</p>"
       }
     ],
     "atributos": {
@@ -1627,7 +1735,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 102,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Bateria de Artilharia",
@@ -1652,12 +1761,14 @@
       {
         "nome": "Explosivo",
         "acao": null,
-        "texto": "Quando é reduzida a 0 PV ou menos, a bateria de artilharia começa a tremer e expelir fumaça. No início de seu próximo turno, ela explode, causando 12d6 pontos de dano de fogo em todas as criaturas em alcance curto (Ref CD 30 reduz à metade)."
+        "texto": "Quando é reduzida a 0 PV ou menos, a bateria de artilharia começa a tremer e expelir fumaça. No início de seu próximo turno, ela explode, causando 12d6 pontos de dano de fogo em todas as criaturas em alcance curto (Ref CD 30 reduz à metade).",
+        "html": "<p>Quando é reduzida a 0 PV ou menos, a bateria de artilharia começa a tremer e expelir fumaça. No início de seu próximo turno, ela explode, causando 12d6 pontos de dano de fogo em todas as criaturas em alcance curto (Ref CD 30 reduz à metade).</p>"
       },
       {
         "nome": "Sistema de Mira",
         "acao": null,
-        "texto": "A bateria não sofre a penalidade de –5 no teste de ataque à distância contra oponentes envolvidos em combate corpo a corpo e, quando faz a ação mirar, ignora chance de falha por camuflagem."
+        "texto": "A bateria não sofre a penalidade de –5 no teste de ataque à distância contra oponentes envolvidos em combate corpo a corpo e, quando faz a ação mirar, ignora chance de falha por camuflagem.",
+        "html": "<p>A bateria não sofre a penalidade de –5 no teste de ataque à distância contra oponentes envolvidos em combate corpo a corpo e, quando faz a ação mirar, ignora chance de falha por camuflagem.</p>"
       }
     ],
     "atributos": {
@@ -1674,7 +1785,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 101,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Manada de Ber-baram",
@@ -1693,23 +1805,26 @@
     "pvTexto": "1600",
     "pm": 0,
     "deslocamento": "15m (10q)",
-    "corpoACorpo": "[bando] Marrada +36 (4d10+24 mais 6d6 fogo).",
+    "corpoACorpo": "[Bando] Marrada +36 (4d10+24 mais 6d6 fogo).",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Baforada Flamejante",
         "acao": "Movimento",
-        "texto": "A manada de ber’baram sopra fogo num cone de 9m. Criaturas na área sofrem 14d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas). Recarga (movimento)."
+        "texto": "A manada de ber’baram sopra fogo num cone de 9m. Criaturas na área sofrem 14d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas). Recarga (movimento).",
+        "html": "<p>A manada de ber’baram sopra fogo num cone de 9m. Criaturas na área sofrem 14d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Marrada Explosiva",
         "acao": "Livre",
-        "texto": "Quando acerta um ataque de marrada em investida, a manada causa uma explosão de chamas em um raio de 6m ao redor do alvo da marrada. As criaturas na área sofrem 12d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas). Recarga (movimento)."
+        "texto": "Quando acerta um ataque de marrada em investida, a manada causa uma explosão de chamas em um raio de 6m ao redor do alvo da marrada. As criaturas na área sofrem 12d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas). Recarga (movimento).",
+        "html": "<p>Quando acerta um ataque de marrada em investida, a manada causa uma explosão de chamas em um raio de 6m ao redor do alvo da marrada. As criaturas na área sofrem 12d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Sangue de Lava",
         "acao": null,
-        "texto": "Quando a manada sofre dano de corte ou perfuração, criaturas adjacentes a ela sofrem 8d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas)."
+        "texto": "Quando a manada sofre dano de corte ou perfuração, criaturas adjacentes a ela sofrem 8d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas).",
+        "html": "<p>Quando a manada sofre dano de corte ou perfuração, criaturas adjacentes a ela sofrem 8d6 pontos de dano de fogo e ficam em chamas (Ref CD 28 reduz o dano à metade e evita as chamas).</p>"
       }
     ],
     "atributos": {
@@ -1726,7 +1841,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 102,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Grupo de Assalto de Elite",
@@ -1745,13 +1861,14 @@
     "pvTexto": "525",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "[bando] Espada bastarda +16 (2d12+30, 19).",
+    "corpoACorpo": "[Bando] Espada bastarda +16 (2d12+30, 19).",
     "aDistancia": "Besta pesada +22 (2d12+20, 19).",
     "habilidades": [
       {
         "nome": "Táticas de Elite",
         "acao": null,
-        "texto": "Quando usa a ação agredir, o grupo de assalto de elite pode fazer um ataque corpo a corpo e um ataque à distância. Além disso, ele recarrega suas bestas com uma ação de movimento ao invés de padrão."
+        "texto": "Quando usa a ação agredir, o grupo de assalto de elite pode fazer um ataque corpo a corpo e um ataque à distância. Além disso, ele recarrega suas bestas com uma ação de movimento ao invés de padrão.",
+        "html": "<p>Quando usa a ação agredir, o grupo de assalto de elite pode fazer um ataque corpo a corpo e um ataque à distância. Além disso, ele recarrega suas bestas com uma ação de movimento ao invés de padrão.</p>"
       }
     ],
     "atributos": {
@@ -1768,7 +1885,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 103,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Golem de Reconhecimento",
@@ -1793,7 +1911,8 @@
       {
         "nome": "Sensor de Caça",
         "acao": "Movimento",
-        "texto": "O golem de reconhecimento analisa um inimigo em alcance curto. Até o fim da cena, ele recebe +5 em testes de Percepção e +2d8 nas rolagens de dano contra essa criatura. Esses bônus são dobrados se o alvo for um humanoide. Recarga (reduzir o alvo a 0 PV ou menos)."
+        "texto": "O golem de reconhecimento analisa um inimigo em alcance curto. Até o fim da cena, ele recebe +5 em testes de Percepção e +2d8 nas rolagens de dano contra essa criatura. Esses bônus são dobrados se o alvo for um humanoide. Recarga (reduzir o alvo a 0 PV ou menos).",
+        "html": "<p>O golem de reconhecimento analisa um inimigo em alcance curto. Até o fim da cena, ele recebe +5 em testes de Percepção e +2d8 nas rolagens de dano contra essa criatura. Esses bônus são dobrados se o alvo for um humanoide. <em>Recarga (reduzir o alvo a 0 PV ou menos)</em>.</p>"
       }
     ],
     "atributos": {
@@ -1810,7 +1929,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 103,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Príncipe Conrad Kor Kovith",
@@ -1835,17 +1955,20 @@
       {
         "nome": "Chamas Tumulares",
         "acao": null,
-        "texto": "Kor Kovith emana uma aura de labaredas necrótica. No início de cada turno dele, todas as criaturas em alcance curto sofrem 4d6 pontos de dano (metade fogo, metade trevas)."
+        "texto": "Kor Kovith emana uma aura de labaredas necrótica. No início de cada turno dele, todas as criaturas em alcance curto sofrem 4d6 pontos de dano (metade fogo, metade trevas).",
+        "html": "<p>Kor Kovith emana uma aura de labaredas necrótica. No início de cada turno dele, todas as criaturas em alcance curto sofrem 4d6 pontos de dano (metade fogo, metade trevas).</p>"
       },
       {
         "nome": "Correntes de Ódio",
         "acao": "Movimento",
-        "texto": "Labaredas envolvem uma criatura em alcance médio. A vítima sofre 12d6 pontos de dano (metade fogo, metade trevas) e fica agarrada (Ref CD 42 reduz o dano à metade e evita a condição). Uma criatura agarrada sofre 4d6 pontos de dano (metade fogo, metade trevas) no início de cada um de seus turnos. Ela pode escapar gastando uma ação completa e passando em um teste de Acrobacia ou Atletismo (CD 42) ou causando 20 pontos de dano de frio ou luz nas labaredas, o que as destrói."
+        "texto": "Labaredas envolvem uma criatura em alcance médio. A vítima sofre 12d6 pontos de dano (metade fogo, metade trevas) e fica agarrada (Ref CD 42 reduz o dano à metade e evita a condição). Uma criatura agarrada sofre 4d6 pontos de dano (metade fogo, metade trevas) no início de cada um de seus turnos. Ela pode escapar gastando uma ação completa e passando em um teste de Acrobacia ou Atletismo (CD 42) ou causando 20 pontos de dano de frio ou luz nas labaredas, o que as destrói.",
+        "html": "<p>Labaredas envolvem uma criatura em alcance médio. A vítima sofre 12d6 pontos de dano (metade fogo, metade trevas) e fica agarrada (Ref CD 42 reduz o dano à metade e evita a condição). Uma criatura agarrada sofre 4d6 pontos de dano (metade fogo, metade trevas) no início de cada um de seus turnos. Ela pode escapar gastando uma ação completa e passando em um teste de Acrobacia ou Atletismo (CD 42) ou causando 20 pontos de dano de frio ou luz nas labaredas, o que as destrói.</p>"
       },
       {
         "nome": "Príncipe Infernal",
         "acao": null,
-        "texto": "Quando sofre dano de fogo, Kor Kovith em vez disso recupera PV igual ao dano que sofreria. Além disso, quando faz um acerto crítico com sua espada, Kor Kovith multiplica seus dados de dano de fogo, além dos dados da arma."
+        "texto": "Quando sofre dano de fogo, Kor Kovith em vez disso recupera PV igual ao dano que sofreria. Além disso, quando faz um acerto crítico com sua espada, Kor Kovith multiplica seus dados de dano de fogo, além dos dados da arma.",
+        "html": "<p>Quando sofre dano de fogo, Kor Kovith em vez disso recupera PV igual ao dano que sofreria. Além disso, quando faz um acerto crítico com sua espada, Kor Kovith multiplica seus dados de dano de fogo, além dos dados da arma.</p>"
       }
     ],
     "atributos": {
@@ -1862,7 +1985,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 104,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Arquemis-B",
@@ -1887,37 +2011,44 @@
       {
         "nome": "Blindagem Adaptativa",
         "acao": "Reação",
-        "texto": "Na primeira vez que sofre dano na rodada, o ARQUEMIS-B evita esse dano e se torna imune a esse tipo de dano até o início de seu próximo turno."
+        "texto": "Na primeira vez que sofre dano na rodada, o ARQUEMIS-B evita esse dano e se torna imune a esse tipo de dano até o início de seu próximo turno.",
+        "html": "<p>Na primeira vez que sofre dano na rodada, o ARQUEMIS-B evita esse dano e se torna imune a esse tipo de dano até o início de seu próximo turno.</p>"
       },
       {
         "nome": "Campo de Distorção",
         "acao": null,
-        "texto": "Criaturas que terminem seu turno em alcance médio do ARQUEMIS-B ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 44 evita). Tormenta."
+        "texto": "Criaturas que terminem seu turno em alcance médio do ARQUEMIS-B ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 44 evita). Tormenta.",
+        "html": "<p>Criaturas que terminem seu turno em alcance médio do ARQUEMIS-B ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 44 evita). <em>Tormenta</em>.</p>"
       },
       {
         "nome": "Fissão do Reator",
         "acao": null,
-        "texto": "Quando é reduzido a 0 PV ou menos em uma rodada na qual sua Tripulação de Elite está inativa, o reator do ARQUEMIS-B entra em fissão. Uma sirene soa por duas rodadas; ao fim desse período, o colosso é destruído em uma explosão com 30m de raio. Criaturas nessa área sofrem 150 pontos de dano de essência e itens mágicos (exceto artefatos) tornam-se mundanos permanentemente (Fort CD 44 reduz o dano à metade e reduz o efeito em itens para 1 dia)."
+        "texto": "Quando é reduzido a 0 PV ou menos em uma rodada na qual sua Tripulação de Elite está inativa, o reator do ARQUEMIS-B entra em fissão. Uma sirene soa por duas rodadas; ao fim desse período, o colosso é destruído em uma explosão com 30m de raio. Criaturas nessa área sofrem 150 pontos de dano de essência e itens mágicos (exceto artefatos) tornam-se mundanos permanentemente (Fort CD 44 reduz o dano à metade e reduz o efeito em itens para 1 dia).",
+        "html": "<p>Quando é reduzido a 0 PV ou menos em uma rodada na qual sua Tripulação de Elite está inativa, o reator do ARQUEMIS-B entra em fissão. Uma sirene soa por duas rodadas; ao fim desse período, o colosso é destruído em uma explosão com 30m de raio. Criaturas nessa área sofrem 150 pontos de dano de essência e itens mágicos (exceto artefatos) tornam-se mundanos permanentemente (Fort CD 44 reduz o dano à metade e reduz o efeito em itens para 1 dia).</p>"
       },
       {
         "nome": "Irrefreável",
         "acao": "Movimento",
-        "texto": "O ARQUEMIS-B sempre percorre seu deslocamento padrão em direção à Yuvalin, passando por qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada dessa forma sofre 6d8 pontos de dano de impacto (Ref CD 44 reduz à metade)."
+        "texto": "O ARQUEMIS-B sempre percorre seu deslocamento padrão em direção à Yuvalin, passando por qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada dessa forma sofre 6d8 pontos de dano de impacto (Ref CD 44 reduz à metade).",
+        "html": "<p>O ARQUEMIS-B sempre percorre seu deslocamento padrão em direção à Yuvalin, passando por qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada dessa forma sofre 6d8 pontos de dano de impacto (Ref CD 44 reduz à metade).</p>"
       },
       {
         "nome": "Resíduos Tóxicos",
         "acao": null,
-        "texto": "Uma criatura que cause dano ao ARQUEMIS-B com um ataque corpo a corpo sofre 4d6 pontos de dano de fogo e perde 1d6 PM. Criaturas usando armas alongadas não sofrem esse efeito."
+        "texto": "Uma criatura que cause dano ao ARQUEMIS-B com um ataque corpo a corpo sofre 4d6 pontos de dano de fogo e perde 1d6 PM. Criaturas usando armas alongadas não sofrem esse efeito.",
+        "html": "<p>Uma criatura que cause dano ao ARQUEMIS-B com um ataque corpo a corpo sofre 4d6 pontos de dano de fogo e perde 1d6 PM. Criaturas usando armas alongadas não sofrem esse efeito.</p>"
       },
       {
         "nome": "Torres de Artilharia",
         "acao": "Livre",
-        "texto": "O ARQUEMIS-B tem quatro torres magibélicas. Cada torre lança uma das seguintes magias, uma vez por turno: Seta Infalível de Talude, Flecha Ácida, Lança Ígnea de Aleph e Raio Polar. Ele tem 180 PM de “munição” e pode usar até 10 PM em aprimoramentos em cada magia (sem necessidade de pagar o custo básico). Todas são consideradas sob efeito de Magia Ampliada."
+        "texto": "O ARQUEMIS-B tem quatro torres magibélicas. Cada torre lança uma das seguintes magias, uma vez por turno: Seta Infalível de Talude, Flecha Ácida, Lança Ígnea de Aleph e Raio Polar. Ele tem 180 PM de “munição” e pode usar até 10 PM em aprimoramentos em cada magia (sem necessidade de pagar o custo básico). Todas são consideradas sob efeito de Magia Ampliada.",
+        "html": "<p>O ARQUEMIS-B tem quatro torres magibélicas. Cada torre lança uma das seguintes magias, uma vez por turno: <em>Seta Infalível de Talude</em>, <em>Flecha Ácida</em>, <em>Lança Ígnea de Aleph</em> e <em>Raio Polar</em>. Ele tem 180 PM de “munição” e pode usar até 10 PM em aprimoramentos em cada magia (sem necessidade de pagar o custo básico). Todas são consideradas sob efeito de Magia Ampliada.</p>"
       },
       {
         "nome": "Tripulação de Elite",
         "acao": null,
-        "texto": "Engenhoqueiros e arcanistas trabalham dentro do ARQUEMIS-B fazendo reparos, o que fornece ao colosso cura acelerada 30. Por estar dentro do construto, a tripulação é imune a dano, mas ainda pode ser afetada por efeitos mentais. Ela possui Vontade +10 (e recebe a resistência à magia do colosso) e, se for afetada por qualquer condição mental, a cura acelerada deixa de funcionar."
+        "texto": "Engenhoqueiros e arcanistas trabalham dentro do ARQUEMIS-B fazendo reparos, o que fornece ao colosso cura acelerada 30. Por estar dentro do construto, a tripulação é imune a dano, mas ainda pode ser afetada por efeitos mentais. Ela possui Vontade +10 (e recebe a resistência à magia do colosso) e, se for afetada por qualquer condição mental, a cura acelerada deixa de funcionar.",
+        "html": "<p>Engenhoqueiros e arcanistas trabalham dentro do ARQUEMIS-B fazendo reparos, o que fornece ao colosso cura acelerada 30. Por estar dentro do construto, a tripulação é imune a dano, mas ainda pode ser afetada por efeitos mentais. Ela possui Vontade +10 (e recebe a resistência à magia do colosso) e, se for afetada por qualquer condição mental, a cura acelerada deixa de funcionar.</p>"
       }
     ],
     "atributos": {
@@ -1934,7 +2065,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 101,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Reator de Tormenta",
@@ -1959,17 +2091,20 @@
       {
         "nome": "Arauto da Tempestade",
         "acao": "Padrão",
-        "texto": "O reator lança duas das seguintes magias, sem custo em PM: Desintegrar, Enxame Rubro de Ichabod, Metamorfose (apenas a versão que transforma um alvo em algo inofensivo) ou Relâmpago. Ele pode usar até 10 PM em aprimoramentos entre as duas magias, além de quaisquer PM absorvidos por seu Campo de Anulação (veja abaixo)."
+        "texto": "O reator lança duas das seguintes magias, sem custo em PM: Desintegrar, Enxame Rubro de Ichabod, Metamorfose (apenas a versão que transforma um alvo em algo inofensivo) ou Relâmpago. Ele pode usar até 10 PM em aprimoramentos entre as duas magias, além de quaisquer PM absorvidos por seu Campo de Anulação (veja abaixo).",
+        "html": "<p>O reator lança duas das seguintes magias, sem custo em PM: Desintegrar, Enxame Rubro de Ichabod, Metamorfose (apenas a versão que transforma um alvo em algo inofensivo) ou Relâmpago. Ele pode usar até 10 PM em aprimoramentos entre as duas magias, além de quaisquer PM absorvidos por seu Campo de Anulação (veja abaixo).</p>"
       },
       {
         "nome": "Campo de Anulação",
         "acao": "Reação",
-        "texto": "O reator faz uma contramágica automática contra qualquer magia de outra fonte lançada em alcance médio. Se vencer, além de anular a magia, ele recebe PM temporário iguais aos PM gastos para lançá-la. esses PM duram até o fim do próximo turno do reator."
+        "texto": "O reator faz uma contramágica automática contra qualquer magia de outra fonte lançada em alcance médio. Se vencer, além de anular a magia, ele recebe PM temporário iguais aos PM gastos para lançá-la. esses PM duram até o fim do próximo turno do reator.",
+        "html": "<p>O reator faz uma contramágica automática contra qualquer magia de outra fonte lançada em alcance médio. Se vencer, além de anular a magia, ele recebe PM temporário iguais aos PM gastos para lançá-la. esses PM duram até o fim do próximo turno do reator.</p>"
       },
       {
         "nome": "Campo de Distorção",
         "acao": null,
-        "texto": "Criaturas que terminem seu turno em alcance médio do reator ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 44 evita). Tormenta."
+        "texto": "Criaturas que terminem seu turno em alcance médio do reator ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 44 evita). Tormenta.",
+        "html": "<p>Criaturas que terminem seu turno em alcance médio do reator ficam esmorecidas e debilitadas por uma rodada e perdem 1d6 PM (Fort CD 44 evita). <em>Tormenta</em>.</p>"
       }
     ],
     "atributos": {
@@ -1986,7 +2121,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 104,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Esmagador Coletivo",
@@ -2011,32 +2147,38 @@
       {
         "nome": "Absorver",
         "acao": "Completa",
-        "texto": "O esmagador coletivo absorve uma criatura Média ou menor que ele esteja agarrando há três turnos consecutivos. A criatura morre instantaneamente e, para cada nível que ela tinha, o esmagador recebe 20 PV temporários."
+        "texto": "O esmagador coletivo absorve uma criatura Média ou menor que ele esteja agarrando há três turnos consecutivos. A criatura morre instantaneamente e, para cada nível que ela tinha, o esmagador recebe 20 PV temporários.",
+        "html": "<p>O esmagador coletivo absorve uma criatura Média ou menor que ele esteja agarrando há três turnos consecutivos. A criatura morre instantaneamente e, para cada nível que ela tinha, o esmagador recebe 20 PV temporários.</p>"
       },
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Pancada (teste +41)."
+        "texto": "Pancada (teste +41).",
+        "html": "<p>Pancada (teste +41).</p>"
       },
       {
         "nome": "Arranhar",
         "acao": null,
-        "texto": "No início de seus turnos, o esmagador causa 4d10+28 pontos de dano de corte em qualquer criatura que esteja agarrando."
+        "texto": "No início de seus turnos, o esmagador causa 4d10+28 pontos de dano de corte em qualquer criatura que esteja agarrando.",
+        "html": "<p>No início de seus turnos, o esmagador causa 4d10+28 pontos de dano de corte em qualquer criatura que esteja agarrando.</p>"
       },
       {
         "nome": "Corpos Arremessados",
         "acao": "Padrão",
-        "texto": "O esmagador arremessa 1d4+2 corpos humanoides em um alvo em alcance longo, causando 4d8+15 pontos de dano de impacto por corpo (Ref CD 40 evita)."
+        "texto": "O esmagador arremessa 1d4+2 corpos humanoides em um alvo em alcance longo, causando 4d8+15 pontos de dano de impacto por corpo (Ref CD 40 evita).",
+        "html": "<p>O esmagador arremessa 1d4+2 corpos humanoides em um alvo em alcance longo, causando 4d8+15 pontos de dano de impacto por corpo (Ref CD 40 evita).</p>"
       },
       {
         "nome": "Forma Horrenda",
         "acao": null,
-        "texto": "Uma criatura que inicie seu turno em alcance médio do esmagador fica apavorada por 1d4 rodadas e depois abalada (Von CD 40 muda para abalado por 1d4 rodadas e a criatura não pode ser afetada por esta habilidade até o fim da cena)."
+        "texto": "Uma criatura que inicie seu turno em alcance médio do esmagador fica apavorada por 1d4 rodadas e depois abalada (Von CD 40 muda para abalado por 1d4 rodadas e a criatura não pode ser afetada por esta habilidade até o fim da cena).",
+        "html": "<p>Uma criatura que inicie seu turno em alcance médio do esmagador fica apavorada por 1d4 rodadas e depois abalada (Von CD 40 muda para abalado por 1d4 rodadas e a criatura não pode ser afetada por esta habilidade até o fim da cena).</p>"
       },
       {
         "nome": "Pancada Estonteante",
         "acao": null,
-        "texto": "Uma criatura atingida pela pancada do esmagador fica atordoada por uma rodada (Fort CD 40 evita). Uma criatura só pode ser atordoada por essa habilidade uma vez por cena."
+        "texto": "Uma criatura atingida pela pancada do esmagador fica atordoada por uma rodada (Fort CD 40 evita). Uma criatura só pode ser atordoada por essa habilidade uma vez por cena.",
+        "html": "<p>Uma criatura atingida pela pancada do esmagador fica atordoada por uma rodada (Fort CD 40 evita). Uma criatura só pode ser atordoada por essa habilidade uma vez por cena.</p>"
       }
     ],
     "atributos": {
@@ -2053,7 +2195,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 125,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Rhond, O Deus das Armas",
@@ -2078,17 +2221,28 @@
       {
         "nome": "Armamento de Rhond",
         "acao": null,
-        "texto": "Rhond possui seis ataques, cada um feito com uma das armas abaixo. • Lança Rasgacéus (1d8+25 essência, x3, mais 1d6 eletricidade, ignora 20 pontos de RD). Uma criatura atingida sofre 4d8+4 pontos de dano de eletricidade (Fort CD 47 reduz à metade). • Mangual Punição (1d12+31, mais sangrando cumulativo e fraco, e então debilitado). Quando acerta um ataque com essa arma, Rhond lança a magia Dissipar Magia contra o alvo do ataque. • Martelo de Guerra Implacável (1d10+35, 17). Uma criatura atingida por essa arma deve fazer um teste de Fortitude (CD 47). Se falhar, fica caída, é empurrada 1,5m na direção oposta a Rhond, mais 1,5m para cada 5 pontos de diferença entre o teste e a CD, e caso se choque contra algum objeto, sofre 1d6 pontos de dano de impacto para casa 1,5m que tenha sido empurrado. • Espada Bastarda Vitória (1d12+35, 19). Quando faz um ataque com essa arma, Rhond rola dois dados e usa o melhor resultado. • Maça Estilhaçadora (1d12+25, x3, mais 2d8 contra construtos e objetos). Ataques com essa arma ignoram a redução de dano de construtos e objetos, e um objeto destruído por essa arma explode em estilhaços, causando 3d6 pontos de dano de corte em todas as criaturas adjacentes. • Espada Longa Devoradora (1d10+35, 19). Uma criatura atingida por esta arma perde PM em quantidade igual à metade do dano sofrido."
+        "texto": "Rhond possui seis ataques, cada um feito com uma das armas abaixo. • Lança Rasgacéus (1d8+25 essência, x3, mais 1d6 eletricidade, ignora 20 pontos de RD). Uma criatura atingida sofre 4d8+4 pontos de dano de eletricidade (Fort CD 47 reduz à metade). • Mangual Punição (1d12+31, mais sangrando cumulativo e fraco, e então debilitado). Quando acerta um ataque com essa arma, Rhond lança a magia Dissipar Magia contra o alvo do ataque. • Martelo de Guerra Implacável (1d10+35, 17). Uma criatura atingida por essa arma deve fazer um teste de Fortitude (CD 47). Se falhar, fica caída, é empurrada 1,5m na direção oposta a Rhond, mais 1,5m para cada 5 pontos de diferença entre o teste e a CD, e caso se choque contra algum objeto, sofre 1d6 pontos de dano de impacto para casa 1,5m que tenha sido empurrado. • Espada Bastarda Vitória (1d12+35, 19). Quando faz um ataque com essa arma, Rhond rola dois dados e usa o melhor resultado. • Maça Estilhaçadora (1d12+25, x3, mais 2d8 contra construtos e objetos). Ataques com essa arma ignoram a redução de dano de construtos e objetos, e um objeto destruído por essa arma explode em estilhaços, causando 3d6 pontos de dano de corte em todas as criaturas adjacentes. • Espada Longa Devoradora (1d10+35, 19). Uma criatura atingida por esta arma perde PM em quantidade igual à metade do dano sofrido.",
+        "html": "<p>Rhond possui seis ataques, cada um feito com uma das armas abaixo.</p><ul><li><em>Lança Rasgacéus (1d8+25 essência, x3, mais 1d6 eletricidade, ignora 20 pontos de RD)</em>. Uma criatura atingida sofre 4d8+4 pontos de dano de eletricidade (Fort CD 47 reduz à metade).</li><li><em>Mangual Punição (1d12+31, mais sangrando cumulativo e fraco, e então debilitado)</em>. Quando acerta um ataque com essa arma, Rhond lança a magia Dissipar Magia contra o alvo do ataque.</li><li><em>Martelo de Guerra Implacável (1d10+35, 17)</em>. Uma criatura atingida por essa arma deve fazer um teste de Fortitude (CD 47). Se falhar, fica caída, é empurrada 1,5m na direção oposta a Rhond, mais 1,5m para cada 5 pontos de diferença entre o teste e a CD, e caso se choque contra algum objeto, sofre 1d6 pontos de dano de impacto para casa 1,5m que tenha sido empurrado.</li><li><em>Espada Bastarda Vitória (1d12+35, 19)</em>. Quando faz um ataque com essa arma, Rhond rola dois dados e usa o melhor resultado.</li><li><em>Maça Estilhaçadora (1d12+25, x3, mais 2d8 contra construtos e objetos)</em>. Ataques com essa arma ignoram a redução de dano de construtos e objetos, e um objeto destruído por essa arma explode em estilhaços, causando 3d6 pontos de dano de corte em todas as criaturas adjacentes.</li><li><em>Espada Longa Devoradora (1d10+35, 19)</em>. Uma criatura atingida por esta arma perde PM em quantidade igual à metade do dano sofrido.</li></ul>",
+        "itens": [
+          "Lança Rasgacéus (1d8+25 essência, x3, mais 1d6 eletricidade, ignora 20 pontos de RD). Uma criatura atingida sofre 4d8+4 pontos de dano de eletricidade (Fort CD 47 reduz à metade).",
+          "Mangual Punição (1d12+31, mais sangrando cumulativo e fraco, e então debilitado). Quando acerta um ataque com essa arma, Rhond lança a magia Dissipar Magia contra o alvo do ataque.",
+          "Martelo de Guerra Implacável (1d10+35, 17). Uma criatura atingida por essa arma deve fazer um teste de Fortitude (CD 47). Se falhar, fica caída, é empurrada 1,5m na direção oposta a Rhond, mais 1,5m para cada 5 pontos de diferença entre o teste e a CD, e caso se choque contra algum objeto, sofre 1d6 pontos de dano de impacto para casa 1,5m que tenha sido empurrado.",
+          "Espada Bastarda Vitória (1d12+35, 19). Quando faz um ataque com essa arma, Rhond rola dois dados e usa o melhor resultado.",
+          "Maça Estilhaçadora (1d12+25, x3, mais 2d8 contra construtos e objetos). Ataques com essa arma ignoram a redução de dano de construtos e objetos, e um objeto destruído por essa arma explode em estilhaços, causando 3d6 pontos de dano de corte em todas as criaturas adjacentes.",
+          "Espada Longa Devoradora (1d10+35, 19). Uma criatura atingida por esta arma perde PM em quantidade igual à metade do dano sofrido."
+        ]
       },
       {
         "nome": "Ferreiro Divino",
         "acao": null,
-        "texto": "Rhond é capaz de fabricar armas com até quatro melhorias e três encantos, sem ter de sacrificar PM. Além disso, pode imbuir outros poderes nas armas (Veja “As Armas de Rhond” na Parte 1)."
+        "texto": "Rhond é capaz de fabricar armas com até quatro melhorias e três encantos, sem ter de sacrificar PM. Além disso, pode imbuir outros poderes nas armas (Veja “As Armas de Rhond” na Parte 1).",
+        "html": "<p>Rhond é capaz de fabricar armas com até quatro melhorias e três encantos, sem ter de sacrificar PM. Além disso, pode imbuir outros poderes nas armas (Veja “As Armas de Rhond” na Parte 1).</p>"
       },
       {
         "nome": "Atacar Braços",
         "acao": null,
-        "texto": "É possível atacar um dos braços de Rhond (Defesa 62). Se o ataque causar pelo menos 150 pontos de dano ao braço, ele é desabilitado temporariamente; Rhond perde um de seus ataques por uma rodada."
+        "texto": "É possível atacar um dos braços de Rhond (Defesa 62). Se o ataque causar pelo menos 150 pontos de dano ao braço, ele é desabilitado temporariamente; Rhond perde um de seus ataques por uma rodada.",
+        "html": "<p>É possível atacar um dos braços de Rhond (Defesa 62). Se o ataque causar pelo menos 150 pontos de dano ao braço, ele é desabilitado temporariamente; Rhond perde um de seus ataques por uma rodada.</p>"
       }
     ],
     "atributos": {
@@ -2105,7 +2259,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 128,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Queklain, Cardeal da Devoção",
@@ -2130,32 +2285,38 @@
       {
         "nome": "Almas Acorrentadas",
         "acao": "Livre",
-        "texto": "Os fantasmas da armadura de Quelkain agarram até quatro criaturas em alcance médio (teste +28). No final do turno, cada criatura agarrada sofre 3d6 pontos de dano de ácido e 3d6 de trevas e perde 2d8 PM. Cada alma acorrentada tem Defesa 26, 56 PV, as mesmas imunidades que Quelkain e só pode ser atacada pela criatura que está agarrando. Cada vez que é atingida por um ataque corpo a corpo, a alma causa 3d6 pontos de dano (metade ácido, metade trevas) ao atacante.."
+        "texto": "Os fantasmas da armadura de Quelkain agarram até quatro criaturas em alcance médio (teste +28). No final do turno, cada criatura agarrada sofre 3d6 pontos de dano de ácido e 3d6 de trevas e perde 2d8 PM. Cada alma acorrentada tem Defesa 26, 56 PV, as mesmas imunidades que Quelkain e só pode ser atacada pela criatura que está agarrando. Cada vez que é atingida por um ataque corpo a corpo, a alma causa 3d6 pontos de dano (metade ácido, metade trevas) ao atacante..",
+        "html": "<p>Os fantasmas da armadura de Quelkain agarram até quatro criaturas em alcance médio (teste +28). No final do turno, cada criatura agarrada sofre 3d6 pontos de dano de ácido e 3d6 de trevas e perde 2d8 PM. Cada alma acorrentada tem Defesa 26, 56 PV, as mesmas imunidades que Quelkain e só pode ser atacada pela criatura que está agarrando. Cada vez que é atingida por um ataque corpo a corpo, a alma causa 3d6 pontos de dano (metade ácido, metade trevas) ao atacante..</p>"
       },
       {
         "nome": "Baluarte da Devoção Absoluta",
         "acao": null,
-        "texto": "Se Queklain passar num teste de resistência contra magia que o tenha como alvo, ela é revertida contra o conjurador."
+        "texto": "Se Queklain passar num teste de resistência contra magia que o tenha como alvo, ela é revertida contra o conjurador.",
+        "html": "<p>Se Queklain passar num teste de resistência contra magia que o tenha como alvo, ela é revertida contra o conjurador.</p>"
       },
       {
         "nome": "Expurgar os Impuros",
         "acao": "Movimento",
-        "texto": "Queklain emite uma onda de energia da Tormenta que causa 8d6 pontos de dano de trevas em todas criaturas não-lefeu em alcance médio (Von CD 47 reduz à metade)."
+        "texto": "Queklain emite uma onda de energia da Tormenta que causa 8d6 pontos de dano de trevas em todas criaturas não-lefeu em alcance médio (Von CD 47 reduz à metade).",
+        "html": "<p>Queklain emite uma onda de energia da Tormenta que causa 8d6 pontos de dano de trevas em todas criaturas não-lefeu em alcance médio (Von CD 47 reduz à metade).</p>"
       },
       {
         "nome": "Golpe Profano",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando faz um ataque corpo a corpo, Queklain recebe +6d8 na rolagem de dano."
+        "texto": "Uma vez por rodada, quando faz um ataque corpo a corpo, Queklain recebe +6d8 na rolagem de dano.",
+        "html": "<p>Uma vez por rodada, quando faz um ataque corpo a corpo, Queklain recebe +6d8 na rolagem de dano.</p>"
       },
       {
         "nome": "Insanidade da Tormenta",
         "acao": null,
-        "texto": "3d10 PM (Vontade CD 47 evita)."
+        "texto": "3d10 PM (Vontade CD 47 evita).",
+        "html": "<p>3d10 PM (Vontade CD 47 evita).</p>"
       },
       {
         "nome": "Vida Infindável",
         "acao": "Movimento",
-        "texto": "Queklain recupera 60 PV."
+        "texto": "Queklain recupera 60 PV.",
+        "html": "<p>Queklain recupera 60 PV.</p>"
       }
     ],
     "atributos": {
@@ -2172,7 +2333,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 128,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Hashmalan, Cardeal da Assimilação",
@@ -2197,22 +2359,26 @@
       {
         "nome": "Conhecimento Universal",
         "acao": null,
-        "texto": "Hashmalan pode fazer testes de qualquer perícia como se fosse treinado, com um bônus de +33."
+        "texto": "Hashmalan pode fazer testes de qualquer perícia como se fosse treinado, com um bônus de +33.",
+        "html": "<p>Hashmalan pode fazer testes de qualquer perícia como se fosse treinado, com um bônus de +33.</p>"
       },
       {
         "nome": "Dobra no Tempo",
         "acao": "Padrão",
-        "texto": "Hashmalan lança duas magias com execução de ação padrão ou menor."
+        "texto": "Hashmalan lança duas magias com execução de ação padrão ou menor.",
+        "html": "<p>Hashmalan lança duas magias com execução de ação padrão ou menor.</p>"
       },
       {
         "nome": "Insanidade da Tormenta",
         "acao": null,
-        "texto": "3d12 PM (Vontade CD 49 evita)."
+        "texto": "3d12 PM (Vontade CD 49 evita).",
+        "html": "<p>3d12 PM (Vontade CD 49 evita).</p>"
       },
       {
         "nome": "Potencial Mágico Ilimitado",
         "acao": null,
-        "texto": "Hashmalan pode lançar e sustentar qualquer magia (arcana ou divina) sem gastar PM como um conjurador de 20º nível (CD 51, limite de PM 32), mas só pode sustentar uma magia por rodada."
+        "texto": "Hashmalan pode lançar e sustentar qualquer magia (arcana ou divina) sem gastar PM como um conjurador de 20º nível (CD 51, limite de PM 32), mas só pode sustentar uma magia por rodada.",
+        "html": "<p>Hashmalan pode lançar e sustentar qualquer magia (arcana ou divina) sem gastar PM como um conjurador de 20º nível (CD 51, limite de PM 32), mas só pode sustentar uma magia por rodada.</p>"
       }
     ],
     "atributos": {
@@ -2229,7 +2395,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 126,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Adramalek, Cardeal da Dominação",
@@ -2254,37 +2421,44 @@
       {
         "nome": "Assimilar",
         "acao": "Movimento",
-        "texto": "Adramalek pode usar uma habilidade da qual tenha sido alvo desde o início de seu turno anterior. Essa habilidade usa seus parâmetros originais, mas tem CD 49."
+        "texto": "Adramalek pode usar uma habilidade da qual tenha sido alvo desde o início de seu turno anterior. Essa habilidade usa seus parâmetros originais, mas tem CD 49.",
+        "html": "<p>Adramalek pode usar uma habilidade da qual tenha sido alvo desde o início de seu turno anterior. Essa habilidade usa seus parâmetros originais, mas tem CD 49.</p>"
       },
       {
         "nome": "Defesa Adaptativa",
         "acao": null,
-        "texto": "Adramalek está constantemente envolto em um escudo elemental. No início do combate, e sempre que o escudo se reformar, escolha aleatoriamente entre ácido, eletricidade, fogo e frio. Enquanto o escudo estiver ativo, Adramalek é imune a todo o tipo de dano, exceto do tipo escolhido e, no início de cada um de seus turnos, causa 10d10 pontos de dano desse tipo a todas as criaturas em alcance curto (Ref CD 49 reduz à metade). O escudo é destruído se Adramalek sofrer 50 pontos de dano do tipo escolhido, e se forma novamente após duas rodadas."
+        "texto": "Adramalek está constantemente envolto em um escudo elemental. No início do combate, e sempre que o escudo se reformar, escolha aleatoriamente entre ácido, eletricidade, fogo e frio. Enquanto o escudo estiver ativo, Adramalek é imune a todo o tipo de dano, exceto do tipo escolhido e, no início de cada um de seus turnos, causa 10d10 pontos de dano desse tipo a todas as criaturas em alcance curto (Ref CD 49 reduz à metade). O escudo é destruído se Adramalek sofrer 50 pontos de dano do tipo escolhido, e se forma novamente após duas rodadas.",
+        "html": "<p>Adramalek está constantemente envolto em um escudo elemental. No início do combate, e sempre que o escudo se reformar, escolha aleatoriamente entre ácido, eletricidade, fogo e frio. Enquanto o escudo estiver ativo, Adramalek é imune a todo o tipo de dano, exceto do tipo escolhido e, no início de cada um de seus turnos, causa 10d10 pontos de dano desse tipo a todas as criaturas em alcance curto (Ref CD 49 reduz à metade). O escudo é destruído se Adramalek sofrer 50 pontos de dano do tipo escolhido, e se forma novamente após duas rodadas.</p>"
       },
       {
         "nome": "Distorção Temporal",
         "acao": null,
-        "texto": "Adramalek pode fazer duas ações padrão e duas ações de movimento a cada turno."
+        "texto": "Adramalek pode fazer duas ações padrão e duas ações de movimento a cada turno.",
+        "html": "<p>Adramalek pode fazer duas ações padrão e duas ações de movimento a cada turno.</p>"
       },
       {
         "nome": "Fúria Rubra",
         "acao": "Movimento",
-        "texto": "Adramalek entra em uma fúria que fornece +10 em testes de ataque e rolagens de dano e cura acelerada 30. A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil."
+        "texto": "Adramalek entra em uma fúria que fornece +10 em testes de ataque e rolagens de dano e cura acelerada 30. A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil.",
+        "html": "<p>Adramalek entra em uma fúria que fornece +10 em testes de ataque e rolagens de dano e cura acelerada 30. A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil.</p>"
       },
       {
         "nome": "Insanidade da Tormenta",
         "acao": null,
-        "texto": "3d12 PM (Vontade CD 49 evita)."
+        "texto": "3d12 PM (Vontade CD 49 evita).",
+        "html": "<p>3d12 PM (Vontade CD 49 evita).</p>"
       },
       {
         "nome": "Sangue dos Inimigos",
         "acao": null,
-        "texto": "Enquanto estiver em fúria, sempre que fizer um acerto crítico ou reduzir um inimigo a 0 PV ou menos, Adramalek recebe um bônus cumulativo de +1 nos testes de ataque e rolagens de dano. Esse bônus termina se a fúria rubra terminar."
+        "texto": "Enquanto estiver em fúria, sempre que fizer um acerto crítico ou reduzir um inimigo a 0 PV ou menos, Adramalek recebe um bônus cumulativo de +1 nos testes de ataque e rolagens de dano. Esse bônus termina se a fúria rubra terminar.",
+        "html": "<p>Enquanto estiver em fúria, sempre que fizer um acerto crítico ou reduzir um inimigo a 0 PV ou menos, Adramalek recebe um bônus cumulativo de +1 nos testes de ataque e rolagens de dano. Esse bônus termina se a fúria rubra terminar.</p>"
       },
       {
         "nome": "Tornado da Morte",
         "acao": "Padrão",
-        "texto": "Adramalek ataca todos os inimigos ao seu redor. Ele faz uma única jogada de ataque e compara o resultado com a Defesa de cada criatura em seu alcance, e faz uma única rolagem de dano corpo a corpo e a aplica a todas as criaturas atingidas."
+        "texto": "Adramalek ataca todos os inimigos ao seu redor. Ele faz uma única jogada de ataque e compara o resultado com a Defesa de cada criatura em seu alcance, e faz uma única rolagem de dano corpo a corpo e a aplica a todas as criaturas atingidas.",
+        "html": "<p>Adramalek ataca todos os inimigos ao seu redor. Ele faz uma única jogada de ataque e compara o resultado com a Defesa de cada criatura em seu alcance, e faz uma única rolagem de dano corpo a corpo e a aplica a todas as criaturas atingidas.</p>"
       }
     ],
     "atributos": {
@@ -2301,7 +2475,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 123,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Ezequias Heldret",
@@ -2326,27 +2501,32 @@
       {
         "nome": "Criações Insanas",
         "acao": null,
-        "texto": "Ezequias pode manipular a matéria vermelha em seu corpo para produzir ferramentas biológicas bizarras que funcionam como engenhocas. Ele pode ter até 10 bioengenhocas em seu corpo, cada uma capaz de simular uma magia qualquer. Ativar uma bioengenhoca exige uma ação de movimento e um teste de Ofício (engenhoqueiro) com CD 15 + custo em PM do efeito. Modificar uma engenhoca para ter um novo efeito exige uma ação completa que deixa Ezequias desprevenido. Suas engenhocas mais usadas incluem as magias Controlar o Tempo, Engenho de Mana e Intervenção Divina."
+        "texto": "Ezequias pode manipular a matéria vermelha em seu corpo para produzir ferramentas biológicas bizarras que funcionam como engenhocas. Ele pode ter até 10 bioengenhocas em seu corpo, cada uma capaz de simular uma magia qualquer. Ativar uma bioengenhoca exige uma ação de movimento e um teste de Ofício (engenhoqueiro) com CD 15 + custo em PM do efeito. Modificar uma engenhoca para ter um novo efeito exige uma ação completa que deixa Ezequias desprevenido. Suas engenhocas mais usadas incluem as magias Controlar o Tempo, Engenho de Mana e Intervenção Divina.",
+        "html": "<p>Ezequias pode manipular a matéria vermelha em seu corpo para produzir ferramentas biológicas bizarras que funcionam como engenhocas. Ele pode ter até 10 bioengenhocas em seu corpo, cada uma capaz de simular uma magia qualquer. Ativar uma bioengenhoca exige uma ação de movimento e um teste de Ofício (engenhoqueiro) com CD 15 + custo em PM do efeito. Modificar uma engenhoca para ter um novo efeito exige uma ação completa que deixa Ezequias desprevenido. Suas engenhocas mais usadas incluem as magias <em>Controlar o Tempo</em>, <em>Engenho de Mana</em> e <em>Intervenção Divina</em>.</p>"
       },
       {
         "nome": "Espécime Perfeito",
         "acao": null,
-        "texto": "Vislumbrar a forma de Ezequias causa um efeito semelhante à Insanidade da Tormenta; a criatura perde 3d12 PM e fica fascinada (Vont CD 51 evita e a criatura fica imune a este efeito por uma cena; se falhar por 10 ou mais, entretanto, fica pasma por 1d4 rodadas)."
+        "texto": "Vislumbrar a forma de Ezequias causa um efeito semelhante à Insanidade da Tormenta; a criatura perde 3d12 PM e fica fascinada (Vont CD 51 evita e a criatura fica imune a este efeito por uma cena; se falhar por 10 ou mais, entretanto, fica pasma por 1d4 rodadas).",
+        "html": "<p>Vislumbrar a forma de Ezequias causa um efeito semelhante à Insanidade da Tormenta; a criatura perde 3d12 PM e fica fascinada (Vont CD 51 evita e a criatura fica imune a este efeito por uma cena; se falhar por 10 ou mais, entretanto, fica pasma por 1d4 rodadas).</p>"
       },
       {
         "nome": "Distorção Temporal",
         "acao": null,
-        "texto": "Ezequias realiza uma ação padrão e uma ação de movimento adicionais por turno."
+        "texto": "Ezequias realiza uma ação padrão e uma ação de movimento adicionais por turno.",
+        "html": "<p>Ezequias realiza uma ação padrão e uma ação de movimento adicionais por turno.</p>"
       },
       {
         "nome": "Momento de Tormenta",
         "acao": "Completa",
-        "texto": "Perfurando a realidade com o Coração de Rubi, Ezequias invoca uma área de Tormenta com 2 km de raio e duração de um dia."
+        "texto": "Perfurando a realidade com o Coração de Rubi, Ezequias invoca uma área de Tormenta com 2 km de raio e duração de um dia.",
+        "html": "<p>Perfurando a realidade com o Coração de Rubi, Ezequias invoca uma área de Tormenta com 2 km de raio e duração de um dia.</p>"
       },
       {
         "nome": "Sumo-Sacerdote",
         "acao": null,
-        "texto": "Para um devoto de Aharadak, desobedecer à Ezequias conta como violar suas Obrigações e Restrições."
+        "texto": "Para um devoto de Aharadak, desobedecer à Ezequias conta como violar suas Obrigações e Restrições.",
+        "html": "<p>Para um devoto de Aharadak, desobedecer à Ezequias conta como violar suas Obrigações e Restrições.</p>"
       }
     ],
     "atributos": {
@@ -2363,7 +2543,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 125,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Revoada de Serpes",
@@ -2382,18 +2563,20 @@
     "pvTexto": "1000",
     "pm": 0,
     "deslocamento": "9m (6q), voo 18m (12q)",
-    "corpoACorpo": "[bando] Mordida +27 (4d6+24) e ferrão +27 (2d8+24 mais veneno).",
+    "corpoACorpo": "[Bando] Mordida +27 (4d6+24) e ferrão +27 (2d8+24 mais veneno).",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Mordida +32."
+        "texto": "Mordida +32.",
+        "html": "<p>Mordida +32.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fortitude CD 20 reduz a duração para uma rodada)."
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fortitude CD 20 reduz a duração para uma rodada).",
+        "html": "<p>Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fortitude CD 20 reduz a duração para uma rodada).</p>"
       }
     ],
     "atributos": {
@@ -2410,7 +2593,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 83,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "MAGO Matador",
@@ -2435,12 +2619,14 @@
       {
         "nome": "Arcano de Batalha",
         "acao": null,
-        "texto": "O mago matador soma sua Inteligência nas rolagens de dano com magias (já contabilizado)."
+        "texto": "O mago matador soma sua Inteligência nas rolagens de dano com magias (já contabilizado).",
+        "html": "<p>O mago matador soma sua Inteligência nas rolagens de dano com magias (já contabilizado).</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "O mago lança magias como um mago de 5º nível (CD 19). 1º — Armadura Arcana, Imagem Espelhada, Luz, Seta Infalível de Talude, Teia. 2º — Bola de Fogo, Campo de Força, Velocidade."
+        "texto": "O mago lança magias como um mago de 5º nível (CD 19). 1º — Armadura Arcana, Imagem Espelhada, Luz, Seta Infalível de Talude, Teia. 2º — Bola de Fogo, Campo de Força, Velocidade.",
+        "html": "<p>O mago lança magias como um mago de 5º nível (CD 19). <em>1º — Armadura Arcana, Imagem Espelhada, Luz, Seta Infalível de Talude, Teia. 2º — Bola de Fogo, Campo de Força, Velocidade</em>.</p>"
       }
     ],
     "atributos": {
@@ -2457,7 +2643,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 43,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Stoka",
@@ -2482,12 +2669,14 @@
       {
         "nome": "Bloqueio com escudo",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando sofre dano, Stroka recebe redução de dano 5 contra este dano."
+        "texto": "Uma vez por rodada, quando sofre dano, Stroka recebe redução de dano 5 contra este dano.",
+        "html": "<p>Uma vez por rodada, quando sofre dano, Stroka recebe redução de dano 5 contra este dano.</p>"
       },
       {
         "nome": "Contra-golpe",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, Stroka pode fazer um ataque de escudo contra um inimigo que errou um ataque corpo a corpo contra ela."
+        "texto": "Uma vez por rodada, Stroka pode fazer um ataque de escudo contra um inimigo que errou um ataque corpo a corpo contra ela.",
+        "html": "<p>Uma vez por rodada, Stroka pode fazer um ataque de escudo contra um inimigo que errou um ataque corpo a corpo contra ela.</p>"
       }
     ],
     "atributos": {
@@ -2504,7 +2693,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 45,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Forma de Centopeia-Dragão",
@@ -2529,32 +2719,38 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Mordida (teste +64)."
+        "texto": "Mordida (teste +64).",
+        "html": "<p>Mordida (teste +64).</p>"
       },
       {
         "nome": "Aura de Calor",
         "acao": null,
-        "texto": "No início de cada turno de Eridibus, todas as criaturas em alcance curto sofrem 8d12 pontos de dano de fogo."
+        "texto": "No início de cada turno de Eridibus, todas as criaturas em alcance curto sofrem 8d12 pontos de dano de fogo.",
+        "html": "<p>No início de cada turno de Eridibus, todas as criaturas em alcance curto sofrem 8d12 pontos de dano de fogo.</p>"
       },
       {
         "nome": "Engolir",
         "acao": "Padrão",
-        "texto": "Se Eridibus começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 4d6+25 pontos de dano de impacto, mais 5d12 ponto de dano de fogo no início de cada turno do cardeal. Ele só pode manter uma criatura engolida por vez. Uma criatura engolida pode escapar causando 50 pontos de dano ao estômago do lefeu (Defesa 20). Isso faz com que a criatura seja regurgitada e fique caída na frente do monstro."
+        "texto": "Se Eridibus começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 4d6+25 pontos de dano de impacto, mais 5d12 ponto de dano de fogo no início de cada turno do cardeal. Ele só pode manter uma criatura engolida por vez. Uma criatura engolida pode escapar causando 50 pontos de dano ao estômago do lefeu (Defesa 20). Isso faz com que a criatura seja regurgitada e fique caída na frente do monstro.",
+        "html": "<p>Se Eridibus começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 4d6+25 pontos de dano de impacto, mais 5d12 ponto de dano de fogo no início de cada turno do cardeal. Ele só pode manter uma criatura engolida por vez. Uma criatura engolida pode escapar causando 50 pontos de dano ao estômago do lefeu (Defesa 20). Isso faz com que a criatura seja regurgitada e fique caída na frente do monstro.</p>"
       },
       {
         "nome": "Insanidade da Tormenta",
         "acao": null,
-        "texto": "3d12 PM (Vontade CD 49 evita)."
+        "texto": "3d12 PM (Vontade CD 49 evita).",
+        "html": "<p>3d12 PM (Vontade CD 49 evita).</p>"
       },
       {
         "nome": "Sangue Fervente",
         "acao": null,
-        "texto": "Criaturas que causem dano com um ataque corpo a corpo em Eridibus sofrem 2d12 pontos de dano de fogo. Criaturas que ataquem com armas alongadas não sofrem esse dano."
+        "texto": "Criaturas que causem dano com um ataque corpo a corpo em Eridibus sofrem 2d12 pontos de dano de fogo. Criaturas que ataquem com armas alongadas não sofrem esse dano.",
+        "html": "<p>Criaturas que causem dano com um ataque corpo a corpo em Eridibus sofrem 2d12 pontos de dano de fogo. Criaturas que ataquem com armas alongadas não sofrem esse dano.</p>"
       },
       {
         "nome": "Sopro de Plasma",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 18m sofrem 20d12 pontos de dano de fogo e ficam em chamas (Ref CD 49 reduz o dano à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 18m sofrem 20d12 pontos de dano de fogo e ficam em chamas (Ref CD 49 reduz o dano à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 18m sofrem 20d12 pontos de dano de fogo e ficam em chamas (Ref CD 49 reduz o dano à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -2571,7 +2767,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 124,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Forma de Bisão da Montanha",
@@ -2596,17 +2793,20 @@
       {
         "nome": "Passar por Cima",
         "acao": "Completa",
-        "texto": "Eridibus percorre até o dobro do seu deslocamento, atropelando qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada sofre 15d10+33 pontos de dano de impacto (Ref CD 49 reduz à metade)."
+        "texto": "Eridibus percorre até o dobro do seu deslocamento, atropelando qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada sofre 15d10+33 pontos de dano de impacto (Ref CD 49 reduz à metade).",
+        "html": "<p>Eridibus percorre até o dobro do seu deslocamento, atropelando qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada sofre 15d10+33 pontos de dano de impacto (Ref CD 49 reduz à metade).</p>"
       },
       {
         "nome": "Pelagem Rubra",
         "acao": null,
-        "texto": "Todo dano de corte, impacto e perfuração que Eridibus sofre é reduzido à metade."
+        "texto": "Todo dano de corte, impacto e perfuração que Eridibus sofre é reduzido à metade.",
+        "html": "<p>Todo dano de corte, impacto e perfuração que Eridibus sofre é reduzido à metade.</p>"
       },
       {
         "nome": "Sopro Gélido",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 18m sofrem 12d12 pontos de dano de frio e ficam lentas (Ref CD 49 reduz o dano à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 18m sofrem 12d12 pontos de dano de frio e ficam lentas (Ref CD 49 reduz o dano à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 18m sofrem 12d12 pontos de dano de frio e ficam lentas (Ref CD 49 reduz o dano à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -2623,7 +2823,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 124,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Forma de Lula Abissal",
@@ -2648,17 +2849,20 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Tentáculo (teste +59)."
+        "texto": "Tentáculo (teste +59).",
+        "html": "<p>Tentáculo (teste +59).</p>"
       },
       {
         "nome": "Constrição",
         "acao": "Livre",
-        "texto": "No início de cada um de seus turnos, Eridibus causa 2d10+15 pontos de dano de impacto em cada criatura que estiver agarrando."
+        "texto": "No início de cada um de seus turnos, Eridibus causa 2d10+15 pontos de dano de impacto em cada criatura que estiver agarrando.",
+        "html": "<p>No início de cada um de seus turnos, Eridibus causa 2d10+15 pontos de dano de impacto em cada criatura que estiver agarrando.</p>"
       },
       {
         "nome": "Veneno Carmesim",
         "acao": null,
-        "texto": "Paralisado por 1 rodada (Fort CD 49 evita)."
+        "texto": "Paralisado por 1 rodada (Fort CD 49 evita).",
+        "html": "<p>Paralisado por 1 rodada (Fort CD 49 evita).</p>"
       }
     ],
     "atributos": {
@@ -2675,7 +2879,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 124,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Lefeu, Sarektril",
@@ -2700,27 +2905,32 @@
       {
         "nome": "Comandante Lefeu",
         "acao": "Movimento",
-        "texto": "Até o próximo turno do sarektril, sempre que outro lefeu em alcance médio fizer um ataque, rola dois dados e usa o melhor resultado."
+        "texto": "Até o próximo turno do sarektril, sempre que outro lefeu em alcance médio fizer um ataque, rola dois dados e usa o melhor resultado.",
+        "html": "<p>Até o próximo turno do sarektril, sempre que outro lefeu em alcance médio fizer um ataque, rola dois dados e usa o melhor resultado.</p>"
       },
       {
         "nome": "Espinhos",
         "acao": null,
-        "texto": "Uma criatura que atinja o sarektril com um ataque corpo a corpo sofre 2d10 pontos de dano de perfuração. Ataques com armas alongadas ignoram esse dano."
+        "texto": "Uma criatura que atinja o sarektril com um ataque corpo a corpo sofre 2d10 pontos de dano de perfuração. Ataques com armas alongadas ignoram esse dano.",
+        "html": "<p>Uma criatura que atinja o sarektril com um ataque corpo a corpo sofre 2d10 pontos de dano de perfuração. Ataques com armas alongadas ignoram esse dano.</p>"
       },
       {
         "nome": "Insanidade da Tormenta",
         "acao": null,
-        "texto": "2d10 (Vontade CD 38 evita)."
+        "texto": "2d10 (Vontade CD 38 evita).",
+        "html": "<p>2d10 (Vontade CD 38 evita).</p>"
       },
       {
         "nome": "Instinto Guerreiro",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando uma criatura em alcance corpo a corpo do sarektril fica desprevenida ou se move voluntariamente para fora do alcance dele, o lefeu faz um ataque corpo a corpo contra esse alvo."
+        "texto": "Uma vez por rodada, quando uma criatura em alcance corpo a corpo do sarektril fica desprevenida ou se move voluntariamente para fora do alcance dele, o lefeu faz um ataque corpo a corpo contra esse alvo.",
+        "html": "<p>Uma vez por rodada, quando uma criatura em alcance corpo a corpo do sarektril fica desprevenida ou se move voluntariamente para fora do alcance dele, o lefeu faz um ataque corpo a corpo contra esse alvo.</p>"
       },
       {
         "nome": "Pinças Estilhaçadoras",
         "acao": null,
-        "texto": "Se um ataque de pinça do sarektril exceder a Defesa do alvo por 10 ou mais, deixa sua armadura avariada (–5 na Defesa, se for avariada novamente é destruída; armaduras de de aço-rubi são imunes). Se o alvo não usa armadura, em vez disso sofre +2d8 pontos de dano."
+        "texto": "Se um ataque de pinça do sarektril exceder a Defesa do alvo por 10 ou mais, deixa sua armadura avariada (–5 na Defesa, se for avariada novamente é destruída; armaduras de de aço-rubi são imunes). Se o alvo não usa armadura, em vez disso sofre +2d8 pontos de dano.",
+        "html": "<p>Se um ataque de pinça do sarektril exceder a Defesa do alvo por 10 ou mais, deixa sua armadura avariada (–5 na Defesa, se for avariada novamente é destruída; armaduras de de aço-rubi são imunes). Se o alvo não usa armadura, em vez disso sofre +2d8 pontos de dano.</p>"
       }
     ],
     "atributos": {
@@ -2737,7 +2947,8 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 127,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Lefeu, Zirradak",
@@ -2762,27 +2973,32 @@
       {
         "nome": "Alternar Forma",
         "acao": "Livre",
-        "texto": "O zirradak se transforma em outra criatura, como o efeito da magia Metamorfose, com qualquer aprimoramento e sem gasto de PM."
+        "texto": "O zirradak se transforma em outra criatura, como o efeito da magia Metamorfose, com qualquer aprimoramento e sem gasto de PM.",
+        "html": "<p>O zirradak se transforma em outra criatura, como o efeito da magia Metamorfose, com qualquer aprimoramento e sem gasto de PM.</p>"
       },
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+10d6 (sem limite de usos por rodada)."
+        "texto": "+10d6 (sem limite de usos por rodada).",
+        "html": "<p>+10d6 (sem limite de usos por rodada).</p>"
       },
       {
         "nome": "Insanidade da Tormenta",
         "acao": null,
-        "texto": "3d10 PM (Vontade CD 46 evita)."
+        "texto": "3d10 PM (Vontade CD 46 evita).",
+        "html": "<p>3d10 PM (Vontade CD 46 evita).</p>"
       },
       {
         "nome": "Mutação Mortífera",
         "acao": null,
-        "texto": "Os alvos dos ataques do zirradak são sempre considerados desprevenidos contra ele, mesmo que sejam imunes a esta condição."
+        "texto": "Os alvos dos ataques do zirradak são sempre considerados desprevenidos contra ele, mesmo que sejam imunes a esta condição.",
+        "html": "<p>Os alvos dos ataques do zirradak são sempre considerados desprevenidos contra ele, mesmo que sejam imunes a esta condição.</p>"
       },
       {
         "nome": "Velocidade Aberrante",
         "acao": null,
-        "texto": "O zirradak realiza uma ação padrão ou de movimento adicional por turno."
+        "texto": "O zirradak realiza uma ação padrão ou de movimento adicional por turno.",
+        "html": "<p>O zirradak realiza uma ação padrão ou de movimento adicional por turno.</p>"
       }
     ],
     "atributos": {
@@ -2799,6 +3015,7 @@
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 127,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]
