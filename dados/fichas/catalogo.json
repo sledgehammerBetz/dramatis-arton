@@ -1649,6 +1649,17 @@
    "noModulo": false
   },
   {
+   "nome": "Astos Tivanor",
+   "nd": "10",
+   "tipo": "Humanoide (humano) Médio",
+   "fonte": "T20 - Só Aventuras",
+   "pagina": 115,
+   "nivel": 1,
+   "defesa": 34,
+   "pv": 260,
+   "noModulo": false
+  },
+  {
    "nome": "Aucharai",
    "nd": "6",
    "tipo": "Espírito (abissal) Médio",
@@ -5611,6 +5622,17 @@
    "noModulo": false
   },
   {
+   "nome": "Cultista Esqueleto",
+   "nd": "1/4",
+   "tipo": "Morto-vivo, Médio",
+   "fonte": "T20 - Só Aventuras",
+   "pagina": 32,
+   "nivel": 1,
+   "defesa": 11,
+   "pv": 5,
+   "noModulo": false
+  },
+  {
    "nome": "Cultista Zumbi",
    "nd": "1/2",
    "tipo": "Morto-vivo, Médio",
@@ -5619,17 +5641,6 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 28,
-   "noModulo": false
-  },
-  {
-   "nome": "Cultistas Cultista Esqueleto",
-   "nd": "1/4",
-   "tipo": "Morto-vivo, Médio",
-   "fonte": "T20 - Só Aventuras",
-   "pagina": 32,
-   "nivel": 1,
-   "defesa": 11,
-   "pv": 5,
    "noModulo": false
   },
   {
@@ -14202,7 +14213,7 @@
   {
    "nome": "Mago de Batalha de Malpetrim",
    "nd": "6",
-   "tipo": "Humanoide (humano) Médio (especial)",
+   "tipo": "Humanoide (humano) Médio",
    "fonte": "T20 - Só Aventuras",
    "pagina": 87,
    "nivel": 1,
@@ -14845,28 +14856,6 @@
    "nivel": 2,
    "defesa": 55,
    "pv": 1100,
-   "noModulo": false
-  },
-  {
-   "nome": "Membros Importantes Astos Tivanor",
-   "nd": "10",
-   "tipo": "Humanoide (humano) Médio",
-   "fonte": "T20 - Só Aventuras",
-   "pagina": 115,
-   "nivel": 1,
-   "defesa": 34,
-   "pv": 260,
-   "noModulo": false
-  },
-  {
-   "nome": "Membros Importantes Taerir Hordiggard",
-   "nd": "10",
-   "tipo": "Monstro (dragão) Enorme",
-   "fonte": "T20 - Só Aventuras",
-   "pagina": 112,
-   "nivel": 1,
-   "defesa": 37,
-   "pv": 460,
    "noModulo": false
   },
   {
@@ -20261,6 +20250,17 @@
    "nivel": 2,
    "defesa": 20,
    "pv": 65,
+   "noModulo": false
+  },
+  {
+   "nome": "Taerir Hordiggard",
+   "nd": "10",
+   "tipo": "Monstro (dragão) Enorme",
+   "fonte": "T20 - Só Aventuras",
+   "pagina": 112,
+   "nivel": 1,
+   "defesa": 37,
+   "pv": 460,
    "noModulo": false
   },
   {

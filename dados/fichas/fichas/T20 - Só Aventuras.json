@@ -218,7 +218,7 @@
     "papel": "solo"
   },
   {
-    "nome": "Cultistas Cultista Esqueleto",
+    "nome": "Cultista Esqueleto",
     "nd": "1/4",
     "tipo": "Morto-vivo, Médio",
     "pagina": 32,
@@ -904,7 +904,7 @@
     "fort": 7,
     "ref": 13,
     "von": 2,
-    "defesas": ", imunidade a paralisia e a magia Teia, redução de fogo 10",
+    "defesas": "imunidade a paralisia e a magia Teia, redução de fogo 10",
     "pv": 70,
     "pvTexto": "70",
     "pm": 0,
@@ -1550,7 +1550,7 @@
   {
     "nome": "Mago de Batalha de Malpetrim",
     "nd": "6",
-    "tipo": "Humanoide (humano) Médio (especial)",
+    "tipo": "Humanoide (humano) Médio",
     "pagina": 87,
     "iniciativa": 7,
     "percepcao": 7,
@@ -1615,7 +1615,7 @@
     "fonte": "T20 - Só Aventuras",
     "paginaPdf": 89,
     "nivel": 1,
-    "papel": null
+    "papel": "special"
   },
   {
     "nome": "Lobo da Tormenta",
@@ -2359,7 +2359,7 @@
     "papel": "lackey"
   },
   {
-    "nome": "Membros Importantes Taerir Hordiggard",
+    "nome": "Taerir Hordiggard",
     "nd": "10",
     "tipo": "Monstro (dragão) Enorme",
     "pagina": 112,
@@ -2579,7 +2579,7 @@
     "papel": "solo"
   },
   {
-    "nome": "Membros Importantes Astos Tivanor",
+    "nome": "Astos Tivanor",
     "nd": "10",
     "tipo": "Humanoide (humano) Médio",
     "pagina": 115,
@@ -3164,10 +3164,9 @@
         ]
       },
       {
-        "nome": "Predadora Noturna Abençoada por Tenebra",
+        "nome": "Predadora Noturna",
         "acao": null,
-        "texto": ", enquanto estiver em locais escuros Iryna recebe +10 em Furtividade (já contabilizado). Além disso, quando ataca com sua mordida, recupera uma quantidade de pontos de vida igual a metade do dano causado.",
-        "html": "<p>, enquanto estiver em locais escuros Iryna recebe +10 em Furtividade (já contabilizado). Além disso, quando ataca com sua mordida, recupera uma quantidade de pontos de vida igual a metade do dano causado.</p>"
+        "texto": "Abençoada por Tenebra, enquanto estiver em locais escuros Iryna recebe +10 em Furtividade (já contabilizado). Além disso, quando ataca com sua mordida, recupera uma quantidade de pontos de vida igual a metade do dano causado."
       },
       {
         "nome": "Sensibilidade ao Sol",
@@ -3211,7 +3210,7 @@
     "fort": 16,
     "ref": 16,
     "von": 11,
-    "defesas": "imunidade a fogo, vulnerabilidade a frio.",
+    "defesas": "imunidade a fogo, vulnerabilidade a frio",
     "pv": 360,
     "pvTexto": "360",
     "pm": 0,
@@ -3376,12 +3375,6 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Deslocamento 6m",
-        "acao": null,
-        "texto": "(4q), vôo 24m (16q)",
-        "html": "<p>(4q), vôo 24m (16q)</p>"
-      },
-      {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
         "texto": "Se o pterodáctilo acerta um ataque de garras, pode fazer a manobra agarrar (teste +19).",
@@ -3423,7 +3416,7 @@
     "fort": 28,
     "ref": 22,
     "von": 15,
-    "defesas": "redução de dano 5 Aventura Sei",
+    "defesas": "redução de dano 5",
     "pv": 775,
     "pvTexto": "775",
     "pm": 0,
@@ -3808,13 +3801,7 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": ". Magias. Andrew lança magias como um bruxo de 2º nível (CD 18). • Armadura Arcana (Padrão, 1 PM) Andrew recebe +5 na Defesa até o fim da cena. • Armadura Arcana (Reação, 2 PM) Andrew recebe +5 na Defesa contra o próximo ataque que sofrer neste turno. • Seta Infalível de Talude (Padrão, 1 PM) Andrew projeta duas setas de energia. Cada seta atinge um alvo em alcance médio, causando 1d4+1 pontos de dano de essência (uma das setas recebe +4 na rolagem de dano).",
-        "html": "<p>. Magias. Andrew lança magias como um bruxo de 2º nível (CD 18).</p><ul><li><em>Armadura Arcana (Padrão, 1 PM)</em> Andrew recebe +5 na Defesa até o fim da cena.</li><li><em>Armadura Arcana (Reação, 2 PM)</em> Andrew recebe +5 na Defesa contra o próximo ataque que sofrer neste turno.</li><li><em>Seta Infalível de Talude (Padrão, 1 PM)</em> Andrew projeta duas setas de energia. Cada seta atinge um alvo em alcance médio, causando 1d4+1 pontos de dano de essência (uma das setas recebe +4 na rolagem de dano).</li></ul>",
-        "itens": [
-          "Armadura Arcana (Padrão, 1 PM) Andrew recebe +5 na Defesa até o fim da cena.",
-          "Armadura Arcana (Reação, 2 PM) Andrew recebe +5 na Defesa contra o próximo ataque que sofrer neste turno.",
-          "Seta Infalível de Talude (Padrão, 1 PM) Andrew projeta duas setas de energia. Cada seta atinge um alvo em alcance médio, causando 1d4+1 pontos de dano de essência (uma das setas recebe +4 na rolagem de dano)."
-        ]
+        "texto": "Andrew lança magias como um bruxo de 2º nível (CD 18). • Armadura Arcana (Padrão, 1 PM) Andrew recebe +5 na Defesa até o fim da cena. • Armadura Arcana (Reação, 2 PM) Andrew recebe +5 na Defesa contra o próximo ataque que sofrer neste turno. • Seta Infalível de Talude (Padrão, 1 PM) Andrew projeta duas setas de energia. Cada seta atinge um alvo em alcance médio, causando 1d4+1 pontos de dano de essência (uma das setas recebe +4 na rolagem de dano)."
       }
     ],
     "atributos": {

@@ -141,6 +141,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Assassino Putrefato | 9 | T20 - Coração de Rubi (pág. 59) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 60), números diferentes |  |
 | Aster Arelor, a Lâmina Celeste | 15 | T20 - Uma Visita a Vectora (pág. 40) | 1 | sim |  |  |
 | Astérios de Tauron | 2 | Dragão Brasil #171 (pág. 62) | 4 |  |  |  |
+| Astos Tivanor | 10 | T20 - Só Aventuras (pág. 115) | 1 |  |  |  |
 | Aucharai | 6 | T20 - Deuses de Arton (pág. 253) | 1 | sim |  |  |
 | Aurumvorax | 9 | T20 - Fim dos Tempos Arco 2 (pág. 307) | 1 | sim |  |  |
 | Autômato de Segurança | 1 | Dragão Brasil #224 (pág. 82) | 2 |  |  |  |
@@ -448,8 +449,8 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Cultista de Kallyadranoch | 1/2 | Revista T20 #02 - Uma Chama na Escarcha (pág. 19) | 1 | sim |  |  |
 | Cultista de Sszzaas | 7 | T20 - Livro Básico (pág. 306) | 1 | sim | T20 - Ameaças de Arton (pág. 327); T20 - Livro Básico (1ª versão) (pág. 291), números diferentes |  |
 | Cultista do Devorador | 1/2 | Dragão Brasil #222 (pág. 74) | 2 |  |  |  |
+| Cultista Esqueleto | 1/4 | T20 - Só Aventuras (pág. 32) | 1 |  |  |  |
 | Cultista Zumbi | 1/2 | T20 - Só Aventuras (pág. 32) | 1 |  |  |  |
-| Cultistas Cultista Esqueleto | 1/4 | T20 - Só Aventuras (pág. 32) | 1 |  |  |  |
 | Dabbus | 15 | T20 - Deuses de Arton (pág. 304) | 1 |  |  |  |
 | Dacilda | 2 | Dragão Brasil #209 (pág. 91) | 2 |  |  |  |
 | Daemon Targaryen | 9 | Dragão Brasil #184 (pág. 14) | 2 |  |  |  |
@@ -1161,8 +1162,6 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Meio-Orc Capanga | 1 | T20 - Ameaças de Arton (pág. 31) | 1 | sim |  |  |
 | Meio-Orc Chefe | 5 | T20 - Ameaças de Arton (pág. 31) | 1 | sim |  |  |
 | Meleys | 17 | Dragão Brasil #207 (pág. 41) | 2 |  |  |  |
-| Membros Importantes Astos Tivanor | 10 | T20 - Só Aventuras (pág. 115) | 1 |  |  |  |
-| Membros Importantes Taerir Hordiggard | 10 | T20 - Só Aventuras (pág. 112) | 1 |  |  |  |
 | Menestrel | 1/2 | T20 - Guia de NPCs (pág. 66) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 2), números diferentes |  |
 | Menestrel Elfo | 1/2 | T20 - A Libertação de Valkaria (pág. 70) | 1 |  |  |  |
 | Mercador | 1/2 | T20 - Guia de NPCs (pág. 66) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 2), números diferentes |  |
@@ -1576,6 +1575,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Tabrachi Campeão | 3 | T20 - Ameaças de Arton (pág. 37) | 1 | sim |  |  |
 | Tabrachi Soldado | 1 | T20 - Ameaças de Arton (pág. 37) | 1 | sim |  |  |
 | Tácitus, Líder Mercenário | 2 | Dragão Brasil #220 (pág. 63) | 2 |  |  |  |
+| Taerir Hordiggard | 10 | T20 - Só Aventuras (pág. 112) | 1 |  |  |  |
 | Tanaloom | 13 | T20 - Ameaças de Arton (pág. 99) | 1 | sim | T20 - Guerra Artoniana (pág. 157) |  |
 | Tandan, Guardião de Lena | 6 | T20 - A Libertação de Valkaria (pág. 75) | 1 |  |  |  |
 | Tannara | 12 | T20 - Guia de NPCs (pág. 57) | 1 | sim |  |  |

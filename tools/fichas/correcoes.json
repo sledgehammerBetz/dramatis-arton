@@ -6,6 +6,16 @@
   "T20 - Ameaças de Arton|Dracomante Superior": "Dracomante Superior do Fogo"
  },
  "fichas": {
+  "T20 - Só Aventuras|68|19|70": {"depois": {"defesas": "imunidade a paralisia e a magia Teia, redução de fogo 10"}},
+  "T20 - Só Aventuras|149|34|360": {"depois": {"defesas": "imunidade a fogo, vulnerabilidade a frio"}},
+  "T20 - Só Aventuras|150|50|775": {"depois": {"defesas": "redução de dano 5"}},
+  "T20 - Só Aventuras|148|40|535": {"depois": {"habilidades": {"Predadora Noturna": {"nome": "Predadora Noturna", "trocar": [[", enquanto estiver", "Abençoada por Tenebra, enquanto estiver"]]}}}},
+  "T20 - Só Aventuras|150|21|32": {"depois": {"habilidades": {"Deslocamento 6m": []}}},
+  "T20 - Só Aventuras|157|13|30": {"depois": {"habilidades": {"Magias": {"trocar": [[". Magias. ", ""]]}}}},
+  "T20 - Só Aventuras|89|24|130": {"depois": {"papel": "special", "tipo": "Humanoide (humano) Médio"}},
+  "T20 - Só Aventuras|117|34|260": {"depois": {"nome": "Astos Tivanor"}},
+  "T20 - Só Aventuras|114|37|460": {"depois": {"nome": "Taerir Hordiggard"}},
+  "T20 - Só Aventuras|34|11|5": {"depois": {"nome": "Cultista Esqueleto"}},
   "T20 - Fim dos Tempos Arco 1|94|18|64": {"depois": {"habilidades": {"Anatomia Insana": {"trocar": [["ataque furtivo", "ataque furtivo."]]}}}},
   "T20 - Fim dos Tempos Arco 1|107|21|32": {"depois": {"nome": "Soldado de Lorelei"}},
   "T20 - Fim dos Tempos Arco 1|107|21|110": {"depois": {"defesas": "imunidade a medo, resistência a magia divina +5, resistência a Tormenta +10"}},
