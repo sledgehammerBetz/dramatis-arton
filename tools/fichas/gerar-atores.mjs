@@ -106,6 +106,12 @@ function resistencia(texto, cd, magia) {
   return `${ROTULO[qual.toLowerCase()]} ${curto}`.trim();
 }
 
+/** Magia do compêndio do sistema, que tira o nome do dono ("Seta Infalível de Talude") ou o troca ("Soco de Arsenal"). */
+function magiaOficial(nome) {
+  const chave = semAcento(nome).replace(/^soco de arsenal$/, "soco do mestre"), nomes = Object.keys(INDICE.magias);
+  return INDICE.magias[nomes.find(k => semAcento(k) === chave) ?? nomes.find(k => chave.startsWith(`${semAcento(k)} de `))];
+}
+
 /** Rolagens de dano e cura citadas no texto. */
 function rolagens(texto) {
   const rolls = [], vistos = new Set(), dado = "(\\d+d\\d+(?:[+-]\\d+)?)";
@@ -225,12 +231,13 @@ function gerar(ficha, pasta) {
   // Lista de magias, também com outro nome ("Cavaleiro Místico"): todos os itens têm execução e custo, e o sistema conhece algum.
   const ehMagia = i => /^.+? \([^)]*\d+ PM[^)]*\)/.test(i), conhecida = i => { const n = semAcento(i.split(" (")[0]); return Object.keys(INDICE.magias).some(k => semAcento(k) === n); };
   for (const h of ficha.habilidades) {
+    const porCirculo = h.nome === "Magias" && !h.itens?.length && /\dº — /.test(h.texto);
     const comMagias = h.itens?.length && (h.nome === "Magias" || (h.itens.every(ehMagia) && h.itens.some(conhecida)));
     item("poder", ator, h.nome, (i, p) => {
       i.img = icone(h.nome, "poder");
       p.source = fonte;
       // Cada magia vira um item próprio; aqui fica só a abertura ("Como um clérigo de 5º nível").
-      p.description.value = comMagias ? h.html.replace(/<ul>[\s\S]*$/, "") : h.html;
+      p.description.value = comMagias ? h.html.replace(/<ul>[\s\S]*$/, "") : porCirculo ? `<p>${escapar(h.texto.replace(/\s*1º — [\s\S]*$/, ""))}</p>` : h.html;
       Object.assign(p.ativacao, comMagias ? { execucao: "passive" } : execucao(h.acao));
       if (/^\+\d+ PM$|\bPV\b/.test(h.acao ?? "")) p.ativacao.special = h.acao;
       if (comMagias) return;
@@ -240,6 +247,22 @@ function gerar(ficha, pasta) {
       if (h.magica) p.description.value += "<p><em>Habilidade mágica.</em></p>";
     });
     if (comMagias) for (const linha of h.itens) magia(linha, h.nome);
+    if (porCirculo) for (const [, lista] of h.texto.matchAll(/\dº — ([^;.]+)/g)) lista.split(/,\s*/).forEach(magiaDoSistema);
+  }
+
+  // "2º — Bola de Fogo, Velocidade": o livro só dá o nome. Os números básicos e o texto são os do compêndio do sistema.
+  function magiaDoSistema(citada) {
+    const [, nome, limite] = citada.trim().match(/^(.+?)(?: \(([^)]*)\))?$/), oficial = magiaOficial(nome);
+    if (!oficial) throw new Error(`Magia fora do sistema em ${ficha.nome}: ${citada}`);
+    item("magia", ator, nome, (i, g) => {
+      i.img = oficial.img;
+      Object.assign(g, { tipo: oficial.tipo, circulo: Number(oficial.circulo), escola: oficial.escola, source: fonte, alcance: oficial.alcance, area: oficial.area });
+      g.description.value = `<p>${limite ? `${escapar(limite.replace(/^./, c => c.toUpperCase()))}. ` : ""}Efeito: @UUID[Compendium.tormenta20.magias.Item.${oficial.id}]{${nome}}.</p>`;
+      Object.assign(g.ativacao, { execucao: oficial.execucao, custo: oficial.custo });
+      g.duracao.units = oficial.duracao;
+      g.resistencia.txt = oficial.resistencia;
+      g.rolls = oficial.rolls.map((r, n) => ({ name: r.name, key: `dano${n}`, type: r.type, parts: r.parts, adaptavel: "", versatil: "" }));
+    });
   }
 
   function magia(linha) {
@@ -248,8 +271,7 @@ function gerar(ficha, pasta) {
     let [, nome, acao, custo, resto, texto] = m;
     // Livro sem a execução: "Localização (12 PM)".
     if (/^\d+ PM$/.test(acao)) [acao, custo] = ["Padrão", parseInt(acao, 10)];
-    const chave = semAcento(nome);
-    const oficial = INDICE.magias[Object.keys(INDICE.magias).find(k => semAcento(k) === chave) ?? Object.keys(INDICE.magias).find(k => chave.startsWith(`${semAcento(k)} de `))];
+    const oficial = magiaOficial(nome);
     item(oficial ? "magia" : "poder", ator, nome, (i, g) => {
       i.img = oficial?.img ?? "systems/tormenta20/icons/poderes/ameacas/magias.webp";
       if (oficial) Object.assign(g, { tipo: oficial.tipo, circulo: Number(oficial.circulo), escola: oficial.escola });

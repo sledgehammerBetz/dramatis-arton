@@ -4,19 +4,19 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 
 | Nível | Lidas | Valem | Já no módulo | Com aviso |
 |---|---|---|---|---|
-| 1. Oficial, Jogo do Ano | 1502 | 1357 | 1299 | 0 |
+| 1. Oficial, Jogo do Ano | 1502 | 1357 | 1345 | 0 |
 | 2. Extra, Jogo do Ano | 314 | 253 | 0 | 0 |
-| 3. Oficial, Tormenta20 | 195 | 31 | 0 | 0 |
+| 3. Oficial, Tormenta20 | 195 | 29 | 0 | 0 |
 | 4. Extra, Tormenta20 | 144 | 120 | 0 | 0 |
 
 | Ficha | ND | Fonte | Nível | No módulo | Substitui | Avisos |
 |---|---|---|---|---|---|---|
 | A Besta da Floresta | 2 | Dragão Brasil #207 (pág. 73) | 2 |  |  |  |
 | A Cavaleira Esquecida | 2 | Blog Jambô - A Cripta da Cavaleira Esquecida (pág. 5) | 4 |  |  |  |
-| Aaron Sauer | 11 | T20 - Coração de Rubi (pág. 79) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 81), números diferentes |  |
+| Aaron Sauer | 11 | T20 - Coração de Rubi (pág. 79) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 81), números diferentes |  |
 | Abahddon | S | T20 - Deuses de Arton (pág. 260) | 1 | sim |  |  |
 | Abelha-Grifo | 4 | T20 - Bestiário de Arton (pág. 19) | 1 | sim |  |  |
-| Abominação Rubi | 8 | T20 - Coração de Rubi (pág. 42) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 44), números diferentes |  |
+| Abominação Rubi | 8 | T20 - Coração de Rubi (pág. 42) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 44), números diferentes |  |
 | Abraçador | 3 | Dragão Brasil #210 (pág. 92) | 2 |  |  |  |
 | Acácia | 5 | Revista T20 #09 - O Último Sorriso (pág. 21) | 1 | sim | Revista T20 #08 - Águas Turvas (pág. 22) |  |
 | Acharion | 4 | Dragão Brasil #181 (pág. 48) | 4 |  |  |  |
@@ -28,7 +28,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Açucena Arcanista | 14 | Revista T20 #15 - Fortaleza Sanguinária (pág. 18) | 1 | sim |  |  |
 | Açucena de Allihanna | 5 | Revista T20 #12 - A Casa Oculta (pág. 16) | 1 | sim |  |  |
 | Açucena de Kallyadranoch | 12 | Revista T20 #12 - A Casa Oculta (pág. 17) | 1 | sim |  |  |
-| Adramalek, Cardeal da Dominação | 20 | T20 - Coração de Rubi (pág. 122) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 127), números diferentes |  |
+| Adramalek, Cardeal da Dominação | 20 | T20 - Coração de Rubi (pág. 122) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 127), números diferentes |  |
 | Afogado | 7 | T20 - Ameaças de Arton (pág. 253) | 1 | sim |  |  |
 | Agatha Harkness | 18 | Dragão Brasil #208 (pág. 96) | 2 |  |  |  |
 | Agelfeld | 5 | T20 - Bestiário de Arton (pág. 20) | 1 | sim |  |  |
@@ -71,9 +71,9 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Amrynn Arquinavegante | 17 | T20 - Guerra Artoniana (pág. 301) | 1 | sim |  |  |
 | Anaconda | 11 | Dragão Brasil #222 (pág. 90) | 2 |  |  |  |
 | Anão Brigão | 2 | T20 - Bestiário de Arton (pág. 129) | 1 | sim |  |  |
-| Anão Capanga | 1/2 | T20 - Coração de Rubi (pág. 44) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 42), números diferentes |  |
+| Anão Capanga | 1/2 | T20 - Coração de Rubi (pág. 44) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 42), números diferentes |  |
 | Anão Infectado | 3 | Dragão Brasil #191 (pág. 41) | 2 |  |  |  |
-| Anão Veterano | 2 | T20 - Coração de Rubi (pág. 44) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 42), números diferentes |  |
+| Anão Veterano | 2 | T20 - Coração de Rubi (pág. 44) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 42), números diferentes |  |
 | Ancião das Rochas | 8 | T20 - Bestiário de Arton (pág. 24) | 1 | sim |  |  |
 | Andrew, o Azul | 2 | T20 - Só Aventuras (pág. 155) | 1 | sim | Dragão Brasil #173 (pág. 38), números diferentes |  |
 | Ângela Zinfraud | 7 | T20 - Só Aventuras (pág. 109) | 1 | sim |  |  |
@@ -110,7 +110,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Arqueiro Élfico | 1/4 | Dragão Brasil #178 (pág. 59) | 4 |  |  |  |
 | Arqueiro Escravo | 5 | T20 - Ameaças de Arton (pág. 168) | 1 | sim |  |  |
 | Arquemis-A | 15 | T20 - Guerra Artoniana (pág. 221) | 1 | sim |  |  |
-| Arquemis-B | 17 | T20 - Coração de Rubi (pág. 100) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 103), números diferentes |  |
+| Arquemis-B | 17 | T20 - Coração de Rubi (pág. 100) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 103), números diferentes |  |
 | Arquibruxo da Tormenta | 14 | T20 - Ameaças de Arton (pág. 20) | 1 | sim |  |  |
 | Arquilich Ferren Asloth | S | T20 - Ameaças de Arton (pág. 294) | 1 | sim |  |  |
 | Arquivista | 6 | T20 - Guia de NPCs (pág. 76) | 1 | sim |  |  |
@@ -138,7 +138,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Assassino | 3 | T20 - Guia de NPCs (pág. 72) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 6), números diferentes |  |
 | Assassino do Graath | 12 | T20 - Guerra Artoniana (pág. 245) | 1 | sim |  |  |
 | Assassino Espinha | 12 | T20 - Guerra Artoniana (pág. 243) | 1 | sim |  |  |
-| Assassino Putrefato | 9 | T20 - Coração de Rubi (pág. 59) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 60), números diferentes |  |
+| Assassino Putrefato | 9 | T20 - Coração de Rubi (pág. 59) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 60), números diferentes |  |
 | Aster Arelor, a Lâmina Celeste | 15 | T20 - Uma Visita a Vectora (pág. 40) | 1 | sim |  |  |
 | Astérios de Tauron | 2 | Dragão Brasil #171 (pág. 62) | 4 |  |  |  |
 | Astos Tivanor | 10 | T20 - Só Aventuras (pág. 115) | 1 | sim |  |  |
@@ -213,7 +213,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Barnett | 5 | T20 - Fim dos Tempos Arco 2 (pág. 87) | 1 | sim |  |  |
 | Basilisco | 4 | T20 - Livro Básico (pág. 293) | 1 | sim | Dragão Brasil #199 (pág. 21), números diferentes; T20 - Livro Básico (1ª versão) (pág. 275), números diferentes |  |
 | Basilisco Ancestral | 9 | Dragão Brasil #229 (pág. 43) | 2 |  |  |  |
-| Bateria de Artilharia | 9 | T20 - Coração de Rubi (pág. 100) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 101), números diferentes |  |
+| Bateria de Artilharia | 9 | T20 - Coração de Rubi (pág. 100) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 101), números diferentes |  |
 | Baú Animado | 3 | T20 - A Libertação de Valkaria (pág. 82) | 1 | sim |  |  |
 | Belkor | 14 | Dragão Brasil #226 (pág. 83) | 2 |  |  |  |
 | Belranoszz & Sitarossz | 1 | T20 - Só Aventuras (pág. 66) | 1 | sim |  |  |
@@ -228,7 +228,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Besouro Gigante | 7 | T20 - Só Aventuras (pág. 146) | 1 | sim |  |  |
 | Besteiro | 1 | T20 - Guia de NPCs (pág. 70) | 1 | sim |  |  |
 | Besteiro Veterano | 1 | T20 - Guia de NPCs (1ª versão) (pág. 8) | 3 |  |  |  |
-| Bhalorg | 14 | T20 - Coração de Rubi (pág. 80) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 83), números diferentes |  |
+| Bhalorg | 14 | T20 - Coração de Rubi (pág. 80) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 83), números diferentes |  |
 | Bhargaal | 19 | T20 - Bestiário de Arton (pág. 35) | 1 | sim |  |  |
 | Bhuluk | 2 | T20 - Fim dos Tempos Arco 1 (pág. 89) | 1 | sim |  |  |
 | Bianco | 2 | Dragão Brasil #231 (pág. 46) | 2 |  |  |  |
@@ -288,7 +288,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Capanga Sszzaazita | 1/4 | T20 - A Libertação de Valkaria (pág. 21) | 1 | sim |  |  |
 | Capelã de Guerra Lorelei Wulff | 4 | T20 - Fim dos Tempos Arco 1 (pág. 103) | 1 | sim |  |  |
 | Capelão de Guerra | 4 | T20 - Livro Básico (pág. 295) | 1 | sim | T20 - Ameaças de Arton (pág. 141); T20 - Livro Básico (1ª versão) (pág. 281), números diferentes |  |
-| Capitã Alurra | 9 | T20 - Coração de Rubi (pág. 80) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 81), números diferentes |  |
+| Capitã Alurra | 9 | T20 - Coração de Rubi (pág. 80) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 81), números diferentes |  |
 | Capitão Afogado | 10 | T20 - Ameaças de Arton (pág. 253) | 1 | sim |  |  |
 | Capitão Corrompido | 2 | Dragão Brasil #198 (pág. 38) | 2 |  |  |  |
 | Capitão da Frota Áurea | 10 | T20 - Ameaças de Arton (pág. 260) | 1 | sim |  |  |
@@ -492,7 +492,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Diabrete | 2 | T20 - Deuses de Arton (pág. 254) | 1 | sim |  |  |
 | Diabrete Explosivo | 3 | T20 - Bestiário de Arton (pág. 56) | 1 | sim |  |  |
 | Diabrete Negociante | 4 | T20 - Deuses de Arton (pág. 254) | 1 | sim |  |  |
-| Diligência Dracocérbera | 14 | T20 - Coração de Rubi (pág. 102) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 100), números diferentes |  |
+| Diligência Dracocérbera | 14 | T20 - Coração de Rubi (pág. 102) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 100), números diferentes |  |
 | Diligência Dracônica | 12 | T20 - Guerra Artoniana (pág. 204) | 1 | sim |  |  |
 | Dillan | 8 | Dragão Brasil #159 (pág. 45) | 4 |  |  |  |
 | Dok | 12 | T20 - Guia de NPCs (pág. 11) | 1 | sim |  |  |
@@ -597,7 +597,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Enxame de Dragões do Esgoto Alfa | 8 | T20 - Fim dos Tempos Arco 2 (pág. 199) | 1 | sim |  |  |
 | Enxame de Gali-Gali | 1 | T20 - Ameaças de Arton (pág. 247) | 1 | sim |  |  |
 | Enxame de Morcegos Sombrios | 4 | Dragão Brasil #223 (pág. 89) | 2 |  |  |  |
-| Enxame de Papa-dim | 8 | T20 - Coração de Rubi (pág. 60) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 59), números diferentes |  |
+| Enxame de Papa-dim | 8 | T20 - Coração de Rubi (pág. 60) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 59), números diferentes |  |
 | Enxame de Salamandras de Kally | 2 | T20 - Só Aventuras (pág. 67) | 1 | sim |  |  |
 | Enxame Estirge | 5 | T20 - Ameaças de Arton (pág. 108) | 1 | sim |  |  |
 | Enxame Infernal | 8 | T20 - Ameaças de Arton (pág. 22) | 1 | sim |  |  |
@@ -607,9 +607,10 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Enxame Trilobita | 8 | Dragão Brasil #193 (pág. 49) | 2 |  |  |  |
 | Enxame Trog | 5 | Revista T20 #27 - Dia e Noite (pág. 19) | 1 | sim |  |  |
 | Equidna Helicoide | 12 | T20 - Guerra Artoniana (pág. 205) | 1 | sim |  |  |
-| Eridibus (Forma de Bisão da Montanha) | 20 | T20 - Coração de Rubi (1ª versão) (pág. 126) | 3 |  |  |  |
-| Eridibus (Forma de Lula Abissal) | 20 | T20 - Coração de Rubi (1ª versão) (pág. 126) | 3 |  |  |  |
 | Eridibus, Cardeal da Evolução | 20 | T20 - Coração de Rubi (1ª versão) (pág. 126) | 3 |  |  |  |
+| Eridibus, Forma de Bisão da Montanha | 20 | T20 - Coração de Rubi (pág. 123) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 126), números diferentes |  |
+| Eridibus, Forma de Centopeia-Dragão | 20 | T20 - Coração de Rubi (pág. 123) | 1 |  |  |  |
+| Eridibus, Forma de Lula Abissal | 20 | T20 - Coração de Rubi (pág. 123) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 126), números diferentes |  |
 | Eron do Martelo | 1 | Dragão Brasil #164 (pág. 36) | 4 |  |  |  |
 | Escamas Vivas Inexperiente | 1/2 | Dragão Brasil #212 (pág. 71) | 2 |  |  |  |
 | Escolta de Guardas de Elite | 12 | T20 - Guerra Artoniana (pág. 261) | 1 | sim |  |  |
@@ -632,14 +633,14 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Esqueleto (Mestre do Universo) | 15 | Dragão Brasil #170 (pág. 45) | 4 |  |  |  |
 | Esqueleto de Elite | 4 | T20 - Livro Básico (pág. 297) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 283), números diferentes |  |
 | Esqueleto Demônio | 4 | Dragão Brasil #162 (pág. 57) | 4 |  |  |  |
-| Estátua Animada | 2 | T20 - Coração de Rubi (pág. 26) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 26), números diferentes |  |
+| Estátua Animada | 2 | T20 - Coração de Rubi (pág. 26) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 26), números diferentes |  |
 | Estátua Solar | 1 | Dragão Brasil #193 (pág. 43) | 2 |  |  |  |
 | Estirge | 1 | T20 - Ameaças de Arton (pág. 107) | 1 | sim | Dragão Brasil #232 (pág. 46) |  |
 | Estoura-peitos | 3 | Dragão Brasil #210 (pág. 93) | 2 |  |  |  |
 | Estouro de Fúrias de Tauron | 8 | T20 - Ameaças de Arton (pág. 171) | 1 | sim |  |  |
 | Euríade | 11 | T20 - Bestiário de Arton (pág. 76) | 1 | sim |  |  |
 | Executor | 10 | T20 - Uma Visita a Vectora (pág. 40) | 1 | sim |  |  |
-| Ezequias Heldret | 20 | T20 - Coração de Rubi (pág. 124) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 127), números diferentes |  |
+| Ezequias Heldret | 20 | T20 - Coração de Rubi (pág. 124) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 127), números diferentes |  |
 | Fado | 8 | T20 - Deuses de Arton (pág. 279) | 1 | sim |  |  |
 | Faelyrin | 2 | Dragão Brasil #180 (pág. 24) | 4 |  |  |  |
 | Falange | 8 | T20 - Livro Básico (pág. 298) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 283), números diferentes |  |
@@ -675,9 +676,6 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Fofo | 1/2 | T20 - Ameaças de Arton (pág. 192) | 1 | sim |  |  |
 | Folião Funesto | 18 | Dragão Brasil #186 (pág. 41) | 2 |  |  |  |
 | Forjador Litúrgico | 9 | T20 - Ameaças de Arton (pág. 137) | 1 | sim |  |  |
-| Forma de Bisão da Montanha | 20 | T20 - Coração de Rubi (pág. 123) | 1 |  |  |  |
-| Forma de Centopeia-Dragão | 20 | T20 - Coração de Rubi (pág. 123) | 1 |  |  |  |
-| Forma de Lula Abissal | 20 | T20 - Coração de Rubi (pág. 123) | 1 |  |  |  |
 | Frenesi Rubro | 1 | Dragão Brasil #211 (pág. 66) | 2 |  |  |  |
 | Frieren | S | Dragão Brasil #223 (pág. 104) | 2 |  |  |  |
 | Frisiano | 1 | Revista T20 #04 - Resposta Fria (pág. 15) | 1 | sim |  |  |
@@ -758,7 +756,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Gnoll Xamã de Marah | 6 | T20 - Ameaças de Arton (pág. 119) | 1 | sim |  |  |
 | Gnoll Xamã de Megalokk | 5 | T20 - Ameaças de Arton (pág. 119) | 1 | sim |  |  |
 | Go Blinn | 1 | T20 - Guia de NPCs (pág. 65) | 1 | sim |  |  |
-| Goblin | 10 | T20 - Coração de Rubi (pág. 81) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 82), números diferentes |  |
+| Goblin | 10 | T20 - Coração de Rubi (pág. 81) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 82), números diferentes |  |
 | Goblin Baloeiro | 1/4 | T20 - Só Aventuras (pág. 33) | 1 | sim |  |  |
 | Goblin de Ferro | 5 | T20 - Ameaças de Arton (pág. 82) | 1 | sim |  |  |
 | Goblin de Ferro Mark II | 8 | T20 - Ameaças de Arton (pág. 83) | 1 | sim |  |  |
@@ -782,7 +780,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Golem de Nor Grande | 8 | T20 - Ameaças de Arton (pág. 349) | 1 | sim | T20 - Guerra Artoniana (pág. 204) |  |
 | Golem de Nor Médio | 1 | T20 - Ameaças de Arton (pág. 349) | 1 | sim |  |  |
 | Golem de Pedra | 12 | T20 - Ameaças de Arton (pág. 132) | 1 | sim |  |  |
-| Golem de Reconhecimento | 8 | T20 - Coração de Rubi (pág. 102) | 1 |  | T20 - Guerra Artoniana (pág. 166); T20 - Coração de Rubi (1ª versão) (pág. 102), números diferentes |  |
+| Golem de Reconhecimento | 8 | T20 - Coração de Rubi (pág. 102) | 1 | sim | T20 - Guerra Artoniana (pág. 166); T20 - Coração de Rubi (1ª versão) (pág. 102), números diferentes |  |
 | Golem de Tharun-Kel | 1 | Revista T20 #25 - Campeões e Condenados (pág. 25) | 1 | sim |  |  |
 | Golem Guardião | 7 | T20 - Guia de NPCs (pág. 70) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 8), números diferentes |  |
 | Golem-réplica | 8 | Dragão Brasil #198 (pág. 44) | 2 |  | Dragão Brasil #189 (pág. 38) |  |
@@ -820,16 +818,16 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Guarda de Dornbach | 1/2 | T20 - Fim dos Tempos Arco 1 (pág. 102) | 1 | sim |  |  |
 | Guarda de Malpetrim | 2 | T20 - Só Aventuras (pág. 86) | 1 | sim | Dragão Brasil #161 (pág. 57), números diferentes |  |
 | Guarda de Vectora | 1 | T20 - Só Aventuras (pág. 33) | 1 | sim |  |  |
-| Guarda de Yuvalin | 1/2 | T20 - Coração de Rubi (pág. 11) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 11), números diferentes |  |
+| Guarda de Yuvalin | 1/2 | T20 - Coração de Rubi (pág. 11) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 11), números diferentes |  |
 | Guarda do Portão | 6 | T20 - Guia de NPCs (pág. 78) | 1 | sim | Dragão Brasil #157 (pág. 81), números diferentes |  |
 | Guarda Palaciano | 3 | T20 - Guia de NPCs (pág. 71) | 1 | sim | T20 - Guerra Artoniana (pág. 183); T20 - Guia de NPCs (1ª versão) (pág. 7), números diferentes |  |
 | Guarda-costas de Elite | — | T20 - Guia de NPCs (pág. 19) | 1 | sim |  |  |
 | Guarda-costas Real | 8 | T20 - Guia de NPCs (pág. 75) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 10), números diferentes |  |
 | Guardião das Cinzas | 1/2 | Revista T20 #21 - A Cripta de Keenn (pág. 26) | 1 | sim |  |  |
-| Guardião de Aço | 4 | T20 - Coração de Rubi (pág. 43) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 43), números diferentes |  |
+| Guardião de Aço | 4 | T20 - Coração de Rubi (pág. 43) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 43), números diferentes |  |
 | Guardião de Palha | 2 | T20 - Bestiário de Arton (pág. 90) | 1 | sim |  |  |
 | Guardião de Portal | 2 | Dragão Brasil #177 (pág. 30) | 4 |  |  |  |
-| Guardião de Rubi | 5 | T20 - Coração de Rubi (pág. 43) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 44), números diferentes |  |
+| Guardião de Rubi | 5 | T20 - Coração de Rubi (pág. 43) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 44), números diferentes |  |
 | Guardião do Equilíbrio | 18 | T20 - Bestiário de Arton (pág. 91) | 1 | sim |  |  |
 | Guardião do Exército do Reinado | 3 | T20 - Encartes (pág. 3) | 1 | sim |  |  |
 | Guardião do Lamento Abissal | 9 | Revista T20 #29 - Dor Profunda (pág. 20) | 1 | sim |  |  |
@@ -850,7 +848,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Harkash | 16 | T20 - A Libertação de Valkaria (pág. 150) | 1 | sim |  |  |
 | Harle | 15 | Dragão Brasil #201 (pág. 39) | 2 |  |  |  |
 | Harpia Saqueadora | 4 | T20 - Ameaças de Arton (pág. 200) | 1 | sim |  |  |
-| Hashmalan, Cardeal da Assimilação | 20 | T20 - Coração de Rubi (pág. 125) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 126), números diferentes |  |
+| Hashmalan, Cardeal da Assimilação | 20 | T20 - Coração de Rubi (pág. 125) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 126), números diferentes |  |
 | Hassaram/Kazirim | 12 | Revista T20 #14 - Contos de Durtras (pág. 17) | 1 | sim |  |  |
 | Havorarr | 4 | T20 - Bestiário de Arton (pág. 92) | 1 | sim |  |  |
 | Hayasha | 5 | T20 - A Libertação de Valkaria (pág. 92) | 1 | sim |  |  |
@@ -863,7 +861,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Hesti, Chama-Viva | 4 | Dragão Brasil #184 (pág. 29) | 2 |  |  |  |
 | Hidra | 11 | T20 - Livro Básico (pág. 306) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 291), números diferentes |  |
 | Hidra Esqueleto | 11 | T20 - Ameaças de Arton (pág. 231) | 1 | sim |  |  |
-| Hidra Helicoide | 14 | T20 - Coração de Rubi (pág. 103) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 100), números diferentes |  |
+| Hidra Helicoide | 14 | T20 - Coração de Rubi (pág. 103) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 100), números diferentes |  |
 | Hiena | 1 | T20 - Ameaças de Arton (pág. 120) | 1 | sim |  |  |
 | Hiena Rainha | 2 | T20 - Ameaças de Arton (pág. 120) | 1 | sim |  |  |
 | Hienodonte | 3 | T20 - Ameaças de Arton (pág. 120) | 1 | sim |  |  |
@@ -897,13 +895,13 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Horda Zumbi | 18 | T20 - Guerra Artoniana (pág. 336) | 1 | sim |  |  |
 | Hornet | 11 | Dragão Brasil #219 (pág. 102) | 2 |  |  |  |
 | Humano Agente do Reinado | 7 | T20 - Fim dos Tempos Arco 2 (pág. 120) | 1 | sim |  |  |
-| Humano Matador | 2 | T20 - Coração de Rubi (pág. 42) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 43), números diferentes |  |
-| Humano Mercenário | 1 | T20 - Coração de Rubi (pág. 44) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 42), números diferentes |  |
+| Humano Matador | 2 | T20 - Coração de Rubi (pág. 42) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 43), números diferentes |  |
+| Humano Mercenário | 1 | T20 - Coração de Rubi (pág. 44) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 42), números diferentes |  |
 | Hydora, Dragão-Rei das Nuvens | S | Revista T20 #18 - Das Nuvens Para o Mar (pág. 23) | 1 | sim |  |  |
 | Hynne Dormente | 5 | T20 - Ameaças de Arton (pág. 332) | 1 | sim |  |  |
 | Ichabod | 12 | T20 - Guia de NPCs (pág. 21) | 1 | sim |  |  |
 | Ídolo Fullgori | 1 | Revista T20 #23 - Glória à Humanidade (pág. 31) | 1 | sim |  |  |
-| Igor Raitter | 1 | T20 - Coração de Rubi (pág. 27) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 27), números diferentes |  |
+| Igor Raitter | 1 | T20 - Coração de Rubi (pág. 27) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 27), números diferentes |  |
 | Imediato | 4 | T20 - Ameaças de Arton (pág. 259) | 1 | sim |  |  |
 | Imperador Tekametsu | 6 | T20 - Guia de NPCs (pág. 22) | 1 | sim |  |  |
 | Incubador | 7 | Dragão Brasil #193 (pág. 47) | 2 |  |  |  |
@@ -937,7 +935,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Jagunço | 2 | T20 - Ameaças de Arton (pág. 43) | 1 | sim | Revista T20 #09 - O Último Sorriso (pág. 24) |  |
 | Jairuan | 6 | T20 - Deuses de Arton (pág. 300) | 1 | sim |  |  |
 | Janara | 8 | T20 - Fim dos Tempos Arco 2 (pág. 119) | 1 | sim |  |  |
-| Jaren | 5 | T20 - Coração de Rubi (pág. 43) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 43), números diferentes |  |
+| Jaren | 5 | T20 - Coração de Rubi (pág. 43) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 43), números diferentes |  |
 | Javali | 1/2 | T20 - Bestiário de Arton (pág. 97) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 13), números diferentes |  |
 | Javaporco Gigante | 1 | Dragão Brasil #183 (pág. 31) | 4 |  |  |  |
 | Jaydill | 8 | T20 - Fim dos Tempos Arco 2 (pág. 161) | 1 | sim |  |  |
@@ -970,7 +968,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Kallyanach Ceifador | 9 | Revista T20 #11 - Bruma Ardente (pág. 23) | 1 | sim |  |  |
 | Kallyanach Morte Glacial | 9 | T20 - Ameaças de Arton (pág. 150) | 1 | sim |  |  |
 | Kalshar, Filho de Kally | 2 | Dragão Brasil #192 (pág. 40) | 2 |  |  |  |
-| Kaminari & Raijin | 10 | T20 - Coração de Rubi (pág. 81) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 79), números diferentes |  |
+| Kaminari & Raijin | 10 | T20 - Coração de Rubi (pág. 81) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 79), números diferentes |  |
 | Kann’drazu | 10 | Revista T20 #10 - Castelo Escarlate (pág. 24) | 1 | sim |  |  |
 | Kappa BrigãO | 1 | T20 - Ameaças de Arton (pág. 159) | 1 | sim |  |  |
 | Kappa Negociante | 1 | Dragão Brasil #214 (pág. 59) | 2 |  |  |  |
@@ -1045,9 +1043,9 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Lefeu, Ezzayn | 17 | T20 - Ameaças de Arton (pág. 27) | 1 | sim | T20 - Coração de Rubi (pág. 125); T20 - Coração de Rubi (1ª versão) (pág. 122), números diferentes |  |
 | Lefeu, Hurobakk | 9 | T20 - Ameaças de Arton (pág. 25) | 1 | sim |  |  |
 | Lefeu, Morgadrel | 13 | T20 - Ameaças de Arton (pág. 26) | 1 | sim |  |  |
-| Lefeu, Sarektril | 14 | T20 - Coração de Rubi (pág. 126) | 1 |  |  |  |
+| Lefeu, Sarektril | 14 | T20 - Coração de Rubi (pág. 126) | 1 | sim |  |  |
 | Lefeu, Veridak | 8 | T20 - Ameaças de Arton (pág. 24) | 1 | sim |  |  |
-| Lefeu, Zirradak | 18 | T20 - Coração de Rubi (pág. 126) | 1 |  |  |  |
+| Lefeu, Zirradak | 18 | T20 - Coração de Rubi (pág. 126) | 1 | sim |  |  |
 | Legionário | 1 | T20 - Ameaças de Arton (pág. 173) | 1 | sim |  |  |
 | Legionário | 2 | T20 - Só Aventuras (pág. 86) | 1 | sim |  |  |
 | Legionário Condenado | 7 | T20 - Bestiário de Arton (pág. 105) | 1 | sim |  |  |
@@ -1118,7 +1116,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Mago Capanga | 5 | T20 - Fim dos Tempos Arco 2 (pág. 257) | 1 | sim |  |  |
 | Mago da Corte | 10 | T20 - Guia de NPCs (pág. 76) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 11), números diferentes |  |
 | Mago de Batalha de Malpetrim | 6 | T20 - Só Aventuras (pág. 87) | 1 | sim |  |  |
-| MAGO Matador | 3 | T20 - Coração de Rubi (pág. 42) | 1 |  |  |  |
+| Mago Matador | 3 | T20 - Coração de Rubi (pág. 42) | 1 | sim |  |  |
 | Mago Mercenário | 3 | T20 - Coração de Rubi (1ª versão) (pág. 43) | 3 |  |  |  |
 | Makhs Venn | 5 | T20 - Guerra Artoniana (pág. 70) | 1 | sim |  |  |
 | Makhs/Tarkhs Venn | 6 | T20 - Guerra Artoniana (pág. 87) | 1 | sim |  |  |
@@ -1127,7 +1125,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Mamãe Glop | 2 | T20 - Ameaças de Arton (pág. 202) | 1 | sim | T20 - Coração de Rubi (pág. 26); Dragão Brasil #232 (pág. 46), números diferentes; Dragão Brasil #213 (pág. 82); T20 - Coração de Rubi (1ª versão) (pág. 26), números diferentes; Dragão Brasil #161 (pág. 41), números diferentes |  |
 | Mamute | 8 | T20 - Ameaças de Arton (pág. 350) | 1 | sim |  |  |
 | Mamute Esqueleto | 8 | T20 - Ameaças de Arton (pág. 230) | 1 | sim |  |  |
-| Manada de Ber-baram | 12 | T20 - Coração de Rubi (pág. 101) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 101), números diferentes |  |
+| Manada de Ber-baram | 12 | T20 - Coração de Rubi (pág. 101) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 101), números diferentes |  |
 | Manada de Minotauros | 13 | Revista T20 #17 - O Rei, A Rainha e O Intruso (pág. 24) | 1 | sim |  |  |
 | Mandrágora - | 1/4 | Dragão Brasil #199 (pág. 22) | 2 |  |  |  |
 | Maníaco Lefou | 2 | T20 - Livro Básico (pág. 314) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 300), números diferentes |  |
@@ -1187,7 +1185,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Milana, a Lâmina Dançante | 7 | T20 - Só Aventuras (pág. 112) | 1 | sim |  |  |
 | Milícia Arcana | 5 | T20 - Guia de NPCs (pág. 71) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 8), números diferentes |  |
 | Milícia de Valkaria | 2 | T20 - Guia de NPCs (1ª versão) (pág. 8) | 3 |  |  |  |
-| Milla Hofforva | 1 | T20 - Coração de Rubi (pág. 27) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 27), números diferentes |  |
+| Milla Hofforva | 1 | T20 - Coração de Rubi (pág. 27) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 27), números diferentes |  |
 | Mimicasa | 18 | Dragão Brasil #169 (pág. 37) | 4 |  |  |  |
 | Mímico | 6 | T20 - Ameaças de Arton (pág. 204) | 1 | sim |  |  |
 | Minauro Arcanista | 3 | T20 - Ameaças de Arton (pág. 175) | 1 | sim |  |  |
@@ -1350,7 +1348,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Primeiro Imediato Ortius | 7 | T20 - Só Aventuras (pág. 148) | 1 | sim |  |  |
 | Primus, Centurião de Outrora | 1 | Dragão Brasil #225 (pág. 72) | 2 |  |  |  |
 | Príncipe Centauro | 16 | T20 - Bestiário de Arton (pág. 135) | 1 | sim |  |  |
-| Príncipe Conrad Kor Kovith | 16 | T20 - Coração de Rubi (pág. 103) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 102), números diferentes |  |
+| Príncipe Conrad Kor Kovith | 16 | T20 - Coração de Rubi (pág. 103) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 102), números diferentes |  |
 | Prisioneiro Bandido | 1 | T20 - Fim dos Tempos Arco 2 (pág. 159) | 1 | sim |  |  |
 | Prislanya | 6 | T20 - A Libertação de Valkaria (pág. 88) | 1 | sim |  |  |
 | Probo | 11 | T20 - Deuses de Arton (pág. 279) | 1 | sim |  |  |
@@ -1365,16 +1363,16 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Pteros Ceifador | 2 | T20 - Ameaças de Arton (pág. 266) | 1 | sim |  |  |
 | Pteros do Céu Infinito | 5 | T20 - Ameaças de Arton (pág. 266) | 1 | sim |  |  |
 | Pua’Kai | 12 | Dragão Brasil #169 (pág. 36) | 4 |  |  |  |
-| Pudim Alvinegro | 13 | T20 - Coração de Rubi (pág. 82) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 80), números diferentes |  |
+| Pudim Alvinegro | 13 | T20 - Coração de Rubi (pág. 82) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 80), números diferentes |  |
 | Punguista | 1/2 | T20 - Guia de NPCs (pág. 73) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 5), números diferentes |  |
 | Purificado | 2 | T20 - Ameaças de Arton (pág. 280) | 1 | sim |  |  |
 | Qareen Tecelão de Desejos | 11 | T20 - A Libertação de Valkaria (pág. 126) | 1 | sim |  |  |
 | Quadro Animado | 1/4 | Dragão Brasil #176 (pág. 30) | 4 |  |  |  |
-| Queklain, Cardeal da Devoção | 19 | T20 - Coração de Rubi (pág. 127) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 125), números diferentes |  |
+| Queklain, Cardeal da Devoção | 19 | T20 - Coração de Rubi (pág. 127) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 125), números diferentes |  |
 | Quimera | 8 | T20 - Ameaças de Arton (pág. 204) | 1 | sim |  |  |
 | Quimera Zumbi | 5 | T20 - Bestiário de Arton (pág. 173) | 1 | sim |  |  |
 | Quintus | 2 | Dragão Brasil #212 (pág. 71) | 2 |  |  |  |
-| Rà | 11 | T20 - Coração de Rubi (pág. 61) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 61), números diferentes |  |
+| Rà | 11 | T20 - Coração de Rubi (pág. 61) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 61), números diferentes |  |
 | Raagoran | 8 | T20 - Ameaças de Arton (pág. 249) | 1 | sim |  |  |
 | Rafeiro Putrefato | 1/2 | T20 - Bestiário de Arton (pág. 137) | 1 | sim |  |  |
 | Rainha Euphana | 3 | T20 - Guia de NPCs (pág. 43) | 1 | sim |  |  |
@@ -1389,7 +1387,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Ravarimm | 8 | T20 - A Libertação de Valkaria (pág. 93) | 1 | sim |  |  |
 | Razza’Kham | 17 | T20 - Ameaças de Arton (pág. 309) | 1 | sim | Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 21); T20 - Guerra Artoniana (pág. 327) |  |
 | Razza’kham Filhote | 1 | T20 - A Libertação de Valkaria (pág. 75) | 1 | sim |  |  |
-| Reator de Tormenta | 17 | T20 - Coração de Rubi (pág. 103) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 103), números diferentes |  |
+| Reator de Tormenta | 17 | T20 - Coração de Rubi (pág. 103) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 103), números diferentes |  |
 | Rebelde da Bruma | 3 | Revista T20 #11 - Bruma Ardente (pág. 22) | 1 | sim |  |  |
 | Recruta do Clã do Lótus | 1/2 | Dragão Brasil #199 (pág. 39) | 2 |  |  |  |
 | Recruta Legionário | 1/2 | Dragão Brasil #201 (pág. 73) | 2 |  |  |  |
@@ -1417,7 +1415,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Rhayrachay | 11 | T20 - Bestiário de Arton (pág. 148) | 1 | sim |  |  |
 | Rhayrivel | 7 | T20 - Deuses de Arton (pág. 258) | 1 | sim |  |  |
 | Rhayrivel Enfraquecido | 5 | Dragão Brasil #223 (pág. 89) | 2 |  |  |  |
-| Rhond, O Deus das Armas | 20 | T20 - Coração de Rubi (pág. 127) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 125), números diferentes |  |
+| Rhond, o Deus das Armas | 20 | T20 - Coração de Rubi (pág. 127) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 125), números diferentes |  |
 | Rinoceronte | 4 | T20 - Ameaças de Arton (pág. 219) | 1 | sim |  |  |
 | Rinoceronte Lanoso | 6 | T20 - Ameaças de Arton (pág. 219) | 1 | sim |  |  |
 | Roca | 11 | T20 - Bestiário de Arton (pág. 149) | 1 | sim |  |  |
@@ -1428,7 +1426,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Rolthurr | 4 | T20 - Fim dos Tempos Arco 2 (pág. 120) | 1 | sim |  |  |
 | Rornagar, O Conquistador Esquecido | 2 | T20 - A Libertação de Valkaria (pág. 64) | 1 | sim |  |  |
 | Rovert Naidr, Taverneiro Traiçoeiro | 12 | Dragão Brasil #198 (pág. 44) | 2 |  |  |  |
-| Ruschel Vodorov | 1 | T20 - Coração de Rubi (pág. 27) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 27), números diferentes |  |
+| Ruschel Vodorov | 1 | T20 - Coração de Rubi (pág. 27) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 27), números diferentes |  |
 | Sábio | 1/2 | T20 - Guia de NPCs (pág. 67) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 3) |  |
 | Sacerdote | 2 | T20 - Guia de NPCs (pág. 68) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 9), números diferentes |  |
 | Sacerdote Caído | 5 | Dragão Brasil #230 (pág. 40) | 2 |  |  |  |
@@ -1515,12 +1513,12 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Shirosaki Ichiro | 10 | Dragão Brasil #193 (pág. 55) | 2 |  |  |  |
 | Shivamp | 19 | T20 - Guerra Artoniana (pág. 337) | 1 | sim |  |  |
 | Shou Lao | 11 | Dragão Brasil #201 (pág. 43) | 2 |  |  |  |
-| Sihnion & Sillion | 5 | T20 - Coração de Rubi (pág. 61) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 59), números diferentes |  |
+| Sihnion & Sillion | 5 | T20 - Coração de Rubi (pág. 61) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 59), números diferentes |  |
 | Sílfide Bardo | 4 | T20 - A Libertação de Valkaria (pág. 88) | 1 | sim |  |  |
 | Sílfide Encantadora | 8 | T20 - Deuses de Arton (pág. 294) | 1 | sim |  |  |
 | Sílfide Travessa | 1 | T20 - Deuses de Arton (pág. 293) | 1 | sim |  |  |
 | Simulacro de Edauros | 17 | Revista T20 #17 - O Rei, A Rainha e O Intruso (pág. 22) | 1 | sim |  |  |
-| Siora | 6 | T20 - Coração de Rubi (pág. 61) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 59), números diferentes |  |
+| Siora | 6 | T20 - Coração de Rubi (pág. 61) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 59), números diferentes |  |
 | Sir Aegoron | 13 | Revista T20 #06 - Promessas Sopradas na Brisa (pág. 19) | 1 | sim | Revista T20 #07 - Sombra do Deus Dragão (pág. 19) |  |
 | Sir Alenn Toren | 19 | T20 - Guia de NPCs (pág. 51) | 1 | sim |  |  |
 | Sir Androwe Heribran | 8 | T20 - Fim dos Tempos Arco 2 (pág. 120) | 1 | sim |  |  |
@@ -1558,7 +1556,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Sszzaazita Celebrante | 16 | T20 - Ameaças de Arton (pág. 337) | 1 | sim |  |  |
 | Stagh | 3 | T20 - Ameaças de Arton (pág. 354) | 1 | sim | T20 - Coração de Rubi (pág. 27); T20 - Coração de Rubi (1ª versão) (pág. 26), números diferentes |  |
 | Stitch | 13 | Dragão Brasil #215 (pág. 95) | 2 |  |  |  |
-| Stoka | 3 | T20 - Coração de Rubi (pág. 44) | 1 |  |  |  |
+| Stoka | 3 | T20 - Coração de Rubi (pág. 44) | 1 | sim |  |  |
 | Stridnix | 7 | T20 - Guia de NPCs (pág. 56) | 1 | sim | Revista T20 #13 - Ninho Cálido (pág. 22); Revista T20 #14 - Contos de Durtras (pág. 23); Revista T20 #16 - Coroa de Fogo (pág. 23); Revista T20 #11 - Bruma Ardente (pág. 26) |  |
 | Stroka | 3 | T20 - Coração de Rubi (1ª versão) (pág. 42) | 3 |  |  |  |
 | Subhi de Azgher | 5 | Dragão Brasil #196 (pág. 34) | 2 |  |  |  |
@@ -1598,7 +1596,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Tessarion | 6 | Dragão Brasil #207 (pág. 41) | 2 |  |  |  |
 | Texugo | 1/2 | T20 - Bestiário de Arton (pág. 156) | 1 | sim | Dragão Brasil #208 (pág. 56) |  |
 | Thalassa | 5 | Revista T20 #02 - Uma Chama na Escarcha (pág. 19) | 1 | sim | Revista T20 #17 - O Rei, A Rainha e O Intruso (pág. 27) |  |
-| Thalliathos | 14 | T20 - Coração de Rubi (pág. 82) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 83), números diferentes |  |
+| Thalliathos | 14 | T20 - Coração de Rubi (pág. 82) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 83), números diferentes |  |
 | Thantalla-Dhaedellinn | S | T20 - Guia de NPCs (pág. 59) | 1 | sim |  |  |
 | Theo | 1/2 | Dragão Brasil #206 (pág. 86) | 2 |  |  |  |
 | Thomar Steelwill | 18 | T20 - A Libertação de Valkaria (pág. 170) | 1 | sim |  |  |
@@ -1617,8 +1615,8 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Tirano do Terceiro | 10 | T20 - Livro Básico (pág. 313) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 298), números diferentes |  |
 | Tirano Ocular | 13 | T20 - Bestiário de Arton (pág. 157) | 1 | sim | Dragão Brasil #212 (pág. 79) |  |
 | Tonberry | 11 | Dragão Brasil #180 (pág. 43) | 4 |  |  |  |
-| Torgo | 5 | T20 - Fim dos Tempos Arco 1 (pág. 57) | 1 | sim |  |  |
-| Torgo | 10 | T20 - Fim dos Tempos Arco 2 (pág. 68) | 1 | sim |  |  |
+| Torgo | 5 | T20 - Fim dos Tempos Arco 1 (pág. 57) | 1 |  |  |  |
+| Torgo | 10 | T20 - Fim dos Tempos Arco 2 (pág. 68) | 1 |  |  |  |
 | Tork, Troglodita Anão | 1 | Dragão Brasil #161 (pág. 56) | 4 |  |  |  |
 | Torzogh Meio-Machado | 7 | T20 - Fim dos Tempos Arco 2 (pág. 95) | 1 | sim |  |  |
 | Tosco | 1 | Dragão Brasil #161 (pág. 58) | 4 |  |  |  |
@@ -1647,7 +1645,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Troll da Ponte | 7 | T20 - Bestiário de Arton (pág. 158) | 1 | sim |  |  |
 | Troll das Cavernas | 9 | T20 - Livro Básico (pág. 309) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 295), números diferentes |  |
 | Troll Kirtryoll | 15 | T20 - Bestiário de Arton (pág. 159) | 1 | sim |  |  |
-| Troll Rubi | 5 | T20 - Coração de Rubi (pág. 45) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 44), números diferentes |  |
+| Troll Rubi | 5 | T20 - Coração de Rubi (pág. 45) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 44), números diferentes |  |
 | Troll Xamã | 13 | T20 - Bestiário de Arton (pág. 160) | 1 | sim |  |  |
 | Tropa de Mortos | 5 | Dragão Brasil #227 (pág. 77) | 2 |  |  |  |
 | Tropa de Soldados Minotauros | 2 | Dragão Brasil #178 (pág. 59) | 4 |  |  |  |
@@ -1661,7 +1659,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Turba de Infectos | 7 | T20 - Ameaças de Arton (pág. 23) | 1 | sim |  |  |
 | Turba de Prisioneiros | 6 | T20 - Fim dos Tempos Arco 2 (pág. 160) | 1 | sim |  |  |
 | Turba de Zumbis | 2 | T20 - Livro Básico (1ª versão) (pág. 285) | 3 |  |  |  |
-| Turba de Zumbis do Pântano | 7 | T20 - Coração de Rubi (pág. 83) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 80), números diferentes |  |
+| Turba de Zumbis do Pântano | 7 | T20 - Coração de Rubi (pág. 83) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 80), números diferentes |  |
 | Turba Linchadora | 10 | T20 - Guerra Artoniana (pág. 243) | 1 | sim |  |  |
 | Turba Zumbi | 2 | T20 - Livro Básico (pág. 297) | 1 | sim | Revista T20 #04 - Resposta Fria (pág. 16) |  |
 | Turukuto Desu, Guardião de Keenn | 18 | T20 - A Libertação de Valkaria (pág. 150) | 1 | sim |  |  |
@@ -1760,8 +1758,8 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Zannis | 15 | Revista T20 #16 - Coroa de Fogo (pág. 25) | 1 | sim |  |  |
 | Zardu | 2 | T20 - Fim dos Tempos Arco 1 (pág. 92) | 1 | sim |  |  |
 | Zarnee Cuprumzior Zrik | 10 | Dragão Brasil #162 (pág. 54) | 4 |  |  |  |
-| Zelin Alexevich | 2 | T20 - Coração de Rubi (pág. 26) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 27), números diferentes |  |
-| Zhura | 4 | T20 - Coração de Rubi (pág. 45) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 42), números diferentes |  |
+| Zelin Alexevich | 2 | T20 - Coração de Rubi (pág. 26) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 27), números diferentes |  |
+| Zhura | 4 | T20 - Coração de Rubi (pág. 45) | 1 | sim | T20 - Coração de Rubi (1ª versão) (pág. 42), números diferentes |  |
 | Zirradak | 18 | T20 - Coração de Rubi (1ª versão) (pág. 123) | 3 |  |  |  |
 | Zordoelaram | 18 | T20 - Uma Visita a Vectora (pág. 41) | 1 | sim |  |  |
 | Zulanaszz | 3 | T20 - Só Aventuras (pág. 69) | 1 | sim |  |  |

@@ -203,8 +203,7 @@
       {
         "nome": "Raio Arcano",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance curto sofre 2d6+4 pontos de dano de essência (Ref CD 16 reduz à metade.",
-        "html": "<p>Uma criatura em alcance curto sofre 2d6+4 pontos de dano de essência (Ref CD 16 reduz à metade.</p>"
+        "texto": "Uma criatura em alcance curto sofre 2d6+4 pontos de dano de essência (Ref CD 16 reduz à metade)."
       },
       {
         "nome": "Magias",
@@ -923,12 +922,6 @@
         "acao": null,
         "texto": "Uma criatura que sofra dano do enxame fica atordoada por uma rodada e sangrando (Fort CD 24). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.",
         "html": "<p>Uma criatura que sofra dano do enxame fica atordoada por uma rodada e sangrando (Fort CD 24). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.</p>"
-      },
-      {
-        "nome": "For 5 Des 1 Con 5 Int -2 Sab 0 Car 0",
-        "acao": null,
-        "texto": "",
-        "html": ""
       }
     ],
     "atributos": {
@@ -1077,7 +1070,7 @@
     "pvTexto": "80",
     "pm": 0,
     "deslocamento": "9m (6q), voo 18m (12q)",
-    "corpoACorpo": "Presa da Tempestade +36 (4d8+26, 19).",
+    "corpoACorpo": "Presa da Tempestade +36 (4d8+26 corte, 19).",
     "aDistancia": "",
     "habilidades": [
       {
@@ -1906,7 +1899,7 @@
     "pm": 0,
     "deslocamento": "12m (8q)",
     "corpoACorpo": "Pancada x2 +26 (3d8+18, x3).",
-    "aDistancia": "Arco embutido x2 +26 (2d10+18, x3, alcance médio).",
+    "aDistancia": "Arco embutido x2 +26 (2d10+18 perfuração, x3, alcance médio).",
     "habilidades": [
       {
         "nome": "Sensor de Caça",
@@ -2199,7 +2192,7 @@
     "papel": "solo"
   },
   {
-    "nome": "Rhond, O Deus das Armas",
+    "nome": "Rhond, o Deus das Armas",
     "nd": "20",
     "tipo": "Humanoide Grande",
     "pagina": 127,
@@ -2215,7 +2208,7 @@
     "pvTexto": "1200",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Armamento de Rhond x6 +48 (veja abaixo).",
+    "corpoACorpo": "Lança Rasgacéus +48 (1d8+25 essência, x3, mais 1d6 eletricidade, ignora 20 pontos de RD), mangual Punição +48 (1d12+31 impacto), martelo de guerra Implacável +48 (1d10+35 impacto, 17), espada bastarda Vitória +48 (1d12+35 corte, 19), maça Estilhaçadora +48 (1d12+25 impacto, x3) e espada longa Devoradora +48 (1d10+35 corte, 19).",
     "aDistancia": "",
     "habilidades": [
       {
@@ -2397,6 +2390,118 @@
     "paginaPdf": 126,
     "nivel": 1,
     "papel": "special"
+  },
+  {
+    "nome": "Eridibus, Forma de Bisão da Montanha",
+    "nd": "20",
+    "tipo": "Monstro (lefeu) Enorme",
+    "pagina": 123,
+    "iniciativa": 21,
+    "percepcao": 28,
+    "sentidos": "percepção às cegas",
+    "defesa": 64,
+    "fort": 34,
+    "ref": 28,
+    "von": 20,
+    "defesas": "redução de dano 20, resistência a magia +5",
+    "pv": 700,
+    "pvTexto": "700",
+    "pm": 0,
+    "deslocamento": "18m (12q)",
+    "corpoACorpo": "Chifres x2 +57 (4d10+33, 19/x3).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Passar por Cima",
+        "acao": "Completa",
+        "texto": "Eridibus percorre até o dobro do seu deslocamento, atropelando qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada sofre 15d10+33 pontos de dano de impacto (Ref CD 49 reduz à metade).",
+        "html": "<p>Eridibus percorre até o dobro do seu deslocamento, atropelando qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada sofre 15d10+33 pontos de dano de impacto (Ref CD 49 reduz à metade).</p>"
+      },
+      {
+        "nome": "Pelagem Rubra",
+        "acao": null,
+        "texto": "Todo dano de corte, impacto e perfuração que Eridibus sofre é reduzido à metade.",
+        "html": "<p>Todo dano de corte, impacto e perfuração que Eridibus sofre é reduzido à metade.</p>"
+      },
+      {
+        "nome": "Sopro Gélido",
+        "acao": "Padrão",
+        "texto": "Todas as criaturas em um cone de 18m sofrem 12d12 pontos de dano de frio e ficam lentas (Ref CD 49 reduz o dano à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 18m sofrem 12d12 pontos de dano de frio e ficam lentas (Ref CD 49 reduz o dano à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 5,
+      "con": 18,
+      "int": 5,
+      "sab": 7,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 124,
+    "nivel": 1,
+    "papel": "solo"
+  },
+  {
+    "nome": "Eridibus, Forma de Lula Abissal",
+    "nd": "20",
+    "tipo": "Monstro (lefeu) Enorme",
+    "pagina": 123,
+    "iniciativa": 31,
+    "percepcao": 28,
+    "sentidos": "percepção às cegas",
+    "defesa": 64,
+    "fort": 20,
+    "ref": 29,
+    "von": 34,
+    "defesas": "redução de dano 10",
+    "pv": 400,
+    "pvTexto": "400",
+    "pm": 0,
+    "deslocamento": "9m (6q), natação 24m (16q)",
+    "corpoACorpo": "Oito tentáculos +54 (1d10+15 mais veneno carmesim).",
+    "aDistancia": "",
+    "habilidades": [
+      {
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Tentáculo (teste +59).",
+        "html": "<p>Tentáculo (teste +59).</p>"
+      },
+      {
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, Eridibus causa 2d10+15 pontos de dano de impacto em cada criatura que estiver agarrando.",
+        "html": "<p>No início de cada um de seus turnos, Eridibus causa 2d10+15 pontos de dano de impacto em cada criatura que estiver agarrando.</p>"
+      },
+      {
+        "nome": "Veneno Carmesim",
+        "acao": null,
+        "texto": "Paralisado por 1 rodada (Fort CD 49 evita).",
+        "html": "<p>Paralisado por 1 rodada (Fort CD 49 evita).</p>"
+      }
+    ],
+    "atributos": {
+      "for": 15,
+      "des": 15,
+      "con": 10,
+      "int": 5,
+      "sab": 7,
+      "car": -1
+    },
+    "pericias": "",
+    "equipamento": "",
+    "tesouro": "Nenhum",
+    "avisos": [],
+    "fonte": "T20 - Coração de Rubi",
+    "paginaPdf": 124,
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Adramalek, Cardeal da Dominação",
@@ -2597,7 +2702,7 @@
     "papel": "solo"
   },
   {
-    "nome": "MAGO Matador",
+    "nome": "Mago Matador",
     "nd": "3",
     "tipo": "Humanoide (humano) Médio",
     "pagina": 42,
@@ -2697,7 +2802,7 @@
     "papel": "solo"
   },
   {
-    "nome": "Forma de Centopeia-Dragão",
+    "nome": "Eridibus, Forma de Centopeia-Dragão",
     "nd": "20",
     "tipo": "Monstro (lefeu) Enorme",
     "pagina": 123,
@@ -2771,118 +2876,6 @@
     "papel": "solo"
   },
   {
-    "nome": "Forma de Bisão da Montanha",
-    "nd": "20",
-    "tipo": "Monstro (lefeu) Enorme",
-    "pagina": 123,
-    "iniciativa": 21,
-    "percepcao": 28,
-    "sentidos": "percepção às cegas",
-    "defesa": 64,
-    "fort": 34,
-    "ref": 28,
-    "von": 20,
-    "defesas": "redução de dano 20, resistência a magia +5",
-    "pv": 700,
-    "pvTexto": "700",
-    "pm": 0,
-    "deslocamento": "18m (12q)",
-    "corpoACorpo": "Chifres x2 +57 (4d10+33, 19/x3).",
-    "aDistancia": "",
-    "habilidades": [
-      {
-        "nome": "Passar por Cima",
-        "acao": "Completa",
-        "texto": "Eridibus percorre até o dobro do seu deslocamento, atropelando qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada sofre 15d10+33 pontos de dano de impacto (Ref CD 49 reduz à metade).",
-        "html": "<p>Eridibus percorre até o dobro do seu deslocamento, atropelando qualquer criatura Grande ou menor em seu caminho. Uma criatura atropelada sofre 15d10+33 pontos de dano de impacto (Ref CD 49 reduz à metade).</p>"
-      },
-      {
-        "nome": "Pelagem Rubra",
-        "acao": null,
-        "texto": "Todo dano de corte, impacto e perfuração que Eridibus sofre é reduzido à metade.",
-        "html": "<p>Todo dano de corte, impacto e perfuração que Eridibus sofre é reduzido à metade.</p>"
-      },
-      {
-        "nome": "Sopro Gélido",
-        "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 18m sofrem 12d12 pontos de dano de frio e ficam lentas (Ref CD 49 reduz o dano à metade e evita a condição). Recarga (movimento).",
-        "html": "<p>Todas as criaturas em um cone de 18m sofrem 12d12 pontos de dano de frio e ficam lentas (Ref CD 49 reduz o dano à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
-      }
-    ],
-    "atributos": {
-      "for": 15,
-      "des": 5,
-      "con": 18,
-      "int": 5,
-      "sab": 7,
-      "car": -1
-    },
-    "pericias": "",
-    "equipamento": "",
-    "tesouro": "Nenhum",
-    "avisos": [],
-    "fonte": "T20 - Coração de Rubi",
-    "paginaPdf": 124,
-    "nivel": 1,
-    "papel": "solo"
-  },
-  {
-    "nome": "Forma de Lula Abissal",
-    "nd": "20",
-    "tipo": "Monstro (lefeu) Enorme",
-    "pagina": 123,
-    "iniciativa": 31,
-    "percepcao": 28,
-    "sentidos": "percepção às cegas",
-    "defesa": 64,
-    "fort": 20,
-    "ref": 29,
-    "von": 34,
-    "defesas": "redução de dano 10",
-    "pv": 400,
-    "pvTexto": "400",
-    "pm": 0,
-    "deslocamento": "9m (6q), natação 24m (16q)",
-    "corpoACorpo": "Oito tentáculos +54 (1d10+15 mais veneno carmesim).",
-    "aDistancia": "",
-    "habilidades": [
-      {
-        "nome": "Agarrar Aprimorado",
-        "acao": "Livre",
-        "texto": "Tentáculo (teste +59).",
-        "html": "<p>Tentáculo (teste +59).</p>"
-      },
-      {
-        "nome": "Constrição",
-        "acao": "Livre",
-        "texto": "No início de cada um de seus turnos, Eridibus causa 2d10+15 pontos de dano de impacto em cada criatura que estiver agarrando.",
-        "html": "<p>No início de cada um de seus turnos, Eridibus causa 2d10+15 pontos de dano de impacto em cada criatura que estiver agarrando.</p>"
-      },
-      {
-        "nome": "Veneno Carmesim",
-        "acao": null,
-        "texto": "Paralisado por 1 rodada (Fort CD 49 evita).",
-        "html": "<p>Paralisado por 1 rodada (Fort CD 49 evita).</p>"
-      }
-    ],
-    "atributos": {
-      "for": 15,
-      "des": 15,
-      "con": 10,
-      "int": 5,
-      "sab": 7,
-      "car": -1
-    },
-    "pericias": "",
-    "equipamento": "",
-    "tesouro": "Nenhum",
-    "avisos": [],
-    "fonte": "T20 - Coração de Rubi",
-    "paginaPdf": 124,
-    "nivel": 1,
-    "papel": "solo"
-  },
-  {
     "nome": "Lefeu, Sarektril",
     "nd": "14",
     "tipo": "Monstro (lefeu) Grande",
@@ -2899,7 +2892,7 @@
     "pvTexto": "700",
     "pm": 0,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Espada da Tormenta +43 (3d6+20, 17, mais 1d6 matéria vermelha), duas lâminas +41 (2d10+16, 19) e duas pinças +41 (4d6+16), corte.",
+    "corpoACorpo": "Espada da Tormenta +43 (3d6+20, 17, mais 1d6 matéria vermelha), duas lâminas +41 (2d10+16, 19) e duas pinças +41 (4d6+16 corte).",
     "aDistancia": "",
     "habilidades": [
       {
@@ -2943,7 +2936,7 @@
     },
     "pericias": "Guerra +21, Intuição +19",
     "equipamento": "",
-    "tesouro": "Espada da Tormenta. Esta arma possui lâmina serrilhada, com centenas de dentes que crescem a olhos vistos, enquanto os dentes antigos caem e são substituídos por novos. O cabo lembra o corpo de uma lacraia, com garras que se cravam na mão do usuário. A espada da Tormenta é uma espada bastarda aumentada atroz de matéria vermelha ameaçadora formidável que fornece +5 em testes para evitar ser desarmada. Arma específica maior; preço T$ 46.600",
+    "tesouro": "Espada da Tormenta (espada bastarda aumentada atroz de matéria vermelha ameaçadora formidável, +5 em testes para evitar ser desarmada; arma específica maior, T$ 46.600)",
     "avisos": [],
     "fonte": "T20 - Coração de Rubi",
     "paginaPdf": 127,
@@ -2967,7 +2960,7 @@
     "pvTexto": "1050",
     "pm": 0,
     "deslocamento": "18m (12q)",
-    "corpoACorpo": "Dois ataques entre lâmina +46 (2d10+25, 17, corte), marreta +46 (2d12+25, x3, impacto) e lança +46 (2d8+25, perfuração, alongada).",
+    "corpoACorpo": "Lâmina x2 +46 (2d10+25 corte, 17), marreta x2 +46 (2d12+25 impacto, x3) e lança x2 +46 (2d8+25 perfuração, alongada). São dois ataques por ação, divididos entre as três formas.",
     "aDistancia": "",
     "habilidades": [
       {

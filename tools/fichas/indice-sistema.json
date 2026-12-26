@@ -409,7 +409,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "abj",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "day",
+   "area": "Esfera de 9m de raio",
+   "resistencia": "",
+   "rolls": []
   },
   "Armadura Arcana": {
    "id": "vUsntyToyQl1TuFZ",
@@ -417,7 +423,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "abj",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Tranca Arcana": {
    "id": "PjNZfjmSHwQJJqZ9",
@@ -425,7 +437,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "abj",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "perm",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Concentração de Combate": {
    "id": "lAsj1NrA2J6GbvDi",
@@ -433,7 +451,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "adv",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "free",
+   "custo": 1,
+   "duracao": "round",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Conjurar Monstro": {
    "id": "X89YrsleSF5Ulsa1",
@@ -441,7 +465,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "full",
+   "custo": 1,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Teia": {
    "id": "tMZhHyjssqzaEe1L",
@@ -449,7 +479,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "cubo com 6m de lado",
+   "resistencia": "Reflexos anula",
+   "rolls": []
   },
   "Área Escorregadia": {
    "id": "nJsZgECVcjg9jwCz",
@@ -457,7 +493,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "Quadrado de 3m ou 1 objeto",
+   "resistencia": "Reflexos (veja texto)",
+   "rolls": []
   },
   "Adaga Mental": {
    "id": "xfYTGGsdd81Pa0AN",
@@ -465,7 +507,24 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "2d6",
+       "psiquico"
+      ]
+     ]
+    }
+   ]
   },
   "Enfeitiçar": {
    "id": "lJYJQFhk5oai46Ty",
@@ -473,7 +532,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Hipnotismo": {
    "id": "N1xVfw9A8TiYeLae",
@@ -481,7 +546,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Sono": {
    "id": "vTVcrCjSdnOmcIyi",
@@ -489,7 +560,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Explosão de Chamas": {
    "id": "PXR8dRhDk8Z0mtck",
@@ -497,7 +574,24 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "evo",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "Cone de 6m",
+   "resistencia": "Reflexos reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "2d6",
+       "fogo"
+      ]
+     ]
+    }
+   ]
   },
   "Seta Infalível": {
    "id": "W3wssZ36rMtbMPaA",
@@ -505,7 +599,24 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "dano",
+     "type": "dano",
+     "parts": [
+      [
+       "2d4+2",
+       "essencia"
+      ]
+     ]
+    }
+   ]
   },
   "Toque Chocante": {
    "id": "Q2zkHtJ1h5o725IR",
@@ -513,7 +624,24 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "evo",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Fortitude reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "2d8+2",
+       "eletricidade"
+      ]
+     ]
+    }
+   ]
   },
   "Criar Ilusão": {
    "id": "q6jHyHSI2hWrZGE9",
@@ -521,7 +649,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "ilu",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade desacredita",
+   "rolls": []
   },
   "Disfarce Ilusório": {
    "id": "19donXyns0pliwj9",
@@ -529,7 +663,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "ilu",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade desacredita",
+   "rolls": []
   },
   "Imagem Espelhada": {
    "id": "secWy6zyYamo3Xnx",
@@ -537,7 +677,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "ilu",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Leque Cromático": {
    "id": "g48EeeYhek5Wh5Ll",
@@ -545,7 +691,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "ilu",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "cone de 4,5m",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Amedrontar": {
    "id": "m14TgW19d1JTBz8U",
@@ -553,7 +705,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "nec",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Raio do Enfraquecimento": {
    "id": "hikpz9g3jwJoTcRZ",
@@ -561,7 +719,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "nec",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Fortitude parcial",
+   "rolls": []
   },
   "Vitalidade Fantasma": {
    "id": "505PykOz1CmG2CU3",
@@ -569,7 +733,24 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "nec",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Pontos de Vida Temporários",
+     "type": "dano",
+     "parts": [
+      [
+       "2d10",
+       "curatpv"
+      ]
+     ]
+    }
+   ]
   },
   "Primor Atlético": {
    "id": "k8E2gbV1NwkI0ehs",
@@ -577,7 +758,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "tra",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Queda Suave": {
    "id": "9A5LyhPsCrdowfcL",
@@ -585,7 +772,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "tra",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "reaction",
+   "custo": 1,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Transmutar Objetos": {
    "id": "T1fJO9LOyBxtBBDN",
@@ -593,7 +786,13 @@
    "tipo": "arc",
    "circulo": "1",
    "escola": "tra",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Campo de Força": {
    "id": "BmiLj15LQW7f76j8",
@@ -601,7 +800,24 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "abj",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Pontos de Vida Temporários",
+     "type": "dano",
+     "parts": [
+      [
+       "30",
+       "curatpv"
+      ]
+     ]
+    }
+   ]
   },
   "Refúgio": {
    "id": "FWtt8quRlKs3OTYF",
@@ -609,7 +825,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "abj",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "full",
+   "custo": 3,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Ligação Telepática": {
    "id": "fOtHLMKZGMFEgSsT",
@@ -617,7 +839,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "adv",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Localização": {
    "id": "KrorBYV7KV7jIC5c",
@@ -625,7 +853,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "adv",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "esfera com 90m de raio",
+   "resistencia": "",
+   "rolls": []
   },
   "Mapear": {
    "id": "rttQq9tufgLj1I8j",
@@ -633,7 +867,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "adv",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Amarras Etéreas": {
    "id": "Cs46oTuzFnIuqFN3",
@@ -641,7 +881,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "con",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Reflexos anula",
+   "rolls": []
   },
   "Montaria Arcana": {
    "id": "z9cFTeixJ1wt1HyE",
@@ -649,7 +895,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Salto Dimensional": {
    "id": "FxAlmaFR7sYRJD5z",
@@ -657,7 +909,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Servos Invisíveis": {
    "id": "wwMqDi0m8o2Jnhw5",
@@ -665,7 +923,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "con",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Desespero Esmagador": {
    "id": "u2Yo7BCg7xOrQJyF",
@@ -673,7 +937,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "enc",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "Cone de 6m",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Sussurros Insanos": {
    "id": "s9z7z8KtujpICCZw",
@@ -681,7 +951,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Bola de Fogo": {
    "id": "gcjCsjzpk2OtClSt",
@@ -689,7 +965,24 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "esfera com 6m de raio",
+   "resistencia": "Reflexos reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "6d6",
+       "fogo"
+      ]
+     ]
+    }
+   ]
   },
   "Flecha Ácida": {
    "id": "C2TqT4GXlsNiJPxb",
@@ -697,7 +990,24 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Reflexos parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "4d6",
+       "acido"
+      ]
+     ]
+    }
+   ]
   },
   "Relâmpago": {
    "id": "BfYpxjs0NeqhAs8q",
@@ -705,7 +1015,24 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "linha",
+   "resistencia": "Reflexos reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "6d6",
+       "eletricidade"
+      ]
+     ]
+    }
+   ]
   },
   "Sopro das Uivantes": {
    "id": "LFz30FCDJrLJwSrW",
@@ -713,7 +1040,24 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "evo",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "cone de 9m",
+   "resistencia": "Fortitude parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "4d6",
+       "frio"
+      ]
+     ]
+    }
+   ]
   },
   "Aparência Perfeita": {
    "id": "Yzvo9SdSZX94PPNl",
@@ -721,7 +1065,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "ilu",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Camuflagem Ilusória": {
    "id": "fQ3D9t4VPsVjLbz1",
@@ -729,7 +1079,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "ilu",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Esculpir Sons": {
    "id": "Lo49R4kuZV1bZHr4",
@@ -737,7 +1093,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "ilu",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Invisibilidade": {
    "id": "A3RFvVgOvODWHtvc",
@@ -745,7 +1107,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "ilu",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "free",
+   "custo": 3,
+   "duracao": "round",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Crânio Voador": {
    "id": "CgK2xhGbfCc6BkWy",
@@ -753,7 +1121,24 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "nec",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Fortitude reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "4d8+4",
+       "trevas"
+      ]
+     ]
+    }
+   ]
   },
   "Toque Vampírico": {
    "id": "6KvwDBikOdbzhRGv",
@@ -761,7 +1146,24 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "nec",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Fortitude reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "6d6",
+       "trevas"
+      ]
+     ]
+    }
+   ]
   },
   "Alterar Tamanho": {
    "id": "wXiJf2x05HqH5B6P",
@@ -769,7 +1171,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "tra",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Metamorfose": {
    "id": "Mv8Lzi5PEklOW36c",
@@ -777,7 +1185,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "tra",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Velocidade": {
    "id": "XWEJNZMs6Wb9uUHF",
@@ -785,7 +1199,13 @@
    "tipo": "arc",
    "circulo": "2",
    "escola": "tra",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Dificultar Detecção": {
    "id": "9XKOzJxNtF5dPH6B",
@@ -793,7 +1213,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "abj",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Globo de Invulnerabilidade": {
    "id": "CuGpzSLGUTtD7TLq",
@@ -801,7 +1227,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "abj",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Âncora Dimensional": {
    "id": "6KC8s8eUUKYCremp",
@@ -809,7 +1241,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "abj",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Contato Extraplanar": {
    "id": "p6sWgQAgMD5Kp6EF",
@@ -817,7 +1255,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "adv",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "full",
+   "custo": 6,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Convocação Instantânea": {
    "id": "ZzibqJnR2Cd0efWX",
@@ -825,7 +1269,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "con",
-   "alcance": "any"
+   "alcance": "any",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Enxame Rubro": {
    "id": "K2VH0rr4Qw6OqQjA",
@@ -833,7 +1283,24 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "con",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "Reflexos reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "4d12",
+       "acido"
+      ]
+     ]
+    }
+   ]
   },
   "Teletransporte": {
    "id": "ZUQneRqpDjJKRO5n",
@@ -841,7 +1308,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "con",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Erupção Glacial": {
    "id": "FYoig9D5AWpvNOHu",
@@ -849,7 +1322,28 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "inst",
+   "area": "quadrado de 6m de lado",
+   "resistencia": "Relfexos parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "4d6",
+       "corte"
+      ],
+      [
+       "4d6",
+       "frio"
+      ]
+     ]
+    }
+   ]
   },
   "Lança Ígnea": {
    "id": "RzK5XmyDjKEYWel5",
@@ -857,7 +1351,28 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Reflexos parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "4d6",
+       "fogo"
+      ],
+      [
+       "4d6",
+       "perfuracao"
+      ]
+     ]
+    }
+   ]
   },
   "Muralha Elemental": {
    "id": "VqsjzRkQ9nA11XRD",
@@ -865,7 +1380,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Ilusão Lacerante": {
    "id": "61DlFBtjlb6uFRhj",
@@ -873,7 +1394,24 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "ilu",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "sust",
+   "area": "cubo de 9m",
+   "resistencia": "Vontade anula",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "3d6",
+       "psiquico"
+      ]
+     ]
+    }
+   ]
   },
   "Miragem": {
    "id": "1SjsOe7nMbo8LfOk",
@@ -881,7 +1419,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "ilu",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "day",
+   "area": "cubo de até 90m de lado",
+   "resistencia": "Vontade desacredita",
+   "rolls": []
   },
   "Ferver Sangue": {
    "id": "tVxVarpB0GaAoCp5",
@@ -889,7 +1433,24 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "nec",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "Fortitude parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "4d8",
+       "fogo"
+      ]
+     ]
+    }
+   ]
   },
   "Tentáculos de Trevas": {
    "id": "IYB0YK1zLune1fs0",
@@ -897,7 +1458,42 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "nec",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "esfera com 6m de raio",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Manobra Agarrar",
+     "type": "ataque",
+     "parts": [
+      [
+       "1d20",
+       ""
+      ],
+      [
+       "mist",
+       "int"
+      ],
+      [
+       "",
+       ""
+      ]
+     ]
+    },
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "4d6",
+       "trevas"
+      ]
+     ]
+    }
+   ]
   },
   "Telecinésia": {
    "id": "UhiM7pMNk3HfWNKP",
@@ -905,7 +1501,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "tra",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Transformação de Guerra": {
    "id": "RLBhyAnxLXWj8thK",
@@ -913,7 +1515,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "tra",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Voo": {
    "id": "Mp0Mk82uyRUOBIPs",
@@ -921,7 +1529,13 @@
    "tipo": "arc",
    "circulo": "3",
    "escola": "tra",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Campo Antimagia": {
    "id": "U2WEs5vlnx0kwSIb",
@@ -929,7 +1543,13 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "abj",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Sonho": {
    "id": "u8Drz7nb84o5LIKG",
@@ -937,7 +1557,24 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "adv",
-   "alcance": "any"
+   "alcance": "any",
+   "execucao": "minute",
+   "custo": 10,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "0",
+       "trevas"
+      ]
+     ]
+    }
+   ]
   },
   "Conjurar Elemental": {
    "id": "JctewV5T9iIwOD8b",
@@ -945,7 +1582,13 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "con",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "full",
+   "custo": 10,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Mão Poderosa": {
    "id": "FW1NLpibuEisXYw4",
@@ -953,7 +1596,24 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "con",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "2d6+12",
+       "impacto"
+      ]
+     ]
+    }
+   ]
   },
   "Alterar Memória": {
    "id": "t7gd203PbRh3HfgS",
@@ -961,7 +1621,13 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "enc",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Marionete": {
    "id": "9rWi1y1QSjogLEyj",
@@ -969,7 +1635,13 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "enc",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "Fortitude anula",
+   "rolls": []
   },
   "Raio Polar": {
    "id": "KQTBh5aVCqDUSpvr",
@@ -977,7 +1649,24 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Fortitude parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "10d8",
+       "frio"
+      ]
+     ]
+    }
+   ]
   },
   "Relâmpago Flamejante": {
    "id": "nTGtbkxrFRRY7fXc",
@@ -985,7 +1674,38 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "special",
+   "custo": 10,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "Reflexos reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano de Fogo/Elétrico",
+     "type": "dano",
+     "parts": [
+      [
+       "10d6",
+       "fogo"
+      ],
+      [
+       "10d6",
+       "eletricidade"
+      ]
+     ]
+    },
+    {
+     "name": "Dano Misto",
+     "type": "dano",
+     "parts": [
+      [
+       "20d12",
+       "dano"
+      ]
+     ]
+    }
+   ]
   },
   "Talho Invisível": {
    "id": "9ApArOLIFHb2gcyx",
@@ -993,7 +1713,24 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "evo",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "inst",
+   "area": "cone de 9m",
+   "resistencia": "Fortitude parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "10d8",
+       "corte"
+      ]
+     ]
+    }
+   ]
   },
   "Duplicata Ilusória": {
    "id": "zlHOKjfs1K3L6xGI",
@@ -1001,7 +1738,13 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "ilu",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Explosão Caleidoscópica": {
    "id": "xujhDNzdQOOdWoTo",
@@ -1009,7 +1752,13 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "ilu",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "inst",
+   "area": "esfera com 6m de raio",
+   "resistencia": "Fortitude parcial",
+   "rolls": []
   },
   "Assassino Fantasmagórico": {
    "id": "8YsQpGGbp1JVXx99",
@@ -1017,7 +1766,24 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "nec",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "Vontade Anula, Fortitude Parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "6d6",
+       "trevas"
+      ]
+     ]
+    }
+   ]
   },
   "Animar Objetos": {
    "id": "1Yf9b8BviLCLISMc",
@@ -1025,7 +1791,13 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "tra",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Controlar a Gravidade": {
    "id": "vAC1umkrWgM6aRPI",
@@ -1033,7 +1805,13 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "tra",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "sust",
+   "area": "cubo de 12m de lado",
+   "resistencia": "",
+   "rolls": []
   },
   "Desintegrar": {
    "id": "oFPOvZqHlPTyj4XD",
@@ -1041,7 +1819,34 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "tra",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Fortitude parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "10d12",
+       "essencia"
+      ]
+     ]
+    },
+    {
+     "name": "Dano parcial",
+     "type": "dano",
+     "parts": [
+      [
+       "2d12",
+       "essencia"
+      ]
+     ]
+    }
+   ]
   },
   "Forma Etérea": {
    "id": "wbPt3fdyHUpdZoLF",
@@ -1049,7 +1854,13 @@
    "tipo": "arc",
    "circulo": "4",
    "escola": "tra",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "full",
+   "custo": 10,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Alterar Destino": {
    "id": "G918QZzj9ln4mpMn",
@@ -1057,7 +1868,13 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "abj",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "reaction",
+   "custo": 15,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Aprisionamento": {
    "id": "uQKtqFd7ciS8zTRD",
@@ -1065,7 +1882,13 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "abj",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "full",
+   "custo": 15,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Chuva de Meteoros": {
    "id": "I7if4gOoxqXhdjcK",
@@ -1073,7 +1896,28 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "con",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "full",
+   "custo": 15,
+   "duracao": "inst",
+   "area": "quadrado com 18m de lado",
+   "resistencia": "Reflexos parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "15d6",
+       "fogo"
+      ],
+      [
+       "15d6",
+       "impacto"
+      ]
+     ]
+    }
+   ]
   },
   "Semiplano": {
    "id": "xFlTNVAkliPUlDta",
@@ -1081,7 +1925,13 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "full",
+   "custo": 15,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Legião": {
    "id": "PS9AQUuhxRBnUeS4",
@@ -1089,7 +1939,13 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "enc",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Possessão": {
    "id": "C2fW1eekiQZF0kMj",
@@ -1097,7 +1953,13 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "enc",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "Vontade anual",
+   "rolls": []
   },
   "Barragem Elemental": {
    "id": "s6QK5uGb7SBlVXMp",
@@ -1105,7 +1967,36 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "evo",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Reflexos parcial",
+   "rolls": [
+    {
+     "name": "Ácido",
+     "type": "dano",
+     "parts": [
+      [
+       "6d6",
+       "acido"
+      ],
+      [
+       "6d6",
+       "eletricidade"
+      ],
+      [
+       "6d6",
+       "fogo"
+      ],
+      [
+       "6d6",
+       "frio"
+      ]
+     ]
+    }
+   ]
   },
   "Deflagração de Mana": {
    "id": "Bi0qxZaqWT0O2wBh",
@@ -1113,7 +2004,24 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "evo",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "full",
+   "custo": 15,
+   "duracao": "inst",
+   "area": "esfera de 15m de raio",
+   "resistencia": "Fortitude parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "150",
+       "essencia"
+      ]
+     ]
+    }
+   ]
   },
   "Mata-Dragão": {
    "id": "vyc0fQ9bSefwjZ0H",
@@ -1121,7 +2029,24 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "evo",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "special",
+   "custo": 15,
+   "duracao": "inst",
+   "area": "cone de 30m",
+   "resistencia": "Reflexos reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "20d12",
+       "essencia"
+      ]
+     ]
+    }
+   ]
   },
   "Réquiem": {
    "id": "bjjhaGHKPoTOKtyT",
@@ -1129,7 +2054,13 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "ilu",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "full",
+   "custo": 15,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Sombra Assassina": {
    "id": "6AMMtiyLKSidZrpA",
@@ -1137,7 +2068,13 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "ilu",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Controlar o Tempo": {
    "id": "dlRCSddITrSwAdtc",
@@ -1145,7 +2082,13 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "tra",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Desejo": {
    "id": "JS4oSL4XZDUusUaS",
@@ -1153,7 +2096,13 @@
    "tipo": "arc",
    "circulo": "5",
    "escola": "tra",
-   "alcance": "spec"
+   "alcance": "spec",
+   "execucao": "full",
+   "custo": 15,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Escudo da Fé": {
    "id": "XJoWTcH8zVtHc2xa",
@@ -1161,7 +2110,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "abj",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "reaction",
+   "custo": 1,
+   "duracao": "turn",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Proteção Divina": {
    "id": "zfFIZLWoyI32pMfl",
@@ -1169,7 +2124,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "abj",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Santuário": {
    "id": "5APvTaz3tKZPdNda",
@@ -1177,7 +2138,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "abj",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Suporte Ambiental": {
    "id": "f5swL7i71uhFJ8UE",
@@ -1185,7 +2152,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "abj",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Detectar Ameaças": {
    "id": "H7tJCAL2UNJ8QLPN",
@@ -1193,7 +2166,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "adv",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "special",
+   "area": "Esfera de 18m de raio",
+   "resistencia": "",
+   "rolls": []
   },
   "Orientação": {
    "id": "dvq8aLolbWGm7E2Z",
@@ -1201,7 +2180,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "adv",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "round",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Arma Espiritual": {
    "id": "oyIcPlsAaASUEJpT",
@@ -1209,7 +2194,24 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "con",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "2d6",
+       "corte"
+      ]
+     ]
+    }
+   ]
   },
   "Caminhos da Natureza": {
    "id": "8F0FVSRN1dAIrTwj",
@@ -1217,7 +2219,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Criar Elementos": {
    "id": "vvVVqYlYER6WpqhM",
@@ -1225,7 +2233,34 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Dano (Objeto de água ou terra)",
+     "type": "dano",
+     "parts": [
+      [
+       "2d4",
+       "impacto"
+      ]
+     ]
+    },
+    {
+     "name": "Dano de Fogo",
+     "type": "dano",
+     "parts": [
+      [
+       "1d6",
+       "fogo"
+      ]
+     ]
+    }
+   ]
   },
   "Acalmar Animal": {
    "id": "mQeWRsFwBWENaVeD",
@@ -1233,7 +2268,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Bênção": {
    "id": "OTsBw84Ci2IKPStn",
@@ -1241,7 +2282,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Comando": {
    "id": "rjB5WyNkH0eInOGW",
@@ -1249,7 +2296,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "round",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Tranquilidade": {
    "id": "wuqyoslFlYe2zgCp",
@@ -1257,7 +2310,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Consagrar": {
    "id": "uAomjSrbq2JpCcz0",
@@ -1265,7 +2324,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "evo",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "day",
+   "area": "esfera com 9m de raio",
+   "resistencia": "",
+   "rolls": []
   },
   "Curar Ferimentos": {
    "id": "soVAGPRWQmKxOrPm",
@@ -1273,7 +2338,24 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "evo",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Cura",
+     "type": "dano",
+     "parts": [
+      [
+       "2d8+2",
+       "curapv"
+      ]
+     ]
+    }
+   ]
   },
   "Despedaçar": {
    "id": "I177NeKSwiAn8vz5",
@@ -1281,7 +2363,24 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "evo",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Fortitude parcial ou Reflexos anula",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "1d8+2",
+       "impacto"
+      ]
+     ]
+    }
+   ]
   },
   "Infligir Ferimentos": {
    "id": "AQaBKvwWmWE4vmu3",
@@ -1289,7 +2388,24 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "nec",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Fortitude reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "2d8+2",
+       "trevas"
+      ]
+     ]
+    }
+   ]
   },
   "Perdição": {
    "id": "ByYEiPmpotMg83gQ",
@@ -1297,7 +2413,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "nec",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "nenhuma",
+   "rolls": []
   },
   "Profanar": {
    "id": "tJI1ESr2Mcxtx95L",
@@ -1305,7 +2427,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "nec",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "day",
+   "area": "esfera com 9m de raio",
+   "resistencia": "",
+   "rolls": []
   },
   "Abençoar Alimentos": {
    "id": "ZzDo9khqHDty1iDV",
@@ -1313,7 +2441,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "tra",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Armamento da Natureza": {
    "id": "mG617USsDrhcj6Tk",
@@ -1321,7 +2455,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "tra",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Controlar Plantas": {
    "id": "sSUOYxFZVrthYvfn",
@@ -1329,7 +2469,13 @@
    "tipo": "div",
    "circulo": "1",
    "escola": "tra",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "quadrado com 9m de lado",
+   "resistencia": "Reflexos anula",
+   "rolls": []
   },
   "Círculo da Justiça": {
    "id": "Rf5JM994mdEuYBMS",
@@ -1337,7 +2483,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "abj",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "full",
+   "custo": 3,
+   "duracao": "day",
+   "area": "cubo com 9m de lado;",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Vestimenta da Fé": {
    "id": "MBX0tXnozRSrgnvx",
@@ -1345,7 +2497,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "abj",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Augúrio": {
    "id": "GuHLeMskEm21WzFv",
@@ -1353,7 +2511,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "adv",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "full",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Condição": {
    "id": "1vuNzDBJlqRDs5CC",
@@ -1361,7 +2525,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "adv",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Globo da Verdade": {
    "id": "LbRCMfcaEQr6BAyN",
@@ -1369,7 +2539,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "adv",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Mente Divina": {
    "id": "L14jqsUhL7vvpmDM",
@@ -1377,7 +2553,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "adv",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Voz Divina": {
    "id": "ahIU6trHt6MuMTS7",
@@ -1385,7 +2567,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "adv",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Enxame de Pestes": {
    "id": "0s9EEKvVnPbFwS1t",
@@ -1393,7 +2581,24 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "con",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "full",
+   "custo": 3,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "Fortitude reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "2d12",
+       "corte"
+      ]
+     ]
+    }
+   ]
   },
   "Soco do Mestre": {
    "id": "LqKnynFepm4ICynP",
@@ -1401,7 +2606,24 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "con",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Fortitude parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "4d6+@for",
+       "impacto"
+      ]
+     ]
+    }
+   ]
   },
   "Aliado Animal": {
    "id": "sG4l65MMEA2JtHLq",
@@ -1409,7 +2631,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Oração": {
    "id": "VtD27Z068vl78qH3",
@@ -1417,7 +2645,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Controlar Fogo": {
    "id": "84SnbqMykNJVofQ6",
@@ -1425,7 +2659,24 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "evo",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "2d6",
+       "fogo"
+      ]
+     ]
+    }
+   ]
   },
   "Purificação": {
    "id": "m9jubp5PK3j2nCFC",
@@ -1433,7 +2684,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "evo",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Raio Solar": {
    "id": "wzEx37udhiSSTeFD",
@@ -1441,7 +2698,24 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "linha",
+   "resistencia": "Reflexos (veja texto)",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "4d8",
+       "luz"
+      ]
+     ]
+    }
+   ]
   },
   "Tempestade Divina": {
    "id": "veCfW87hsFWhz59h",
@@ -1449,7 +2723,24 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "evo",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "full",
+   "custo": 3,
+   "duracao": "sust",
+   "area": "cilindro com 15m de raio e 15m de altura",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "",
+       ""
+      ]
+     ]
+    }
+   ]
   },
   "Silêncio": {
    "id": "BARP1eYpbiSBa83C",
@@ -1457,7 +2748,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "ilu",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "sust",
+   "area": "esfera com 6m de raio",
+   "resistencia": "",
+   "rolls": []
   },
   "Miasma Mefítico": {
    "id": "bs3SycPD7ENusrfH",
@@ -1465,7 +2762,24 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "nec",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "nuvem com 6m de raio",
+   "resistencia": "Fortitude (veja texto)",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "5d6",
+       "acido"
+      ]
+     ]
+    }
+   ]
   },
   "Rogar Maldição": {
    "id": "fmGirvluTr0RMZvE",
@@ -1473,7 +2787,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "nec",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "Fortitude anula",
+   "rolls": []
   },
   "Controlar Ar": {
    "id": "u3H3ie8CbzrmlBM9",
@@ -1481,7 +2801,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "tra",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "varia",
+   "resistencia": "",
+   "rolls": []
   },
   "Controlar Madeira": {
    "id": "gUp6Pm0Bf4WTUcSA",
@@ -1489,7 +2815,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "tra",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Físico Divino": {
    "id": "cgJPXzVbOQLjyXfe",
@@ -1497,7 +2829,13 @@
    "tipo": "div",
    "circulo": "2",
    "escola": "tra",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Banimento": {
    "id": "3SNxSEugumuMaksq",
@@ -1505,7 +2843,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "abj",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "special",
+   "custo": 6,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Proteção Contra Magia": {
    "id": "ARdiXHO8x1k8X3ni",
@@ -1513,7 +2857,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "abj",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Comunhão com a Natureza": {
    "id": "8byp1gCfdXtmae6D",
@@ -1521,7 +2871,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "adv",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "full",
+   "custo": 6,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Servo Divino": {
    "id": "iHW9iWhl7DYu3ggt",
@@ -1529,7 +2885,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Viagem Arbórea": {
    "id": "niuOSuCZnUd6sR8p",
@@ -1537,7 +2899,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "con",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "full",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Despertar Consciência": {
    "id": "sw6TTkiY2ycfZefD",
@@ -1545,7 +2913,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "enc",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "full",
+   "custo": 6,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Heroísmo": {
    "id": "irVr5pJiREIGsiUe",
@@ -1553,7 +2927,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "enc",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Missão Divina": {
    "id": "9Dw4t70KSmIOWiDg",
@@ -1561,7 +2941,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "Vontade anula (veja texto)",
+   "rolls": []
   },
   "Coluna de Chamas": {
    "id": "2SmpEwV7DibaAd6t",
@@ -1569,7 +2955,28 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "evo",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "inst",
+   "area": "cilindro com 3m de raio e 30m de altura",
+   "resistencia": "Reflexos reduz à metade",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "6d6",
+       "fogo"
+      ],
+      [
+       "6d6",
+       "luz"
+      ]
+     ]
+    }
+   ]
   },
   "Dispersar as Trevas": {
    "id": "UIQajfvegC0ptC7O",
@@ -1577,7 +2984,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "evo",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "special",
+   "area": "Esfera de 6m de raio",
+   "resistencia": "",
+   "rolls": []
   },
   "Sopro da Salvação": {
    "id": "Gj6RiMUjgLaYrWux",
@@ -1585,7 +2998,24 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "evo",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "inst",
+   "area": "cone de 9m",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Cura",
+     "type": "dano",
+     "parts": [
+      [
+       "2d8+4",
+       "curapv"
+      ]
+     ]
+    }
+   ]
   },
   "Anular a Luz": {
    "id": "Ih5qBTlgQyY2WhiS",
@@ -1593,7 +3023,24 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "nec",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "esfera de 6m de raio",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Enjoado",
+     "type": "formula",
+     "parts": [
+      [
+       "1d4",
+       ""
+      ]
+     ]
+    }
+   ]
   },
   "Poeira da Podridão": {
    "id": "Ebl1IOvc8Brfm4Qd",
@@ -1601,7 +3048,24 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "nec",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "nuvem com 6m de raio",
+   "resistencia": "Fortitude (veja texto)",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "2d8+8",
+       "trevas"
+      ]
+     ]
+    }
+   ]
   },
   "Controlar Terra": {
    "id": "Zi46sKpwydfQdIJt",
@@ -1609,7 +3073,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "tra",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "special",
+   "area": "9 cubos com 1,5m de lado",
+   "resistencia": "",
+   "rolls": []
   },
   "Controlar Água": {
    "id": "6CV9kikfAZs1R1uk",
@@ -1617,7 +3087,24 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "tra",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "esfera com 30m de raio",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "10d8",
+       "fogo"
+      ]
+     ]
+    }
+   ]
   },
   "Potência Divina": {
    "id": "MbArAZo487Yb3hdl",
@@ -1625,7 +3112,13 @@
    "tipo": "div",
    "circulo": "3",
    "escola": "tra",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Cúpula de Repulsão": {
    "id": "DM4WIu4ilHbqjAlu",
@@ -1633,7 +3126,13 @@
    "tipo": "div",
    "circulo": "4",
    "escola": "abj",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "Vontade Anula",
+   "rolls": []
   },
   "Premonição": {
    "id": "CaQDFJoEehP9jYQs",
@@ -1641,7 +3140,13 @@
    "tipo": "div",
    "circulo": "4",
    "escola": "adv",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Guardião Divino": {
    "id": "RsT4ntlPaT0TrGEW",
@@ -1649,7 +3154,13 @@
    "tipo": "div",
    "circulo": "4",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Conceder Milagre": {
    "id": "ZwM3J3oEjFz8cCt0",
@@ -1657,7 +3168,13 @@
    "tipo": "div",
    "circulo": "4",
    "escola": "enc",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Círculo da Restauração": {
    "id": "Djvr450TjZJWCB2h",
@@ -1665,7 +3182,24 @@
    "tipo": "div",
    "circulo": "4",
    "escola": "evo",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "round",
+   "area": "esfera de 3m de raio",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Cura",
+     "type": "dano",
+     "parts": [
+      [
+       "3d8+3",
+       "curapv"
+      ]
+     ]
+    }
+   ]
   },
   "Cólera do Deus-Sol": {
    "id": "esdCmrww2lzzzFlh",
@@ -1673,7 +3207,44 @@
    "tipo": "div",
    "circulo": "4",
    "escola": "evo",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "inst",
+   "area": "esfera com 6m de raio",
+   "resistencia": "Reflexos Parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "10d6",
+       "fogo"
+      ]
+     ]
+    },
+    {
+     "name": "Dano Mortos Vivos",
+     "type": "dano",
+     "parts": [
+      [
+       "10d8",
+       "fogo"
+      ]
+     ]
+    },
+    {
+     "name": "Rodadas Cego",
+     "type": "formula",
+     "parts": [
+      [
+       "1d4",
+       ""
+      ]
+     ]
+    }
+   ]
   },
   "Manto do Cruzado": {
    "id": "hyrMxy1zmRDWJbmB",
@@ -1681,7 +3252,13 @@
    "tipo": "div",
    "circulo": "4",
    "escola": "evo",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Terremoto": {
    "id": "bTYmLsNGfcg4pFzu",
@@ -1689,7 +3266,13 @@
    "tipo": "div",
    "circulo": "4",
    "escola": "evo",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "round",
+   "area": "esfera com 30m de raio",
+   "resistencia": "",
+   "rolls": []
   },
   "Ligação Sombria": {
    "id": "hJ7eYMyWFf0i1jBn",
@@ -1697,7 +3280,13 @@
    "tipo": "div",
    "circulo": "4",
    "escola": "nec",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "day",
+   "area": "",
+   "resistencia": "Fortitude anula",
+   "rolls": []
   },
   "Controlar o Clima": {
    "id": "GSFSVe8XGZbzQ2H6",
@@ -1705,7 +3294,13 @@
    "tipo": "div",
    "circulo": "4",
    "escola": "tra",
-   "alcance": "km"
+   "alcance": "km",
+   "execucao": "full",
+   "custo": 10,
+   "duracao": "special",
+   "area": "esfera com 2km de raio",
+   "resistencia": "",
+   "rolls": []
   },
   "Aura Divina": {
    "id": "mp25mjirts0eMdlQ",
@@ -1713,7 +3308,13 @@
    "tipo": "div",
    "circulo": "5",
    "escola": "abj",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "scene",
+   "area": "esfera com 9m de raio",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Engenho de Mana": {
    "id": "BbPDW78AmxKBMhHS",
@@ -1721,7 +3322,13 @@
    "tipo": "div",
    "circulo": "5",
    "escola": "abj",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Lágrimas da Deusa da Magia": {
    "id": "yw8aypIy198lFNCE",
@@ -1729,7 +3336,13 @@
    "tipo": "div",
    "circulo": "5",
    "escola": "abj",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Projetar Consciência": {
    "id": "LCW7DDP9CfY22wna",
@@ -1737,7 +3350,13 @@
    "tipo": "div",
    "circulo": "5",
    "escola": "adv",
-   "alcance": "any"
+   "alcance": "any",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Intervenção Divina": {
    "id": "dYUHQDlIZVNclE02",
@@ -1745,7 +3364,13 @@
    "tipo": "div",
    "circulo": "5",
    "escola": "con",
-   "alcance": "spec"
+   "alcance": "spec",
+   "execucao": "full",
+   "custo": 15,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Fúria do Panteão": {
    "id": "KjCLKthxu8uKSOlh",
@@ -1753,7 +3378,40 @@
    "tipo": "div",
    "circulo": "5",
    "escola": "evo",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "full",
+   "custo": 15,
+   "duracao": "sust",
+   "area": "cubo de 90m",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "10d6",
+       "frio"
+      ],
+      [
+       "10d8",
+       "eletricidade"
+      ],
+      [
+       "5d6",
+       "corte"
+      ],
+      [
+       "5d6",
+       "fogo"
+      ],
+      [
+       "10d6",
+       "impacto"
+      ]
+     ]
+    }
+   ]
   },
   "Segunda Chance": {
    "id": "lGxJ1sVeGzOrEBjP",
@@ -1761,7 +3419,24 @@
    "tipo": "div",
    "circulo": "5",
    "escola": "evo",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Cura",
+     "type": "dano",
+     "parts": [
+      [
+       "200",
+       "curapv"
+      ]
+     ]
+    }
+   ]
   },
   "Reanimação Impura": {
    "id": "YkWiMqxvNrmHi1Hv",
@@ -1769,7 +3444,13 @@
    "tipo": "div",
    "circulo": "5",
    "escola": "nec",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "full",
+   "custo": 15,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Roubar a Alma": {
    "id": "1FwWFYSkeLd7QBs4",
@@ -1777,7 +3458,13 @@
    "tipo": "div",
    "circulo": "5",
    "escola": "nec",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "perm",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Resistência à Energia": {
    "id": "EAGwUyfcL1WRGtuC",
@@ -1785,7 +3472,13 @@
    "tipo": "uni",
    "circulo": "1",
    "escola": "abj",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Aviso": {
    "id": "kTzPm7Dy3UqZNli8",
@@ -1793,7 +3486,13 @@
    "tipo": "uni",
    "circulo": "1",
    "escola": "adv",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "move",
+   "custo": 1,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Compreensão": {
    "id": "eXSBd4j6jFuwbKIc",
@@ -1801,7 +3500,13 @@
    "tipo": "uni",
    "circulo": "1",
    "escola": "adv",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade anula (veja descrição)",
+   "rolls": []
   },
   "Visão Mística": {
    "id": "GDlkTth7oEnb5d0Y",
@@ -1809,7 +3514,13 @@
    "tipo": "uni",
    "circulo": "1",
    "escola": "adv",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Névoa": {
    "id": "atEVWEfDYu76wyCO",
@@ -1817,7 +3528,13 @@
    "tipo": "uni",
    "circulo": "1",
    "escola": "con",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Luz": {
    "id": "eJcIYwz9CthoWZs4",
@@ -1825,7 +3542,13 @@
    "tipo": "uni",
    "circulo": "1",
    "escola": "evo",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade anula (veja texto)",
+   "rolls": []
   },
   "Escuridão": {
    "id": "Bt364TPpNUI1QVPP",
@@ -1833,7 +3556,13 @@
    "tipo": "uni",
    "circulo": "1",
    "escola": "nec",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade anula (veja texto)",
+   "rolls": []
   },
   "Arma Mágica": {
    "id": "YDxLaaDhfXOkSfnF",
@@ -1841,7 +3570,13 @@
    "tipo": "uni",
    "circulo": "1",
    "escola": "tra",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 1,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Dissipar Magia": {
    "id": "rfTGYwrXLjcIAIP5",
@@ -1849,7 +3584,13 @@
    "tipo": "uni",
    "circulo": "2",
    "escola": "abj",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "inst",
+   "area": "ou esfera com 3m de raio",
+   "resistencia": "",
+   "rolls": []
   },
   "Runa de Proteção": {
    "id": "Sbf50YYcbKCXA3CI",
@@ -1857,7 +3598,24 @@
    "tipo": "uni",
    "circulo": "2",
    "escola": "abj",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "hour",
+   "custo": 3,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "varia (veja o texto)",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "6d6",
+       "acido"
+      ]
+     ]
+    }
+   ]
   },
   "Preparação de Batalha": {
    "id": "oMhqpjjWQzvHdIlc",
@@ -1865,7 +3623,13 @@
    "tipo": "uni",
    "circulo": "2",
    "escola": "con",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Marca da Obediência": {
    "id": "6wASxSXLtFzQcy8V",
@@ -1873,7 +3637,13 @@
    "tipo": "uni",
    "circulo": "2",
    "escola": "enc",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 3,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Conjurar Mortos-Vivos": {
    "id": "5ZjS4bVvSxWNpBL9",
@@ -1881,7 +3651,24 @@
    "tipo": "uni",
    "circulo": "2",
    "escola": "nec",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "full",
+   "custo": 3,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "1d6+2",
+       "trevas"
+      ]
+     ]
+    }
+   ]
   },
   "Lendas e Histórias": {
    "id": "tQAIfnReI9DV014V",
@@ -1889,7 +3676,13 @@
    "tipo": "uni",
    "circulo": "3",
    "escola": "adv",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Vidência": {
    "id": "y0AkIvcwBstmPcpX",
@@ -1897,7 +3690,13 @@
    "tipo": "uni",
    "circulo": "3",
    "escola": "adv",
-   "alcance": "any"
+   "alcance": "any",
+   "execucao": "full",
+   "custo": 6,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "Vontade anula",
+   "rolls": []
   },
   "Imobilizar": {
    "id": "vwpjRRdyR0iHI1TH",
@@ -1905,7 +3704,13 @@
    "tipo": "uni",
    "circulo": "3",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": []
   },
   "Selo de Mana": {
    "id": "m93YbVqNnWphT8cp",
@@ -1913,7 +3718,13 @@
    "tipo": "uni",
    "circulo": "3",
    "escola": "enc",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "Vontade Parcial",
+   "rolls": []
   },
   "Manto de Sombras": {
    "id": "iHOlYjBeNhqDVYbQ",
@@ -1921,7 +3732,13 @@
    "tipo": "uni",
    "circulo": "3",
    "escola": "ilu",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "sust",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Servo Morto-Vivo": {
    "id": "CmdKoggK1dreuNpP",
@@ -1929,7 +3746,13 @@
    "tipo": "uni",
    "circulo": "3",
    "escola": "nec",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "full",
+   "custo": 6,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Pele de Pedra": {
    "id": "ji7Bn9t7lk8zyNN1",
@@ -1937,7 +3760,13 @@
    "tipo": "uni",
    "circulo": "3",
    "escola": "tra",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 6,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Libertação": {
    "id": "ELDmNrdpN7g8M3iJ",
@@ -1945,7 +3774,13 @@
    "tipo": "uni",
    "circulo": "4",
    "escola": "abj",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Visão da Verdade": {
    "id": "h98JyQAldmgexmzR",
@@ -1953,7 +3788,13 @@
    "tipo": "uni",
    "circulo": "4",
    "escola": "adv",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "move",
+   "custo": 10,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Viagem Planar": {
    "id": "3rR4d2fWU6uIqVNv",
@@ -1961,7 +3802,13 @@
    "tipo": "uni",
    "circulo": "4",
    "escola": "con",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "full",
+   "custo": 10,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Muralha de Ossos": {
    "id": "L3m9nPlKK8xe3u7a",
@@ -1969,7 +3816,13 @@
    "tipo": "uni",
    "circulo": "4",
    "escola": "nec",
-   "alcance": "medium"
+   "alcance": "medium",
+   "execucao": "action",
+   "custo": 10,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Buraco Negro": {
    "id": "WrXV3FSwTkh5Hgtc",
@@ -1977,7 +3830,13 @@
    "tipo": "uni",
    "circulo": "5",
    "escola": "abj",
-   "alcance": "long"
+   "alcance": "long",
+   "execucao": "full",
+   "custo": 15,
+   "duracao": "round",
+   "area": "",
+   "resistencia": "Fortitude parcial",
+   "rolls": []
   },
   "Invulnerabilidade": {
    "id": "9WTrSfbFIsZDFYKV",
@@ -1985,7 +3844,13 @@
    "tipo": "uni",
    "circulo": "5",
    "escola": "abj",
-   "alcance": "self"
+   "alcance": "self",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "scene",
+   "area": "",
+   "resistencia": "",
+   "rolls": []
   },
   "Palavra Primordial": {
    "id": "eB2JWvyIseIiSfR2",
@@ -1993,7 +3858,24 @@
    "tipo": "uni",
    "circulo": "5",
    "escola": "enc",
-   "alcance": "short"
+   "alcance": "short",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "special",
+   "area": "",
+   "resistencia": "Vontade parcial",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "10d8",
+       "perda"
+      ]
+     ]
+    }
+   ]
   },
   "Toque da Morte": {
    "id": "rQ44Cz2gJdt86jFL",
@@ -2001,7 +3883,24 @@
    "tipo": "uni",
    "circulo": "5",
    "escola": "nec",
-   "alcance": "touch"
+   "alcance": "touch",
+   "execucao": "action",
+   "custo": 15,
+   "duracao": "inst",
+   "area": "",
+   "resistencia": "",
+   "rolls": [
+    {
+     "name": "Dano",
+     "type": "dano",
+     "parts": [
+      [
+       "10d8",
+       "trevas"
+      ]
+     ]
+    }
+   ]
   }
  },
  "icones": {
