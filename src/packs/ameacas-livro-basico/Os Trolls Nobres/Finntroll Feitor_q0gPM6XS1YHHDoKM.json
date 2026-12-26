@@ -74,7 +74,7 @@
       "img": "icons/magic/symbols/runes-star-magenta.webp",
       "system": {
         "description": {
-          "value": "O finntroll feitor lança magias como um mago de 7º nível (CD 26). 1º — Adaga Mental, Armadura Arcana, Enfeitiçar; 2º — Desespero Esmagador, Marca da Obediência, Relâmpago. CD 21 (23 para encantamento)",
+          "value": "O finntroll feitor lança magias como um mago de 7º nível (CD 26). 1º — Adaga Mental, Armadura Arcana, Enfeitiçar; 2º — Desespero Esmagador, Marca da Obediência, Relâmpago. CD 26 (28 para encantamento)",
           "unidentified": ""
         },
         "source": "",
@@ -2418,7 +2418,7 @@
       }
     },
     "attributes": {
-      "cd": 21,
+      "cd": 26,
       "pv": {
         "value": 155,
         "min": -500,

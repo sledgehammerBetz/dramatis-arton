@@ -9,7 +9,7 @@
 import { emendador, mesclar, montarFicha, porQuadros } from "./fontes.mjs";
 import fs from "node:fs";
 import path from "node:path";
-import { ROOT, SRC, listJson, safeName } from "../lib.mjs";
+import { ROOT, SRC, listJson, readModule, safeName } from "../lib.mjs";
 import { lerFichas } from "./parser.mjs";
 
 const [pastaTexto, pastaPdf] = process.argv.slice(2);
@@ -251,7 +251,7 @@ for (const f of todas) {
 const mesma = (a, b) => a.nd === b.nd && a.defesa === b.defesa && a.pv === b.pv;
 // Fichas que o Dramatis Arton já tem em src/packs, por nome.
 const doModulo = new Map();
-for (const pack of ["bestiario-de-arton", "ameacas-livro-basico"])
+for (const pack of readModule().packs.filter(p => p.type === "Actor").map(p => p.name))
   for (const arq of listJson(path.join(SRC, pack))) {
     const d = JSON.parse(fs.readFileSync(arq, "utf8"));
     if (d.type === "npc") doModulo.set(chave(d.name), { nome: d.name, pack });

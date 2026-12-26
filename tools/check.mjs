@@ -3,6 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { MODULE_ID, SRC, listJson, packNames, readModule } from "./lib.mjs";
+import { enderecos } from "../scripts/enderecos-antigos.mjs";
 
 const erros = [], ids = {}, links = [];
 const idOk = id => /^[A-Za-z0-9]{16}$/.test(id ?? "");
@@ -35,6 +36,17 @@ for (const pack of packNames()) {
   }
 }
 for (const l of links) if (!ids[l.pack]?.has(l.id)) erros.push(`${l.rel}: link quebrado para ${l.pack}.${l.id}`);
+
+// Endereços antigos: o de saída não pode mais existir e o de chegada tem que existir.
+for (const [de, para] of Object.entries(enderecos())) {
+  const [, , packDe] = de.split("."), idDe = de.split(".").pop(), [, , pack, , id] = para.split(".");
+  if (ids[packDe]?.has(idDe)) erros.push(`enderecos-antigos.mjs: ${de} ainda existe`);
+  if (!ids[pack]?.has(id)) erros.push(`enderecos-antigos.mjs: ${para} não existe`);
+}
+// A mesma ficha não pode estar em dois compêndios, nem ficar uma pasta sem pack no module.json.
+const donos = {};
+for (const [pack, lista] of Object.entries(ids)) for (const id of lista) { if (donos[id]) erros.push(`${id} está em ${donos[id]} e em ${pack}`); donos[id] = pack; }
+for (const d of fs.readdirSync(SRC)) if (!ids[d]) erros.push(`src/packs/${d} não está no module.json`);
 
 if (erros.length) { console.error(`✖ ${erros.length} erros:\n${erros.join("\n")}`); process.exit(1); }
 console.log(`✔ ${Object.values(ids).reduce((t, s) => t + s.size, 0)} documentos sem erro.`);

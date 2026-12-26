@@ -2,6 +2,15 @@
 
 Da versão mais nova para a mais antiga.
 
+## 1.5.0
+
+- Um compêndio por livro, no lugar de um só com quase tudo: `Livro Básico` (83), `Ameaças de Arton` (414), `Bestiário de Arton` (181), `Deuses de Arton` (74), `Guia de NPCs` (93), `Aventuras e Campanhas` (512), `Dragão Brasil` (253) e `Regra antiga (Dragão Brasil e Blog)` (120). Dentro de cada um, as pastas seguem o livro: grupo, capítulo, tipo, ND, aventura ou edição.
+- No T20 Toolkit, o filtro de fonte dos Encontros passa a separar os livros, porque usa o nome do compêndio.
+- 20 fichas repetidas saíram: 19 criaturas do Livro Básico que estavam nos dois compêndios (Ogro, Serpe, Mantícora, Golem de Ferro e outras) e uma das duas Jhumariel. Ficou a versão do compêndio Livro Básico. Total: 1.730 fichas.
+- As fichas mantêm o id. Links antigos para as 422 fichas da 1.0.0 que mudaram de compêndio, e para as 20 cópias, são redirecionados por `scripts/enderecos-antigos.mjs`.
+- CD corrigida pelo Livro Básico: Cultista de Sszzaas e Finntroll Feitor (26), Sacerdote de Aharadak (30), Hobgoblin Mago de Batalha (22) e Arauto de Thwor (18).
+- `tools/fichas/destino.mjs` decide o compêndio e a pasta de uma ficha nova. `npm run check` também acusa ficha em dois compêndios e link antigo sem destino.
+
 ## 1.4.0
 
 - Compêndio Bestiário de Arton: 373 atores novos, as fichas da *Dragão Brasil* e do Blog Jambô que não repetem as dos livros. Pastas novas: `Dragão Brasil` (253, edições #184 a #233, regra do Jogo do Ano), `Dragão Brasil (regra antiga)` (116, edições #157 a #183) e `Blog Jambô` (4).
