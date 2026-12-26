@@ -8,11 +8,28 @@ Projeto pessoal e sem fins lucrativos. Continua o [Bestiário de Arton](https://
 
 | Compêndio | Pack | Tipo | Documentos |
 |---|---|---|---|
-| Bestiário de Arton | `bestiario-de-arton` | Fichas | 854 |
+| Bestiário de Arton | `bestiario-de-arton` | Fichas | 1.294 |
 | Ameaças (Livro Básico) | `ameacas-livro-basico` | Fichas | 83 |
 | Habilidades do Bestiário | `habilidades-do-bestiario` | Itens | 83 |
 
-As 181 criaturas do livro *Bestiário de Arton* ficam na pasta `Bestiário de Arton` do compêndio de mesmo nome. As campanhas têm uma pasta cada: `Duelo de Dragões` (113 fichas), `Fulgor dos Deuses` (39) e `Guerra Artoniana` (79). As outras fichas vieram do módulo original; 247 foram [corrigidas pelos livros](dados/fichas/CORRECOES-DO-MODULO.md).
+As 181 criaturas do livro *Bestiário de Arton* ficam na pasta `Bestiário de Arton` do compêndio de mesmo nome. Os outros livros e campanhas também têm uma pasta cada:
+
+| Pasta | Fichas |
+|---|---|
+| Duelo de Dragões | 113 |
+| Guia de NPCs | 93 |
+| Guerra Artoniana | 79 |
+| Fim dos Tempos | 79 |
+| Só Aventuras | 73 |
+| A Libertação de Valkaria | 66 |
+| Deuses de Arton | 62 |
+| Coração de Rubi | 51 |
+| Fulgor dos Deuses | 39 |
+| Uma Visita a Vectora | 6 |
+| Encartes | 4 |
+| Torre dos Pesadelos | 2 |
+
+Uma ficha que já existia continua na pasta onde estava, então a pasta de um livro pode não ter todas as criaturas dele. As outras fichas vieram do módulo original; 247 foram [corrigidas pelos livros](dados/fichas/CORRECOES-DO-MODULO.md).
 
 ## Instalação
 
@@ -20,7 +37,7 @@ As 181 criaturas do livro *Bestiário de Arton* ficam na pasta `Bestiário de Ar
 
 **Manual:** baixe o `module.zip` da [última versão](https://github.com/sledgehammerBetz/dramatis-arton/releases/latest) e extraia em `Data/modules/`. A pasta tem que se chamar `dramatis-arton`.
 
-**Opcional:** com a [Biblioteca de Arton](https://github.com/sledgehammerBetz/biblioteca-de-arton) instalada, 90 itens das fichas (como Éter Elemental e Manto Pesado) têm como origem o item dela. Sem ela, as fichas funcionam igual.
+**Opcional:** com a [Biblioteca de Arton](https://github.com/sledgehammerBetz/biblioteca-de-arton) instalada, 94 itens das fichas (como Éter Elemental e Manto Pesado) têm como origem o item dela. Sem ela, as fichas funcionam igual.
 
 O id é `dramatis-arton`. Dá para ter instalado junto o Bestiário de Arton original, mas não deixe os dois ativos: as fichas apareceriam em dobro.
 
@@ -66,11 +83,11 @@ No mesmo nível, a ordem é livro básico, suplementos e aventuras. Se os númer
 Para refazer a extração (precisa de Python com PyMuPDF):
 
 1. `python tools/fichas/pdf-negrito.py "<pasta dos PDFs>" "<pasta temporária>"`
-2. Para o *Bestiário de Arton*, *Guerra Artoniana* e as Revistas Tormenta20, um PDF por vez: `python tools/fichas/livro-fontes.py "<PDF do livro>" "<pasta temporária>/<mesmo caminho do passo 1>.fontes.json"`. Lê a ficha pelas fontes da página, para não perder habilidades entre caixas e ilustrações.
+2. Para os livros oficiais do Jogo do Ano e as Revistas Tormenta20, um PDF por vez: `python tools/fichas/livro-fontes.py "<PDF do livro>" "<pasta temporária>/<mesmo caminho do passo 1>.fontes.json"`. Lê a ficha pelas fontes da página, para não perder habilidades entre caixas e ilustrações.
 3. `npm run fichas -- "<pasta _TEXTO>" "<pasta temporária>"`
 
 Acertos feitos à mão ficam em `tools/fichas/correcoes.json`, não nos arquivos gerados. Habilidades que o livro põe em quadros para várias criaturas ficam em `tools/fichas/quadros.json`.
 
 ### De ficha para ator
 
-`npm run atores -- "T20 - Bestiário de Arton"` cria em `src/packs/bestiario-de-arton/Bestiário de Arton/` um ator para cada ficha do livro que ainda não tem. Para as campanhas publicadas em várias revistas, use o nome dela: `npm run atores -- "Duelo de Dragões"` ou `"Fulgor dos Deuses"`. Depois disso o JSON em `src/packs` é a fonte de verdade: pode editar à vontade. Com `--refazer` o comando sobrescreve tudo e apaga essas edições.
+`npm run atores -- "T20 - Bestiário de Arton"` cria em `src/packs/bestiario-de-arton/Bestiário de Arton/` um ator para cada ficha do livro que ainda não tem. Para as campanhas publicadas em várias revistas, use o nome dela: `npm run atores -- "Duelo de Dragões"`, `"Fulgor dos Deuses"` ou `"Fim dos Tempos"`. Depois disso o JSON em `src/packs` é a fonte de verdade: pode editar à vontade. Com `--refazer` o comando sobrescreve tudo e apaga essas edições.
