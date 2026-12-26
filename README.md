@@ -20,6 +20,8 @@ As 181 criaturas do livro *Bestiário de Arton* ficam na pasta `Bestiário de Ar
 
 **Manual:** baixe o `module.zip` da [última versão](https://github.com/sledgehammerBetz/dramatis-arton/releases/latest) e extraia em `Data/modules/`. A pasta tem que se chamar `dramatis-arton`.
 
+**Opcional:** com a [Biblioteca de Arton](https://github.com/sledgehammerBetz/biblioteca-de-arton) instalada, 90 itens das fichas (como Éter Elemental e Manto Pesado) têm como origem o item dela. Sem ela, as fichas funcionam igual.
+
 O id é `dramatis-arton`. Dá para ter instalado junto o Bestiário de Arton original, mas não deixe os dois ativos: as fichas apareceriam em dobro.
 
 O T20 Toolkit lê as fichas deste módulo normalmente. As habilidades "Bando" e "Maior que a morte" que ele aplica nos encontros ainda são buscadas no id antigo (`bestiario-de-arton.habilidades-do-bestiario`): até um ajuste no Toolkit, ele usa a versão resumida delas.

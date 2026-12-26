@@ -2,6 +2,11 @@
 
 Da versão mais nova para a mais antiga.
 
+## 1.2.0
+
+- 90 itens de 80 fichas que são iguais aos da Biblioteca de Arton (Éter Elemental, Natureza Vegetal, Manto Pesado, Arpão e outros) agora têm como origem o item de lá. Antes, quase todos apontavam para compêndios que não existem mais. Só a origem mudou: CD, dano, custo e texto de cada criatura são os mesmos.
+- A Biblioteca de Arton é opcional. Sem ela as fichas funcionam igual, e só a origem desses itens não abre.
+
 ## 1.1.0
 
 - Compêndio Bestiário de Arton: 231 atores novos das campanhas, em três pastas novas: `Duelo de Dragões` (113, das Revistas Tormenta20 #01 a #20), `Fulgor dos Deuses` (39, das #21 a #29) e `Guerra Artoniana` (79). A Companhia Blindada de Elite, também de Guerra Artoniana, já estava no compêndio, na pasta Puristas.
