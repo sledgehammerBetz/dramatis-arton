@@ -2,7 +2,7 @@ import { semAcento } from "./pericias.mjs";
 
 const NUMEROS = { um: 1, uma: 1, dois: 2, duas: 2, tres: 3, quatro: 4, cinco: 5, seis: 6, sete: 7, oito: 8, nove: 9, dez: 10 };
 const TIPOS = { acido: "acido", corte: "corte", eletricidade: "eletricidade", essencia: "essencia", fogo: "fogo", frio: "frio", impacto: "impacto", luz: "luz", psiquico: "psiquico", perfuracao: "perfuracao", perfurante: "perfuracao", gelo: "frio", trevas: "trevas" };
-const singular = p => p.replace(/ões$/, "ão").replace(/([aeiou])s$/, "$1").replace(/res$/, "r");
+const singular = p => p.replace(/ões$/, "ão").replace(/preênseis$/, "preênsil").replace(/eis$/, "el").replace(/([aeiou])s$/, "$1").replace(/res$/, "r");
 
 /** Dano do livro ("2d8+14, 19/x3, mais 1d6 fogo e veneno, alcance 3m") em partes para a rolagem. */
 export function lerDano(texto) {
@@ -41,7 +41,7 @@ export function lerAtaques(texto) {
     let nome = m[2].replace(/^[\s.,;]*(?:e|ou)\s+/, "").replace(/^[\s.,;]+/, "").trim(), qtd = 1;
     const x = nome.match(/^(.*?)\s*x\s*(\d+)$/i);
     if (x) { nome = x[1]; qtd = Number(x[2]); }
-    const n = nome.match(/^(\p{L}+)\s+(.+)$/u), num = n && NUMEROS[semAcento(n[1])];
+    const n = nome.match(/^(\p{L}+|\d)\s+(.+)$/u), num = n && (Number(n[1]) || NUMEROS[semAcento(n[1])]);
     if (num) { nome = num > 1 ? n[2].split(" ").map(p => p.length > 3 ? singular(p) : p).join(" ") : n[2]; qtd *= num; }
     nome = nome.charAt(0).toUpperCase() + nome.slice(1);
     const veja = /veja|um ataque de cada/.test(m[4]);

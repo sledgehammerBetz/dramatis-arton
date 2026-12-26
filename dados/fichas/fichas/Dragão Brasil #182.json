@@ -22,7 +22,8 @@
       {
         "nome": "Tiro Desleal",
         "acao": null,
-        "texto": "Klaus não sofre penalidade em ataques à distância contra alvos envolvidos em combate corpo a corpo com seus aliados. Além disso, uma criatura atingida por um disparo da besta leve de Klaus fica lenta e fraca por uma rodada (Fortitude CD 16 evita) devido a um veneno que ele aplica em suas flechas."
+        "texto": "Klaus não sofre penalidade em ataques à distância contra alvos envolvidos em combate corpo a corpo com seus aliados. Além disso, uma criatura atingida por um disparo da besta leve de Klaus fica lenta e fraca por uma rodada (Fortitude CD 16 evita) devido a um veneno que ele aplica em suas flechas.",
+        "html": "<p>Klaus não sofre penalidade em ataques à distância contra alvos envolvidos em combate corpo a corpo com seus aliados. Além disso, uma criatura atingida por um disparo da besta leve de Klaus fica lenta e fraca por uma rodada (Fortitude CD 16 evita) devido a um veneno que ele aplica em suas flechas.</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #182",
     "paginaPdf": 26,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Cemitério Infinito",
@@ -64,22 +66,26 @@
       {
         "nome": "Lanterna da Culpa",
         "acao": null,
-        "texto": "O cemitério infinito carrega uma lanterna que emite uma luz arroxeada em alcance médio. Nesta área, qualquer cura mágica tem seu efeito reduzido ao mínimo e todos os zumbis infinitos causam dano maximizado. A lanterna tem 90 pontos de vida e pode ser atingida pela manobra quebrar. Caso ela seja destruída, seu efeito termina e o cemitério infinito perde a habilidade Necrochoque."
+        "texto": "O cemitério infinito carrega uma lanterna que emite uma luz arroxeada em alcance médio. Nesta área, qualquer cura mágica tem seu efeito reduzido ao mínimo e todos os zumbis infinitos causam dano maximizado. A lanterna tem 90 pontos de vida e pode ser atingida pela manobra quebrar. Caso ela seja destruída, seu efeito termina e o cemitério infinito perde a habilidade Necrochoque.",
+        "html": "<p>O cemitério infinito carrega uma lanterna que emite uma luz arroxeada em alcance médio. Nesta área, qualquer cura mágica tem seu efeito reduzido ao mínimo e todos os zumbis infinitos causam dano maximizado. A lanterna tem 90 pontos de vida e pode ser atingida pela manobra quebrar. Caso ela seja destruída, seu efeito termina e o cemitério infinito perde a habilidade Necrochoque.</p>"
       },
       {
         "nome": "Murmúrios Acusadores",
         "acao": null,
-        "texto": "As muitas bocas cadavéricas que compõem o cemitério infinito murmuram constantemente a palavra “Culpado”. Uma criatura capaz de ouvir o cemitério infinito que se aproxime em alcance médio dele fica alquebrada (Vontade CD 28 evita). Uma criatura que passe no teste de Vontade fica imune a esta habilidade por um dia."
+        "texto": "As muitas bocas cadavéricas que compõem o cemitério infinito murmuram constantemente a palavra “Culpado”. Uma criatura capaz de ouvir o cemitério infinito que se aproxime em alcance médio dele fica alquebrada (Vontade CD 28 evita). Uma criatura que passe no teste de Vontade fica imune a esta habilidade por um dia.",
+        "html": "<p>As muitas bocas cadavéricas que compõem o cemitério infinito murmuram constantemente a palavra “Culpado”. Uma criatura capaz de ouvir o cemitério infinito que se aproxime em alcance médio dele fica alquebrada (Vontade CD 28 evita). Uma criatura que passe no teste de Vontade fica imune a esta habilidade por um dia.</p>"
       },
       {
         "nome": "Necrochoque",
         "acao": null,
-        "texto": "Uma criatura atingida por um ataque de pancada do cemitério infinito fica pasma por 1 rodada (Fortitude CD 28 evita). Mortos-vivos são imunes a esse efeito."
+        "texto": "Uma criatura atingida por um ataque de pancada do cemitério infinito fica pasma por 1 rodada (Fortitude CD 28 evita). Mortos-vivos são imunes a esse efeito.",
+        "html": "<p>Uma criatura atingida por um ataque de pancada do cemitério infinito fica pasma por 1 rodada (Fortitude CD 28 evita). Mortos-vivos são imunes a esse efeito.</p>"
       },
       {
         "nome": "Soltar Zumbi",
         "acao": "Reação",
-        "texto": "Quando o cemitério infinito sofre dano, uma parte de seus cadáveres se solta, formando um zumbi infinito. Cada zumbi infinito tem um total de pontos de vida igual à metade do dano que o gerou ou 15, o que for maior, e possui seu próprio turno, agindo depois do cemitério infinito na mesma contagem de iniciativa."
+        "texto": "Quando o cemitério infinito sofre dano, uma parte de seus cadáveres se solta, formando um zumbi infinito. Cada zumbi infinito tem um total de pontos de vida igual à metade do dano que o gerou ou 15, o que for maior, e possui seu próprio turno, agindo depois do cemitério infinito na mesma contagem de iniciativa.",
+        "html": "<p>Quando o cemitério infinito sofre dano, uma parte de seus cadáveres se solta, formando um zumbi infinito. Cada zumbi infinito tem um total de pontos de vida igual à metade do dano que o gerou ou 15, o que for maior, e possui seu próprio turno, agindo depois do cemitério infinito na mesma contagem de iniciativa.</p>"
       }
     ],
     "atributos": {
@@ -96,7 +102,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #182",
     "paginaPdf": 28,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Zumbi Infinito",
@@ -110,7 +117,7 @@
     "fort": 6,
     "ref": 3,
     "von": -2,
-    "defesas": "imunidade a doenças, fadiga, sangramento, sono, veneno e as condições atordoado e pasmo.",
+    "defesas": "imunidade a doenças, fadiga, sangramento, sono, veneno e as condições atordoado e pasmo",
     "pv": null,
     "pvTexto": "Especial (ver Soltar Zumbi)",
     "pm": 0,
@@ -132,7 +139,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #182",
     "paginaPdf": 29,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Gorr, o Carniceiro dos Deuses",
@@ -157,32 +165,42 @@
       {
         "nome": "Arma Mutante",
         "acao": "Livre",
-        "texto": "Gorr altera a forma da Necroespada, fazendo com que ela passe a causar dano por corte, impacto ou perfuração."
+        "texto": "Gorr altera a forma da Necroespada, fazendo com que ela passe a causar dano por corte, impacto ou perfuração.",
+        "html": "<p>Gorr altera a forma da Necroespada, fazendo com que ela passe a causar dano por corte, impacto ou perfuração.</p>"
       },
       {
         "nome": "Carniceiro dos Deuses",
         "acao": null,
-        "texto": "Gorr causa +4d8 pontos de dano de trevas com seus ataques em deuses e criaturas capazes de lançar magias divinas."
+        "texto": "Gorr causa +4d8 pontos de dano de trevas com seus ataques em deuses e criaturas capazes de lançar magias divinas.",
+        "html": "<p>Gorr causa +4d8 pontos de dano de trevas com seus ataques em deuses e criaturas capazes de lançar magias divinas.</p>"
       },
       {
         "nome": "Rajada Sombria",
         "acao": "Padrão, 10 PM",
-        "texto": "Gorr projeta uma rajada de energia sombria em uma criatura em alcance médio. O alvo sofre 30d12 pontos de dano de trevas e fica indefeso por um turno e atordoado por dois turnos (Reflexos CD 44 reduz o dano à metade e evita as condições)."
+        "texto": "Gorr projeta uma rajada de energia sombria em uma criatura em alcance médio. O alvo sofre 30d12 pontos de dano de trevas e fica indefeso por um turno e atordoado por dois turnos (Reflexos CD 44 reduz o dano à metade e evita as condições).",
+        "html": "<p>Gorr projeta uma rajada de energia sombria em uma criatura em alcance médio. O alvo sofre 30d12 pontos de dano de trevas e fica indefeso por um turno e atordoado por dois turnos (Reflexos CD 44 reduz o dano à metade e evita as condições).</p>"
       },
       {
         "nome": "Drenar Energia",
         "acao": "Reação, 2 PM",
-        "texto": "Quando desfere um acerto crítico com a necroespada, Gorr recebe 10d10 pontos de vida temporários e a vítima fica fraca."
+        "texto": "Quando desfere um acerto crítico com a necroespada, Gorr recebe 10d10 pontos de vida temporários e a vítima fica fraca.",
+        "html": "<p>Quando desfere um acerto crítico com a necroespada, Gorr recebe 10d10 pontos de vida temporários e a vítima fica fraca.</p>"
       },
       {
         "nome": "Poderes Sombrios",
         "acao": null,
-        "texto": "Gorr lança magias como um clérigo de 15o nível (CD 44, limite de PM 15)."
+        "texto": "Gorr lança magias como um clérigo de 15o nível (CD 44, limite de PM 15).",
+        "html": "<p>Gorr lança magias como um clérigo de 15o nível (CD 44, limite de PM 15).</p>"
       },
       {
         "nome": "Despedaçar",
         "acao": "Padrão, 15 PM",
-        "texto": "Gorr emite um som alto contra uma criatura ou um objeto mundano Pequeno em alcance curto. Uma criatura sofre 8d8+16 pontos de dano de impacto (ou o dobro, se for um construto) e fica atordoada por uma rodada (Fortitude reduz o dano à metade e evita o atordoamento). Um objeto é destruído (Reflexos anula). Outras Magias 1º — Suporte Ambiental, Visão Mística; 2º — Conjurar Mortos-vivos, Dissipar Magia, Tempestade Divina; 3º — Imobilizar, Manto de Sombras; 4º — Muralha de Ossos."
+        "texto": "Gorr emite um som alto contra uma criatura ou um objeto mundano Pequeno em alcance curto. Uma criatura sofre 8d8+16 pontos de dano de impacto (ou o dobro, se for um construto) e fica atordoada por uma rodada (Fortitude reduz o dano à metade e evita o atordoamento). Um objeto é destruído (Reflexos anula)."
+      },
+      {
+        "nome": "Outras Magias",
+        "acao": null,
+        "texto": "1º — Suporte Ambiental, Visão Mística; 2º — Conjurar Mortos-vivos, Dissipar Magia, Tempestade Divina; 3º — Imobilizar, Manto de Sombras; 4º — Muralha de Ossos."
       }
     ],
     "atributos": {
@@ -199,7 +217,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #182",
     "paginaPdf": 48,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Dona Jaci",
@@ -218,43 +237,50 @@
     "pvTexto": "240",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Folha navalha x2 +20 (2d8+5 cortante, 19/ x3) ou chicote de vinhas +20 (2d8+5, +4 em testes de manobras, alcance 3m).",
-    "aDistancia": "Projétil semente +20 (2d8+5 perfuração, 19/ x3, alcance curto).",
+    "corpoACorpo": "Folha navalha x2 +20 (2d8+5 cortante, 19/ x3) ou chicote de vinhas +20 (2d8+5, +4 em testes de manobras, alcance 3m)",
+    "aDistancia": "Projétil semente +20 (2d8+5 perfuração, 19/ x3, alcance curto)",
     "habilidades": [
       {
         "nome": "Síntese",
         "acao": "Movimento",
-        "texto": "Se estiver sob o céu aberto durante o dia, Jaci absorve luz solar. Ela recupera 25 PV e ganha 1d4 marcadores de luz. Ela não pode usar esta habilidade novamente até gastar todos seus marcadores de luz."
+        "texto": "Se estiver sob o céu aberto durante o dia, Jaci absorve luz solar. Ela recupera 25 PV e ganha 1d4 marcadores de luz. Ela não pode usar esta habilidade novamente até gastar todos seus marcadores de luz.",
+        "html": "<p>Se estiver sob o céu aberto durante o dia, Jaci absorve luz solar. Ela recupera 25 PV e ganha 1d4 marcadores de luz. Ela não pode usar esta habilidade novamente até gastar todos seus marcadores de luz.</p>"
       },
       {
         "nome": "Chicote Poderoso",
         "acao": "Reação",
-        "texto": "Quando atinge uma criatura Média ou menor com seu chicote de vinhas, Jaci pode gastar um marcador de luz para puxá-la para um espaço adjacente (Fortitude CD 22 evita)."
+        "texto": "Quando atinge uma criatura Média ou menor com seu chicote de vinhas, Jaci pode gastar um marcador de luz para puxá-la para um espaço adjacente (Fortitude CD 22 evita).",
+        "html": "<p>Quando atinge uma criatura Média ou menor com seu chicote de vinhas, Jaci pode gastar um marcador de luz para puxá-la para um espaço adjacente (Fortitude CD 22 evita).</p>"
       },
       {
         "nome": "Escudo Espinhoso",
         "acao": "Reação",
-        "texto": "Quando um ataque corpo a corpo atinge Jaci, ela pode gastar um marcador de luz para causar 3d8 pontos de dano de luz no atacante (Reflexo CD 22 evita)."
+        "texto": "Quando um ataque corpo a corpo atinge Jaci, ela pode gastar um marcador de luz para causar 3d8 pontos de dano de luz no atacante (Reflexo CD 22 evita).",
+        "html": "<p>Quando um ataque corpo a corpo atinge Jaci, ela pode gastar um marcador de luz para causar 3d8 pontos de dano de luz no atacante (Reflexo CD 22 evita).</p>"
       },
       {
         "nome": "Lâmina Solar",
         "acao": "Livre",
-        "texto": "Jaci gasta um marcador de luz para adicionar +3d8 pontos de dano por luz aos seus ataques com folha navalha até o final do turno."
+        "texto": "Jaci gasta um marcador de luz para adicionar +3d8 pontos de dano por luz aos seus ataques com folha navalha até o final do turno.",
+        "html": "<p>Jaci gasta um marcador de luz para adicionar +3d8 pontos de dano por luz aos seus ataques com folha navalha até o final do turno.</p>"
       },
       {
         "nome": "Raio Solar",
         "acao": "Padrão",
-        "texto": "Jaci gasta um marcador de luz para disparar um raio de luz numa linha com alcance curto. Todas as criaturas na área sofrem 5d8+3 pontos de dano de luz e ficam ofuscadas por uma rodada (Reflexos CD 22 reduz o dano à metade e evita a condição)."
+        "texto": "Jaci gasta um marcador de luz para disparar um raio de luz numa linha com alcance curto. Todas as criaturas na área sofrem 5d8+3 pontos de dano de luz e ficam ofuscadas por uma rodada (Reflexos CD 22 reduz o dano à metade e evita a condição).",
+        "html": "<p>Jaci gasta um marcador de luz para disparar um raio de luz numa linha com alcance curto. Todas as criaturas na área sofrem 5d8+3 pontos de dano de luz e ficam ofuscadas por uma rodada (Reflexos CD 22 reduz o dano à metade e evita a condição).</p>"
       },
       {
         "nome": "Semente Ofuscante",
         "acao": "Reação",
-        "texto": "Quando sofre um ataque de um oponente em alcance curto, Jaci gasta um marcador de luz para causar 4d8 pontos de luz nesta criatura, que fica ofuscada por 1 rodada (Reflexo CD 22 evita)."
+        "texto": "Quando sofre um ataque de um oponente em alcance curto, Jaci gasta um marcador de luz para causar 4d8 pontos de luz nesta criatura, que fica ofuscada por 1 rodada (Reflexo CD 22 evita).",
+        "html": "<p>Quando sofre um ataque de um oponente em alcance curto, Jaci gasta um marcador de luz para causar 4d8 pontos de luz nesta criatura, que fica ofuscada por 1 rodada (Reflexo CD 22 evita).</p>"
       },
       {
         "nome": "Semente Sanguessuga",
         "acao": "Padrão",
-        "texto": "Jaci arremessa uma semente em uma criatura em alcance curto. Sempre que uma criatura atingida pela semente gastar PM, ela sofre 4d8 pontos de dano de luz e Jaci cura uma quantidade de PV igual a metade deste dano (Fortitude CD 22 reduz o dano à metade). Jaci só pode ter uma semente ativa por vez. Remover a semente exige 1 hora de cirurgia e um sucesso em um teste de Cura (CD 20)."
+        "texto": "Jaci arremessa uma semente em uma criatura em alcance curto. Sempre que uma criatura atingida pela semente gastar PM, ela sofre 4d8 pontos de dano de luz e Jaci cura uma quantidade de PV igual a metade deste dano (Fortitude CD 22 reduz o dano à metade). Jaci só pode ter uma semente ativa por vez. Remover a semente exige 1 hora de cirurgia e um sucesso em um teste de Cura (CD 20).",
+        "html": "<p>Jaci arremessa uma semente em uma criatura em alcance curto. Sempre que uma criatura atingida pela semente gastar PM, ela sofre 4d8 pontos de dano de luz e Jaci cura uma quantidade de PV igual a metade deste dano (Fortitude CD 22 reduz o dano à metade). Jaci só pode ter uma semente ativa por vez. Remover a semente exige 1 hora de cirurgia e um sucesso em um teste de Cura (CD 20).</p>"
       }
     ],
     "atributos": {
@@ -271,6 +297,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #182",
     "paginaPdf": 52,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

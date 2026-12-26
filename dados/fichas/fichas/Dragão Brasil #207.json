@@ -11,23 +11,25 @@
     "fort": 18,
     "ref": 12,
     "von": 6,
-    "defesas": "ifortificação 25%, imunidade a fogo, redução de dano 10",
+    "defesas": "fortificação 25%, imunidade a fogo, redução de dano 10",
     "pv": 240,
     "pvTexto": "240",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida x2 +20 (2d6+10, 19) e cauda +20 (1d12+5, 19).",
+    "corpoACorpo": "Mordida x2 +20 (2d6+10, 19) e cauda +20 (1d12+5, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 12m sofrem 5d12 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 12m sofrem 5d12 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 12m sofrem 5d12 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -44,7 +46,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 37,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Asaprata",
@@ -63,13 +66,14 @@
     "pvTexto": "700",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida x2 +39 (4d8+30, 17) e cauda +39 (2d12+20, 17).",
+    "corpoACorpo": "Mordida x2 +39 (4d8+30, 17) e cauda +39 (2d12+20, 17)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 38 evita."
+        "texto": "Vontade CD 38 evita.",
+        "html": "<p>Vontade CD 38 evita.</p>"
       },
       {
         "nome": "Combater em Grupo",
@@ -84,7 +88,8 @@
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 15m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 15m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 15m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -101,7 +106,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 37,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Bailalua",
@@ -126,12 +132,14 @@
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 12m sofrem 4d12 pontos de dano de fogo e ficam em chamas (Ref CD 20 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 12m sofrem 4d12 pontos de dano de fogo e ficam em chamas (Ref CD 20 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 12m sofrem 4d12 pontos de dano de fogo e ficam em chamas (Ref CD 20 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -148,7 +156,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 38,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Caraxes",
@@ -167,28 +176,32 @@
     "pvTexto": "750",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida x2 +43 (4d8+60, 17) e cauda +43 (3d6+20 , 17).",
+    "corpoACorpo": "Mordida x2 +43 (4d8+60, 17) e cauda +43 (3d6+20, 17)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 40 evita."
+        "texto": "Vontade CD 40 evita.",
+        "html": "<p>Vontade CD 40 evita.</p>"
       },
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+5d6."
+        "texto": "+5d6.",
+        "html": "<p>+5d6.</p>"
       },
       {
         "nome": "Pescoço Alongado",
         "acao": null,
-        "texto": "Por sua estrutura física, o alcance corpo a corpo de Caraxes é de 7,5m, mesmo sendo uma criatura Enorme."
+        "texto": "Por sua estrutura física, o alcance corpo a corpo de Caraxes é de 7,5m, mesmo sendo uma criatura Enorme.",
+        "html": "<p>Por sua estrutura física, o alcance corpo a corpo de Caraxes é de 7,5m, mesmo sendo uma criatura Enorme.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 18m sofrem 16d12 pontos de dano de fogo e ficam em chamas (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 18m sofrem 16d12 pontos de dano de fogo e ficam em chamas (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 18m sofrem 16d12 pontos de dano de fogo e ficam em chamas (Ref CD 40 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -205,7 +218,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 39,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Dreamfyre",
@@ -224,28 +238,32 @@
     "pvTexto": "700",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida x2 +39 (4d8+56, 17) e cauda +39 (3d6+5, 17).",
+    "corpoACorpo": "Mordida x2 +39 (4d8+56, 17) e cauda +39 (3d6+5, 17)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 38 evita."
+        "texto": "Vontade CD 38 evita.",
+        "html": "<p>Vontade CD 38 evita.</p>"
       },
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+5d6."
+        "texto": "+5d6.",
+        "html": "<p>+5d6.</p>"
       },
       {
         "nome": "Sacrifício",
         "acao": "Reação",
-        "texto": "Sempre que o cavaleiro de Dreamfyre for sofrer dano, a dragoa pode sofrer em seu lugar."
+        "texto": "Sempre que o cavaleiro de Dreamfyre for sofrer dano, a dragoa pode sofrer em seu lugar.",
+        "html": "<p>Sempre que o cavaleiro de Dreamfyre for sofrer dano, a dragoa pode sofrer em seu lugar.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 18m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 18m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 18m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -262,7 +280,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 39,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Fumaresia",
@@ -281,18 +300,20 @@
     "pvTexto": "340",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida x2 +26 (3d6+21, 19) e cauda +26 (1d12+15, 19).",
+    "corpoACorpo": "Mordida x2 +26 (3d6+21, 19) e cauda +26 (1d12+15, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 12m sofrem 7d12 pontos de dano de fogo e ficam em chamas (Ref CD 26 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 12m sofrem 7d12 pontos de dano de fogo e ficam em chamas (Ref CD 26 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 12m sofrem 7d12 pontos de dano de fogo e ficam em chamas (Ref CD 26 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -309,7 +330,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 40,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Meleys",
@@ -328,33 +350,38 @@
     "pvTexto": "1100",
     "pm": 0,
     "deslocamento": "12m (8q), voo 21m (14q)",
-    "corpoACorpo": "Mordida x2 +43 (4d8+45, 17) e cauda +43 (3d6+4, 17).",
+    "corpoACorpo": "Mordida x2 +43 (4d8+45, 17) e cauda +43 (3d6+4, 17)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 45 evita."
+        "texto": "Vontade CD 45 evita.",
+        "html": "<p>Vontade CD 45 evita.</p>"
       },
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Mordida (teste +53)."
+        "texto": "Mordida (teste +53).",
+        "html": "<p>Mordida (teste +53).</p>"
       },
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+5d6."
+        "texto": "+5d6.",
+        "html": "<p>+5d6.</p>"
       },
       {
         "nome": "Investida Imparável",
         "acao": "Completa",
-        "texto": "Meleys se move até o dobro do seu deslocamento, passando por qualquer criatura Grande ou menor. Criaturas em seu caminho sofrem 10d8+15 pontos de dano de corte, e são empurradas até o fim do deslocamento da dragoa além de ficarem caídas em sua frente (Ref CD 44 reduz à metade e evita o empurrão, mas não a condição caído). Recarga (movimento)."
+        "texto": "Meleys se move até o dobro do seu deslocamento, passando por qualquer criatura Grande ou menor. Criaturas em seu caminho sofrem 10d8+15 pontos de dano de corte, e são empurradas até o fim do deslocamento da dragoa além de ficarem caídas em sua frente (Ref CD 44 reduz à metade e evita o empurrão, mas não a condição caído). Recarga (movimento).",
+        "html": "<p>Meleys se move até o dobro do seu deslocamento, passando por qualquer criatura Grande ou menor. Criaturas em seu caminho sofrem 10d8+15 pontos de dano de corte, e são empurradas até o fim do deslocamento da dragoa além de ficarem caídas em sua frente (Ref CD 44 reduz à metade e evita o empurrão, mas não a condição caído). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 18m sofrem 18d12 pontos de dano de fogo e ficam em chamas (Ref CD 45 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 18m sofrem 18d12 pontos de dano de fogo e ficam em chamas (Ref CD 45 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 18m sofrem 18d12 pontos de dano de fogo e ficam em chamas (Ref CD 45 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -371,7 +398,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 41,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Tessarion",
@@ -390,18 +418,20 @@
     "pvTexto": "240",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida x2 +20 (3d6+15, 19) e cauda +20 (1d12+20, 19).",
+    "corpoACorpo": "Mordida x2 +20 (3d6+15, 19) e cauda +20 (1d12+20, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 12m sofrem 5d12 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 12m sofrem 5d12 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 12m sofrem 5d12 pontos de dano de fogo e ficam em chamas (Ref CD 22 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -418,7 +448,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 41,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Tyraxes",
@@ -437,13 +468,14 @@
     "pvTexto": "140",
     "pm": 0,
     "deslocamento": "12m (8q), voo 21m (14q)",
-    "corpoACorpo": "Mordida +16 (2d6+3) e cauda +16 (1d4+2).",
+    "corpoACorpo": "Mordida +16 (2d6+3) e cauda +16 (1d4+2)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 12m sofrem 3d12 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 12m sofrem 3d12 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 12m sofrem 3d12 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -460,7 +492,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 42,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Sunfyre",
@@ -479,18 +512,20 @@
     "pvTexto": "440",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida x2 +22 (3d6+25, 19) e cauda +22 (1d12+4, 19).",
+    "corpoACorpo": "Mordida x2 +22 (3d6+25, 19) e cauda +22 (1d12+4, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 12m sofrem 10d12 pontos de dano de fogo e ficam em chamas (Ref CD 30 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 12m sofrem 10d12 pontos de dano de fogo e ficam em chamas (Ref CD 30 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 12m sofrem 10d12 pontos de dano de fogo e ficam em chamas (Ref CD 30 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -507,7 +542,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 42,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Syrax",
@@ -526,23 +562,26 @@
     "pvTexto": "650",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida +37 (4d8+30, 18) e cauda +37 (3d6+25, 18).",
+    "corpoACorpo": "Mordida +37 (4d8+30, 18) e cauda +37 (3d6+25, 18)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 35 evita."
+        "texto": "Vontade CD 35 evita.",
+        "html": "<p>Vontade CD 35 evita.</p>"
       },
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+4d6."
+        "texto": "+4d6.",
+        "html": "<p>+4d6.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 15m sofrem 14d12 pontos de dano de fogo e ficam em chamas (Ref CD 35 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 15m sofrem 14d12 pontos de dano de fogo e ficam em chamas (Ref CD 35 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 15m sofrem 14d12 pontos de dano de fogo e ficam em chamas (Ref CD 35 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -559,7 +598,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 43,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Verminthor",
@@ -578,28 +618,32 @@
     "pvTexto": "700",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida x2 +39 (4d8+62, 17) e cauda +39 (3d6+12, 17).",
+    "corpoACorpo": "Mordida x2 +39 (4d8+62, 17) e cauda +39 (3d6+12, 17)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 38 evita."
+        "texto": "Vontade CD 38 evita.",
+        "html": "<p>Vontade CD 38 evita.</p>"
       },
       {
         "nome": "Combater em Grupo",
         "acao": null,
-        "texto": "Contra alvos flanqueados por outro dragão Targaryen, Vermithor recebe +2 em testes de ataque corpo a corpo (para um total de +4). Além disso, se um dos dragões for Asaprata, ambos causam +3d6 pontos de dano em ataques corpo a corpo."
+        "texto": "Contra alvos flanqueados por outro dragão Targaryen, Vermithor recebe +2 em testes de ataque corpo a corpo (para um total de +4). Além disso, se um dos dragões for Asaprata, ambos causam +3d6 pontos de dano em ataques corpo a corpo.",
+        "html": "<p>Contra alvos flanqueados por outro dragão Targaryen, Vermithor recebe +2 em testes de ataque corpo a corpo (para um total de +4). Além disso, se um dos dragões for Asaprata, ambos causam +3d6 pontos de dano em ataques corpo a corpo.</p>"
       },
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+5d6."
+        "texto": "+5d6.",
+        "html": "<p>+5d6.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 18m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 18m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 18m sofrem 15d12 pontos de dano de fogo e ficam em chamas (Ref CD 38 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -616,7 +660,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 43,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Vaghar",
@@ -635,33 +680,38 @@
     "pvTexto": "1050",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida x2 +47 (8d8+35, 17) e cauda +47 (4d6+30, 17).",
+    "corpoACorpo": "Mordida x2 +47 (8d8+35, 17) e cauda +47 (4d6+30, 17)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 45 evita."
+        "texto": "Vontade CD 45 evita.",
+        "html": "<p>Vontade CD 45 evita.</p>"
       },
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Mordida (teste +53)."
+        "texto": "Mordida (teste +53).",
+        "html": "<p>Mordida (teste +53).</p>"
       },
       {
-        "nome": "Vhagar Engolir",
+        "nome": "Engolir",
         "acao": "Padrão",
-        "texto": "No início de cada um dos turnos de Vhagar, a criatura engolida sofre 6d12+41 pontos de dano de impacto mais 6d12+41 pontos de dano de fogo. Ela pode escapar causando um total de 125 pontos de dano a ela (Defesa 20, redução de dano 10)."
+        "texto": "No início de cada um dos turnos de Vhagar, a criatura engolida sofre 6d12+41 pontos de dano de impacto mais 6d12+41 pontos de dano de fogo. Ela pode escapar causando um total de 125 pontos de dano a ela (Defesa 20, redução de dano 10).",
+        "html": "<p>No início de cada um dos turnos de Vhagar, a criatura engolida sofre 6d12+41 pontos de dano de impacto mais 6d12+41 pontos de dano de fogo. Ela pode escapar causando um total de 125 pontos de dano a ela (Defesa 20, redução de dano 10).</p>"
       },
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+5d6."
+        "texto": "+5d6.",
+        "html": "<p>+5d6.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 18m sofrem 18d12 pontos de dano de fogo e ficam em chamas (Ref CD 45 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 18m sofrem 18d12 pontos de dano de fogo e ficam em chamas (Ref CD 45 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 18m sofrem 18d12 pontos de dano de fogo e ficam em chamas (Ref CD 45 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -678,7 +728,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 44,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Vermax",
@@ -697,18 +748,20 @@
     "pvTexto": "130",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida x2 +16 (2d6+3) e cauda +16 (1d4+2).",
+    "corpoACorpo": "Mordida x2 +16 (2d6+3) e cauda +16 (1d4+2)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Investida de Valíria",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 12m sofrem 3d12 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 12m sofrem 3d12 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 12m sofrem 3d12 pontos de dano de fogo e ficam em chamas (Ref CD 18 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -725,7 +778,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 45,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Dracnídea Cáustica",
@@ -744,13 +798,14 @@
     "pvTexto": "35",
     "pm": 0,
     "deslocamento": "12m (8q), escalar 12m (8q)",
-    "corpoACorpo": "Mordida +9 (2d6+6).",
+    "corpoACorpo": "Mordida +9 (2d6+6)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Tece-Ácido",
         "acao": "Padrão",
-        "texto": "A dracnídea dispara uma teia de ácido em uma área de 3m de lado em alcance curto. Criaturas na área sofrem 1d6 pontos de dano de ácido e ficam enredadas (Ref CD 14 reduz o dano à metade e evita a condição). Enquanto estiverem enredadas, sofrem mais 1d6 de dano de ácido no início do turno da dracnídea. Uma criatura pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20) ou cortando a teia (cada espaço de 1,5m de teia tem 15 PV e RD 5). A dracnídea também pode usar a teia para cobrir uma área quadrada de 6m de lado. Uma criatura que entre na área fica enredada e uma criatura que comece seu turno na área sofre 1d6 pontos de dano de ácido. A dracnídea pode andar na própria teia sem se enredar. Ela percebe automaticamente qualquer criatura em sua teia, como se tivesse percepção às cegas."
+        "texto": "A dracnídea dispara uma teia de ácido em uma área de 3m de lado em alcance curto. Criaturas na área sofrem 1d6 pontos de dano de ácido e ficam enredadas (Ref CD 14 reduz o dano à metade e evita a condição). Enquanto estiverem enredadas, sofrem mais 1d6 de dano de ácido no início do turno da dracnídea. Uma criatura pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20) ou cortando a teia (cada espaço de 1,5m de teia tem 15 PV e RD 5). A dracnídea também pode usar a teia para cobrir uma área quadrada de 6m de lado. Uma criatura que entre na área fica enredada e uma criatura que comece seu turno na área sofre 1d6 pontos de dano de ácido. A dracnídea pode andar na própria teia sem se enredar. Ela percebe automaticamente qualquer criatura em sua teia, como se tivesse percepção às cegas.",
+        "html": "<p>A dracnídea dispara uma teia de ácido em uma área de 3m de lado em alcance curto. Criaturas na área sofrem 1d6 pontos de dano de ácido e ficam enredadas (Ref CD 14 reduz o dano à metade e evita a condição). Enquanto estiverem enredadas, sofrem mais 1d6 de dano de ácido no início do turno da dracnídea. Uma criatura pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20) ou cortando a teia (cada espaço de 1,5m de teia tem 15 PV e RD 5). A dracnídea também pode usar a teia para cobrir uma área quadrada de 6m de lado. Uma criatura que entre na área fica enredada e uma criatura que comece seu turno na área sofre 1d6 pontos de dano de ácido. A dracnídea pode andar na própria teia sem se enredar. Ela percebe automaticamente qualquer criatura em sua teia, como se tivesse percepção às cegas.</p>"
       }
     ],
     "atributos": {
@@ -767,7 +822,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 73,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "A Besta da Floresta",
@@ -786,13 +842,32 @@
     "pvTexto": "65",
     "pm": 11,
     "deslocamento": "9m (6q), sem redução por terreno difícil",
-    "corpoACorpo": "Ataque desarmado +12 (1d4+3) e chifre +12 (1d6+3).",
+    "corpoACorpo": "Ataque desarmado +12 (1d4+3) e chifre +12 (1d6+3)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Forma Monstruosa",
         "acao": "Completa, 3 PM",
-        "texto": "A Besta da Floresta assume a forma de uma fera. Ela recebe Força +3, +2 na Defesa e um ataque corpo a corpo adicional de garra +12 (1d8+3). Nessa forma, ele não pode falar, empunhar itens ou lançar magias. e Voz dos Monstros A Besta está sempre sob efeito da magia Voz Divina, apenas para falar com monstros. e Magias Como um druida de Megalokk de 2º nível (CD 18). • Amedrontar (Padrão, 1 PM) Um animal ou humanoide em alcance curto fica apavorado por 1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Armamento da Natureza (Movimento, 1 PM) O ataque de chifre da Besta se torna mágico e seu dano muda para 1d8+3."
+        "texto": "A Besta da Floresta assume a forma de uma fera. Ela recebe Força +3, +2 na Defesa e um ataque corpo a corpo adicional de garra +12 (1d8+3). Nessa forma, ele não pode falar, empunhar itens ou lançar magias.",
+        "html": "<p>A Besta da Floresta assume a forma de uma fera. Ela recebe Força +3, +2 na Defesa e um ataque corpo a corpo adicional de garra +12 (1d8+3). Nessa forma, ele não pode falar, empunhar itens ou lançar magias.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Voz dos Monstros",
+        "acao": null,
+        "texto": "A Besta está sempre sob efeito da magia Voz Divina, apenas para falar com monstros.",
+        "html": "<p>A Besta está sempre sob efeito da magia <em>Voz Divina</em>, apenas para falar com monstros.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um druida de Megalokk de 2º nível (CD 18). • Amedrontar (Padrão, 1 PM) Um animal ou humanoide em alcance curto fica apavorado por 1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Armamento da Natureza (Movimento, 1 PM) O ataque de chifre da Besta se torna mágico e seu dano muda para 1d8+3.",
+        "html": "<p>Como um druida de Megalokk de 2º nível (CD 18).</p><ul><li><em>Amedrontar (Padrão, 1 PM)</em> Um animal ou humanoide em alcance curto fica apavorado por 1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas).</li><li><em>Armamento da Natureza (Movimento, 1 PM)</em> O ataque de chifre da Besta se torna mágico e seu dano muda para 1d8+3.</li></ul>",
+        "itens": [
+          "Amedrontar (Padrão, 1 PM) Um animal ou humanoide em alcance curto fica apavorado por 1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas).",
+          "Armamento da Natureza (Movimento, 1 PM) O ataque de chifre da Besta se torna mágico e seu dano muda para 1d8+3."
+        ]
       }
     ],
     "atributos": {
@@ -809,6 +884,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #207",
     "paginaPdf": 73,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   }
 ]

@@ -11,18 +11,19 @@
     "fort": 5,
     "ref": 0,
     "von": 3,
-    "defesas": "redução de corte, frio e perfuração 5.",
+    "defesas": "redução de corte, frio e perfuração 5",
     "pv": 6,
     "pvTexto": "6",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Duas pancadas +9 (1d6+4).",
+    "corpoACorpo": "Duas pancadas +9 (1d6+4)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Monte de Ossos",
         "acao": null,
-        "texto": "Quando sofre um acerto crítico, a ossada se desfaz em uma pilha. Ela fica caída e vulnerável, falha automaticamente em testes de Reflexos e precisa gastar uma ação de movimento para se remontar e encerrar esses efeitos."
+        "texto": "Quando sofre um acerto crítico, a ossada se desfaz em uma pilha. Ela fica caída e vulnerável, falha automaticamente em testes de Reflexos e precisa gastar uma ação de movimento para se remontar e encerrar esses efeitos.",
+        "html": "<p>Quando sofre um acerto crítico, a ossada se desfaz em uma pilha. Ela fica caída e vulnerável, falha automaticamente em testes de Reflexos e precisa gastar uma ação de movimento para se remontar e encerrar esses efeitos.</p>"
       }
     ],
     "atributos": {
@@ -39,6 +40,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #202",
     "paginaPdf": 80,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   }
 ]

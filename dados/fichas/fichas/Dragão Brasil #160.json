@@ -12,7 +12,7 @@
     "ref": 13,
     "von": 11,
     "defesas": "",
-    "pv": 16,
+    "pv": 169,
     "pvTexto": "16;",
     "pm": 0,
     "deslocamento": "15m (10q), escavar 6m (4q);",
@@ -22,7 +22,8 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29)."
+        "texto": "Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29).",
+        "html": "<p>Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29).</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #160",
     "paginaPdf": 45,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Centopeia-carniçal",
@@ -58,23 +60,24 @@
     "pvTexto": "169",
     "pm": 0,
     "deslocamento": "15m (10q), escavar 6m (4q)",
-    "corpoACorpo": "Mordida +24 (2d8+12);",
+    "corpoACorpo": "Mordida +24 (2d8+12)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29)."
+        "texto": "Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29).",
+        "html": "<p>Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29).</p>"
       },
       {
         "nome": "Febre do Carniçal",
         "acao": null,
-        "texto": ": transmissão por ferimento (mordida); Fort (CD 16). Uma criatura que falhar no segundo teste tem febre alta, vômito e tremores, ficando indefesa por um dia. No final do segundo dia, deve fazer um terceiro teste; se falhar, a criatura morrerá e, se for um humanoide, irá se erguer como um carniçal na próxima meia-noite."
+        "texto": "Transmissão por ferimento (mordida); Fort (CD 16). Uma criatura que falhar no segundo teste tem febre alta, vômito e tremores, ficando indefesa por um dia. No final do segundo dia, deve fazer um terceiro teste; se falhar, a criatura morrerá e, se for um humanoide, irá se erguer como um carniçal na próxima meia-noite."
       },
       {
         "nome": "Paralisia",
         "acao": null,
-        "texto": ": uma criatura atingida pela mordida do carniçal deve ser bem-sucedida num teste de Fortitude (CD 16) ou ficará paralisada por 1d4+1 rodadas."
+        "texto": "Uma criatura atingida pela mordida do carniçal deve ser bem-sucedida num teste de Fortitude (CD 16) ou ficará paralisada por 1d4+1 rodadas."
       }
     ],
     "atributos": {
@@ -85,13 +88,14 @@
       "sab": 12,
       "car": 10
     },
-    "pericias": "Atletismo +18, Furtividade +10 Opção 3: Elvira usa o aprimoramento para criar uma “sombra”. Ela precisa de um ônix maior e mais valioso (T$500), e gasta uma ação completa e 9 PM para macular o espírito da centopéia, criando um tipo de espírito de trevas conhecido como Sombra. Aqui também se aplicam os mesmos ajustes e mudanças da Opção 1, mas com algumas diferenças, sendo a princi pal dela o fato de uma Sombra ser uma criatura incorpórea! Incorpóreo: criaturas incorpóreas não tem corpo físico, e por isso só podem ser afetadas por armas mágicas, magias ou outras criaturas incorpóreas. Elas podem atravessar objetos sólidos, mas não manipulá-los, pois não têm valor de Força, usando seu modificador de Destreza para calcular seu bônus de ataque. Deslocamento: substitui seus deslocamentos naturais por Voo 18m (12q). Ataques naturais: Uma criatura erguida como uma sombra também perde todos os seus ataques e armas naturais, sendo substituídos por um Toque Sombrio (veja a ficha da Sombra mais adiante), e sua perícia Luta passa a ser baseada em Destreza. Habilidades: a criatura recebe as habilidades Espreitar na Escuridão e Vulnerabilidade à Luz. Também perde qualquer habilidade que dependa de Força ou ataques corpo a corpo, como Agarrar Aprimorado. A ficha da centopeia-sombra fica então: Centopeia-sombra Morto-vivo 13, Enorme",
+    "pericias": "Atletismo +18, Furtividade +10",
     "equipamento": "",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #160",
     "paginaPdf": 45,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Centopeia-sombra",
@@ -110,18 +114,20 @@
     "pvTexto": "169",
     "pm": 0,
     "deslocamento": "Voo 18m (12q)",
-    "corpoACorpo": "Toque Sombrio +13 (1d10 de trevas + 1d10 de frio), uma criatura viva atingida deve fazer um teste de Vontade (CD 17), se falhar perde 1d4 PM.",
+    "corpoACorpo": "Toque Sombrio +13 (1d10 de trevas mais 1d10 de frio). Uma criatura viva atingida deve fazer um teste de Vontade (CD 17). Se falhar, perde 1d4 PM",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Espreitar na Escuridão",
         "acao": null,
-        "texto": "a sombra fica invisível (como a magia Invisibilidade) em locais de penumbra ou escuridão, recebendo +20 de bônus em testes de Furtividade e camuflagem total."
+        "texto": "a sombra fica invisível (como a magia Invisibilidade) em locais de penumbra ou escuridão, recebendo +20 de bônus em testes de Furtividade e camuflagem total.",
+        "html": "<p>a sombra fica invisível (como a magia <em>Invisibilidade</em>) em locais de penumbra ou escuridão, recebendo +20 de bônus em testes de Furtividade e camuflagem total.</p>"
       },
       {
         "nome": "Vulnerabilidade à Luz",
         "acao": null,
-        "texto": "uma sombra exposta à luz de uma tocha ou mais forte perde a característica de incorpóreo."
+        "texto": "uma sombra exposta à luz de uma tocha ou mais forte perde a característica de incorpóreo.",
+        "html": "<p>uma sombra exposta à luz de uma tocha ou mais forte perde a característica de incorpóreo.</p>"
       }
     ],
     "atributos": {
@@ -132,13 +138,14 @@
       "sab": 12,
       "car": 10
     },
-    "pericias": "Furtividade +9 Opção 4: Elvira usa o aprimoramento para criar uma “múmia”. Ela precisa de ferramentas de embalsamar (no valor de T$ 1.000), e gasta uma ação completa e 13 PM para embalsamar o corpo da centopéia-dragão, criando um CAVERNA DO SABER tipo poderoso de zumbi inteligente. Atributos: a criatura mantém seu valor original de Inteligência e sua habilidade fala, caso tenha. Habilidades: recebe 1PM por nível e as habilidades Afastar Infiéis e Poder Ancestral — assim, ela mantém uma de suas habilidades de quando estava viva, à escolha do criador (mas sujeito à aprovação do mestre). No caso, vamos escolher a Aura de Calor. A ficha da nossa centopéia-múmia ficaria a seguinte: Centopeia-múmia Morto-vivo 13, Enorme",
+    "pericias": "Furtividade +9",
     "equipamento": "",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #160",
     "paginaPdf": 46,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Centopeia-múmia",
@@ -163,12 +170,14 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29)."
+        "texto": "Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29).",
+        "html": "<p>Quando a centopeia-zumbi acerta um ataque de mordida, pode usar a manobra agarrar (bônus +29).</p>"
       },
       {
         "nome": "Aura de Calor",
         "acao": null,
-        "texto": "Quando enfurecida, esta criatura emana um calor intenso. No início de cada turno da centopeia-dragão, todas as criaturas em alcance curto sofrem 4d6+9 pontos de dano de fogo."
+        "texto": "Quando enfurecida, esta criatura emana um calor intenso. No início de cada turno da centopeia-dragão, todas as criaturas em alcance curto sofrem 4d6+9 pontos de dano de fogo.",
+        "html": "<p>Quando enfurecida, esta criatura emana um calor intenso. No início de cada turno da centopeia-dragão, todas as criaturas em alcance curto sofrem 4d6+9 pontos de dano de fogo.</p>"
       }
     ],
     "atributos": {
@@ -179,13 +188,14 @@
       "sab": 12,
       "car": 10
     },
-    "pericias": "Atletismo +18, Furtividade +10 Amigos do além Aqui estão algumas fichas de mortos-vivos citados na magia que não estão listados nas ameaças do Livro Básico",
+    "pericias": "Atletismo +18, Furtividade +10",
     "equipamento": "",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #160",
     "paginaPdf": 46,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Sombra",
@@ -204,18 +214,20 @@
     "pvTexto": "54",
     "pm": 0,
     "deslocamento": "Voo 12m (6q)",
-    "corpoACorpo": "Toque Sombrio +15 (1d10 de trevas + 1d10 de frio). Uma criatura viva atingida deve fazer um teste de Vontade (CD 15). Se falhar, perde 1d4 PM.",
+    "corpoACorpo": "Toque Sombrio +15 (1d10 de trevas mais 1d10 de frio). Uma criatura viva atingida deve fazer um teste de Vontade (CD 15). Se falhar, perde 1d4 PM",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Espreitar na Escuridão",
         "acao": null,
-        "texto": "A sombra fica invisível (como a magia Invisibilidade) em locais de penumbra ou escuridão, recebendo +20 de bônus em testes de Furtividade e camuflagem total."
+        "texto": "A sombra fica invisível (como a magia Invisibilidade) em locais de penumbra ou escuridão, recebendo +20 de bônus em testes de Furtividade e camuflagem total.",
+        "html": "<p>A sombra fica invisível (como a magia <em>Invisibilidade)</em> em locais de penumbra ou escuridão, recebendo +20 de bônus em testes de Furtividade e camuflagem total.</p>"
       },
       {
         "nome": "Vulnerabilidade à Luz",
         "acao": null,
-        "texto": "Uma sombra exposta à luz de uma tocha ou mais forte perde a característica de incorpóreo."
+        "texto": "Uma sombra exposta à luz de uma tocha ou mais forte perde a característica de incorpóreo.",
+        "html": "<p>Uma sombra exposta à luz de uma tocha ou mais forte perde a característica de incorpóreo.</p>"
       }
     ],
     "atributos": {
@@ -226,13 +238,14 @@
       "sab": 12,
       "car": 13
     },
-    "pericias": "Furtividade +15 Múmia Múmias são cadáveres especialmente embalsamados, preparados para resistir à passagem dos séculos e garantir à alma uma viagem tranquila ao reino dos mortos. Em Arton, esta prática é especialmente comum entre certos povos do Deserto da Perdição, parte de ritos de sepultamento de muitas tribos que veneram o Deus Sol, considerada até mesmo uma honraria. São soldados e clérigos valorosos de eras passadas, sepultados ao lado de seus comandantes, que habitam tumbas enormes ou grandes complexos de templos, mantendo uma vigília eterna como guardiãs e protetoras dos corpos, tesouros e segredos de reis, nobres, sacerdotes e tudo aquilo enterrado com eles — de animais de estimação a itens mágicos poderosos. Não são poucos os cadáveres de pretensos saqueadores espalhados em um lugar protegido por uma múmia. Múmias parecem cadáveres secos e enrugados, enrolados com ataduras e adornados com enfeites de ouro com centenas de anos. No entanto, ao contrário do que CAVERNA DO SABER sua aparência sugere, as múmias são inteligentes e lutam com precisão e sagacidade que só um guerreiro centenário teria, atacando invasores sem piedade; dificilmente tentam se comunicar com os inimigos e nunca fogem nem desistem de uma luta, defendendo seu local sagrado até a morte — da múmia ou de seus adversários. A maioria das múmias é sepultada com seu equipamento, e são oponentes formidáveis por sua pura determinação e devoção àquele que protegem",
+    "pericias": "Furtividade +15",
     "equipamento": "",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #160",
     "paginaPdf": 47,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Guerreiro Mumificado",
@@ -257,22 +270,26 @@
       {
         "nome": "Afastar Infiéis",
         "acao": null,
-        "texto": "uma criatura que veja uma múmia deve fazer um teste de Vontade (CD 17). Se falhar, fica abalada por um minuto. Se for bem-sucedida, fica imune a esta habilidade por um dia."
+        "texto": "uma criatura que veja uma múmia deve fazer um teste de Vontade (CD 17). Se falhar, fica abalada por um minuto. Se for bem-sucedida, fica imune a esta habilidade por um dia.",
+        "html": "<p>uma criatura que veja uma múmia deve fazer um teste de Vontade (CD 17). Se falhar, fica abalada por um minuto. Se for bem-sucedida, fica imune a esta habilidade por um dia.</p>"
       },
       {
         "nome": "Lâmina do Sol",
         "acao": "Padrão, 1 PM",
-        "texto": "canalizando o poder do sol, a múmia faz sua arma aquecer e brilhar, desferindo um ataque corpo a corpo que causa 2d6 de dano de fogo adicional."
+        "texto": "canalizando o poder do sol, a múmia faz sua arma aquecer e brilhar, desferindo um ataque corpo a corpo que causa 2d6 de dano de fogo adicional.",
+        "html": "<p>canalizando o poder do sol, a múmia faz sua arma aquecer e brilhar, desferindo um ataque corpo a corpo que causa 2d6 de dano de fogo adicional.</p>"
       },
       {
         "nome": "Poder Ancestral",
         "acao": null,
-        "texto": "A múmia mantém algum poder (de classe ou geral) de sua vida anterior. Nesse caso, foi escolhido Estilo de Uma arma (já contabilizado)."
+        "texto": "A múmia mantém algum poder (de classe ou geral) de sua vida anterior. Nesse caso, foi escolhido Estilo de Uma arma (já contabilizado).",
+        "html": "<p>A múmia mantém algum poder (de classe ou geral) de sua vida anterior. Nesse caso, foi escolhido Estilo de Uma arma (já contabilizado).</p>"
       },
       {
         "nome": "Toque Árido",
         "acao": "Padrão, 1 PM",
-        "texto": "a múmia toca o alvo, lançando uma maldição do deserto. Se falhar num teste de Fortitude (CD 17) o alvo sofre 3d8+3 pontos de dano de fogo, e fica fatigado. Passar no teste evita a condição e reduz o dano pela metade."
+        "texto": "a múmia toca o alvo, lançando uma maldição do deserto. Se falhar num teste de Fortitude (CD 17) o alvo sofre 3d8+3 pontos de dano de fogo, e fica fatigado. Passar no teste evita a condição e reduz o dano pela metade.",
+        "html": "<p>a múmia toca o alvo, lançando uma maldição do deserto. Se falhar num teste de Fortitude (CD 17) o alvo sofre 3d8+3 pontos de dano de fogo, e fica fatigado. Passar no teste evita a condição e reduz o dano pela metade.</p>"
       }
     ],
     "atributos": {
@@ -285,10 +302,11 @@
     },
     "pericias": "",
     "equipamento": "Cimitarra Precisa, couraça ajustada",
-    "tesouro": "Padrão FELIPE DELLA CORTE 45 45 por Davide Di Benedetto Arte por Henrique DLD O Tribunal Flutuante Era um navio de três velas e uma única função: levar a lei à fronteira",
+    "tesouro": "Padrão",
     "avisos": [],
     "fonte": "Dragão Brasil #160",
     "paginaPdf": 48,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

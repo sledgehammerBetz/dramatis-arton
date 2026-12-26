@@ -16,18 +16,20 @@
     "pvTexto": "6",
     "pm": 0,
     "deslocamento": "12m (8q), escalada 12m (8q)",
-    "corpoACorpo": "Crista +7 (1d4+3, 19, corte).",
+    "corpoACorpo": "Crista +7 (1d4+3, 19, corte)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Devoradora de Magia",
         "acao": "Completa",
-        "texto": "Magatixas são conhecidas por entrar em bolsas de aventureiros e comer pergaminhos mágicos, devorar itens alquímicos ou beber poções. A magatixa pode consumir uma poção, pergaminho ou preparado alquímico de uma criatura adjacente."
+        "texto": "Magatixas são conhecidas por entrar em bolsas de aventureiros e comer pergaminhos mágicos, devorar itens alquímicos ou beber poções. A magatixa pode consumir uma poção, pergaminho ou preparado alquímico de uma criatura adjacente.",
+        "html": "<p>Magatixas são conhecidas por entrar em bolsas de aventureiros e comer pergaminhos mágicos, devorar itens alquímicos ou beber poções. A magatixa pode consumir uma poção, pergaminho ou preparado alquímico de uma criatura adjacente.</p>"
       },
       {
         "nome": "Flato Disruptivo",
         "acao": "Livre",
-        "texto": "A magatixa solta um flato capaz de tirar a concentração de usuários de magia. Toda vez que alguém for lançar uma magia à alcance curto da magatixa, deve fazer um teste de Vontade contra CD 15 + custo em PM da magia. Se falhar, a magia é perdida, mas os PM são gastos mesmo assim."
+        "texto": "A magatixa solta um flato capaz de tirar a concentração de usuários de magia. Toda vez que alguém for lançar uma magia à alcance curto da magatixa, deve fazer um teste de Vontade contra CD 15 + custo em PM da magia. Se falhar, a magia é perdida, mas os PM são gastos mesmo assim.",
+        "html": "<p>A magatixa solta um flato capaz de tirar a concentração de usuários de magia. Toda vez que alguém for lançar uma magia à alcance curto da magatixa, deve fazer um teste de Vontade contra CD 15 + custo em PM da magia. Se falhar, a magia é perdida, mas os PM são gastos mesmo assim.</p>"
       }
     ],
     "atributos": {
@@ -44,7 +46,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #185",
     "paginaPdf": 31,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Esfera Alquímica",
@@ -53,7 +56,7 @@
     "pagina": 31,
     "iniciativa": null,
     "percepcao": null,
-    "sentidos": "+, Percepção +, percepção às cegas",
+    "sentidos": "percepção às cegas",
     "defesa": 19,
     "fort": 13,
     "ref": 7,
@@ -63,13 +66,18 @@
     "pvTexto": "63",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Pancada +12 (2d6+5, mais 1d6 de ácido).",
+    "corpoACorpo": "Pancada +12 (2d6+5, mais 1d6 de ácido)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Composição Perigosa",
         "acao": "Padrão",
-        "texto": "No interior da esfera existem poções flutuando que a criatura, após anos de exposição, é capaz de utilizar em combate. • Granada de Área Escorregadia. Criaturas adjacentes à esfera ficam caídas (Reflexos CD 16 evita). Pelo resto da cena, criaturas que se movam na área adjacente à esfera devem fazer um teste de Acrobacia (CD 10) para não cair novamente. • Granada de Explosão de Chamas. Cria um cone de chamas de 6m. Criaturas na área sofrem 3d6 pontos de dano de fogo (Reflexos CD 16 reduz o dano à metade). • Poção de Curar Ferimentos. A esfera alquímica recupera 3d8+3 pontos de vida."
+        "texto": "No interior da esfera existem poções flutuando que a criatura, após anos de exposição, é capaz de utilizar em combate. • Granada de Área Escorregadia. Criaturas adjacentes à esfera ficam caídas (Reflexos CD 16 evita). Pelo resto da cena, criaturas que se movam na área adjacente à esfera devem fazer um teste de Acrobacia (CD 10) para não cair novamente. • Granada de Explosão de Chamas. Cria um cone de chamas de 6m. Criaturas na área sofrem 3d6 pontos de dano de fogo (Reflexos CD 16 reduz o dano à metade). • Poção de Curar Ferimentos. A esfera alquímica recupera 3d8+3 pontos de vida.",
+        "itens": [
+          "Granada de Área Escorregadia. Criaturas adjacentes à esfera ficam caídas (Reflexos CD 16 evita). Pelo resto da cena, criaturas que se movam na área adjacente à esfera devem fazer um teste de Acrobacia (CD 10) para não cair novamente.",
+          "Granada de Explosão de Chamas. Cria um cone de chamas de 6m. Criaturas na área sofrem 3d6 pontos de dano de fogo (Reflexos CD 16 reduz o dano à metade).",
+          "Poção de Curar Ferimentos. A esfera alquímica recupera 3d8+3 pontos de vida."
+        ]
       },
       {
         "nome": "Corpo Corrosivo",
@@ -110,28 +118,32 @@
     "pvTexto": "555",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Cabeçada +33 (4d10+20, impacto) e duas patadas +33 (3d8+10, corte)..",
+    "corpoACorpo": "Cabeçada +33 (4d10+20, impacto) e duas patadas +33 (3d8+10, corte)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Esfera Inversa",
         "acao": "padrão",
-        "texto": "O caititã se fecha em uma bola blindada. Nessa forma, adquire redução de dano 30 e pode usar as habilidades Rolo Compressor e Abertura Afiada, mas não pode atacar com a cabeça e as patas."
+        "texto": "O caititã se fecha em uma bola blindada. Nessa forma, adquire redução de dano 30 e pode usar as habilidades Rolo Compressor e Abertura Afiada, mas não pode atacar com a cabeça e as patas.",
+        "html": "<p>O caititã se fecha em uma bola blindada. Nessa forma, adquire redução de dano 30 e pode usar as habilidades Rolo Compressor e Abertura Afiada, mas não pode atacar com a cabeça e as patas.</p>"
       },
       {
         "nome": "Rolo Compressor",
         "acao": "padrão",
-        "texto": "Na forma de bola, o caititã pode se mover em uma linha com alcance curto. Todas as criaturas nessa área sofrem 10d6 pontos de dano de impacto e ficam caídas (Reflexos CD 31 reduz à metade e evita a condição)."
+        "texto": "Na forma de bola, o caititã pode se mover em uma linha com alcance curto. Todas as criaturas nessa área sofrem 10d6 pontos de dano de impacto e ficam caídas (Reflexos CD 31 reduz à metade e evita a condição).",
+        "html": "<p>Na forma de bola, o caititã pode se mover em uma linha com alcance curto. Todas as criaturas nessa área sofrem 10d6 pontos de dano de impacto e ficam caídas (Reflexos CD 31 reduz à metade e evita a condição).</p>"
       },
       {
         "nome": "Abertura Afiada",
         "acao": "livre",
-        "texto": "O caititã sai de sua forma de esfera, ferindo todas as criaturas adjacentes com suas rebarbas ósseas. Cada criatura sofre 10d6 pontos de dano de corte (Reflexos CD 31 reduz à metade).."
+        "texto": "O caititã sai de sua forma de esfera, ferindo todas as criaturas adjacentes com suas rebarbas ósseas. Cada criatura sofre 10d6 pontos de dano de corte (Reflexos CD 31 reduz à metade)..",
+        "html": "<p>O caititã sai de sua forma de esfera, ferindo todas as criaturas adjacentes com suas rebarbas ósseas. Cada criatura sofre 10d6 pontos de dano de corte (Reflexos CD 31 reduz à metade)..</p>"
       },
       {
         "nome": "Ímpeto Caititânico",
         "acao": "Reação",
-        "texto": "Quando usa Abertura Afiada e Rolo Compressor no mesmo turno, o caititã pode fazer um ataque de patada contra cada criatura adjacente que tenha falhado nos testes de resistência contra as duas habilidades."
+        "texto": "Quando usa Abertura Afiada e Rolo Compressor no mesmo turno, o caititã pode fazer um ataque de patada contra cada criatura adjacente que tenha falhado nos testes de resistência contra as duas habilidades.",
+        "html": "<p>Quando usa Abertura Afiada e Rolo Compressor no mesmo turno, o caititã pode fazer um ataque de patada contra cada criatura adjacente que tenha falhado nos testes de resistência contra as duas habilidades.</p>"
       }
     ],
     "atributos": {
@@ -144,11 +156,12 @@
     },
     "pericias": "",
     "equipamento": "",
-    "tesouro": "Padrão e pode ser usado para fazer taturresmo",
+    "tesouro": "Padrão e pode ser usado para fazer taturresmo. Cozinhar esse prato delicioso é desafiador (CD 20), mas seu consumo é extremamente revigorante, concedendo 10 PVs e 10 PMs temporários. Um caititã tem taturresmo o bastante para cinco pessoas: podem ser tanto um grupo de aventureiros quanto os convidados de um nobre",
     "avisos": [],
     "fonte": "Dragão Brasil #185",
     "paginaPdf": 33,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Galadriel",
@@ -167,28 +180,32 @@
     "pvTexto": "650",
     "pm": 0,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Espada longa x3 +42 (3d6+25, 17).",
+    "corpoACorpo": "Espada longa x3 +42 (3d6+25, 17)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Ataque Reflexo",
         "acao": "reação",
-        "texto": "Se um alvo em alcance dos ataques corpo a corpo de Galadriel ficar desprevenido ou se mover voluntariamente para fora do alcance dela, a elfa pode realizar um ataque corpo a corpo contra esse alvo."
+        "texto": "Se um alvo em alcance dos ataques corpo a corpo de Galadriel ficar desprevenido ou se mover voluntariamente para fora do alcance dela, a elfa pode realizar um ataque corpo a corpo contra esse alvo.",
+        "html": "<p>Se um alvo em alcance dos ataques corpo a corpo de Galadriel ficar desprevenido ou se mover voluntariamente para fora do alcance dela, a elfa pode realizar um ataque corpo a corpo contra esse alvo.</p>"
       },
       {
         "nome": "Comandante Veterana",
         "acao": "padrão",
-        "texto": "A experiência tática de Galadriel é inigualável, e quando grita ordens, todos os seus aliados em alcance médio recebem +5 em testes de perícia e 1d4 PM temporários. Esses benefícios duram até o final da cena."
+        "texto": "A experiência tática de Galadriel é inigualável, e quando grita ordens, todos os seus aliados em alcance médio recebem +5 em testes de perícia e 1d4 PM temporários. Esses benefícios duram até o final da cena.",
+        "html": "<p>A experiência tática de Galadriel é inigualável, e quando grita ordens, todos os seus aliados em alcance médio recebem +5 em testes de perícia e 1d4 PM temporários. Esses benefícios duram até o final da cena.</p>"
       },
       {
         "nome": "Esgrimista Primorosa",
         "acao": "reação",
-        "texto": "Uma vez por rodada, quando é atingida por um ataque, Galadriel faz um teste de ataque com um bônus igual ao seu ND, e se o resultado for maior do que o ataque que a atingiu, ela o evita."
+        "texto": "Uma vez por rodada, quando é atingida por um ataque, Galadriel faz um teste de ataque com um bônus igual ao seu ND, e se o resultado for maior do que o ataque que a atingiu, ela o evita.",
+        "html": "<p>Uma vez por rodada, quando é atingida por um ataque, Galadriel faz um teste de ataque com um bônus igual ao seu ND, e se o resultado for maior do que o ataque que a atingiu, ela o evita.</p>"
       },
       {
         "nome": "Graça Élfica",
         "acao": null,
-        "texto": "Se Galadriel sofrer um efeito que permite um teste de Reflexos para reduzir o dano à metade, ela não sofre dano algum se passar, e sofre apenas metade do dano se falhar. Além disso, não sofre os efeitos de terreno difícil, podendo até mesmo realizar investidas nestes."
+        "texto": "Se Galadriel sofrer um efeito que permite um teste de Reflexos para reduzir o dano à metade, ela não sofre dano algum se passar, e sofre apenas metade do dano se falhar. Além disso, não sofre os efeitos de terreno difícil, podendo até mesmo realizar investidas nestes.",
+        "html": "<p>Se Galadriel sofrer um efeito que permite um teste de Reflexos para reduzir o dano à metade, ela não sofre dano algum se passar, e sofre apenas metade do dano se falhar. Além disso, não sofre os efeitos de terreno difícil, podendo até mesmo realizar investidas nestes.</p>"
       }
     ],
     "atributos": {
@@ -201,10 +218,11 @@
     },
     "pericias": "Conhecimento +17, Diplomacia +18, Intimidação +18, Nobreza +17",
     "equipamento": "Armadura completa élfica*, espada longa magnífica precisa veloz de mitral",
-    "tesouro": "Dobro",
+    "tesouro": "Dobro. *Esta armadura possui as mesmas características de uma cota élfica (Tormenta20, Capítulo 8: Recompensas), porém em uma armadura completa",
     "avisos": [],
     "fonte": "Dragão Brasil #185",
     "paginaPdf": 45,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   }
 ]

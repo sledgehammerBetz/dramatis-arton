@@ -16,28 +16,44 @@
     "pvTexto": "180",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "2 garras de cera +13, 1d8+4, 1d6 de fogo. Aparição. O farrapo está constantemente sob efeito da magia forma etérea. Ele não pode usar suas habilidades enquanto estiver etéreo, exceto Ilusão Festiva.",
+    "corpoACorpo": "2 garras de cera +13 (1d8+4 mais 1d6 de fogo)",
     "aDistancia": "",
     "habilidades": [
       {
+        "nome": "Aparição",
+        "acao": null,
+        "texto": "O farrapo está constantemente sob efeito da magia forma etérea. Ele não pode usar suas habilidades enquanto estiver etéreo, exceto Ilusão Festiva.",
+        "html": "<p>O farrapo está constantemente sob efeito da magia <em>forma etérea</em>. Ele não pode usar suas habilidades enquanto estiver etéreo, exceto Ilusão Festiva.</p>"
+      },
+      {
         "nome": "Dividir Agonia",
         "acao": "reação",
-        "texto": "O Farrapo sempre aparece com 1d6+2 almas acorrentadas em seu corpo e, sempre que sofre dano, pode dividir metade desse dano com PARABÉNS, GUI! PARABÉNS, GUI! 8d8 de dano mental. Um alvo que morra por conta do dano dessa habilidade tem 20% de chance de ter sua alma acorrentada pelo Farrapo, tornando sua ressurreição impossível."
+        "texto": "O Farrapo sempre aparece com 1d6+2 almas acorrentadas em seu corpo e, sempre que sofre dano, pode dividir metade desse dano com uma das almas. Cada alma tem 60 PV e, quando destruída, lança a magia assassino fantasmagórico no alvo que causou o dano final, tornando-se ela mesma o espectro que persegue o alvo.",
+        "html": "<p>O Farrapo sempre aparece com 1d6+2 almas acorrentadas em seu corpo e, sempre que sofre dano, pode dividir metade desse dano com</p>"
+      },
+      {
+        "nome": "Ilusão Festiva",
+        "acao": "completa, sustentada",
+        "texto": "O Farrapo embosca vítimas usando uma poderosa ilusão para que pensem estar se divertindo. Essa habilidade é similar à magia Réquiem (mas com alcance médio), prendendo os alvos em uma sequência infinita de atividades divertidas, como uma festa. Enquanto o Farrapo sustentar a habilidade (usando sua ação completa do turno), um alvo afetado deve fazer um teste de Vontade (CD 30) no final de seu turno; se passar, o alvo se liberta da ilusão e fica imune a essa habilidade até o final do dia; se falhar, o farrapo absorve sua energia vital, causando 8d8 de dano mental. Um alvo que morra por conta do dano dessa habilidade tem 20% de chance de ter sua alma acorrentada pelo Farrapo, tornando sua ressurreição impossível.",
+        "html": "<p>O Farrapo embosca vítimas usando uma poderosa ilusão para que pensem estar se divertindo. Essa habilidade é similar à magia <em>Réquiem</em> (mas com alcance médio), prendendo os alvos em uma sequência infinita de atividades divertidas, como uma festa. Enquanto o Farrapo sustentar a habilidade (usando sua ação completa do turno), um alvo afetado deve fazer um teste de Vontade (CD 30) no final de seu turno; se passar, o alvo se liberta da ilusão e fica imune a essa habilidade até o final do dia; se falhar, o farrapo absorve sua energia vital, causando 8d8 de dano mental. Um alvo que morra por conta do dano dessa habilidade tem 20% de chance de ter sua alma acorrentada pelo Farrapo, tornando sua ressurreição impossível.</p>"
       },
       {
         "nome": "Incitar Intriga",
         "acao": "padrão",
-        "texto": "O farrapo tenta ludibriar a mente das criaturas em alcance médio, incitando umas contra as outras ao revelar seus segredos mais terríveis e obscuros. Os alvos que falharem num teste de Vontade (CD 25) se tornam hostis contra seus aliados, passando a atacá-los como inimigos. Um alvo afetado pode fazer um novo teste no final de seu turno; se passar, fica livre do efeito e recebe um bônus cumulativo de +5 no próximo teste contra essa habilidade."
+        "texto": "O farrapo tenta ludibriar a mente das criaturas em alcance médio, incitando umas contra as outras ao revelar seus segredos mais terríveis e obscuros. Os alvos que falharem num teste de Vontade (CD 25) se tornam hostis contra seus aliados, passando a atacá-los como inimigos. Um alvo afetado pode fazer um novo teste no final de seu turno; se passar, fica livre do efeito e recebe um bônus cumulativo de +5 no próximo teste contra essa habilidade.",
+        "html": "<p>O farrapo tenta ludibriar a mente das criaturas em alcance médio, incitando umas contra as outras ao revelar seus segredos mais terríveis e obscuros. Os alvos que falharem num teste de Vontade (CD 25) se tornam hostis contra seus aliados, passando a atacá-los como inimigos. Um alvo afetado pode fazer um novo teste no final de seu turno; se passar, fica livre do efeito e recebe um bônus cumulativo de +5 no próximo teste contra essa habilidade.</p>"
       },
       {
         "nome": "Prisão de Cera",
         "acao": "padrão",
-        "texto": "A cera dos dedos do farrapo pode se estender para prender todos os alvos em alcance médio, funcionando como a magia Amarras Etéreas (CD 30)."
+        "texto": "A cera dos dedos do farrapo pode se estender para prender todos os alvos em alcance médio, funcionando como a magia Amarras Etéreas (CD 30).",
+        "html": "<p>A cera dos dedos do farrapo pode se estender para prender todos os alvos em alcance médio, funcionando como a magia <em>Amarras Etéreas</em> (CD 30).</p>"
       },
       {
         "nome": "Fim da Festa",
         "acao": "padrão",
-        "texto": "Quando todas as almas forem destruídas, o farrapo lançará uma maldição mortal sobre o alvo que causou mais dano no encontro. Se falhar em um teste de Vontade (CD 30), o alvo morrerá na meia-noite do dia do seu próximo aniversário. O farrapo tenta fugir assim que conseguir amaldiçoar um alvo. Essa maldição só pode ser dissipada se o Farrapo que a lançou for destruído."
+        "texto": "Quando todas as almas forem destruídas, o farrapo lançará uma maldição mortal sobre o alvo que causou mais dano no encontro. Se falhar em um teste de Vontade (CD 30), o alvo morrerá na meia-noite do dia do seu próximo aniversário. O farrapo tenta fugir assim que conseguir amaldiçoar um alvo. Essa maldição só pode ser dissipada se o Farrapo que a lançou for destruído.",
+        "html": "<p>Quando todas as almas forem destruídas, o farrapo lançará uma maldição mortal sobre o alvo que causou mais dano no encontro. Se falhar em um teste de Vontade (CD 30), o alvo morrerá na meia-noite do dia do seu próximo aniversário. O farrapo tenta fugir assim que conseguir amaldiçoar um alvo. Essa maldição só pode ser dissipada se o Farrapo que a lançou for destruído.</p>"
       }
     ],
     "atributos": {
@@ -48,13 +64,14 @@
       "sab": 18,
       "car": 16
     },
-    "pericias": "",
+    "pericias": "Conhecimento +22, Enganação +19, Intuição +20",
     "equipamento": "",
-    "tesouro": "",
+    "tesouro": "Padrão mais cera espectral. Uma porção da cera dos dedos de um farrapo de hongari vale T$5.000 como material para adicionar o encanto drenante à uma arma",
     "avisos": [],
     "fonte": "Dragão Brasil #173",
     "paginaPdf": 27,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Verme da Areia",
@@ -73,23 +90,20 @@
     "pvTexto": "525",
     "pm": 0,
     "deslocamento": "15m, escavar 30m (20q)",
-    "corpoACorpo": "",
+    "corpoACorpo": "mordida +36 (10d6+15)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Corpo-a-corpo",
-        "acao": null,
-        "texto": "mordida +36 (10d6+15)."
-      },
-      {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Quando o verme da areia acerta um ataque de mordida, pode usar a manobra agarrar (bônus +36)."
+        "texto": "Quando o verme da areia acerta um ataque de mordida, pode usar a manobra agarrar (bônus +36).",
+        "html": "<p>Quando o verme da areia acerta um ataque de mordida, pode usar a manobra agarrar (bônus +36).</p>"
       },
       {
         "nome": "Engolir",
         "acao": "Padrão",
-        "texto": "Se o verme da areia começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 5d6+15 pontos de dano no início de cada turno do verme da areia. Uma criatura engolida pode escapar causando 30 pontos de dano ao estômago do verme da areia (Defesa 10). Isso faz com que a criatura seja regurgitada e fique caída na frente do verme da areia."
+        "texto": "Se o verme da areia começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 5d6+15 pontos de dano no início de cada turno do verme da areia. Uma criatura engolida pode escapar causando 30 pontos de dano ao estômago do verme da areia (Defesa 10). Isso faz com que a criatura seja regurgitada e fique caída na frente do verme da areia.",
+        "html": "<p>Se o verme da areia começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 5d6+15 pontos de dano no início de cada turno do verme da areia. Uma criatura engolida pode escapar causando 30 pontos de dano ao estômago do verme da areia (Defesa 10). Isso faz com que a criatura seja regurgitada e fique caída na frente do verme da areia.</p>"
       }
     ],
     "atributos": {
@@ -102,10 +116,11 @@
     },
     "pericias": "Intimidação +10",
     "equipamento": "",
-    "tesouro": "nenhum THIAGO ROSA C H E F E D E F A S E",
+    "tesouro": "nenhum",
     "avisos": [],
     "fonte": "Dragão Brasil #173",
     "paginaPdf": 51,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

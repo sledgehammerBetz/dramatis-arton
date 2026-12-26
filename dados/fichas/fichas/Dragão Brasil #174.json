@@ -16,33 +16,38 @@
     "pvTexto": "320",
     "pm": 0,
     "deslocamento": "12m (8q), escalar 12m (8q)",
-    "corpoACorpo": "3 garras +28 (2d6+15, x3).",
+    "corpoACorpo": "3 garras +28 (2d6+15, x3)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Disfarce Aprazível",
         "acao": null,
-        "texto": "Um esguinho se mantém constantemente disfarçado de um animal Médio comum à região. Nesta forma, ele recebe +20 em testes de Enganação para se passar por este animal, perde o tipo monstro (mas não recebe o tipo animal) e gera uma aura permanente equivalente ao efeito do poder Aura de Paz (CD 30). O esguinho pode voltar à sua forma normal com uma ação livre, mas só pode assumir um novo disfarce após 8 horas de sono."
+        "texto": "Um esguinho se mantém constantemente disfarçado de um animal Médio comum à região. Nesta forma, ele recebe +20 em testes de Enganação para se passar por este animal, perde o tipo monstro (mas não recebe o tipo animal) e gera uma aura permanente equivalente ao efeito do poder Aura de Paz (CD 30). O esguinho pode voltar à sua forma normal com uma ação livre, mas só pode assumir um novo disfarce após 8 horas de sono.",
+        "html": "<p>Um esguinho se mantém constantemente disfarçado de um animal Médio comum à região. Nesta forma, ele recebe +20 em testes de Enganação para se passar por este animal, perde o tipo monstro (mas não recebe o tipo animal) e gera uma aura permanente equivalente ao efeito do poder Aura de Paz (CD 30). O esguinho pode voltar à sua forma normal com uma ação livre, mas só pode assumir um novo disfarce após 8 horas de sono.</p>"
       },
       {
         "nome": "Disrupção Mística",
         "acao": null,
-        "texto": "Qualquer criatura em alcance Médio do Esguinho ao executar uma ação que gaste PM deve fazer um teste de Vontade (CD 30); se passar, faz a ação normalmente. Se falhar, a ação não tem efeito (mas os PM são gastos mesmo assim)."
+        "texto": "Qualquer criatura em alcance Médio do Esguinho ao executar uma ação que gaste PM deve fazer um teste de Vontade (CD 30); se passar, faz a ação normalmente. Se falhar, a ação não tem efeito (mas os PM são gastos mesmo assim).",
+        "html": "<p>Qualquer criatura em alcance Médio do Esguinho ao executar uma ação que gaste PM deve fazer um teste de Vontade (CD 30); se passar, faz a ação normalmente. Se falhar, a ação não tem efeito (mas os PM são gastos mesmo assim).</p>"
       },
       {
         "nome": "Marca Esguinha",
         "acao": null,
-        "texto": "Todo Esguinho tem uma marca característica em sua mão direita, ou membro correspondente, conforme seu disfarce. Toda vez que uma criatura acerta um ataque corpo a corpo contra o Esguinho, pode fazer um teste de Percepção (CD 25). Se passar, percebe a marca esguinha e pode alertar seus aliados sobre ela; eles recebem +2 nos testes de Percepção para encontrar a marca e podem gastar uma ação de movimento para procurá-la. Uma criatura que encontre a marca enxerga o Esguinho em sua verdadeira forma (cancelando os efeitos de Disfarce Aprazível para si)."
+        "texto": "Todo Esguinho tem uma marca característica em sua mão direita, ou membro correspondente, conforme seu disfarce. Toda vez que uma criatura acerta um ataque corpo a corpo contra o Esguinho, pode fazer um teste de Percepção (CD 25). Se passar, percebe a marca esguinha e pode alertar seus aliados sobre ela; eles recebem +2 nos testes de Percepção para encontrar a marca e podem gastar uma ação de movimento para procurá-la. Uma criatura que encontre a marca enxerga o Esguinho em sua verdadeira forma (cancelando os efeitos de Disfarce Aprazível para si).",
+        "html": "<p>Todo Esguinho tem uma marca característica em sua mão direita, ou membro correspondente, conforme seu disfarce. Toda vez que uma criatura acerta um ataque corpo a corpo contra o Esguinho, pode fazer um teste de Percepção (CD 25). Se passar, percebe a marca esguinha e pode alertar seus aliados sobre ela; eles recebem +2 nos testes de Percepção para encontrar a marca e podem gastar uma ação de movimento para procurá-la. Uma criatura que encontre a marca enxerga o Esguinho em sua verdadeira forma (cancelando os efeitos de Disfarce Aprazível para si).</p>"
       },
       {
         "nome": "Trapaça Esguinha",
         "acao": null,
-        "texto": "No início da rodada do Esguinho, ele se torna imune a todo dano e efeitos de ataques e habilidades de um oponente escolhido aleatoriamente. Para todos os demais oponentes, role 1d4 na lista abaixo. Estes efeitos duram até o início da próxima rodada do Esguinho. Uma criatura que tenha percebido a marca esguinha pode fazer um teste de Vontade (CD 30) para evitar o efeito sobre si. 1 – Avatar do Azar. Sempre que fizer um teste, a criatura rola dois dados e usa o menor resultado. 2 – Roubo Essencial. O Esguinho escolhe uma habilidade da criatura cujos requisitos possa cumprir. Até o final da rorada, o Esguinho pode usar essa habilidade. Para efeitos desta habilidade, o nível do Esguinho é o mesmo da criatura. Caso a habilidade tenha um custo em PM, o Esguinho não precisa pagar esse custo, mas usa o mesmo limite de gasto em PM que a criatura original. 3 – Flor Esguinha. Vinhas floridas brotam sobre o personagem, que fica enredado. 4 – O que eu Perdi? A criatura fica confusa."
+        "texto": "No início da rodada do Esguinho, ele se torna imune a todo dano e efeitos de ataques e habilidades de um oponente escolhido aleatoriamente. Para todos os demais oponentes, role 1d4 na lista abaixo. Estes efeitos duram até o início da próxima rodada do Esguinho. Uma criatura que tenha percebido a marca esguinha pode fazer um teste de Vontade (CD 30) para evitar o efeito sobre si. 1 – Avatar do Azar. Sempre que fizer um teste, a criatura rola dois dados e usa o menor resultado. 2 – Roubo Essencial. O Esguinho escolhe uma habilidade da criatura cujos requisitos possa cumprir. Até o final da rorada, o Esguinho pode usar essa habilidade. Para efeitos desta habilidade, o nível do Esguinho é o mesmo da criatura. Caso a habilidade tenha um custo em PM, o Esguinho não precisa pagar esse custo, mas usa o mesmo limite de gasto em PM que a criatura original. 3 – Flor Esguinha. Vinhas floridas brotam sobre o personagem, que fica enredado. 4 – O que eu Perdi? A criatura fica confusa.",
+        "html": "<p>No início da rodada do Esguinho, ele se torna imune a todo dano e efeitos de ataques e habilidades de um oponente escolhido aleatoriamente. Para todos os demais oponentes, role 1d4 na lista abaixo. Estes efeitos duram até o início da próxima rodada do Esguinho. Uma criatura que tenha percebido a marca esguinha pode fazer um teste de Vontade (CD 30) para evitar o efeito sobre si. <em>1 – Avatar do Azar</em>. Sempre que fizer um teste, a criatura rola dois dados e usa o menor resultado. <em>2 – Roubo Essencial</em>. O Esguinho escolhe uma habilidade da criatura cujos requisitos possa cumprir. Até o final da rorada, o Esguinho pode usar essa habilidade. Para efeitos desta habilidade, o nível do Esguinho é o mesmo da criatura. Caso a habilidade tenha um custo em PM, o Esguinho não precisa pagar esse custo, mas usa o mesmo limite de gasto em PM que a criatura original. <em>3 – Flor Esguinha</em>. Vinhas floridas brotam sobre o personagem, que fica enredado. <em>4 – O que eu Perdi?</em> A criatura fica confusa.</p>"
       },
       {
         "nome": "Vampirismo Oportuno",
         "acao": null,
-        "texto": "Qualquer criatura em alcance Médio do Esguinho que recuperar pontos de vida de qualquer forma deve fazer um teste de Fortitude (CD 30); se passar, recupera os PV normalmente. Se falhar, recupera apenas metade dos PV (arredondado para baixo) e o Esguinho recupera o resto. Pontos de vida em excesso se tornam PV temporários cumulativos."
+        "texto": "Qualquer criatura em alcance Médio do Esguinho que recuperar pontos de vida de qualquer forma deve fazer um teste de Fortitude (CD 30); se passar, recupera os PV normalmente. Se falhar, recupera apenas metade dos PV (arredondado para baixo) e o Esguinho recupera o resto. Pontos de vida em excesso se tornam PV temporários cumulativos.",
+        "html": "<p>Qualquer criatura em alcance Médio do Esguinho que recuperar pontos de vida de qualquer forma deve fazer um teste de Fortitude (CD 30); se passar, recupera os PV normalmente. Se falhar, recupera apenas metade dos PV (arredondado para baixo) e o Esguinho recupera o resto. Pontos de vida em excesso se tornam PV temporários cumulativos.</p>"
       }
     ],
     "atributos": {
@@ -59,7 +64,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #174",
     "paginaPdf": 25,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Nahtia, Filha do Vulcão",
@@ -79,7 +85,7 @@
     "pm": 10,
     "deslocamento": "9m (6q)",
     "corpoACorpo": "Ataque Desarmado +12 (1d6+5)",
-    "aDistancia": "Disparo Elemental +12 (1d6 de fogo).",
+    "aDistancia": "Disparo Elemental +12 (1d6 de fogo)",
     "habilidades": [
       {
         "nome": "Defesa Elemental",
@@ -89,7 +95,8 @@
       {
         "nome": "Moldar a Terra",
         "acao": "Completa, 3 PM",
-        "texto": "Nahtia controla o solo ao seu redor, podendo amolecer, modelar ou solidificar um quadrado de 9m de lado, em alcance curto. Amolecer cria terreno difícil na área selecionada. Modelar permite criar um objeto simples de tamanho Enorme ou menor (porém sem mecanismos ou partes móveis), como uma parede, que pode oferecer cobertura total. Solidificar prende todas criaturas na área selecionada, deixando-as agarradas, mas estas podem se soltar com uma ação padrão e um teste bem-sucedido de Acrobacia ou Atletismo CD 16."
+        "texto": "Nahtia controla o solo ao seu redor, podendo amolecer, modelar ou solidificar um quadrado de 9m de lado, em alcance curto. Amolecer cria terreno difícil na área selecionada. Modelar permite criar um objeto simples de tamanho Enorme ou menor (porém sem mecanismos ou partes móveis), como uma parede, que pode oferecer cobertura total. Solidificar prende todas criaturas na área selecionada, deixando-as agarradas, mas estas podem se soltar com uma ação padrão e um teste bem-sucedido de Acrobacia ou Atletismo CD 16.",
+        "html": "<p>Nahtia controla o solo ao seu redor, podendo amolecer, modelar ou solidificar um quadrado de 9m de lado, em alcance curto. Amolecer cria terreno difícil na área selecionada. Modelar permite criar um objeto simples de tamanho Enorme ou menor (porém sem mecanismos ou partes móveis), como uma parede, que pode oferecer cobertura total. Solidificar prende todas criaturas na área selecionada, deixando-as agarradas, mas estas podem se soltar com uma ação padrão e um teste bem-sucedido de Acrobacia ou Atletismo CD 16.</p>"
       }
     ],
     "atributos": {
@@ -106,7 +113,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #174",
     "paginaPdf": 34,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Vi",
@@ -115,19 +123,50 @@
     "pagina": 44,
     "iniciativa": 9,
     "percepcao": 9,
-    "sentidos": ".",
+    "sentidos": "",
     "defesa": 24,
     "fort": 20,
     "ref": 14,
     "von": 14,
-    "defesas": ".",
+    "defesas": "",
     "pv": 250,
     "pvTexto": "250.",
     "pm": 21,
-    "deslocamento": "9m (6q).",
-    "corpoACorpo": "2 Manoplas de Atlas +24 (4d10+7).",
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "2 Manoplas de Atlas +24 (4d10+7)",
     "aDistancia": "",
-    "habilidades": [],
+    "habilidades": [
+      {
+        "nome": "Blindagem",
+        "acao": null,
+        "texto": "A cada golpe que Vi acerta com suas manoplas, elas desenvolvem um campo protetor que aumenta sua Resistência a Dano em 5. A Resistência a Dano cai de volta para 0 quando ela erra um ataque ou fica uma rodada sem atacar.",
+        "html": "<p>A cada golpe que Vi acerta com suas manoplas, elas desenvolvem um campo protetor que aumenta sua Resistência a Dano em 5. A Resistência a Dano cai de volta para 0 quando ela erra um ataque ou fica uma rodada sem atacar.</p>"
+      },
+      {
+        "nome": "Força Implacável",
+        "acao": "padrão, 1 PM",
+        "texto": "Vi faz um ataque com suas manoplas. Caso acerte, o oponente sofre o dano normal +2d10. Um alvo adicional imediatamente atrás do oponente sofre o mesmo dano. Esse alvo adicional pode diminuir o dano à metade com um teste de Reflexos (CD 24).",
+        "html": "<p>Vi faz um ataque com suas manoplas. Caso acerte, o oponente sofre o dano normal +2d10. Um alvo adicional imediatamente atrás do oponente sofre o mesmo dano. Esse alvo adicional pode diminuir o dano à metade com um teste de Reflexos (CD 24).</p>"
+      },
+      {
+        "nome": "Pancada Certeira",
+        "acao": "livre, 2 PM",
+        "texto": "Quando consegue um acerto crítico com sua manopla, Vi pode fazer um ataque adicional com a manopla.",
+        "html": "<p>Quando consegue um acerto crítico com sua manopla, Vi pode fazer um ataque adicional com a manopla.</p>"
+      },
+      {
+        "nome": "Quebra-Cofres",
+        "acao": "livre, 1 PM",
+        "texto": "Até o fim da rodada, Vi causa +2d10 pontos de dano contra objetos.",
+        "html": "<p>Até o fim da rodada, Vi causa +2d10 pontos de dano contra objetos.</p>"
+      },
+      {
+        "nome": "Saque e Enterrada",
+        "acao": "completa, 5 PM",
+        "texto": "Vi faz uma investida contra um alvo. Qualquer oponente no caminho dela ou adjacente a ela é vítima de uma manobra atropelar (bônus +24) e, em caso de falha, sofre 2d10 pontos de dano. A investida de Vi não é interrompida por terreno difícil; caso algum obstáculo esteja entre ela e seu alvo, Vi pode atacar o obstáculo como uma ação livre, continuando seu movimento caso seja destruído. Caso o ataque da investida atinja o alvo, ele sofre +4d10 pontos de dano.",
+        "html": "<p>Vi faz uma investida contra um alvo. Qualquer oponente no caminho dela ou adjacente a ela é vítima de uma manobra atropelar (bônus +24) e, em caso de falha, sofre 2d10 pontos de dano. A investida de Vi não é interrompida por terreno difícil; caso algum obstáculo esteja entre ela e seu alvo, Vi pode atacar o obstáculo como uma ação livre, continuando seu movimento caso seja destruído. Caso o ataque da investida atinja o alvo, ele sofre +4d10 pontos de dano.</p>"
+      }
+    ],
     "atributos": {
       "for": 24,
       "des": 14,
@@ -136,13 +175,14 @@
       "sab": 14,
       "car": 16
     },
-    "pericias": "",
+    "pericias": "Acrobacia +12, Atletismo +19, Intimidação +13, Ladinagem +12",
     "equipamento": "",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #174",
     "paginaPdf": 44,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Jinx",
@@ -151,33 +191,42 @@
     "pagina": 45,
     "iniciativa": 19,
     "percepcao": 9,
-    "sentidos": ".",
+    "sentidos": "",
     "defesa": 27,
     "fort": 9,
     "ref": 19,
     "von": 14,
-    "defesas": ".",
+    "defesas": "",
     "pv": 230,
     "pvTexto": "230.",
     "pm": 21,
-    "deslocamento": "9m (6q).",
-    "corpoACorpo": "artilharia hextech +24 (10d12).",
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "artilharia hextech +24 (10d12)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Trocando!",
         "acao": "1 PM, movimento",
-        "texto": "Troque o tipo de dano causado pela artilharia hextech para ácido, fogo, eletricidade ou frio, à escolha de Jinx."
+        "texto": "Troque o tipo de dano causado pela artilharia hextech para ácido, fogo, eletricidade ou frio, à escolha de Jinx.",
+        "html": "<p>Troque o tipo de dano causado pela artilharia hextech para ácido, fogo, eletricidade ou frio, à escolha de Jinx.</p>"
       },
       {
         "nome": "Mordidinha Flamejante!",
         "acao": "3 PM, padrão",
-        "texto": "Jinx posiciona cinco armadilhas dentro de seu alcance curto. Qualquer criatura que entre em contato com uma das armadilhas a ativa, sofrendo 10d12 pontos de dano por fogo (Reflexos metade CD 24). Super Mega Míssil da Morte (5 PM, padrão): Jinx dispara um míssil no alvo. Para esse ataque, sua mar gem de crítico é de 15 a 20. Qualquer vítima adjacente ao alvo sofre 5d12 pontos de dano (Reflexos metade CD 24)."
+        "texto": "Jinx posiciona cinco armadilhas dentro de seu alcance curto. Qualquer criatura que entre em contato com uma das armadilhas a ativa, sofrendo 10d12 pontos de dano por fogo (Reflexos metade CD 24).",
+        "html": "<p>Jinx posiciona cinco armadilhas dentro de seu alcance curto. Qualquer criatura que entre em contato com uma das armadilhas a ativa, sofrendo 10d12 pontos de dano por fogo (Reflexos metade CD 24).</p>"
+      },
+      {
+        "nome": "Super Mega Míssil da Morte",
+        "acao": "5 PM, padrão",
+        "texto": "Jinx dispara um míssil no alvo. Para esse ataque, sua margem de crítico é de 15 a 20. Qualquer vítima adjacente ao alvo sofre 5d12 pontos de dano (Reflexos metade CD 24).",
+        "html": "<p>Jinx dispara um míssil no alvo. Para esse ataque, sua margem de crítico é de 15 a 20. Qualquer vítima adjacente ao alvo sofre 5d12 pontos de dano (Reflexos metade CD 24).</p>"
       },
       {
         "nome": "Zap!",
         "acao": "3 PM, padrão",
-        "texto": "Jinx dispara um raio em um alvo no alcance curto. O alvo fica lento (Reflexos nega CD 24)."
+        "texto": "Jinx dispara um raio em um alvo no alcance curto. O alvo fica lento (Reflexos nega CD 24).",
+        "html": "<p>Jinx dispara um raio em um alvo no alcance curto. O alvo fica lento (Reflexos nega CD 24).</p>"
       }
     ],
     "atributos": {
@@ -188,12 +237,13 @@
       "sab": 14,
       "car": 10
     },
-    "pericias": "",
+    "pericias": "Acrobacia +10, Ofício (hextech) +19",
     "equipamento": "",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #174",
     "paginaPdf": 45,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

@@ -15,10 +15,23 @@
     "pv": 15,
     "pvTexto": "15 Deslocamento 9m (6q)",
     "pm": 0,
-    "deslocamento": "",
-    "corpoACorpo": "Clava +11 (2d6+2) Ataque em Bando. Se um ataque do bando de camponeses exceder a Defesa do inimigo por 10 ou mais, ela causa o dobro do dano. Se um ataque errar, ele ainda assim causa metade do dano. Forma Coletiva. O bando de camponeses é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte o bando pode fazer um ataque adicional.",
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Clava +11 (2d6+2)",
     "aDistancia": "",
-    "habilidades": [],
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque do bando de camponeses exceder a Defesa do inimigo por 10 ou mais, ela causa o dobro do dano. Se um ataque errar, ele ainda assim causa metade do dano.",
+        "html": "<p>Se um ataque do bando de camponeses exceder a Defesa do inimigo por 10 ou mais, ela causa o dobro do dano. Se um ataque errar, ele ainda assim causa metade do dano.</p>"
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "O bando de camponeses é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte o bando pode fazer um ataque adicional.",
+        "html": "<p>O bando de camponeses é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte o bando pode fazer um ataque adicional.</p>"
+      }
+    ],
     "atributos": {
       "for": 13,
       "des": 11,
@@ -33,7 +46,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #175",
     "paginaPdf": 36,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Sir Robert Perish",
@@ -51,10 +65,17 @@
     "pv": 15,
     "pvTexto": "15 Deslocamento 9m (6q)",
     "pm": 0,
-    "deslocamento": "",
-    "corpoACorpo": "Espada Longa +10 (1d8+4, 19). Escudo de Integridade (Padrão). Até o fim da cena, Sir Perish e todos seus aliados adjacentes recebem um bônus de +2 na Defesa.",
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Espada Longa +10 (1d8+4, 19)",
     "aDistancia": "",
-    "habilidades": [],
+    "habilidades": [
+      {
+        "nome": "Escudo de Integridade",
+        "acao": "Padrão",
+        "texto": "Até o fim da cena, Sir Perish e todos seus aliados adjacentes recebem um bônus de +2 na Defesa.",
+        "html": "<p>Até o fim da cena, Sir Perish e todos seus aliados adjacentes recebem um bônus de +2 na Defesa.</p>"
+      }
+    ],
     "atributos": {
       "for": 18,
       "des": 12,
@@ -64,12 +85,13 @@
       "car": 14
     },
     "pericias": "",
-    "equipamento": "",
-    "tesouro": "",
+    "equipamento": "Escudo pesado, espada longa certeira, meia armadura, medalha de Khalmyr",
+    "tesouro": "Dobro",
     "avisos": [],
     "fonte": "Dragão Brasil #175",
     "paginaPdf": 36,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Acólito da Agonia",
@@ -87,14 +109,26 @@
     "pv": 40,
     "pvTexto": "40 PMs 12 Deslocamento 9m (6q)",
     "pm": 0,
-    "deslocamento": "",
-    "corpoACorpo": "Adaga +11 (1d4+1, 19) Acostumado ao Terror. O acólito da agonia é imune a condições mentais e de medo. Júbilo na Dor. Sempre que causa ou sofre dano, o acólito da agonia e recebe resistência a dano 1, cumulativo até um máximo de RD 5. Se o acólito passar uma rodada sem causar ou receber dano, a RD é zerada e começa a acumular novamente.",
+    "deslocamento": "9m (6q)",
+    "corpoACorpo": "Adaga +11 (1d4+1, 19)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Magias 1º",
+        "nome": "Acostumado ao Terror",
         "acao": null,
-        "texto": "— Infligir Ferimentos, Perdição. CD 17 Equipamento. adaga, gibão de peles. Tesouro. Metade."
+        "texto": "O acólito da agonia é imune a condições mentais e de medo.",
+        "html": "<p>O acólito da agonia é imune a condições mentais e de medo.</p>"
+      },
+      {
+        "nome": "Júbilo na Dor",
+        "acao": null,
+        "texto": "Sempre que causa ou sofre dano, o acólito da agonia e recebe resistência a dano 1, cumulativo até um máximo de RD 5. Se o acólito passar uma rodada sem causar ou receber dano, a RD é zerada e começa a acumular novamente.",
+        "html": "<p>Sempre que causa ou sofre dano, o acólito da agonia e recebe resistência a dano 1, cumulativo até um máximo de RD 5. Se o acólito passar uma rodada sem causar ou receber dano, a RD é zerada e começa a acumular novamente.</p>"
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Infligir Ferimentos, Perdição. CD 17"
       }
     ],
     "atributos": {
@@ -106,11 +140,12 @@
       "car": 8
     },
     "pericias": "",
-    "equipamento": "",
-    "tesouro": "",
+    "equipamento": "adaga, gibão de peles",
+    "tesouro": "Metade",
     "avisos": [],
     "fonte": "Dragão Brasil #175",
     "paginaPdf": 44,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

@@ -6,19 +6,32 @@
     "pagina": 30,
     "iniciativa": 0,
     "percepcao": 4,
-    "sentidos": "visão no escuro.",
+    "sentidos": "visão no escuro",
     "defesa": 20,
     "fort": 10,
     "ref": 1,
     "von": 3,
-    "defesas": "imunidade a condições mentais e de medo, resistência a dano 5.",
+    "defesas": "imunidade a condições mentais e de medo, resistência a dano 5",
     "pv": 50,
     "pvTexto": "50.",
     "pm": 0,
-    "deslocamento": "3m (2q), escalada 3m (2q).",
-    "corpoACorpo": "2 pancadas +11 (1d8+6). Base sólida. Um guardião de portal recebe +5 em testes para resistir a efeitos, como magias ou manobras, que tentem movê-lo ou derrubá-lo. Golpe Atordoante. Uma criatura que sofra dano da pancada do guardião de portal fica atordoada por uma rodada (Fortitude CD 20 evita).",
+    "deslocamento": "3m (2q), escalada 3m (2q)",
+    "corpoACorpo": "2 pancadas +11 (1d8+6)",
     "aDistancia": "",
-    "habilidades": [],
+    "habilidades": [
+      {
+        "nome": "Base sólida",
+        "acao": null,
+        "texto": "Um guardião de portal recebe +5 em testes para resistir a efeitos, como magias ou manobras, que tentem movê-lo ou derrubá-lo.",
+        "html": "<p>Um guardião de portal recebe +5 em testes para resistir a efeitos, como magias ou manobras, que tentem movê-lo ou derrubá-lo.</p>"
+      },
+      {
+        "nome": "Golpe Atordoante",
+        "acao": null,
+        "texto": "Uma criatura que sofra dano da pancada do guardião de portal fica atordoada por uma rodada (Fortitude CD 20 evita).",
+        "html": "<p>Uma criatura que sofra dano da pancada do guardião de portal fica atordoada por uma rodada (Fortitude CD 20 evita).</p>"
+      }
+    ],
     "atributos": {
       "for": 22,
       "des": 6,
@@ -29,11 +42,12 @@
     },
     "pericias": "",
     "equipamento": "",
-    "tesouro": "",
+    "tesouro": "Nenhum, mas o metal dele pode ser usado como um material especial para fabricar uma armadura pesada que fornece RD 2",
     "avisos": [],
     "fonte": "Dragão Brasil #177",
     "paginaPdf": 30,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Celene",
@@ -58,27 +72,32 @@
       {
         "nome": "Armadura do Devorador",
         "acao": null,
-        "texto": "Celene possui um simbionte lefeu que cobre seu corpo com uma armadura completa feita de matéria vermelha. Qualquer ataque contra ela tem 25% de chance de erro."
+        "texto": "Celene possui um simbionte lefeu que cobre seu corpo com uma armadura completa feita de matéria vermelha. Qualquer ataque contra ela tem 25% de chance de erro.",
+        "html": "<p>Celene possui um simbionte lefeu que cobre seu corpo com uma armadura completa feita de matéria vermelha. Qualquer ataque contra ela tem 25% de chance de erro.</p>"
       },
       {
         "nome": "Compreensão Divina",
         "acao": null,
-        "texto": "Celene recebe +5 em testes de resistência contra magias divinas."
+        "texto": "Celene recebe +5 em testes de resistência contra magias divinas.",
+        "html": "<p>Celene recebe +5 em testes de resistência contra magias divinas.</p>"
       },
       {
-        "nome": "Magias Celene",
+        "nome": "Magias",
         "acao": null,
-        "texto": "lança magias como uma conjuradora divina de 7º nível (CD 18). Benção (Padrão, 3 PM) Celene abençoa todas as criaturas escolhidas em alcance curto com a graça de Aharadak. Todos os escolhidos recebem +3 em testes de ataque e rolagens de dano até o final da cena. Curar Ferimentos (Padrão, 7 PM) Celene cura 8d8+8 pontos de vida em um alvo adjacente ou 3d8+3 pontos de vida em todas as criaturas escolhidas em alcance curto. Despedaçar (Padrão, 1 ou 7 PM) Gastando 1 PM, Celene destrói um objeto mundano Pequeno ou menor (Reflexos anula, caso uma criatura o esteja portando). Gastando 7 PM, Celene aflige uma criatura com a fúria sônica de Aharadak, causando 7d8+14 pontos de dano por impacto, ou o dobro desse dano em construtos (Fortitude reduz à metade). Escudo da Fé (Reação, 7 PM) Celene ou uma criatura a sua escolha em alcance curto recebe +5 na Defesa até o final do turno. Oração (Padrão, 3 PM, Sustentável) Todos os aliados de Celene em alcance curto recebem +3 em testes de perícia e C H E F E D E F A S E Magias Conhecidas: Área de Cura Mágica, Aumento de Dano, Aura Divina, Cura Mágica Superior, Enxame de Trovões, Marcha da Coragem. Equipamento: armadura do devorador (+1 em testes de Resistência, A+2)."
-      },
-      {
-        "nome": "Daeniel",
-        "acao": null,
-        "texto": "Daeniel by by Ariel Nora Ariel Nora rolagens de dano, e todos os seus inimigos em alcance curto sofrem –2 em testes de perícia e rolagens de dano. Esses modificadores são cumulativos com outras magias."
+        "texto": "Celene lança magias como uma conjuradora divina de 7º nível (CD 18). • Benção (Padrão, 3 PM) Celene abençoa todas as criaturas escolhidas em alcance curto com a graça de Aharadak. Todos os escolhidos recebem +3 em testes de ataque e rolagens de dano até o final da cena. • Curar Ferimentos (Padrão, 7 PM) Celene cura 8d8+8 pontos de vida em um alvo adjacente ou 3d8+3 pontos de vida em todas as criaturas escolhidas em alcance curto. • Despedaçar (Padrão, 1 ou 7 PM) Gastando 1 PM, Celene destrói um objeto mundano Pequeno ou menor (Reflexos anula, caso uma criatura o esteja portando). Gastando 7 PM, Celene aflige uma criatura com a fúria sônica de Aharadak, causando 7d8+14 pontos de dano por impacto, ou o dobro desse dano em construtos (Fortitude reduz à metade). • Escudo da Fé (Reação, 7 PM) Celene ou uma criatura a sua escolha em alcance curto recebe +5 na Defesa até o final do turno. • Oração (Padrão, 3 PM, Sustentável) Todos os aliados de Celene em alcance curto recebem +3 em testes de perícia e rolagens de dano, e todos os seus inimigos em alcance curto sofrem –2 em testes de perícia e rolagens de dano. Esses modificadores são cumulativos com outras magias.",
+        "itens": [
+          "Benção (Padrão, 3 PM) Celene abençoa todas as criaturas escolhidas em alcance curto com a graça de Aharadak. Todos os escolhidos recebem +3 em testes de ataque e rolagens de dano até o final da cena.",
+          "Curar Ferimentos (Padrão, 7 PM) Celene cura 8d8+8 pontos de vida em um alvo adjacente ou 3d8+3 pontos de vida em todas as criaturas escolhidas em alcance curto.",
+          "Despedaçar (Padrão, 1 ou 7 PM) Gastando 1 PM, Celene destrói um objeto mundano Pequeno ou menor (Reflexos anula, caso uma criatura o esteja portando). Gastando 7 PM, Celene aflige uma criatura com a fúria sônica de Aharadak, causando 7d8+14 pontos de dano por impacto, ou o dobro desse dano em construtos (Fortitude reduz à metade).",
+          "Escudo da Fé (Reação, 7 PM) Celene ou uma criatura a sua escolha em alcance curto recebe +5 na Defesa até o final do turno.",
+          "Oração (Padrão, 3 PM, Sustentável) Todos os aliados de Celene em alcance curto recebem +3 em testes de perícia e rolagens de dano, e todos os seus inimigos em alcance curto sofrem –2 em testes de perícia e rolagens de dano. Esses modificadores são cumulativos com outras magias."
+        ]
       },
       {
         "nome": "Outras Magias",
         "acao": null,
-        "texto": "1º — Suporte Ambiental, Resistência a Energia."
+        "texto": "1º — Suporte Ambiental, Resistência a Energia.",
+        "html": "<p>1º — <em>Suporte Ambiental</em>, <em>Resistência a Energia</em>.</p>"
       }
     ],
     "atributos": {
@@ -89,13 +108,14 @@
       "sab": 20,
       "car": 8
     },
-    "pericias": "",
-    "equipamento": "",
+    "pericias": "Cura +12, Intuição +10, Religião +12, Sobrevivência +10",
+    "equipamento": "Armadura do devorador, espada curta, carrilhão escarlate",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #177",
     "paginaPdf": 42,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Daeniel",
@@ -104,7 +124,7 @@
     "pagina": 43,
     "iniciativa": 4,
     "percepcao": 9,
-    "sentidos": "visão na penumbra.",
+    "sentidos": "visão na penumbra",
     "defesa": 18,
     "fort": 3,
     "ref": 9,
@@ -120,17 +140,27 @@
       {
         "nome": "Contramágica Aprimorada",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, Daeniel pode fazer uma contramágica, pagando seu custo normal em PM."
+        "texto": "Uma vez por rodada, Daeniel pode fazer uma contramágica, pagando seu custo normal em PM.",
+        "html": "<p>Uma vez por rodada, Daeniel pode fazer uma contramágica, pagando seu custo normal em PM.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Daeniel lança magias como uma conjuradora divina de 7º nível (CD 18, 20 contra necromancia, marcadas com *). Armadura Arcana (Reação, 1 PM) Daeniel cria um escudo mágico que fornece +6 na Defesa dela contra o próximo ataque que sofrer até o fim do turno atual. Bola de Fogo (Padrão, 7 PM) Daeniel cria uma poderosa explosão, causando 11d6+6 pontos de dano de fogo (Reflexos reduz à metade) em todas as criaturas e objetos livres em uma esfera com 6m de raio. Campo de Força (Reação, 1 PM) Daeniel cria um campo de força que lhe concede resistência 30 contra o próximo dano sofrido até o fim do turno atual."
+        "texto": "Daeniel lança magias como uma conjuradora divina de 7º nível (CD 18, 20 contra necromancia, marcadas com *). • Armadura Arcana (Reação, 1 PM) Daeniel cria um escudo mágico que fornece +6 na Defesa dela contra o próximo ataque que sofrer até o fim do turno atual. • Bola de Fogo (Padrão, 7 PM) Daeniel cria uma poderosa explosão, causando 11d6+6 pontos de dano de fogo (Reflexos reduz à metade) em todas as criaturas e objetos livres em uma esfera com 6m de raio. • Campo de Força (Reação, 1 PM) Daeniel cria um campo de força que lhe concede resistência 30 contra o próximo dano sofrido até o fim do turno atual. • Crânio Voador de Vladislav* (Padrão, 7 PM) Daniel dispara um crânio humano envolto em energia negativa contra um alvo em alcance médio, que sofre 9d8+14 pontos de dano de trevas. Alvos que já estiverem abalados e falharem no teste ficam apavorados por 1d4 rodadas. • Lanças Infalíveis de Daeniel (Padrão, 5 PM) Daeniel cria três lanças de trevas que surgem e caem dos céus, trespassando os inimigos. Cada uma acerta automaticamente e causa 1d8+1 pontos de dano. Daeniel escolhe uma das lanças para causar 1d8+6 pontos de dano adicional.",
+        "html": "<p>Daeniel lança magias como uma conjuradora divina de 7º nível (CD 18, 20 contra necromancia, marcadas com *).</p><ul><li><em>Armadura Arcana (Reação, 1 PM)</em> Daeniel cria um escudo mágico que fornece +6 na Defesa dela contra o próximo ataque que sofrer até o fim do turno atual.</li><li><em>Bola de Fogo (Padrão, 7 PM)</em> Daeniel cria uma poderosa explosão, causando 11d6+6 pontos de dano de fogo (Reflexos reduz à metade) em todas as criaturas e objetos livres em uma esfera com 6m de raio.</li><li><em>Campo de Força (Reação, 1 PM)</em> Daeniel cria um campo de força que lhe concede resistência 30 contra o próximo dano sofrido até o fim do turno atual.</li><li><em>Crânio Voador de Vladislav* (Padrão, 7 PM)</em> Daniel dispara um crânio humano envolto em energia negativa contra um alvo em alcance médio, que sofre 9d8+14 pontos de dano de trevas. Alvos que já estiverem abalados e falharem no teste ficam apavorados por 1d4 rodadas.</li><li><em>Lanças Infalíveis de Daeniel (Padrão, 5 PM)</em> Daeniel cria três lanças de trevas que surgem e caem dos céus, trespassando os inimigos. Cada uma acerta automaticamente e causa 1d8+1 pontos de dano. Daeniel escolhe uma das lanças para causar 1d8+6 pontos de dano adicional.</li></ul>",
+        "itens": [
+          "Armadura Arcana (Reação, 1 PM) Daeniel cria um escudo mágico que fornece +6 na Defesa dela contra o próximo ataque que sofrer até o fim do turno atual.",
+          "Bola de Fogo (Padrão, 7 PM) Daeniel cria uma poderosa explosão, causando 11d6+6 pontos de dano de fogo (Reflexos reduz à metade) em todas as criaturas e objetos livres em uma esfera com 6m de raio.",
+          "Campo de Força (Reação, 1 PM) Daeniel cria um campo de força que lhe concede resistência 30 contra o próximo dano sofrido até o fim do turno atual.",
+          "Crânio Voador de Vladislav* (Padrão, 7 PM) Daniel dispara um crânio humano envolto em energia negativa contra um alvo em alcance médio, que sofre 9d8+14 pontos de dano de trevas. Alvos que já estiverem abalados e falharem no teste ficam apavorados por 1d4 rodadas.",
+          "Lanças Infalíveis de Daeniel (Padrão, 5 PM) Daeniel cria três lanças de trevas que surgem e caem dos céus, trespassando os inimigos. Cada uma acerta automaticamente e causa 1d8+1 pontos de dano. Daeniel escolhe uma das lanças para causar 1d8+6 pontos de dano adicional."
+        ]
       },
       {
         "nome": "Outras Magias",
         "acao": null,
-        "texto": "1º — Amedrontar, Aviso, Escuridão, Crânio Voador de Vladislav* (Padrão, 7 PM) Daniel dispara um crânio humano envolto em energia negativa contra um alvo em alcance médio, que sofre 9d8+14 pontos de dano de trevas. Alvos que já estiverem abalados e falharem no teste ficam apavorados por 1d4 rodadas. Lanças Infalíveis de Daeniel (Padrão, 5 PM) Daeniel cria três lanças de trevas que surgem e caem dos céus, trespassando os inimigos. Cada uma acerta automaticamente e causa 1d8+1 pontos de dano. Daeniel escolhe uma das lanças para causar 1d8+6 pontos de dano adicional. Raio do Enfraquecimento, Vitalidade Fantasma; 2º — Conjurar Mortos-Vivos, Dissipar Magia."
+        "texto": "1º — Amedrontar, Aviso, Escuridão, Raio do Enfraquecimento, Vitalidade Fantasma; 2º — Conjurar Mortos-Vivos, Dissipar Magia.",
+        "html": "<p>1º — <em>Amedrontar, Aviso, Escuridão, Raio do Enfraquecimento, Vitalidade Fantasma</em>; 2º — <em>Conjurar Mortos-Vivos, Dissipar Magia</em>.</p>"
       }
     ],
     "atributos": {
@@ -141,12 +171,13 @@
       "sab": 14,
       "car": 12
     },
-    "pericias": "",
-    "equipamento": "",
+    "pericias": "Conhecimento +11, Diplomacia +6, Misticismo +13, Ofício (escriba) +11",
+    "equipamento": "Anel do sustento, gema da luminosidade, varinha de madeira tollon enérgica, bisturi, grimório",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #177",
     "paginaPdf": 43,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

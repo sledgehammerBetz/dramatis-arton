@@ -22,17 +22,20 @@
       {
         "nome": "Inimigo da Covardia",
         "acao": null,
-        "texto": "O cavaleiro outonal recebe RD 5 e +2 em testes de ataque e rolagens de dano contra oponentes sob efeito de alguma condição de medo."
+        "texto": "O cavaleiro outonal recebe RD 5 e +2 em testes de ataque e rolagens de dano contra oponentes sob efeito de alguma condição de medo.",
+        "html": "<p>O cavaleiro outonal recebe RD 5 e +2 em testes de ataque e rolagens de dano contra oponentes sob efeito de alguma condição de medo.</p>"
       },
       {
         "nome": "Testar Bravura",
         "acao": "Padrão",
-        "texto": "O cavaleiro outonal emite um brado assustador que dura até o fim da cena. Qualquer criatura que entre em alcance curto do cavaleiro outonal, ou inicie seu turno neste alcance, fica apavorada por 1d4 rodadas e depois abalada até o fim da cena (Vontade CD 17 reduz o efeito para abalado por 1d4 rodadas e faz com que a criatura não possa mais ser afetada por esta habilidade até o fim da cena)."
+        "texto": "O cavaleiro outonal emite um brado assustador que dura até o fim da cena. Qualquer criatura que entre em alcance curto do cavaleiro outonal, ou inicie seu turno neste alcance, fica apavorada por 1d4 rodadas e depois abalada até o fim da cena (Vontade CD 17 reduz o efeito para abalado por 1d4 rodadas e faz com que a criatura não possa mais ser afetada por esta habilidade até o fim da cena).",
+        "html": "<p>O cavaleiro outonal emite um brado assustador que dura até o fim da cena. Qualquer criatura que entre em alcance curto do cavaleiro outonal, ou inicie seu turno neste alcance, fica apavorada por 1d4 rodadas e depois abalada até o fim da cena (Vontade CD 17 reduz o efeito para abalado por 1d4 rodadas e faz com que a criatura não possa mais ser afetada por esta habilidade até o fim da cena).</p>"
       },
       {
         "nome": "Varrer",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando o cavaleiro outonal faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+        "texto": "Uma vez por rodada, quando o cavaleiro outonal faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando o cavaleiro outonal faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       }
     ],
     "atributos": {
@@ -43,13 +46,14 @@
       "sab": 13,
       "car": 14
     },
-    "pericias": "",
-    "equipamento": "",
-    "tesouro": "",
+    "pericias": "Cavalgar +11",
+    "equipamento": "Armadura completa reforçada e selada, montante atroz",
+    "tesouro": "Nenhum",
     "avisos": [],
     "fonte": "Dragão Brasil #179",
     "paginaPdf": 32,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Feo-Wila",
@@ -74,17 +78,30 @@
       {
         "nome": "Animar Decoração",
         "acao": "Completa, 3 PM",
-        "texto": "Feo-Wila anima dois objetos que funcionam como aliados iniciantes, cada um de um tipo diferente a escolha dela, entre fortão, guardião ou montaria (cavalo). A combinação mais comum é um guardião (+2 em Defesa) e um fortão (+1d8 em rolagens de dano corpo a corpo). Os objetos animados permanecem até o fim da cena ou até serem sacrificados. 62 62"
+        "texto": "Feo-Wila anima dois objetos que funcionam como aliados iniciantes, cada um de um tipo diferente a escolha dela, entre fortão, guardião ou montaria (cavalo). A combinação mais comum é um guardião (+2 em Defesa) e um fortão (+1d8 em rolagens de dano corpo a corpo). Os objetos animados permanecem até o fim da cena ou até serem sacrificados.",
+        "html": "<p>Feo-Wila anima dois objetos que funcionam como aliados iniciantes, cada um de um tipo diferente a escolha dela, entre fortão, guardião ou montaria (cavalo). A combinação mais comum é um guardião (+2 em Defesa) e um fortão (+1d8 em rolagens de dano corpo a corpo). Os objetos animados permanecem até o fim da cena ou até serem sacrificados.</p>"
       },
       {
         "nome": "Sacrificar Servo",
         "acao": "Reação",
-        "texto": "Quando sofre dano, a fada pode sacrificar um de seus objetos animados pela habilidade Animar Decoração para reduzir esse dano a 0."
+        "texto": "Quando sofre dano, a fada pode sacrificar um de seus objetos animados pela habilidade Animar Decoração para reduzir esse dano a 0.",
+        "html": "<p>Quando sofre dano, a fada pode sacrificar um de seus objetos animados pela habilidade Animar Decoração para reduzir esse dano a 0.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Feo-Wila lança magias como um conjurador arcano de 5º nível (CD 17, 19 para encantamento e ilusão*). Adaga Mental* (Padrão, 5 PM). Uma criatura em alcance curto sofre 4d6 pontos de dano mental e fica pasma por uma rodada (Von CD 19 reduz o dano à metade e evita a condição pasmo e a criatura não pode mais ficar pasma por esta magia até o fim da cena). Imagem Espelhada (Livre, 5 PM). Feo-Wila cria três cópias ilusórias e recebe +6 na Defesa, mas cada vez que um ataque contra ela erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Sono* (Padrão, 5 PM). Criaturas de 5º nível ou menos em um quadrado com 3m de lado à distância curta ficam inconscientes e caídas (Von CD 19 muda para fatigadas por uma rodada). Outras Magias 1º — Conjurar Monstro, Criar Ilusão*, Disfarce Ilusório*, Hipnotismo*; 2º — Marca da Obediência*."
+        "texto": "Feo-Wila lança magias como um conjurador arcano de 5º nível (CD 17, 19 para encantamento e ilusão*). • Adaga Mental* (Padrão, 5 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano mental e fica pasma por uma rodada (Von CD 19 reduz o dano à metade e evita a condição pasmo e a criatura não pode mais ficar pasma por esta magia até o fim da cena). • Imagem Espelhada (Livre, 5 PM) Feo-Wila cria três cópias ilusórias e recebe +6 na Defesa, mas cada vez que um ataque contra ela erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. • Sono* (Padrão, 5 PM) Criaturas de 5º nível ou menos em um quadrado com 3m de lado à distância curta ficam inconscientes e caídas (Von CD 19 muda para fatigadas por uma rodada).",
+        "itens": [
+          "Adaga Mental* (Padrão, 5 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano mental e fica pasma por uma rodada (Von CD 19 reduz o dano à metade e evita a condição pasmo e a criatura não pode mais ficar pasma por esta magia até o fim da cena).",
+          "Imagem Espelhada (Livre, 5 PM) Feo-Wila cria três cópias ilusórias e recebe +6 na Defesa, mas cada vez que um ataque contra ela erra, uma das imagens desaparece e o bônus na Defesa diminui em 2.",
+          "Sono* (Padrão, 5 PM) Criaturas de 5º nível ou menos em um quadrado com 3m de lado à distância curta ficam inconscientes e caídas (Von CD 19 muda para fatigadas por uma rodada)."
+        ]
+      },
+      {
+        "nome": "Outras Magias",
+        "acao": null,
+        "texto": "1º — Conjurar Monstro, Criar Ilusão*, Disfarce Ilusório*, Hipnotismo*; 2º — Marca da Obediência*.",
+        "html": "<p>1º — <em>Conjurar Monstro</em>, <em>Criar Ilusão*</em>, <em>Disfarce Ilusório*</em>, <em>Hipnotismo*</em>; 2º — <em>Marca da Obediência*</em>.</p>"
       }
     ],
     "atributos": {
@@ -101,7 +118,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #179",
     "paginaPdf": 33,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Cavaleiro da Lua",
@@ -120,28 +138,32 @@
     "pvTexto": "310",
     "pm": 0,
     "deslocamento": "12m (8q), escalada 9m (6q)",
-    "corpoACorpo": "",
-    "aDistancia": "Três lâminas de arremesso +24 (1d6+11, crit 19).",
+    "corpoACorpo": "Dois punhos +24 (2d10+11, 19/x3)",
+    "aDistancia": "Três lâminas de arremesso +24 (1d6+11, crit 19)",
     "habilidades": [
       {
         "nome": "Favor de Khonshu",
         "acao": null,
-        "texto": "Quando o Cavaleiro da Lua começar um turno morto ou com 0 PV, jogue um d10 para cada PM remanescente. Cada resultado 10 indica que ele obteve auxílio de Khonshu e ressuscita, recuperando 20 PV."
+        "texto": "Quando o Cavaleiro da Lua começar um turno morto ou com 0 PV, jogue um d10 para cada PM remanescente. Cada resultado 10 indica que ele obteve auxílio de Khonshu e ressuscita, recuperando 20 PV.",
+        "html": "<p>Quando o Cavaleiro da Lua começar um turno morto ou com 0 PV, jogue um d10 para cada PM remanescente. Cada resultado 10 indica que ele obteve auxílio de Khonshu e ressuscita, recuperando 20 PV.</p>"
       },
       {
         "nome": "Fúria da Lua",
         "acao": "Padrão, 3 PM",
-        "texto": "O Cavaleiro da Lua faz quatro ataques corpo a corpo contra quaisquer alvos dentro do alcance. Cada ataque causa 1d10 pontos de dano adicionais."
+        "texto": "O Cavaleiro da Lua faz quatro ataques corpo a corpo contra quaisquer alvos dentro do alcance. Cada ataque causa 1d10 pontos de dano adicionais.",
+        "html": "<p>O Cavaleiro da Lua faz quatro ataques corpo a corpo contra quaisquer alvos dentro do alcance. Cada ataque causa 1d10 pontos de dano adicionais.</p>"
       },
       {
         "nome": "Movimentação Defensiva",
         "acao": "Movimento, 2 PM",
-        "texto": "O Cavaleiro da Lua se move o seu deslocamento e ignora qualquer terreno difícil. Se terminar esse movimento sem inimigos a até 1,5m dele, pode atacar com uma lâmina de arremesso como ação livre e recebe +5 na Defesa até o começo do seu próximo turno."
+        "texto": "O Cavaleiro da Lua se move o seu deslocamento e ignora qualquer terreno difícil. Se terminar esse movimento sem inimigos a até 1,5m dele, pode atacar com uma lâmina de arremesso como ação livre e recebe +5 na Defesa até o começo do seu próximo turno.",
+        "html": "<p>O Cavaleiro da Lua se move o seu deslocamento e ignora qualquer terreno difícil. Se terminar esse movimento sem inimigos a até 1,5m dele, pode atacar com uma lâmina de arremesso como ação livre e recebe +5 na Defesa até o começo do seu próximo turno.</p>"
       },
       {
         "nome": "Vingança dos Viajantes",
         "acao": "Reação, 1 PM",
-        "texto": "Sempre que um ataque corpo-a-corpo contra o Cavaleiro da Lua erra, ele pode gastar 1 PM e uma reação para fazer um ataque desarmado contra o alvo."
+        "texto": "Sempre que um ataque corpo-a-corpo contra o Cavaleiro da Lua erra, ele pode gastar 1 PM e uma reação para fazer um ataque desarmado contra o alvo.",
+        "html": "<p>Sempre que um ataque corpo-a-corpo contra o Cavaleiro da Lua erra, ele pode gastar 1 PM e uma reação para fazer um ataque desarmado contra o alvo.</p>"
       }
     ],
     "atributos": {
@@ -152,12 +174,13 @@
       "sab": 14,
       "car": 14
     },
-    "pericias": "",
+    "pericias": "Acrobacia +12, Atletismo +19, Intimidação +13, Ladinagem +12",
     "equipamento": "",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #179",
     "paginaPdf": 43,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

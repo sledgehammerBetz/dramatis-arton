@@ -22,7 +22,8 @@
       {
         "nome": "Anatomia Anômala",
         "acao": null,
-        "texto": "O cultista tem 25% de chance de ignorar dano adicional de um acerto crítico ou ataque furtivo."
+        "texto": "O cultista tem 25% de chance de ignorar dano adicional de um acerto crítico ou ataque furtivo.",
+        "html": "<p>O cultista tem 25% de chance de ignorar dano adicional de um acerto crítico ou ataque furtivo.</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #222",
     "paginaPdf": 74,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Anaconda",
@@ -58,33 +60,38 @@
     "pvTexto": "600",
     "pm": 0,
     "deslocamento": "12m (8q), escalar 12m (8q), natação 12m (8q)",
-    "corpoACorpo": "Mordida +34 (4d10+35, 19/x3, mais veneno) e cauda +34 (3d12+35).",
+    "corpoACorpo": "Mordida +34 (4d10+35, 19/x3, mais veneno) e cauda +34 (3d12+35)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Se a anaconda acerta um ataque de mordida, pode fazer a manobra agarrar (teste +39)."
+        "texto": "Se a anaconda acerta um ataque de mordida, pode fazer a manobra agarrar (teste +39).",
+        "html": "<p>Se a anaconda acerta um ataque de mordida, pode fazer a manobra agarrar (teste +39).</p>"
       },
       {
         "nome": "Bote de Mandíbula",
         "acao": "Completa",
-        "texto": "A anaconda faz uma investida e ataca com sua mordida. O ataque recebe o bônus de +2 da investida e, se acertar, causa +4d10 pontos de dano."
+        "texto": "A anaconda faz uma investida e ataca com sua mordida. O ataque recebe o bônus de +2 da investida e, se acertar, causa +4d10 pontos de dano.",
+        "html": "<p>A anaconda faz uma investida e ataca com sua mordida. O ataque recebe o bônus de +2 da investida e, se acertar, causa +4d10 pontos de dano.</p>"
       },
       {
         "nome": "Constrição",
         "acao": "Livre",
-        "texto": "No início de cada um de seus turnos, a anaconda causa 3d12 pontos de dano de impacto em qualquer criatura que esteja agarrando."
+        "texto": "No início de cada um de seus turnos, a anaconda causa 3d12 pontos de dano de impacto em qualquer criatura que esteja agarrando.",
+        "html": "<p>No início de cada um de seus turnos, a anaconda causa 3d12 pontos de dano de impacto em qualquer criatura que esteja agarrando.</p>"
       },
       {
         "nome": "Engolir",
         "acao": "Padrão",
-        "texto": "Se a anaconda começar seu turno agarrando uma criatura enorme ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 3d12 pontos de dano de impacto no início de cada turno da anaconda. A anaconda só pode manter uma criatura enorme engolida por vez, ou duas criaturas grandes, ou quatro médias e menores. Uma criatura engolida pode escapar causando 20 pontos de dano ao estômago da anaconda (Defesa 10, redução de dano 0). Isso faz com que a criatura seja regurgitada e fique caída na frente do monstro. Enquanto tiver uma criatura engolida, a anaconda ganha cura acelerada 10."
+        "texto": "Se a anaconda começar seu turno agarrando uma criatura enorme ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 3d12 pontos de dano de impacto no início de cada turno da anaconda. A anaconda só pode manter uma criatura enorme engolida por vez, ou duas criaturas grandes, ou quatro médias e menores. Uma criatura engolida pode escapar causando 20 pontos de dano ao estômago da anaconda (Defesa 10, redução de dano 0). Isso faz com que a criatura seja regurgitada e fique caída na frente do monstro. Enquanto tiver uma criatura engolida, a anaconda ganha cura acelerada 10.",
+        "html": "<p>Se a anaconda começar seu turno agarrando uma criatura enorme ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 3d12 pontos de dano de impacto no início de cada turno da anaconda. A anaconda só pode manter uma criatura enorme engolida por vez, ou duas criaturas grandes, ou quatro médias e menores. Uma criatura engolida pode escapar causando 20 pontos de dano ao estômago da anaconda (Defesa 10, redução de dano 0). Isso faz com que a criatura seja regurgitada e fique caída na frente do monstro. Enquanto tiver uma criatura engolida, a anaconda ganha cura acelerada 10.</p>"
       },
       {
         "nome": "Derrubar",
         "acao": "livre",
-        "texto": "Se a anaconda acerta um ataque de cauda, pode fazer a manobra derrubar (teste +39)."
+        "texto": "Se a anaconda acerta um ataque de cauda, pode fazer a manobra derrubar (teste +39).",
+        "html": "<p>Se a anaconda acerta um ataque de cauda, pode fazer a manobra derrubar (teste +39).</p>"
       }
     ],
     "atributos": {
@@ -101,6 +108,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #222",
     "paginaPdf": 90,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

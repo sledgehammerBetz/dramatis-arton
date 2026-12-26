@@ -16,33 +16,38 @@
     "pvTexto": "350",
     "pm": 0,
     "deslocamento": "6m (4q), natação 6m (4q)",
-    "corpoACorpo": "2 âncora odiosa +28 (2d6+17, x3, impacto).",
-    "aDistancia": "âncora odiosa +20 (2d6+12, x3, alcance médio, impacto).",
+    "corpoACorpo": "2 âncora odiosa +28 (2d6+17, x3, impacto)",
+    "aDistancia": "âncora odiosa +20 (2d6+12, x3, alcance médio, impacto)",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Quando o Ossos Afogados acerta um ataque de âncora odiosa, pode usar a manobra agarrar (bônus +28). Se agarrar uma criatura com um ataque à distância, o Ossos Afogados pode gastar uma ação de movimento para trazê-la para perto de si."
+        "texto": "Quando o Ossos Afogados acerta um ataque de âncora odiosa, pode usar a manobra agarrar (bônus +28). Se agarrar uma criatura com um ataque à distância, o Ossos Afogados pode gastar uma ação de movimento para trazê-la para perto de si.",
+        "html": "<p>Quando o Ossos Afogados acerta um ataque de âncora odiosa, pode usar a manobra agarrar (bônus +28). Se agarrar uma criatura com um ataque à distância, o Ossos Afogados pode gastar uma ação de movimento para trazê-la para perto de si.</p>"
       },
       {
         "nome": "Âncora Odiosa",
         "acao": null,
-        "texto": "O Ossos Afogados empunha uma grande âncora impregnada com seu ódio e rancor. Ela conta como uma arma mágica que ignora 10 pontos de resistência a dano e causa dano dobrado contra objetos. A âncora é presa ao braço do Ossos Afogados por uma corrente igualmente amaldiçoada de 30 metros. Ele recebe +5 em testes para resistir a ser desarmado e, se arremessar a âncora, pode recuperá-la como uma ação livre."
+        "texto": "O Ossos Afogados empunha uma grande âncora impregnada com seu ódio e rancor. Ela conta como uma arma mágica que ignora 10 pontos de resistência a dano e causa dano dobrado contra objetos. A âncora é presa ao braço do Ossos Afogados por uma corrente igualmente amaldiçoada de 30 metros. Ele recebe +5 em testes para resistir a ser desarmado e, se arremessar a âncora, pode recuperá-la como uma ação livre.",
+        "html": "<p>O Ossos Afogados empunha uma grande âncora impregnada com seu ódio e rancor. Ela conta como uma arma mágica que ignora 10 pontos de resistência a dano e causa dano dobrado contra objetos. A âncora é presa ao braço do Ossos Afogados por uma corrente igualmente amaldiçoada de 30 metros. Ele recebe +5 em testes para resistir a ser desarmado e, se arremessar a âncora, pode recuperá-la como uma ação livre.</p>"
       },
       {
         "nome": "Assimilar Armas",
         "acao": "Reação",
-        "texto": "Sempre que uma criatura ataca o Ossos Afogados em corpo a corpo e erra o ataque por 5 ou mais, ele pode tentar desarmar o atacante. Se conseguir, o Ossos Afogados assimila a arma da criatura e recupera 10 pontos de vida, mas passa a não poder mais usar essa habilidade até o final de seu próximo turno. Uma arma assimilada pode ser recuperada com uma manobra desarmar (o Ossos Afogados recebe +10 no teste para resistir). Se o Ossos Afogados for reduzido a 0 PV, as armas assimiladas têm uma chance de serem destruídas. A chance é de 50% para armas normais, 25% para superiores e 10% para mágicas."
+        "texto": "Sempre que uma criatura ataca o Ossos Afogados em corpo a corpo e erra o ataque por 5 ou mais, ele pode tentar desarmar o atacante. Se conseguir, o Ossos Afogados assimila a arma da criatura e recupera 10 pontos de vida, mas passa a não poder mais usar essa habilidade até o final de seu próximo turno. Uma arma assimilada pode ser recuperada com uma manobra desarmar (o Ossos Afogados recebe +10 no teste para resistir). Se o Ossos Afogados for reduzido a 0 PV, as armas assimiladas têm uma chance de serem destruídas. A chance é de 50% para armas normais, 25% para superiores e 10% para mágicas.",
+        "html": "<p>Sempre que uma criatura ataca o Ossos Afogados em corpo a corpo e erra o ataque por 5 ou mais, ele pode tentar desarmar o atacante. Se conseguir, o Ossos Afogados assimila a arma da criatura e recupera 10 pontos de vida, mas passa a não poder mais usar essa habilidade até o final de seu próximo turno. Uma arma assimilada pode ser recuperada com uma manobra desarmar (o Ossos Afogados recebe +10 no teste para resistir). Se o Ossos Afogados for reduzido a 0 PV, as armas assimiladas têm uma chance de serem destruídas. A chance é de 50% para armas normais, 25% para superiores e 10% para mágicas.</p>"
       },
       {
         "nome": "Engolfar",
         "acao": "Padrão",
-        "texto": "Se o Ossos Afogados começar seu turno adjacente a uma criatura Média ou menor que ele esteja agarrando, poderá fazer um novo teste de agarrar contra ela. Se vencer, engolfa a criatura, que passa a “vestir” o Ossos Afogados. Uma criatura engolfada fica paralisada e sofre 4d8 pontos de dano de trevas no início de cada turno do Ossos Afogados, que recupera PVs iguais à metade do dano de trevas causado desta forma. No início de seu turno, a criatura engolfada pode fazer um teste de Vontade (CD 21). Se passar, se liberta. Ela também pode ser libertada por um ataque que cause 30 pontos de dano ou mais ao Ossos Afogados. O Ossos Afogados só pode engolfar uma criatura por vez."
+        "texto": "Se o Ossos Afogados começar seu turno adjacente a uma criatura Média ou menor que ele esteja agarrando, poderá fazer um novo teste de agarrar contra ela. Se vencer, engolfa a criatura, que passa a “vestir” o Ossos Afogados. Uma criatura engolfada fica paralisada e sofre 4d8 pontos de dano de trevas no início de cada turno do Ossos Afogados, que recupera PVs iguais à metade do dano de trevas causado desta forma. No início de seu turno, a criatura engolfada pode fazer um teste de Vontade (CD 21). Se passar, se liberta. Ela também pode ser libertada por um ataque que cause 30 pontos de dano ou mais ao Ossos Afogados. O Ossos Afogados só pode engolfar uma criatura por vez.",
+        "html": "<p>Se o Ossos Afogados começar seu turno adjacente a uma criatura Média ou menor que ele esteja agarrando, poderá fazer um novo teste de agarrar contra ela. Se vencer, engolfa a criatura, que passa a “vestir” o Ossos Afogados. Uma criatura engolfada fica paralisada e sofre 4d8 pontos de dano de trevas no início de cada turno do Ossos Afogados, que recupera PVs iguais à metade do dano de trevas causado desta forma. No início de seu turno, a criatura engolfada pode fazer um teste de Vontade (CD 21). Se passar, se liberta. Ela também pode ser libertada por um ataque que cause 30 pontos de dano ou mais ao Ossos Afogados. O Ossos Afogados só pode engolfar uma criatura por vez.</p>"
       },
       {
         "nome": "Indestrutível",
         "acao": null,
-        "texto": "Reduzir o Ossos Afogados a 0 pontos de vida não é suficiente para destruí-lo. Para colocar um fim à maldição da criatura, é necessário realizar um ritual que exige os restos do Ossos Afogados, componentes no valor de T$ 1000 e o lançamento de uma magia Banimento. Se o ritual não for executado em 24 horas, o Ossos Afogados ressurgirá a partir de seus restos mortais."
+        "texto": "Reduzir o Ossos Afogados a 0 pontos de vida não é suficiente para destruí-lo. Para colocar um fim à maldição da criatura, é necessário realizar um ritual que exige os restos do Ossos Afogados, componentes no valor de T$ 1000 e o lançamento de uma magia Banimento. Se o ritual não for executado em 24 horas, o Ossos Afogados ressurgirá a partir de seus restos mortais.",
+        "html": "<p>Reduzir o Ossos Afogados a 0 pontos de vida não é suficiente para destruí-lo. Para colocar um fim à maldição da criatura, é necessário realizar um ritual que exige os restos do Ossos Afogados, componentes no valor de T$ 1000 e o lançamento de uma magia <em>Banimento</em>. Se o ritual não for executado em 24 horas, o Ossos Afogados ressurgirá a partir de seus restos mortais.</p>"
       }
     ],
     "atributos": {
@@ -59,7 +64,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #172",
     "paginaPdf": 25,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Corneteiros Amaldiçoados",
@@ -78,13 +84,14 @@
     "pvTexto": "6",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Garra +3 (1d4+1).",
+    "corpoACorpo": "Garra +3 (1d4+1)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Cacofonia Infernal",
         "acao": "Padrão",
-        "texto": "Todos os personagens a alcance Curto do corneteiro devem fazer um teste de Vontade (CD 12). Se falharem, devem fazer todo o possível para atacar o Corneteiro nessa rodada."
+        "texto": "Todos os personagens a alcance Curto do corneteiro devem fazer um teste de Vontade (CD 12). Se falharem, devem fazer todo o possível para atacar o Corneteiro nessa rodada.",
+        "html": "<p>Todos os personagens a alcance Curto do corneteiro devem fazer um teste de Vontade (CD 12). Se falharem, devem fazer todo o possível para atacar o Corneteiro nessa rodada.</p>"
       }
     ],
     "atributos": {
@@ -101,7 +108,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #172",
     "paginaPdf": 35,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Comandante Sem Cabeça",
@@ -126,17 +134,20 @@
       {
         "nome": "Apavorar",
         "acao": "Padrão, 2 PM",
-        "texto": "O comandante faz um teste de Intimidação oposto pela Vontade de todas as criaturas a escolha dele em Alcance Médio. Criaturas que falhem ficam Abaladas pelo resto da cena; criaturas que falhem por 10 ou mais ficam Apavoradas por 1d4 rodadas e Abaladas pelo resto da cena."
+        "texto": "O comandante faz um teste de Intimidação oposto pela Vontade de todas as criaturas a escolha dele em Alcance Médio. Criaturas que falhem ficam Abaladas pelo resto da cena; criaturas que falhem por 10 ou mais ficam Apavoradas por 1d4 rodadas e Abaladas pelo resto da cena.",
+        "html": "<p>O comandante faz um teste de Intimidação oposto pela Vontade de todas as criaturas a escolha dele em Alcance Médio. Criaturas que falhem ficam Abaladas pelo resto da cena; criaturas que falhem por 10 ou mais ficam Apavoradas por 1d4 rodadas e Abaladas pelo resto da cena.</p>"
       },
       {
         "nome": "Desprezo pelo Medo",
         "acao": null,
-        "texto": "O comandante sofre metade do dano de ataques e efeitos de criaturas Abaladas ou Apavoradas."
+        "texto": "O comandante sofre metade do dano de ataques e efeitos de criaturas Abaladas ou Apavoradas.",
+        "html": "<p>O comandante sofre metade do dano de ataques e efeitos de criaturas Abaladas ou Apavoradas.</p>"
       },
       {
         "nome": "Gritar Ordens",
         "acao": "Livre, 1 PM+",
-        "texto": "O comandante pode gastar até 4 PM. Até o início do próximo turno dele, todos os aliados em alcance curto recebem um bônus nos testes de perícia igual à quantidade de PM que ele gastou."
+        "texto": "O comandante pode gastar até 4 PM. Até o início do próximo turno dele, todos os aliados em alcance curto recebem um bônus nos testes de perícia igual à quantidade de PM que ele gastou.",
+        "html": "<p>O comandante pode gastar até 4 PM. Até o início do próximo turno dele, todos os aliados em alcance curto recebem um bônus nos testes de perícia igual à quantidade de PM que ele gastou.</p>"
       }
     ],
     "atributos": {
@@ -153,6 +164,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #172",
     "paginaPdf": 35,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

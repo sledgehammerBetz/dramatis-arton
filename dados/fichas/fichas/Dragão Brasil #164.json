@@ -16,9 +16,22 @@
     "pvTexto": "25",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Martelo de guerra +12 (2d4, x3). Ataque em Bando. Se um ataque dos duendes exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque dos duendes errar, ele ainda assim causa metade do dano. Forma Coletiva. Os duendes são imunes a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofrem 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte os duendes pode fazer um ataque adicional",
+    "corpoACorpo": "Martelo de guerra +12 (2d4, x3)",
     "aDistancia": "",
-    "habilidades": [],
+    "habilidades": [
+      {
+        "nome": "Ataque em Bando",
+        "acao": null,
+        "texto": "Se um ataque dos duendes exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque dos duendes errar, ele ainda assim causa metade do dano.",
+        "html": "<p>Se um ataque dos duendes exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque dos duendes errar, ele ainda assim causa metade do dano.</p>"
+      },
+      {
+        "nome": "Forma Coletiva",
+        "acao": null,
+        "texto": "Os duendes são imunes a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofrem 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte os duendes pode fazer um ataque adicional",
+        "html": "<p>Os duendes são imunes a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofrem 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte os duendes pode fazer um ataque adicional</p>"
+      }
+    ],
     "atributos": {
       "for": 11,
       "des": 10,
@@ -29,11 +42,12 @@
     },
     "pericias": "Furtividade +2, Intimidação +4",
     "equipamento": "Martelo de guerra, couro batido, escudo leve",
-    "tesouro": "Poção das Fadas Edrinn Faraelin | Nd 1 Dona da Poeira do Caminho, a elfa Edrinn Faraelin já viu muita coisa terrível na vida e hoje quer distância da guerra. Ela adora a Vila, e é onde pretende ficar até o fim dos seus dias, dando uma vida sossegada e longe de conflitos ao filho. Isso, claro, se Jeremias Prux permitir",
+    "tesouro": "Poção das Fadas",
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 36,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Edrinn Faraelin",
@@ -58,7 +72,8 @@
       {
         "nome": "Cerveja nos Olhos",
         "acao": null,
-        "texto": "Uma vez por cena, Edrinn Faraelin pode gastar uma ação de movimento para atirar cerveja nos olhos de uma criatura em alcance curto. A criatura deve fazer um teste de Reflexos (CD 15). Se falhar, fica atordoada por uma rodada."
+        "texto": "Uma vez por cena, Edrinn Faraelin pode gastar uma ação de movimento para atirar cerveja nos olhos de uma criatura em alcance curto. A criatura deve fazer um teste de Reflexos (CD 15). Se falhar, fica atordoada por uma rodada.",
+        "html": "<p>Uma vez por cena, Edrinn Faraelin pode gastar uma ação de movimento para atirar cerveja nos olhos de uma criatura em alcance curto. A criatura deve fazer um teste de Reflexos (CD 15). Se falhar, fica atordoada por uma rodada.</p>"
       }
     ],
     "atributos": {
@@ -75,7 +90,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 36,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Edrinn Rahel",
@@ -100,7 +116,8 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "1º — Explosão de Chamas; CD 12"
+        "texto": "1º — Explosão de Chamas; CD 12",
+        "html": "<p>1º — Explosão de Chamas; CD 12</p>"
       }
     ],
     "atributos": {
@@ -117,7 +134,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 36,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Eron do Martelo",
@@ -142,7 +160,8 @@
       {
         "nome": "Martelo e Bigorna",
         "acao": null,
-        "texto": "Quando usa a manobra quebrar ou ataca um objeto, Eron do martelo recebe +2 no teste de ataque e na rolagem de dano."
+        "texto": "Quando usa a manobra quebrar ou ataca um objeto, Eron do martelo recebe +2 no teste de ataque e na rolagem de dano.",
+        "html": "<p>Quando usa a manobra quebrar ou ataca um objeto, Eron do martelo recebe +2 no teste de ataque e na rolagem de dano.</p>"
       }
     ],
     "atributos": {
@@ -159,7 +178,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 36,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Hellaron Danificado (Primeira Forma)",
@@ -178,18 +198,20 @@
     "pvTexto": "24",
     "pm": 6,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Pancada +8 (1d8+5).",
+    "corpoACorpo": "Pancada +8 (1d8+5)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Carga Elétrica",
         "acao": "Reação, 1 PM",
-        "texto": "Quando sofre dano, o Hellaron danificado libera uma carga elétrica que afeta todas as criaturas em alcance curto, causando 1d6+3 pontos de dano de eletricidade. Uma criatura que sofra dano tem direito a um teste de Fortitude (CD 14) para reduzi-lo à metade."
+        "texto": "Quando sofre dano, o Hellaron danificado libera uma carga elétrica que afeta todas as criaturas em alcance curto, causando 1d6+3 pontos de dano de eletricidade. Uma criatura que sofra dano tem direito a um teste de Fortitude (CD 14) para reduzi-lo à metade.",
+        "html": "<p>Quando sofre dano, o Hellaron danificado libera uma carga elétrica que afeta todas as criaturas em alcance curto, causando 1d6+3 pontos de dano de eletricidade. Uma criatura que sofra dano tem direito a um teste de Fortitude (CD 14) para reduzi-lo à metade.</p>"
       },
       {
         "nome": "Mudança de Forma",
         "acao": "Reação",
-        "texto": "Quando chega a 0 PVs, o Hellaron danificado assume a sua segunda forma, recuperando todos os PVs e PMs."
+        "texto": "Quando chega a 0 PVs, o Hellaron danificado assume a sua segunda forma, recuperando todos os PVs e PMs.",
+        "html": "<p>Quando chega a 0 PVs, o Hellaron danificado assume a sua segunda forma, recuperando todos os PVs e PMs.</p>"
       }
     ],
     "atributos": {
@@ -206,7 +228,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 36,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Hellaron Danificado (Segunda Forma)",
@@ -225,13 +248,14 @@
     "pvTexto": "24",
     "pm": 5,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Espada curta +8 (1d6+5, 19).",
+    "corpoACorpo": "Espada curta +8 (1d6+5, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Raio",
         "acao": "Padrão, 1 PM",
-        "texto": "O hellaron danificado dispara um raio em uma criatura em alcance médio. A criatura sofre 3d6+3 pontos de dano de eletricidade (Ref CD 14 reduz à metade)."
+        "texto": "O hellaron danificado dispara um raio em uma criatura em alcance médio. A criatura sofre 3d6+3 pontos de dano de eletricidade (Ref CD 14 reduz à metade).",
+        "html": "<p>O hellaron danificado dispara um raio em uma criatura em alcance médio. A criatura sofre 3d6+3 pontos de dano de eletricidade (Ref CD 14 reduz à metade).</p>"
       }
     ],
     "atributos": {
@@ -248,7 +272,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 37,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Jeremias Prux",
@@ -267,13 +292,14 @@
     "pvTexto": "24",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Espada longa +10 (1d8+1, 18).",
+    "corpoACorpo": "Espada longa +10 (1d8+1, 18)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Desprezo",
         "acao": null,
-        "texto": "Jeremias Prux recebe +2 em Defesa e em testes de perícia contra criaturas inteligentes com Carisma menor que o dele."
+        "texto": "Jeremias Prux recebe +2 em Defesa e em testes de perícia contra criaturas inteligentes com Carisma menor que o dele.",
+        "html": "<p>Jeremias Prux recebe +2 em Defesa e em testes de perícia contra criaturas inteligentes com Carisma menor que o dele.</p>"
       }
     ],
     "atributos": {
@@ -290,7 +316,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 37,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Lavih",
@@ -309,28 +336,32 @@
     "pvTexto": "12",
     "pm": 7,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Bordão +4 (1d6+2).",
+    "corpoACorpo": "Bordão +4 (1d6+2)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Autoridade Eclesiástica",
         "acao": null,
-        "texto": "Lavih recebe +5 em Diplomacia e Intimidação com devotos do Panteão."
+        "texto": "Lavih recebe +5 em Diplomacia e Intimidação com devotos do Panteão.",
+        "html": "<p>Lavih recebe +5 em Diplomacia e Intimidação com devotos do Panteão.</p>"
       },
       {
         "nome": "Paróquia",
         "acao": null,
-        "texto": "Enquanto estiver em seu templo, Lavih recebe +2 em Defesa e testes de resistência e a CD para resistir às suas magias aumenta em +2 (já contabilizado)."
+        "texto": "Enquanto estiver em seu templo, Lavih recebe +2 em Defesa e testes de resistência e a CD para resistir às suas magias aumenta em +2 (já contabilizado).",
+        "html": "<p>Enquanto estiver em seu templo, Lavih recebe +2 em Defesa e testes de resistência e a CD para resistir às suas magias aumenta em +2 (já contabilizado).</p>"
       },
       {
         "nome": "Maldição Prisão",
         "acao": null,
-        "texto": "Lavih está presa à vila do Mago. Caso saia de lá, começa a perder 1d6 pontos de vida por dia. Nenhum tipo de cura normal ou mágica consegue reverter essa perda. Lavih só se recupera se voltar à vila."
+        "texto": "Lavih está presa à vila do Mago. Caso saia de lá, começa a perder 1d6 pontos de vida por dia. Nenhum tipo de cura normal ou mágica consegue reverter essa perda. Lavih só se recupera se voltar à vila.",
+        "html": "<p>Lavih está presa à vila do Mago. Caso saia de lá, começa a perder 1d6 pontos de vida por dia. Nenhum tipo de cura normal ou mágica consegue reverter essa perda. Lavih só se recupera se voltar à vila.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "1º — Abençoar alimentos, Consagrar, Curar Ferimentos, Santuário; 2º — Augúrio. CD 17."
+        "texto": "1º — Abençoar alimentos, Consagrar, Curar Ferimentos, Santuário; 2º — Augúrio. CD 17.",
+        "html": "<p>1º — <em>Abençoar alimentos, Consagrar, Curar Ferimentos, Santuário</em>; 2º — <em>Augúrio</em>. CD 17.</p>"
       }
     ],
     "atributos": {
@@ -347,7 +378,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 37,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Letho, o Esqueleto",
@@ -366,13 +398,14 @@
     "pvTexto": "20",
     "pm": 4,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Bengala espada +8 (1d6+4, 19).",
+    "corpoACorpo": "Bengala espada +8 (1d6+4, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Rolamento Defensivo",
         "acao": "Reação, 2 PM",
-        "texto": "Quando sofre dano, Letho reduz esse dano à metade e fica caído."
+        "texto": "Quando sofre dano, Letho reduz esse dano à metade e fica caído.",
+        "html": "<p>Quando sofre dano, Letho reduz esse dano à metade e fica caído.</p>"
       }
     ],
     "atributos": {
@@ -389,7 +422,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 37,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Pixies do Reino do Armário",
@@ -408,18 +442,20 @@
     "pvTexto": "15",
     "pm": 0,
     "deslocamento": "6m (4q), voo 12m (8q)",
-    "corpoACorpo": "Florete +14 (1d6+4, 18).",
-    "aDistancia": "Arco curto +14 (1d6, x3).",
+    "corpoACorpo": "Florete +14 (1d6+4, 18)",
+    "aDistancia": "Arco curto +14 (1d6, x3)",
     "habilidades": [
       {
         "nome": "Ataque em Bando",
         "acao": null,
-        "texto": "Se um ataque dos pixies exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque dos pixies errar, ele ainda assim causa metade do dano."
+        "texto": "Se um ataque dos pixies exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque dos pixies errar, ele ainda assim causa metade do dano.",
+        "html": "<p>Se um ataque dos pixies exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque dos pixies errar, ele ainda assim causa metade do dano.</p>"
       },
       {
         "nome": "Forma Coletiva",
         "acao": null,
-        "texto": "Os pixies são imunes a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte os pixies pode fazer um ataque adicional"
+        "texto": "Os pixies são imunes a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte os pixies pode fazer um ataque adicional",
+        "html": "<p>Os pixies são imunes a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte os pixies pode fazer um ataque adicional</p>"
       }
     ],
     "atributos": {
@@ -436,7 +472,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 37,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Kadan",
@@ -455,18 +492,20 @@
     "pvTexto": "24",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Amassador de carne +7 (1d10+4).",
+    "corpoACorpo": "Amassador de carne +7 (1d10+4)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Óleo Quente",
         "acao": "Movimento",
-        "texto": "Kadan arremessa óleo quente em uma criatura em alcance curto. A vítima sofre 1d6 pontos de dano de fogo e fica em chamas (Ref CD 13 reduz o dano à metade e evita a condição em chamas)."
+        "texto": "Kadan arremessa óleo quente em uma criatura em alcance curto. A vítima sofre 1d6 pontos de dano de fogo e fica em chamas (Ref CD 13 reduz o dano à metade e evita a condição em chamas).",
+        "html": "<p>Kadan arremessa óleo quente em uma criatura em alcance curto. A vítima sofre 1d6 pontos de dano de fogo e fica em chamas (Ref CD 13 reduz o dano à metade e evita a condição em chamas).</p>"
       },
       {
         "nome": "Coagir",
         "acao": null,
-        "texto": "Kadan usa Força no lugar de Carisma em testes de Intimidação (já contabilizado)."
+        "texto": "Kadan usa Força no lugar de Carisma em testes de Intimidação (já contabilizado).",
+        "html": "<p>Kadan usa Força no lugar de Carisma em testes de Intimidação (já contabilizado).</p>"
       }
     ],
     "atributos": {
@@ -483,7 +522,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 37,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Kobolds Cozinheiros",
@@ -508,17 +548,20 @@
       {
         "nome": "Utensílios de Cozinha",
         "acao": "Padrão",
-        "texto": "Os kobolds cozinheiros arremessam variados utensílios de cozinha em uma criatura em alcance curto. A vítima sofre 2d4 pontos de dano de corte (Ref CD 12 reduz o dano à metade)."
+        "texto": "Os kobolds cozinheiros arremessam variados utensílios de cozinha em uma criatura em alcance curto. A vítima sofre 2d4 pontos de dano de corte (Ref CD 12 reduz o dano à metade).",
+        "html": "<p>Os kobolds cozinheiros arremessam variados utensílios de cozinha em uma criatura em alcance curto. A vítima sofre 2d4 pontos de dano de corte (Ref CD 12 reduz o dano à metade).</p>"
       },
       {
         "nome": "Seletiva da Cozinha",
         "acao": null,
-        "texto": "Os kobolds cozinheiros são uma aglomeração de criaturas que agem em conjunto. Em termos de regras, podem entrar no espaço ocupado por um personagem. No fim de seu turno, os kobolds cozinheiros causam 2d4 pontos de dano de corte a qualquer personagem em seu espaço, automaticamente. Os kobolds cozinheiros são imunes a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofrem apenas metade do dano de ataques com armas. Porém, sofrem 50% a mais de dano por efeitos de área."
+        "texto": "Os kobolds cozinheiros são uma aglomeração de criaturas que agem em conjunto. Em termos de regras, podem entrar no espaço ocupado por um personagem. No fim de seu turno, os kobolds cozinheiros causam 2d4 pontos de dano de corte a qualquer personagem em seu espaço, automaticamente. Os kobolds cozinheiros são imunes a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofrem apenas metade do dano de ataques com armas. Porém, sofrem 50% a mais de dano por efeitos de área.",
+        "html": "<p>Os kobolds cozinheiros são uma aglomeração de criaturas que agem em conjunto. Em termos de regras, podem entrar no espaço ocupado por um personagem. No fim de seu turno, os kobolds cozinheiros causam 2d4 pontos de dano de corte a qualquer personagem em seu espaço, automaticamente. Os kobolds cozinheiros são imunes a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofrem apenas metade do dano de ataques com armas. Porém, sofrem 50% a mais de dano por efeitos de área.</p>"
       },
       {
         "nome": "Inscrições Abertas",
         "acao": null,
-        "texto": "Periodicamente, novos kobolds se juntam aos kobolds cozinheiros. No início de cada rodada, os kobolds cozinheiros ganham +10 PV (até um limite máximo de 50 PV). Os kobolds cozinheiros recebem +1 em rolagens de dano para cada 10 PV que possui."
+        "texto": "Periodicamente, novos kobolds se juntam aos kobolds cozinheiros. No início de cada rodada, os kobolds cozinheiros ganham +10 PV (até um limite máximo de 50 PV). Os kobolds cozinheiros recebem +1 em rolagens de dano para cada 10 PV que possui.",
+        "html": "<p>Periodicamente, novos kobolds se juntam aos kobolds cozinheiros. No início de cada rodada, os kobolds cozinheiros ganham +10 PV (até um limite máximo de 50 PV). Os kobolds cozinheiros recebem +1 em rolagens de dano para cada 10 PV que possui.</p>"
       }
     ],
     "atributos": {
@@ -535,7 +578,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 38,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "King Kong",
@@ -554,18 +598,14 @@
     "pvTexto": "1000",
     "pm": 50,
     "deslocamento": "18m (12q), escalada 12m",
-    "corpoACorpo": "",
+    "corpoACorpo": "2 pancadas +51 (6d6+20, x3)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Corpo-a-corpo",
-        "acao": null,
-        "texto": "2 pancadas +51 (6d6+20, x3)"
-      },
-      {
         "nome": "Rei da Selva",
         "acao": "Padrão, 5 PM",
-        "texto": "Kong bate no peito com as mãos e urra. Todas as criaturas Grandes ou menores que puderem vê-lo e ouvi-lo devem fazer um teste de Vontade (CD 35). Em caso de falha, ficam apavoradas."
+        "texto": "Kong bate no peito com as mãos e urra. Todas as criaturas Grandes ou menores que puderem vê-lo e ouvi-lo devem fazer um teste de Vontade (CD 35). Em caso de falha, ficam apavoradas.",
+        "html": "<p>Kong bate no peito com as mãos e urra. Todas as criaturas Grandes ou menores que puderem vê-lo e ouvi-lo devem fazer um teste de Vontade (CD 35). Em caso de falha, ficam apavoradas.</p>"
       }
     ],
     "atributos": {
@@ -576,12 +616,13 @@
       "sab": 14,
       "car": 12
     },
-    "pericias": "Acrobacia +33, Atletismo +51, Sobrevivência +33. Mutantes & Malfeitores NP 12 Habilidades: For 16, Vig 16, Agi 4, Des 4, Lut 8, Int -2, Pro 2, Pre 1. Vantagens: Ambiente Favorito (selva), Agarrar Aprimorado, Assustar, Ataque Dominó, . Perícias: Acrobacia +8 (4), Atletismo +25 (9), Especialidade (sobrevivência) +10 (12), Furtividade +8 (20), Intimidação +10 (1). Poderes: Crescimento 17 (Inato, Permanente), Sentidos (faro aguçado, audição acurada) 3, Velocidade 2. Ataque: Iniciativa +4, desarmado +8 corpo-a-corpo, dano 16, arremesso +8 à distância, dano pela arma. Defesa: Esquiva +8, Fortitude +16, Aparar +8, Resistência +16, Vontade +8. Total: Habilidades 34 + Vantagens 4 +",
+    "pericias": "Acrobacia +33, Atletismo +51, Sobrevivência +33",
     "equipamento": "",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #164",
     "paginaPdf": 46,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

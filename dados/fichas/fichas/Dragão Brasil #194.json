@@ -16,18 +16,20 @@
     "pvTexto": "40",
     "pm": 0,
     "deslocamento": "15m (10q)",
-    "corpoACorpo": "(bando) Duas mordidas +14 (1d6+10).",
+    "corpoACorpo": "Duas mordidas +14 (1d6+10)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Derrubar",
         "acao": "Livre",
-        "texto": "Se a alcateia acertar um ataque de mordida, pode fazer a manobra derrubar (teste +16)."
+        "texto": "Se a alcateia acertar um ataque de mordida, pode fazer a manobra derrubar (teste +16).",
+        "html": "<p>Se a alcateia acertar um ataque de mordida, pode fazer a manobra derrubar (teste +16).</p>"
       },
       {
         "nome": "Todos contra Um",
         "acao": null,
-        "texto": "A matilha recebe +5 nas rolagens de dano contra criaturas caídas."
+        "texto": "A matilha recebe +5 nas rolagens de dano contra criaturas caídas.",
+        "html": "<p>A matilha recebe +5 nas rolagens de dano contra criaturas caídas.</p>"
       }
     ],
     "atributos": {
@@ -44,7 +46,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #194",
     "paginaPdf": 39,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Prado Verdejante",
@@ -64,17 +67,24 @@
     "pm": 12,
     "deslocamento": "12m (8q)",
     "corpoACorpo": "",
-    "aDistancia": "Arco longo +5 (1d8+6, x3).",
+    "aDistancia": "Arco longo +5 (1d8+6, x3)",
     "habilidades": [
       {
         "nome": "Voz da Grande Loba",
         "acao": null,
-        "texto": "Prado Verdejante pode falar com animais (como o efeito da magia Voz Divina)."
+        "texto": "Prado Verdejante pode falar com animais (como o efeito da magia Voz Divina).",
+        "html": "<p>Prado Verdejante pode falar com animais (como o efeito da magia <em>Voz Divina</em>).</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Prado lança magias como um druida de Allihanna de 2º nível (CD 16). • Controlar Plantas (Padrão, 2 PM) Cria uma área quadrada de 9m de lado, até o final da cena, criaturas em seu interior ficam enredadas e imóveis (Reflexos anula). É possível se soltar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Cura Ferimentos (Padrão, 2 PM) Recupera 3d8+3 pontos de vida de uma criatura tocada. • Santuário (Padrão, 1 PM) Prado Verdejante toca uma criatura. Qualquer outra criatura que tente fazer uma ação hostil contra o alvo da magia, perde a ação e não pode tentar novamente até o fim da cena (Vontade anula). Se o alvo realizar ações hostis, a magia é dissipada."
+        "texto": "Prado lança magias como um druida de Allihanna de 2º nível (CD 16). • Controlar Plantas (Padrão, 2 PM) Cria uma área quadrada de 9m de lado, até o final da cena, criaturas em seu interior ficam enredadas e imóveis (Reflexos anula). É possível se soltar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Cura Ferimentos (Padrão, 2 PM) Recupera 3d8+3 pontos de vida de uma criatura tocada. • Santuário (Padrão, 1 PM) Prado Verdejante toca uma criatura. Qualquer outra criatura que tente fazer uma ação hostil contra o alvo da magia, perde a ação e não pode tentar novamente até o fim da cena (Vontade anula). Se o alvo realizar ações hostis, a magia é dissipada.",
+        "html": "<p>Prado lança magias como um druida de Allihanna de 2º nível (CD 16).</p><ul><li><em>Controlar Plantas (Padrão, 2 PM)</em> Cria uma área quadrada de 9m de lado, até o final da cena, criaturas em seu interior ficam enredadas e imóveis (Reflexos anula). É possível se soltar com uma ação padrão e um teste de Acrobacia ou Atletismo.</li><li><em>Cura Ferimentos (Padrão, 2 PM)</em> Recupera 3d8+3 pontos de vida de uma criatura tocada.</li><li><em>Santuário (Padrão, 1 PM)</em> Prado Verdejante toca uma criatura. Qualquer outra criatura que tente fazer uma ação hostil contra o alvo da magia, perde a ação e não pode tentar novamente até o fim da cena (Vontade anula). Se o alvo realizar ações hostis, a magia é dissipada.</li></ul>",
+        "itens": [
+          "Controlar Plantas (Padrão, 2 PM) Cria uma área quadrada de 9m de lado, até o final da cena, criaturas em seu interior ficam enredadas e imóveis (Reflexos anula). É possível se soltar com uma ação padrão e um teste de Acrobacia ou Atletismo.",
+          "Cura Ferimentos (Padrão, 2 PM) Recupera 3d8+3 pontos de vida de uma criatura tocada.",
+          "Santuário (Padrão, 1 PM) Prado Verdejante toca uma criatura. Qualquer outra criatura que tente fazer uma ação hostil contra o alvo da magia, perde a ação e não pode tentar novamente até o fim da cena (Vontade anula). Se o alvo realizar ações hostis, a magia é dissipada."
+        ]
       }
     ],
     "atributos": {
@@ -91,6 +101,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #194",
     "paginaPdf": 39,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   }
 ]

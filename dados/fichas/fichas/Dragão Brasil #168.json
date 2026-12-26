@@ -6,7 +6,7 @@
     "pagina": 47,
     "iniciativa": 11,
     "percepcao": 8,
-    "sentidos": "visão no escuro.",
+    "sentidos": "visão no escuro",
     "defesa": 26,
     "fort": 19,
     "ref": 17,
@@ -16,33 +16,32 @@
     "pvTexto": "225",
     "pm": 15,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "",
+    "corpoACorpo": "garra +20 (2d10+14, 18/ x4)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "CORPO-A-CORPO",
-        "acao": null,
-        "texto": "garra +20 (2d10+14, 18/ x4)"
-      },
-      {
-        "nome": "RETALIAR",
+        "nome": "Retaliar",
         "acao": "Reação, 1 PM",
-        "texto": "Quando é alvo de um ataque corpo-a-corpo, Dimitrescu pode reta liar com um ataque de sua garra."
+        "texto": "Quando é alvo de um ataque corpo-a-corpo, Dimitrescu pode retaliar com um ataque de sua garra.",
+        "html": "<p>Quando é alvo de um ataque corpo-a-corpo, Dimitrescu pode retaliar com um ataque de sua garra.</p>"
       },
       {
-        "nome": "DRENAR SANGUE",
+        "nome": "Drenar Sangue",
         "acao": "Padrão",
-        "texto": "Dimitrescu drena sangue de uma criatura viva que esteja agarran do. Isso exige um acerto num ataque desarmado (bônus de +20) e causa 4d6 pontos de dano. Para cada ponto de dano causado, a vampira gigante recupera 1 PV."
+        "texto": "Dimitrescu drena sangue de uma criatura viva que esteja agarrando. Isso exige um acerto num ataque desarmado (bônus de +20) e causa 4d6 pontos de dano. Para cada ponto de dano causado, a vampira gigante recupera 1 PV.",
+        "html": "<p>Dimitrescu drena sangue de uma criatura viva que esteja agarrando. Isso exige um acerto num ataque desarmado (bônus de +20) e causa 4d6 pontos de dano. Para cada ponto de dano causado, a vampira gigante recupera 1 PV.</p>"
       },
       {
-        "nome": "NUVEM DE MOSCAS",
+        "nome": "Nuvem de Moscas",
         "acao": "Padrão, 1 PM",
-        "texto": "Dimi trescu lança numa nuvem de moscas carnívoras com seis metros de raio e de altura. Toda a visão é obscurecida dentro da nuvem; criaturas a até 1,5m têm camuflagem e criaturas a partir de 3m têm camuflagem total. Um vento forte ou 20 pontos de dano por fogo dissipam a nuvem de moscas. Criaturas vivas que comecem seus turnos dentro da nuvem 4d4 pontos de dano perfurante enquanto são devoradas vivas pelas moscas."
+        "texto": "Dimitrescu lança numa nuvem de moscas carnívoras com seis metros de raio e de altura. Toda a visão é obscurecida dentro da nuvem; criaturas a até 1,5m têm camuflagem e criaturas a partir de 3m têm camuflagem total. Um vento forte ou 20 pontos de dano por fogo dissipam a nuvem de moscas. Criaturas vivas que comecem seus turnos dentro da nuvem 4d4 pontos de dano perfurante enquanto são devoradas vivas pelas moscas.",
+        "html": "<p>Dimitrescu lança numa nuvem de moscas carnívoras com seis metros de raio e de altura. Toda a visão é obscurecida dentro da nuvem; criaturas a até 1,5m têm camuflagem e criaturas a partir de 3m têm camuflagem total. Um vento forte ou 20 pontos de dano por fogo dissipam a nuvem de moscas. Criaturas vivas que comecem seus turnos dentro da nuvem 4d4 pontos de dano perfurante enquanto são devoradas vivas pelas moscas.</p>"
       },
       {
-        "nome": "DRAGÃO VAMPÍRICO",
+        "nome": "Dragão Vampírico",
         "acao": "Passivo",
-        "texto": "Quando Dimitrescu é reduzida a 0 pontos de vida, ela se transforma em uma grotesca caricatura de dragão. Use as estatísticas do dra gão jovem (T20 página 296), mas substitua seu poder de sopro com a nuvem de moscas. Remova também a imunidade a fogo e a vulnerabilidade a frio. Caso seja derrotada na forma de dragão, Dimitrescu morre."
+        "texto": "Quando Dimitrescu é reduzida a 0 pontos de vida, ela se transforma em uma grotesca caricatura de dragão. Use as estatísticas do dragão jovem (T20 página 296), mas substitua seu poder de sopro com a nuvem de moscas. Remova também a imunidade a fogo e a vulnerabilidade a frio. Caso seja derrotada na forma de dragão, Dimitrescu morre.",
+        "html": "<p>Quando Dimitrescu é reduzida a 0 pontos de vida, ela se transforma em uma grotesca caricatura de dragão. Use as estatísticas do dragão jovem (T20 página 296), mas substitua seu poder de sopro com a nuvem de moscas. Remova também a imunidade a fogo e a vulnerabilidade a frio. Caso seja derrotada na forma de dragão, Dimitrescu morre.</p>"
       }
     ],
     "atributos": {
@@ -59,6 +58,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #168",
     "paginaPdf": 47,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

@@ -1,6 +1,6 @@
 [
   {
-    "nome": "Cogumelo Andante -",
+    "nome": "Cogumelo Andante",
     "nd": "1/2",
     "tipo": "Monstro Pequeno",
     "pagina": 20,
@@ -33,10 +33,11 @@
     "avisos": [],
     "fonte": "Dragão Brasil #199",
     "paginaPdf": 20,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
-    "nome": "Escorpião Enorme -",
+    "nome": "Escorpião Enorme",
     "nd": "1",
     "tipo": "Monstro minúsculo",
     "pagina": 20,
@@ -52,23 +53,26 @@
     "pvTexto": "25",
     "pm": 0,
     "deslocamento": "12m (8q), escalar 12m (8q)",
-    "corpoACorpo": "Duas pinças +11 (1d6+3 corte, 19/x3) e ferrão +11 (1d4 perfurante, mais veneno).",
+    "corpoACorpo": "Duas pinças +11 (1d6+3 corte, 19/x3) e ferrão +11 (1d4 perfurante, mais veneno)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Pinça +12."
+        "texto": "Pinça +12.",
+        "html": "<p>Pinça +12.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 16 reduz a duração para 1 rodada)."
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 16 reduz a duração para 1 rodada).",
+        "html": "<p>Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 16 reduz a duração para 1 rodada).</p>"
       },
       {
         "nome": "Facilmente Provocado",
         "acao": null,
-        "texto": "Enquanto o escorpião estiver agarrando um alvo, uma criatura pode gastar uma ação padrão para tentar pegá-lo pelo rabo. Para isso, deve fazer um teste da manobra agarrar (com uma penalidade de –2). Se vencer, o escorpião ficará indefeso e não poderá atacar com o ferrão até se soltar."
+        "texto": "Enquanto o escorpião estiver agarrando um alvo, uma criatura pode gastar uma ação padrão para tentar pegá-lo pelo rabo. Para isso, deve fazer um teste da manobra agarrar (com uma penalidade de –2). Se vencer, o escorpião ficará indefeso e não poderá atacar com o ferrão até se soltar.",
+        "html": "<p>Enquanto o escorpião estiver agarrando um alvo, uma criatura pode gastar uma ação padrão para tentar pegá-lo pelo rabo. Para isso, deve fazer um teste da manobra agarrar (com uma penalidade de –2). Se vencer, o escorpião ficará indefeso e não poderá atacar com o ferrão até se soltar.</p>"
       }
     ],
     "atributos": {
@@ -85,10 +89,11 @@
     "avisos": [],
     "fonte": "Dragão Brasil #199",
     "paginaPdf": 20,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
-    "nome": "Slime –",
+    "nome": "Slime",
     "nd": "1",
     "tipo": "Monstro Pequeno",
     "pagina": 20,
@@ -104,18 +109,20 @@
     "pvTexto": "10",
     "pm": 0,
     "deslocamento": "9m (6q), escalar 9m (6q)",
-    "corpoACorpo": "Pancada +11 (2d4+1 mais 2d4+1 ácido).",
+    "corpoACorpo": "Pancada +11 (2d4+1 mais 2d4+1 ácido)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Pancada +13"
+        "texto": "Pancada +13",
+        "html": "<p>Pancada +13</p>"
       },
       {
         "nome": "Sufocar",
         "acao": "Livre",
-        "texto": "No início de cada um de seus turnos, o slime causa 2d4+1 pontos de dano de impacto na criatura que estiver agarrando. Enquanto estiver agarrada desta forma, a criatura não poderá falar nem respirar (veja “Sufocamento”, em Tormenta20, p. 319)"
+        "texto": "No início de cada um de seus turnos, o slime causa 2d4+1 pontos de dano de impacto na criatura que estiver agarrando. Enquanto estiver agarrada desta forma, a criatura não poderá falar nem respirar (veja “Sufocamento”, em Tormenta20, p. 319)",
+        "html": "<p>No início de cada um de seus turnos, o slime causa 2d4+1 pontos de dano de impacto na criatura que estiver agarrando. Enquanto estiver agarrada desta forma, a criatura não poderá falar nem respirar (veja “Sufocamento”, em <em>Tormenta20</em>, p. 319)</p>"
       }
     ],
     "atributos": {
@@ -132,7 +139,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #199",
     "paginaPdf": 20,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Morcego Atroz",
@@ -157,7 +165,8 @@
       {
         "nome": "Enlouquecido",
         "acao": null,
-        "texto": "O morcego atroz recebe +5 em testes de perícia e em rolagens de dano enquanto estiver agarrado."
+        "texto": "O morcego atroz recebe +5 em testes de perícia e em rolagens de dano enquanto estiver agarrado.",
+        "html": "<p>O morcego atroz recebe +5 em testes de perícia e em rolagens de dano enquanto estiver agarrado.</p>"
       }
     ],
     "atributos": {
@@ -174,10 +183,11 @@
     "avisos": [],
     "fonte": "Dragão Brasil #199",
     "paginaPdf": 22,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
-    "nome": "Mandrágora -",
+    "nome": "Mandrágora",
     "nd": "1/4",
     "tipo": "Monstro Pequeno",
     "pagina": 22,
@@ -193,13 +203,14 @@
     "pvTexto": "4",
     "pm": 0,
     "deslocamento": "0m (0q)",
-    "corpoACorpo": "Pancada +9 (1d6+6).",
+    "corpoACorpo": "Pancada +9 (1d6+6)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Grito Desnorteante",
         "acao": null,
-        "texto": "Criaturas em alcance curto ficam confusas (Fort CD 12 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. Criaturas com Sentidos Aguçados sofrem uma penalidade de –2 nesse teste."
+        "texto": "Criaturas em alcance curto ficam confusas (Fort CD 12 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. Criaturas com Sentidos Aguçados sofrem uma penalidade de –2 nesse teste.",
+        "html": "<p>Criaturas em alcance curto ficam confusas (Fort CD 12 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. Criaturas com Sentidos Aguçados sofrem uma penalidade de –2 nesse teste.</p>"
       }
     ],
     "atributos": {
@@ -216,10 +227,11 @@
     "avisos": [],
     "fonte": "Dragão Brasil #199",
     "paginaPdf": 22,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
-    "nome": "Armadura Animada –",
+    "nome": "Armadura Animada",
     "nd": "8",
     "tipo": "Monstro Médio",
     "pagina": 23,
@@ -235,18 +247,20 @@
     "pvTexto": "320",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "2 Espada longa +20 (3d8+26, 19).",
+    "corpoACorpo": "2 Espada longa +20 (3d8+26, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Quebrar Superior",
         "acao": "Livre",
-        "texto": "Quando a armadura animada acerta um ataque, pode usar a manobra quebrar contra uma arma visível da vítima (teste +24). Ela ignora 10 pontos da RD de objetos."
+        "texto": "Quando a armadura animada acerta um ataque, pode usar a manobra quebrar contra uma arma visível da vítima (teste +24). Ela ignora 10 pontos da RD de objetos.",
+        "html": "<p>Quando a armadura animada acerta um ataque, pode usar a manobra quebrar contra uma arma visível da vítima (teste +24). Ela ignora 10 pontos da RD de objetos.</p>"
       },
       {
         "nome": "Separar",
         "acao": null,
-        "texto": "Uma armadura animada possui 5 partes com vida própria que formam uma grande colônia – porém é possível separá-las com a manobra desarmar. Uma parte separada causa uma penalidade de –1 cumulativo para a armadura animada. Cada parte da armadura possui RD 10, Defesa 22 e 28 PV, e pode ser destruída como um objeto inanimado. Se todas as partes da armadura animada forem separadas e destruídas, ela morre."
+        "texto": "Uma armadura animada possui 5 partes com vida própria que formam uma grande colônia – porém é possível separá-las com a manobra desarmar. Uma parte separada causa uma penalidade de –1 cumulativo para a armadura animada. Cada parte da armadura possui RD 10, Defesa 22 e 28 PV, e pode ser destruída como um objeto inanimado. Se todas as partes da armadura animada forem separadas e destruídas, ela morre.",
+        "html": "<p>Uma armadura animada possui 5 partes com vida própria que formam uma grande colônia – porém é possível separá-las com a manobra desarmar. Uma parte separada causa uma penalidade de –1 cumulativo para a armadura animada. Cada parte da armadura possui RD 10, Defesa 22 e 28 PV, e pode ser destruída como um objeto inanimado. Se todas as partes da armadura animada forem separadas e destruídas, ela morre.</p>"
       }
     ],
     "atributos": {
@@ -263,7 +277,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #199",
     "paginaPdf": 23,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Recruta do Clã do Lótus",
@@ -282,18 +297,20 @@
     "pvTexto": "6",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Clava +7 (1d6+1).",
-    "aDistancia": "Pistola +9 (2d6, 19/x3).",
+    "corpoACorpo": "Clava +7 (1d6+1)",
+    "aDistancia": "Pistola +9 (2d6, 19/x3)",
     "habilidades": [
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+1d6."
+        "texto": "+1d6.",
+        "html": "<p>+1d6.</p>"
       },
       {
         "nome": "Saque Rápido",
         "acao": null,
-        "texto": "O recruta pode sacar ou guardar itens como uma ação livre e recarregar sua pistola como uma ação de movimento."
+        "texto": "O recruta pode sacar ou guardar itens como uma ação livre e recarregar sua pistola como uma ação de movimento.",
+        "html": "<p>O recruta pode sacar ou guardar itens como uma ação livre e recarregar sua pistola como uma ação de movimento.</p>"
       }
     ],
     "atributos": {
@@ -310,7 +327,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #199",
     "paginaPdf": 39,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Gabora, Ninja-Pesadelo",
@@ -329,18 +347,26 @@
     "pvTexto": "74",
     "pm": 20,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Espada curta x2 +12 (1d6+4, 19).",
-    "aDistancia": "Besta leve +12 (1d8+8, 19).",
+    "corpoACorpo": "Espada curta x2 +12 (1d6+4, 19)",
+    "aDistancia": "Besta leve +12 (1d8+8, 19)",
     "habilidades": [
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+2d6."
+        "texto": "+2d6.",
+        "html": "<p>+2d6.</p>"
       },
       {
         "nome": "Truques Ninja",
         "acao": null,
-        "texto": "Gabora pode lançar as seguintes magias simuladas como um conjurador arcano de 5º nível (CD 19). • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Explosão de Chamas (Padrão, 4 PM) Gabora causa 5d6+6 pontos de dano de fogo a criaturas em um cone de 6m (Ref reduz à metade). • Imagem Espelhada (Padrão, 3 PM) Gabora cria 3 cópias ilusórias de si mesma que fornecem +6 na Defesa. Cada vez que um ataque contra ela erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada. • Teia (Padrão, 4 PM) Gabora cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo."
+        "texto": "Gabora pode lançar as seguintes magias simuladas como um conjurador arcano de 5º nível (CD 19). • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Explosão de Chamas (Padrão, 4 PM) Gabora causa 5d6+6 pontos de dano de fogo a criaturas em um cone de 6m (Ref reduz à metade). • Imagem Espelhada (Padrão, 3 PM) Gabora cria 3 cópias ilusórias de si mesma que fornecem +6 na Defesa. Cada vez que um ataque contra ela erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada. • Teia (Padrão, 4 PM) Gabora cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.",
+        "html": "<p>Gabora pode lançar as seguintes magias simuladas como um conjurador arcano de 5º nível (CD 19).</p><ul><li><em>Amedrontar (Padrão, 3 PM)</em> Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas).</li><li><em>Explosão de Chamas (Padrão, 4 PM)</em> Gabora causa 5d6+6 pontos de dano de fogo a criaturas em um cone de 6m (Ref reduz à metade).</li><li><em>Imagem Espelhada (Padrão, 3 PM)</em> Gabora cria 3 cópias ilusórias de si mesma que fornecem +6 na Defesa. Cada vez que um ataque contra ela erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada.</li><li><em>Teia</em> (<em>Padrão, 4 PM)</em> Gabora cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.</li></ul>",
+        "itens": [
+          "Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas).",
+          "Explosão de Chamas (Padrão, 4 PM) Gabora causa 5d6+6 pontos de dano de fogo a criaturas em um cone de 6m (Ref reduz à metade).",
+          "Imagem Espelhada (Padrão, 3 PM) Gabora cria 3 cópias ilusórias de si mesma que fornecem +6 na Defesa. Cada vez que um ataque contra ela erra, uma das imagens desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada.",
+          "Teia (Padrão, 4 PM) Gabora cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo."
+        ]
       }
     ],
     "atributos": {
@@ -357,7 +383,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #199",
     "paginaPdf": 39,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Kazan Shaku, Samurai do Vulcão",
@@ -376,18 +403,20 @@
     "pvTexto": "140",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Nodachi +16 (2d6+10, 19, mais 1d6 fogo).",
+    "corpoACorpo": "Nodachi +16 (2d6+10, 19, mais 1d6 fogo)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura de Calor",
         "acao": null,
-        "texto": "Criaturas que comecem seu turno adjacentes à Shaku ficam em chamas. Shaku pode desativar essa habilidade com uma ação livre."
+        "texto": "Criaturas que comecem seu turno adjacentes à Shaku ficam em chamas. Shaku pode desativar essa habilidade com uma ação livre.",
+        "html": "<p>Criaturas que comecem seu turno adjacentes à Shaku ficam em chamas. Shaku pode desativar essa habilidade com uma ação livre.</p>"
       },
       {
         "nome": "Olhar Apavorante",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, Shaku encara um inimigo em alcance curto, que fica apavorado por 1 rodada e então abalado (Von CD 18 reduz para abalado por 1 rodada e o alvo fica imune a esta habilidade até o fim da cena)."
+        "texto": "Uma vez por rodada, Shaku encara um inimigo em alcance curto, que fica apavorado por 1 rodada e então abalado (Von CD 18 reduz para abalado por 1 rodada e o alvo fica imune a esta habilidade até o fim da cena).",
+        "html": "<p>Uma vez por rodada, Shaku encara um inimigo em alcance curto, que fica apavorado por 1 rodada e então abalado (Von CD 18 reduz para abalado por 1 rodada e o alvo fica imune a esta habilidade até o fim da cena).</p>"
       }
     ],
     "atributos": {
@@ -404,6 +433,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #199",
     "paginaPdf": 39,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

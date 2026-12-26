@@ -22,17 +22,20 @@
       {
         "nome": "Enxame",
         "acao": null,
-        "texto": "O terror de ônix é uma aglomeração de criaturas que agem em conjunto. Em termos de regras, pode entrar no espaço ocupado por um personagem e passar por lugares apertados sem a necessidade de testes. No fim de seu turno, o enxame faz com que cada criatura em seu espaço perca 1d4+1 PM automaticamente. Uma criatura que perca pontos de mana desta forma contrai a doença Peste Ônix (Fortitude CD 22 evita). Um enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofrendo apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área."
+        "texto": "O terror de ônix é uma aglomeração de criaturas que agem em conjunto. Em termos de regras, pode entrar no espaço ocupado por um personagem e passar por lugares apertados sem a necessidade de testes. No fim de seu turno, o enxame faz com que cada criatura em seu espaço perca 1d4+1 PM automaticamente. Uma criatura que perca pontos de mana desta forma contrai a doença Peste Ônix (Fortitude CD 22 evita). Um enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofrendo apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área.",
+        "html": "<p>O terror de ônix é uma aglomeração de criaturas que agem em conjunto. Em termos de regras, pode entrar no espaço ocupado por um personagem e passar por lugares apertados sem a necessidade de testes. No fim de seu turno, o enxame faz com que cada criatura em seu espaço perca 1d4+1 PM automaticamente. Uma criatura que perca pontos de mana desta forma contrai a doença Peste Ônix (Fortitude CD 22 evita). Um enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofrendo apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área.</p>"
       },
       {
         "nome": "Fome de Mana",
         "acao": null,
-        "texto": "O terror de ônix recupera 1 PV para cada ponto de mana que ele fizer uma criatura perder."
+        "texto": "O terror de ônix recupera 1 PV para cada ponto de mana que ele fizer uma criatura perder.",
+        "html": "<p>O terror de ônix recupera 1 PV para cada ponto de mana que ele fizer uma criatura perder.</p>"
       },
       {
         "nome": "Peste Ônix",
         "acao": null,
-        "texto": "Uma criatura contaminada por esta doença fica alquebrada e deve fazer um teste de Fortitude (CD 22) por dia. Se falhar, sofre uma penalidade em PM cumulativa de –1; esta penalidade aumenta em 1 para cada 5 pontos pelos quais o resultado do teste for inferior à CD. Se passar em dois testes seguidos, está curada e a penalidade em PM se transforma em pontos de mana gastos (que podem ser recuperados normalmente). Uma criatura que tenha seus pontos de mana reduzidos a zero por esta doença morre. A menos que seu corpo seja destruído, um novo terror de ônix surge de seu interior nas próximas 2d12 horas."
+        "texto": "Uma criatura contaminada por esta doença fica alquebrada e deve fazer um teste de Fortitude (CD 22) por dia. Se falhar, sofre uma penalidade em PM cumulativa de –1; esta penalidade aumenta em 1 para cada 5 pontos pelos quais o resultado do teste for inferior à CD. Se passar em dois testes seguidos, está curada e a penalidade em PM se transforma em pontos de mana gastos (que podem ser recuperados normalmente). Uma criatura que tenha seus pontos de mana reduzidos a zero por esta doença morre. A menos que seu corpo seja destruído, um novo terror de ônix surge de seu interior nas próximas 2d12 horas.",
+        "html": "<p>Uma criatura contaminada por esta doença fica alquebrada e deve fazer um teste de Fortitude (CD 22) por dia. Se falhar, sofre uma penalidade em PM cumulativa de –1; esta penalidade aumenta em 1 para cada 5 pontos pelos quais o resultado do teste for inferior à CD. Se passar em dois testes seguidos, está curada e a penalidade em PM se transforma em pontos de mana gastos (que podem ser recuperados normalmente). Uma criatura que tenha seus pontos de mana reduzidos a zero por esta doença morre. A menos que seu corpo seja destruído, um novo terror de ônix surge de seu interior nas próximas 2d12 horas.</p>"
       }
     ],
     "atributos": {
@@ -49,7 +52,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #171",
     "paginaPdf": 46,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Astérios de Tauron",
@@ -68,33 +72,38 @@
     "pvTexto": "40 62 62",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Machado de guerra +13 (1d12+5, x3) e chifres +13 (1d6+5).",
-    "aDistancia": "Rede +9 (enredar).",
+    "corpoACorpo": "Machado de guerra +13 (1d12+5, x3) e chifres +13 (1d6+5)",
+    "aDistancia": "Rede +9 (enredar)",
     "habilidades": [
       {
         "nome": "Algemar",
         "acao": "Completa",
-        "texto": "Asterios tenta algemar uma criatura adjacente. Para ser alvo dessa habilidade, a criatura deve ser Grande ou menor e estar enredada, agarrada ou imóvel. Asterios e a vítima devem fazer um teste de manobra. Se o escravagista vencer, algema a criatura, que fica sem poder usar ambas as mãos até se soltar das algemas (veja “algemas”, em Tormenta20, p. 150)."
+        "texto": "Asterios tenta algemar uma criatura adjacente. Para ser alvo dessa habilidade, a criatura deve ser Grande ou menor e estar enredada, agarrada ou imóvel. Asterios e a vítima devem fazer um teste de manobra. Se o escravagista vencer, algema a criatura, que fica sem poder usar ambas as mãos até se soltar das algemas (veja “algemas”, em Tormenta20, p. 150).",
+        "html": "<p>Asterios tenta algemar uma criatura adjacente. Para ser alvo dessa habilidade, a criatura deve ser Grande ou menor e estar enredada, agarrada ou imóvel. Asterios e a vítima devem fazer um teste de manobra. Se o escravagista vencer, algema a criatura, que fica sem poder usar ambas as mãos até se soltar das algemas (veja “algemas”, em <em>Tormenta20</em>, p. 150).</p>"
       },
       {
         "nome": "Enredar",
         "acao": null,
-        "texto": "Se acertar a rede em uma criatura Grande ou menor, ela fica enredada (veja “rede”, em Tormenta20, p. 146)."
+        "texto": "Se acertar a rede em uma criatura Grande ou menor, ela fica enredada (veja “rede”, em Tormenta20, p. 146).",
+        "html": "<p>Se acertar a rede em uma criatura Grande ou menor, ela fica enredada (veja “rede”, em <em>Tormenta20</em>, p. 146).</p>"
       },
       {
         "nome": "Medo de Altura",
         "acao": null,
-        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um burado ou penhasco), o escravagista fica abalado."
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um burado ou penhasco), o escravagista fica abalado.",
+        "html": "<p>Se estiver adjacente a uma queda de 3m ou mais de altura (como um burado ou penhasco), o escravagista fica abalado.</p>"
       },
       {
         "nome": "Poção de Alterar Tamanho",
         "acao": "Padrão",
-        "texto": "Astérios bebe uma poção da magia Alterar Tamanho, tornando-se uma criatura de tamanho Grande e recebendo um bônus de +4 em Força, até o final da cena."
+        "texto": "Astérios bebe uma poção da magia Alterar Tamanho, tornando-se uma criatura de tamanho Grande e recebendo um bônus de +4 em Força, até o final da cena.",
+        "html": "<p>Astérios bebe uma poção da magia Alterar Tamanho, tornando-se uma criatura de tamanho Grande e recebendo um bônus de +4 em Força, até o final da cena.</p>"
       },
       {
         "nome": "Valentão",
         "acao": null,
-        "texto": "Astérios recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, enredados, flanqueados ou indefesos."
+        "texto": "Astérios recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, enredados, flanqueados ou indefesos.",
+        "html": "<p>Astérios recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, enredados, flanqueados ou indefesos.</p>"
       }
     ],
     "atributos": {
@@ -111,6 +120,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #171",
     "paginaPdf": 65,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

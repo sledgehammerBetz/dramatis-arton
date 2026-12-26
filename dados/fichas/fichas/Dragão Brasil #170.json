@@ -6,7 +6,7 @@
     "pagina": 23,
     "iniciativa": 1,
     "percepcao": 4,
-    "sentidos": "visão no escuro (incluindo a magia Escuridão).",
+    "sentidos": "visão no escuro (incluindo a magia Escuridão)",
     "defesa": 15,
     "fort": 3,
     "ref": 1,
@@ -16,23 +16,26 @@
     "pvTexto": "15",
     "pm": 10,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Adaga +4 (1d6+2).",
+    "corpoACorpo": "Adaga +4 (1d6+2)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Abençoar Arma",
         "acao": "Movimento, 3 PM",
-        "texto": "Até o final da cena, a adaga do servo da noite emite luz púrpura (como uma tocha) e ele pode usar seu modificador de Sabedoria em testes de ataque e rolagens de dano com ela (em vez do modificador padrão, já aplicado). Além disso, o dano da arma aumenta em um passo e ela é considerada mágica para propósitos de resistência a dano."
+        "texto": "Até o final da cena, a adaga do servo da noite emite luz púrpura (como uma tocha) e ele pode usar seu modificador de Sabedoria em testes de ataque e rolagens de dano com ela (em vez do modificador padrão, já aplicado). Além disso, o dano da arma aumenta em um passo e ela é considerada mágica para propósitos de resistência a dano.",
+        "html": "<p>Até o final da cena, a adaga do servo da noite emite luz púrpura (como uma tocha) e ele pode usar seu modificador de Sabedoria em testes de ataque e rolagens de dano com ela (em vez do modificador padrão, já aplicado). Além disso, o dano da arma aumenta em um passo e ela é considerada mágica para propósitos de resistência a dano.</p>"
       },
       {
         "nome": "Carícia Sombria",
         "acao": "Padrão, 1PM",
-        "texto": "O servo da noite cobre sua mão com energia negativa e toca uma criatura em alcance corpo a corpo. A criatura sofre 2d6 pontos de dano de trevas (Fortitude CD 14 reduz à metade) e ele recupera PV iguais à metade do dano causado."
+        "texto": "O servo da noite cobre sua mão com energia negativa e toca uma criatura em alcance corpo a corpo. A criatura sofre 2d6 pontos de dano de trevas (Fortitude CD 14 reduz à metade) e ele recupera PV iguais à metade do dano causado.",
+        "html": "<p>O servo da noite cobre sua mão com energia negativa e toca uma criatura em alcance corpo a corpo. A criatura sofre 2d6 pontos de dano de trevas (Fortitude CD 14 reduz à metade) e ele recupera PV iguais à metade do dano causado.</p>"
       },
       {
         "nome": "Manto da Penumbra",
         "acao": null,
-        "texto": "O servo da noite pode lançar a magia Escuridão. 42 42"
+        "texto": "O servo da noite pode lançar a magia Escuridão.",
+        "html": "<p>O servo da noite pode lançar a magia <em>Escuridão</em>.</p>"
       }
     ],
     "atributos": {
@@ -49,7 +52,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #170",
     "paginaPdf": 23,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Esqueleto (Mestre do Universo)",
@@ -68,38 +72,37 @@
     "pvTexto": "200",
     "pm": 120,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "",
+    "corpoACorpo": "cajado da destruição +25 (1d6+9 contundente)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Corpo-a-corpo",
-        "acao": null,
-        "texto": "cajado da destruição +25 (1d6+9 contundente)."
-      },
-      {
         "nome": "Raio Arcano",
         "acao": "padrão",
-        "texto": "Esqueleto pode usar seu caja do da destruição para disparar um raio arcano contra um oponente no alcance médio. A vítima sofre 6d8+10 pontos de dano de essência (Reflexos metade CD 32). Esqueleto pode gastar 2 PM para disparar dois raios, mirando em dois alvos diferentes."
+        "texto": "Esqueleto pode usar seu cajado da destruição para disparar um raio arcano contra um oponente no alcance médio. A vítima sofre 6d8+10 pontos de dano de essência (Reflexos metade CD 32). Esqueleto pode gastar 2 PM para disparar dois raios, mirando em dois alvos diferentes.",
+        "html": "<p>Esqueleto pode usar seu <em>cajado da destruição</em> para disparar um raio arcano contra um oponente no alcance médio. A vítima sofre 6d8+10 pontos de dano de essência (Reflexos metade CD 32). Esqueleto pode gastar 2 PM para disparar dois raios, mirando em dois alvos diferentes.</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "livre, 4 PM",
-        "texto": "Quando lança uma magia com execução de ação completa ou menor, Es queleto muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada."
+        "texto": "Quando lança uma magia com execução de ação completa ou menor, Esqueleto muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada.",
+        "html": "<p>Quando lança uma magia com execução de ação completa ou menor, Esqueleto muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada.</p>"
       },
       {
         "nome": "Contramágica",
         "acao": "reação, 3 PM",
-        "texto": "Esqueleto pode fa zer uma contramágica (Tormenta20, página 164) con C H E F E D E F A S E jurando dissipar magia como uma reação. Ele recebe um bônus de +10 em testes de Misticismo para anular magias, para um total de +30. Essa reação só pode ser usada uma vez por rodada."
+        "texto": "Esqueleto pode fazer uma contramágica (Tormenta20, página 164) conjurando dissipar magia como uma reação. Ele recebe um bônus de +10 em testes de Misticismo para anular magias, para um total de +30. Essa reação só pode ser usada uma vez por rodada.",
+        "html": "<p>Esqueleto pode fazer uma contramágica (Tormenta20, página 164) conjurando <em>dissipar magia</em> como uma reação. Ele recebe um bônus de +10 em testes de Misticismo para anular magias, para um total de +30. Essa reação só pode ser usada uma vez por rodada.</p>"
       },
       {
         "nome": "Conjuração",
         "acao": null,
-        "texto": "Esqueleto lança magias arcanas usando Carisma como atributo de conjuração."
+        "texto": "Esqueleto lança magias arcanas usando Carisma como atributo de conjuração.",
+        "html": "<p>Esqueleto lança magias arcanas usando Carisma como atributo de conjuração.</p>"
       },
       {
         "nome": "Magias Conhecidas",
         "acao": null,
-        "texto": "1– armadura arcana, concentração de combate, enfeitiçar, hipnotismo, leque cromático; 2 – amarras etéreas, dissipar magia, relâmpago, salto dimensional; 3 – telecinesia, teletransporte, vidência; 4 – desintegrar, sonho; 5 – deflagração de mana."
+        "texto": "1º — Armadura arcana, Concentração de combate, Enfeitiçar, Hipnotismo, Leque cromático; 2º — Amarras etéreas, Dissipar magia, Relâmpago, Salto dimensional; 3º — Telecinesia, Teletransporte, Vidência; 4º — Desintegrar, Sonho; 5º — Deflagração de mana."
       }
     ],
     "atributos": {
@@ -116,6 +119,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #170",
     "paginaPdf": 45,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

@@ -16,18 +16,28 @@
     "pvTexto": "49",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Duas pancadas +10 (1d6+10).",
+    "corpoACorpo": "Duas pancadas +10 (1d6+10)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Forma Elemental",
         "acao": "Livre",
-        "texto": "No início de seu turno, o motor elemental muda de uma das formas elementais abaixo para outra. O construto não pode mudar para uma forma já assumida, até ter mudado para todas as outras. • Forma da Água O motor recebe imunidade a frio e vulnerabilidade a fogo, seus ataques corpo a corpo causam +1d6 de frio e o halo elemental causa dano de frio. • Forma do Ar O motor recebe imunidade a eletricidade e vulnerabilidade a ácido, seus ataques corpo a corpo causam +1d6 de eletricidade e o halo elemental causa dano de eletricidade. • Forma do Fogo O motor recebe imunidade a fogo e vulnerabilidade a frio, seus ataques corpo a corpo causam +1d6 de fogo e o halo elemental causa dano de fogo. • Forma da Luz O motor recebe imunidade a luz e vulnerabilidade a trevas, seus ataques corpo a corpo causam +1d6 de luz e o halo elemental causa dano de luz. • Forma da Terra O motor recebe imunidade a ácido e vulnerabilidade a eletricidade, seus ataques corpo a corpo causam +1d6 de ácido e o halo elemental causa dano de ácido. • Forma das Trevas O motor recebe imunidade a trevas e vulnerabilidade a luz, seus ataques corpo a corpo causam +1d6 de trevas e o halo elemental causa dano de trevas."
+        "texto": "No início de seu turno, o motor elemental muda de uma das formas elementais abaixo para outra. O construto não pode mudar para uma forma já assumida, até ter mudado para todas as outras. • Forma da Água O motor recebe imunidade a frio e vulnerabilidade a fogo, seus ataques corpo a corpo causam +1d6 de frio e o halo elemental causa dano de frio. • Forma do Ar O motor recebe imunidade a eletricidade e vulnerabilidade a ácido, seus ataques corpo a corpo causam +1d6 de eletricidade e o halo elemental causa dano de eletricidade. • Forma do Fogo O motor recebe imunidade a fogo e vulnerabilidade a frio, seus ataques corpo a corpo causam +1d6 de fogo e o halo elemental causa dano de fogo. • Forma da Luz O motor recebe imunidade a luz e vulnerabilidade a trevas, seus ataques corpo a corpo causam +1d6 de luz e o halo elemental causa dano de luz. • Forma da Terra O motor recebe imunidade a ácido e vulnerabilidade a eletricidade, seus ataques corpo a corpo causam +1d6 de ácido e o halo elemental causa dano de ácido. • Forma das Trevas O motor recebe imunidade a trevas e vulnerabilidade a luz, seus ataques corpo a corpo causam +1d6 de trevas e o halo elemental causa dano de trevas.",
+        "html": "<p>No início de seu turno, o motor elemental muda de uma das formas elementais abaixo para outra. O construto não pode mudar para uma forma já assumida, até ter mudado para todas as outras.</p><ul><li><em>Forma da Água</em> O motor recebe imunidade a frio e vulnerabilidade a fogo, seus ataques corpo a corpo causam +1d6 de frio e o halo elemental causa dano de frio.</li><li><em>Forma do Ar</em> O motor recebe imunidade a eletricidade e vulnerabilidade a ácido, seus ataques corpo a corpo causam +1d6 de eletricidade e o halo elemental causa dano de eletricidade.</li><li><em>Forma do Fogo</em> O motor recebe imunidade a fogo e vulnerabilidade a frio, seus ataques corpo a corpo causam +1d6 de fogo e o halo elemental causa dano de fogo.</li><li><em>Forma da Luz</em> O motor recebe imunidade a luz e vulnerabilidade a trevas, seus ataques corpo a corpo causam +1d6 de luz e o halo elemental causa dano de luz.</li><li><em>Forma da Terra</em> O motor recebe imunidade a ácido e vulnerabilidade a eletricidade, seus ataques corpo a corpo causam +1d6 de ácido e o halo elemental causa dano de ácido.</li><li><em>Forma das Trevas</em> O motor recebe imunidade a trevas e vulnerabilidade a luz, seus ataques corpo a corpo causam +1d6 de trevas e o halo elemental causa dano de trevas.</li></ul>",
+        "itens": [
+          "Forma da Água O motor recebe imunidade a frio e vulnerabilidade a fogo, seus ataques corpo a corpo causam +1d6 de frio e o halo elemental causa dano de frio.",
+          "Forma do Ar O motor recebe imunidade a eletricidade e vulnerabilidade a ácido, seus ataques corpo a corpo causam +1d6 de eletricidade e o halo elemental causa dano de eletricidade.",
+          "Forma do Fogo O motor recebe imunidade a fogo e vulnerabilidade a frio, seus ataques corpo a corpo causam +1d6 de fogo e o halo elemental causa dano de fogo.",
+          "Forma da Luz O motor recebe imunidade a luz e vulnerabilidade a trevas, seus ataques corpo a corpo causam +1d6 de luz e o halo elemental causa dano de luz.",
+          "Forma da Terra O motor recebe imunidade a ácido e vulnerabilidade a eletricidade, seus ataques corpo a corpo causam +1d6 de ácido e o halo elemental causa dano de ácido.",
+          "Forma das Trevas O motor recebe imunidade a trevas e vulnerabilidade a luz, seus ataques corpo a corpo causam +1d6 de trevas e o halo elemental causa dano de trevas."
+        ]
       },
       {
         "nome": "Halo Elemental",
         "acao": null,
-        "texto": "Criaturas que comecem o turno em alcance curto do motor elemental sofrem 1d6 pontos de dano de acordo com a forma elemental (veja acima). Além disso, uma criatura que sofra dano sofre um efeito adicional conforme o tipo de dano. Ácido, vulnerável por 1 rodada; eletricidade, ofuscado por 1 rodada; fogo, fica em chamas; frio, lento por 1 rodada; luz, cego por 1 rodada; trevas, enjoado por 1 rodada (Ref CD 18 reduz o dano à metade e evita a condição)."
+        "texto": "Criaturas que comecem o turno em alcance curto do motor elemental sofrem 1d6 pontos de dano de acordo com a forma elemental (veja acima). Além disso, uma criatura que sofra dano sofre um efeito adicional conforme o tipo de dano. Ácido, vulnerável por 1 rodada; eletricidade, ofuscado por 1 rodada; fogo, fica em chamas; frio, lento por 1 rodada; luz, cego por 1 rodada; trevas, enjoado por 1 rodada (Ref CD 18 reduz o dano à metade e evita a condição).",
+        "html": "<p>Criaturas que comecem o turno em alcance curto do motor elemental sofrem 1d6 pontos de dano de acordo com a forma elemental (veja acima). Além disso, uma criatura que sofra dano sofre um efeito adicional conforme o tipo de dano. Ácido, vulnerável por 1 rodada; eletricidade, ofuscado por 1 rodada; fogo, fica em chamas; frio, lento por 1 rodada; luz, cego por 1 rodada; trevas, enjoado por 1 rodada (Ref CD 18 reduz o dano à metade e evita a condição).</p>"
       }
     ],
     "atributos": {
@@ -44,7 +54,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #204",
     "paginaPdf": 75,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Sun Wukong",
@@ -63,43 +74,58 @@
     "pvTexto": "2.500",
     "pm": 128,
     "deslocamento": "15m (10q), escalada 15m, voo 24m",
-    "corpoACorpo": "Bastão Mágico x2 +60 (12d12+80).",
+    "corpoACorpo": "Bastão Mágico x2 +60 (12d12+80)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Girar Bastão",
         "acao": "Padrão",
-        "texto": "Sun Wukong gira seu bastãocobrindo um raio de 90m ao seu redor. Criaturas na área sofrem 12d12+80 pontos de dano de impacto e ficam caídas (Ref CD 51 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Sun Wukong gira seu bastão cobrindo um raio de 90m ao seu redor. Criaturas na área sofrem 12d12+80 pontos de dano de impacto e ficam caídas (Ref CD 51 reduz à metade e evita a condição). Recarga (movimento)."
       },
       {
         "nome": "Golpe Avassalador",
         "acao": "Livre",
-        "texto": "Quando faz um acerto crítico com seu bastão, Sun Wukong arremessa a vítima 1d6 x 1,5m em uma direção à escolha dele (Fort CD 51 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada."
+        "texto": "Quando faz um acerto crítico com seu bastão, Sun Wukong arremessa a vítima 1d6 x 1,5m em uma direção à escolha dele (Fort CD 51 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada.",
+        "html": "<p>Quando faz um acerto crítico com seu bastão, Sun Wukong arremessa a vítima 1d6 x 1,5m em uma direção à escolha dele (Fort CD 51 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada.</p>"
       },
       {
         "nome": "Matreiro",
         "acao": null,
-        "texto": "Sun Wukong é imune a manobras de combate e não pode ser flanqueado, a menos que esteja desprevenido. Ele também está sob efeito permanente de Visão da Verdade."
+        "texto": "Sun Wukong é imune a manobras de combate e não pode ser flanqueado, a menos que esteja desprevenido. Ele também está sob efeito permanente de Visão da Verdade.",
+        "html": "<p>Sun Wukong é imune a manobras de combate e não pode ser flanqueado, a menos que esteja desprevenido. Ele também está sob efeito permanente de <em>Visão da Verdade</em>.</p>"
       },
       {
         "nome": "Salto Símio",
         "acao": "Movimento",
-        "texto": "Sun Wukong salta 60m para um espaço desocupado em qualquer direção."
+        "texto": "Sun Wukong salta 60m para um espaço desocupado em qualquer direção.",
+        "html": "<p>Sun Wukong salta 60m para um espaço desocupado em qualquer direção.</p>"
       },
       {
         "nome": "Setenta e Duas Formas",
         "acao": "Completa",
-        "texto": "Sun Wukong se transforma em outra criatura, como a magia Metamorfose (mas sem limitação de tamanho). e"
+        "texto": "Sun Wukong se transforma em outra criatura, como a magia Metamorfose (mas sem limitação de tamanho).",
+        "html": "<p>Sun Wukong se transforma em outra criatura, como a magia <em>Metamorfose</em> (mas sem limitação de tamanho).</p>",
+        "magica": true
       },
       {
         "nome": "Varrer",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando Sun Wukong faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+        "texto": "Uma vez por rodada, quando Sun Wukong faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando Sun Wukong faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um feiticeiro de 20º nível (CD 51, limite de PM 20). Além das magias listadas, ele pode lançar qualquer magia de transmutação ou ilusão. • Bola de Fogo (Padrão, 11 PM) Sun Wukong causa 15d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 11 PM) Quando sofre dano, Sun Wukong recebe redução de dano 70 contra esse dano. • Imagem Espelhada (Padrão, 8 PM) Seis cópias ilusórias de Sun Wukong surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra Sun Wukong, uma das cópias desaparece e o bônus na Defesa diminui em 2, mas a criatura atacante fica ofuscada por 1 rodada. • Primor Atlético (Padrão, 4 PM) Até o fim da cena, o deslocamento de Sun Wukong muda para 24m, ele recebe +10 em Atletismo e quando faz testes de perícias baseadas em Força, Destreza e Constituição (exceto testes de ataque e resistência) rola dois dados e usa o melhor. • Relâmpago (Padrão, 14 PM) Sun Wukong causa 14d8 pontos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) Sun Wukong pode executar uma ação padrão adicional por turno."
+        "texto": "Como um feiticeiro de 20º nível (CD 51, limite de PM 20). Além das magias listadas, ele pode lançar qualquer magia de transmutação ou ilusão. • Bola de Fogo (Padrão, 11 PM) Sun Wukong causa 15d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 11 PM) Quando sofre dano, Sun Wukong recebe redução de dano 70 contra esse dano. • Imagem Espelhada (Padrão, 8 PM) Seis cópias ilusórias de Sun Wukong surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra Sun Wukong, uma das cópias desaparece e o bônus na Defesa diminui em 2, mas a criatura atacante fica ofuscada por 1 rodada. • Primor Atlético (Padrão, 4 PM) Até o fim da cena, o deslocamento de Sun Wukong muda para 24m, ele recebe +10 em Atletismo e quando faz testes de perícias baseadas em Força, Destreza e Constituição (exceto testes de ataque e resistência) rola dois dados e usa o melhor. • Relâmpago (Padrão, 14 PM) Sun Wukong causa 14d8 pontos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) Sun Wukong pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como um feiticeiro de 20º nível (CD 51, limite de PM 20). Além das magias listadas, ele pode lançar qualquer magia de transmutação ou ilusão.</p><ul><li><em>Bola de Fogo (Padrão, 11 PM)</em> Sun Wukong causa 15d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).</li><li><em>Campo de Força (Reação, 11 PM)</em> Quando sofre dano, Sun Wukong recebe redução de dano 70 contra esse dano.</li><li><em>Imagem Espelhada (Padrão, 8 PM)</em> Seis cópias ilusórias de Sun Wukong surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra Sun Wukong, uma das cópias desaparece e o bônus na Defesa diminui em 2, mas a criatura atacante fica ofuscada por 1 rodada.</li><li><em>Primor Atlético (Padrão, 4 PM)</em> Até o fim da cena, o deslocamento de Sun Wukong muda para 24m, ele recebe +10 em Atletismo e quando faz testes de perícias baseadas em Força, Destreza e Constituição (exceto testes de ataque e resistência) rola dois dados e usa o melhor.</li><li><em>Relâmpago (Padrão, 14 PM)</em> Sun Wukong causa 14d8 pontos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade).</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Sun Wukong pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Bola de Fogo (Padrão, 11 PM) Sun Wukong causa 15d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).",
+          "Campo de Força (Reação, 11 PM) Quando sofre dano, Sun Wukong recebe redução de dano 70 contra esse dano.",
+          "Imagem Espelhada (Padrão, 8 PM) Seis cópias ilusórias de Sun Wukong surgem ao seu redor, concedendo +12 na Defesa. Cada vez que um ataque erra Sun Wukong, uma das cópias desaparece e o bônus na Defesa diminui em 2, mas a criatura atacante fica ofuscada por 1 rodada.",
+          "Primor Atlético (Padrão, 4 PM) Até o fim da cena, o deslocamento de Sun Wukong muda para 24m, ele recebe +10 em Atletismo e quando faz testes de perícias baseadas em Força, Destreza e Constituição (exceto testes de ataque e resistência) rola dois dados e usa o melhor.",
+          "Relâmpago (Padrão, 14 PM) Sun Wukong causa 14d8 pontos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade).",
+          "Velocidade (Padrão, 10 PM, sustentada) Sun Wukong pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -116,6 +142,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #204",
     "paginaPdf": 95,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

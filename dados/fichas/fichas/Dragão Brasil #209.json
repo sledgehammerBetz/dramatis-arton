@@ -16,18 +16,19 @@
     "pvTexto": "35",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Duas garras +9 (1d6+3) e mordida +9 (1d6+3).",
+    "corpoACorpo": "Duas garras +9 (1d6+3) e mordida +9 (1d6+3)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Gosto por Tripa",
+        "nome": "Gosto por Tripas",
         "acao": null,
-        "texto": "s O trog encrenqueiro recebe +2 em rolagens de dano contra criaturas em que já tenha causado dano na cena."
+        "texto": "O trog encrenqueiro recebe +2 em rolagens de dano contra criaturas em que já tenha causado dano na cena."
       },
       {
         "nome": "Mau Cheiro",
         "acao": "Padrão",
-        "texto": "O trog expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fort CD 14 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno."
+        "texto": "O trog expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fort CD 14 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno.",
+        "html": "<p>O trog expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fort CD 14 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. <em>Veneno</em>.</p>"
       }
     ],
     "atributos": {
@@ -44,7 +45,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #209",
     "paginaPdf": 67,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Téspis de Tiberus",
@@ -58,43 +60,55 @@
     "fort": 5,
     "ref": 16,
     "von": 12,
-    "defesas": "resistência a efeitos lefeu e da Tormenta +5, imune a ácido, eletricidade, paralisia e veneno.",
+    "defesas": "resistência a efeitos lefeu e da Tormenta +5, imune a ácido, eletricidade, paralisia e veneno",
     "pv": 70,
     "pvTexto": "70",
     "pm": 20,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Adaga x2 +13 (1d4+6, 19).",
+    "corpoACorpo": "Adaga x2 +13 (1d4+6, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aprendiz Talentosa",
         "acao": null,
-        "texto": "Téspis é treinada em todas as perícias baseadas em Inteligência e Sabedoria (teste +20)."
+        "texto": "Téspis é treinada em todas as perícias baseadas em Inteligência e Sabedoria (teste +20).",
+        "html": "<p>Téspis é treinada em todas as perícias baseadas em Inteligência e Sabedoria (teste +20).</p>"
       },
       {
         "nome": "Espírito Atribulado",
         "acao": null,
-        "texto": "Ao início de uma cena de ação, Téspis precisa rolar 1d6. Com um resultado 1, fica confusa."
+        "texto": "Ao início de uma cena de ação, Téspis precisa rolar 1d6. Com um resultado 1, fica confusa.",
+        "html": "<p>Ao início de uma cena de ação, Téspis precisa rolar 1d6. Com um resultado 1, fica confusa.</p>"
       },
       {
         "nome": "Feridas na Alma",
         "acao": null,
-        "texto": "Téspis é imune a magias que causam efeitos mentais. Além disso, quem tenta vasculhar seus pensamentos sofre 2d6 pontos de dano psíquico, fica atordoado e precisa fazer um teste de Vontade (CD 16). Se falhar, fica apavorado."
+        "texto": "Téspis é imune a magias que causam efeitos mentais. Além disso, quem tenta vasculhar seus pensamentos sofre 2d6 pontos de dano psíquico, fica atordoado e precisa fazer um teste de Vontade (CD 16). Se falhar, fica apavorado.",
+        "html": "<p>Téspis é imune a magias que causam efeitos mentais. Além disso, quem tenta vasculhar seus pensamentos sofre 2d6 pontos de dano psíquico, fica atordoado e precisa fazer um teste de Vontade (CD 16). Se falhar, fica apavorado.</p>"
       },
       {
         "nome": "Fofoqueira Profissional",
         "acao": null,
-        "texto": "Téspis pode sempre escolher 20 quando usa Enganação para realizar um teste de intriga."
+        "texto": "Téspis pode sempre escolher 20 quando usa Enganação para realizar um teste de intriga.",
+        "html": "<p>Téspis pode sempre escolher 20 quando usa Enganação para realizar um teste de intriga.</p>"
       },
       {
         "nome": "Melodia Curativa",
         "acao": "Padrão, 1 PM+",
-        "texto": "Téspis dedilha uma música curativa que afeta criaturas à sua escolha em alcance curto. Para cada PM gasto, as criaturas escolhidas curam 1d6 PV."
+        "texto": "Téspis dedilha uma música curativa que afeta criaturas à sua escolha em alcance curto. Para cada PM gasto, as criaturas escolhidas curam 1d6 PV.",
+        "html": "<p>Téspis dedilha uma música curativa que afeta criaturas à sua escolha em alcance curto. Para cada PM gasto, as criaturas escolhidas curam 1d6 PV.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um bardo de 5º nível (CD 22, limite de PM 5). • Adaga Mental (Padrão, 5 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Criar Ilusão (Padrão, 5 PM) Téspis pode criar ilusões com imagens e sons combinados em alcance médio. As ilusões podem ocupar até 6 cubos de 1,5m. As ilusões são incapazes de causar e sofrer dano (Von desacredita). • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von anula)."
+        "texto": "Como um bardo de 5º nível (CD 22, limite de PM 5). • Adaga Mental (Padrão, 5 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Criar Ilusão (Padrão, 5 PM) Téspis pode criar ilusões com imagens e sons combinados em alcance médio. As ilusões podem ocupar até 6 cubos de 1,5m. As ilusões são incapazes de causar e sofrer dano (Von desacredita). • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von anula).",
+        "html": "<p>Como um bardo de 5º nível (CD 22, limite de PM 5).</p><ul><li><em>Adaga Mental (Padrão, 5 PM)</em> Uma criatura em alcance curto sofre 4d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.</li><li><em>Criar Ilusão (Padrão, 5 PM)</em> Téspis pode criar ilusões com imagens e sons combinados em alcance médio. As ilusões podem ocupar até 6 cubos de 1,5m. As ilusões são incapazes de causar e sofrer dano (Von desacredita).</li><li><em>Curar Ferimentos (Padrão, 5 PM)</em> Uma criatura adjacente cura 6d8+6 PV.</li><li><em>Enfeitiçar (Padrão, 1 PM)</em> Um humanoide em alcance curto fica enfeitiçado (Von anula).</li></ul>",
+        "itens": [
+          "Adaga Mental (Padrão, 5 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.",
+          "Criar Ilusão (Padrão, 5 PM) Téspis pode criar ilusões com imagens e sons combinados em alcance médio. As ilusões podem ocupar até 6 cubos de 1,5m. As ilusões são incapazes de causar e sofrer dano (Von desacredita).",
+          "Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV.",
+          "Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von anula)."
+        ]
       }
     ],
     "atributos": {
@@ -111,7 +125,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #209",
     "paginaPdf": 80,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Cidney",
@@ -130,18 +145,20 @@
     "pvTexto": "25",
     "pm": 12,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Pancada +7 (1d3+5 não letal).",
+    "corpoACorpo": "Pancada +7 (1d3+5 não letal)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Munições Especiais",
         "acao": null,
-        "texto": "As principais invenções de Cidney se refletem nas munições para seu protótipo de pistola. Para ele, usar uma munição especial é como usar uma engenhoca como um inventor de 2º nível (a CD para resistir a elas é 18), mas com efeitos especiais. • Munição Elétrica (Padrão, 1 PM, CD 21) Cidney dispara eletricidade em um raio de 9m. Criaturas na área sofrem 2d6 pontos de dano de eletricidade e ficam paralisadas por 1d4 rodadas (Ref reduz à metade e evita a condição). • Munição de Fogo (Padrão, 1 PM, CD 21) Cidney dispara fogo em um cone de 9m. Criaturas na área sofrem 2d6 pontos de dano de fogo (Ref reduz à metade). • Munição de Gelo (Padrão, 1 PM, CD 21) Cidney dispara gelo em um cone de 6m. Criaturas na área sofrem 2d6 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref reduz à metade e evita a condição). • Munição Grudenta (Padrão, 1 PM, CD 21)"
-      },
-      {
-        "nome": "Cidney",
-        "acao": null,
-        "texto": "dispara uma corda de até 30m que gruda no alvo. A corda pode ser usada para ajudar em escaladas ou para manobras como derrubar."
+        "texto": "As principais invenções de Cidney se refletem nas munições para seu protótipo de pistola. Para ele, usar uma munição especial é como usar uma engenhoca como um inventor de 2º nível (a CD para resistir a elas é 18), mas com efeitos especiais. • Munição Elétrica (Padrão, 1 PM, CD 21) Cidney dispara eletricidade em um raio de 9m. Criaturas na área sofrem 2d6 pontos de dano de eletricidade e ficam paralisadas por 1d4 rodadas (Ref reduz à metade e evita a condição). • Munição de Fogo (Padrão, 1 PM, CD 21) Cidney dispara fogo em um cone de 9m. Criaturas na área sofrem 2d6 pontos de dano de fogo (Ref reduz à metade). • Munição de Gelo (Padrão, 1 PM, CD 21) Cidney dispara gelo em um cone de 6m. Criaturas na área sofrem 2d6 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref reduz à metade e evita a condição). • Munição Grudenta (Padrão, 1 PM, CD 21) Cidney dispara uma corda de até 30m que gruda no alvo. A corda pode ser usada para ajudar em escaladas ou para manobras como derrubar.",
+        "html": "<p>As principais invenções de Cidney se refletem nas munições para seu protótipo de pistola. Para ele, usar uma munição especial é como usar uma engenhoca como um inventor de 2º nível (a CD para resistir a elas é 18), mas com efeitos especiais.</p><ul><li><em>Munição Elétrica (Padrão, 1 PM, CD 21)</em> Cidney dispara eletricidade em um raio de 9m. Criaturas na área sofrem 2d6 pontos de dano de eletricidade e ficam paralisadas por 1d4 rodadas (Ref reduz à metade e evita a condição).</li><li><em>Munição de Fogo (Padrão, 1 PM, CD 21)</em> Cidney dispara fogo em um cone de 9m. Criaturas na área sofrem 2d6 pontos de dano de fogo (Ref reduz à metade).</li><li><em>Munição de Gelo (Padrão, 1 PM, CD 21)</em> Cidney dispara gelo em um cone de 6m. Criaturas na área sofrem 2d6 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref reduz à metade e evita a condição).</li><li><em>Munição Grudenta (Padrão, 1 PM, CD 21)</em> Cidney dispara uma corda de até 30m que gruda no alvo. A corda pode ser usada para ajudar em escaladas ou para manobras como derrubar.</li></ul>",
+        "itens": [
+          "Munição Elétrica (Padrão, 1 PM, CD 21) Cidney dispara eletricidade em um raio de 9m. Criaturas na área sofrem 2d6 pontos de dano de eletricidade e ficam paralisadas por 1d4 rodadas (Ref reduz à metade e evita a condição).",
+          "Munição de Fogo (Padrão, 1 PM, CD 21) Cidney dispara fogo em um cone de 9m. Criaturas na área sofrem 2d6 pontos de dano de fogo (Ref reduz à metade).",
+          "Munição de Gelo (Padrão, 1 PM, CD 21) Cidney dispara gelo em um cone de 6m. Criaturas na área sofrem 2d6 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref reduz à metade e evita a condição).",
+          "Munição Grudenta (Padrão, 1 PM, CD 21) Cidney dispara uma corda de até 30m que gruda no alvo. A corda pode ser usada para ajudar em escaladas ou para manobras como derrubar."
+        ]
       }
     ],
     "atributos": {
@@ -158,7 +175,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #209",
     "paginaPdf": 89,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Ferrugem",
@@ -177,13 +195,14 @@
     "pvTexto": "300",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Duas pancadas +25 (2d10+18).",
+    "corpoACorpo": "Duas pancadas +25 (2d10+18)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Fonte Elemental",
         "acao": null,
-        "texto": "Se Ferrugem fosse sofrer dano de eletricidade, em vez disso cura PV equivalente à metade do dano."
+        "texto": "Se Ferrugem fosse sofrer dano de eletricidade, em vez disso cura PV equivalente à metade do dano.",
+        "html": "<p>Se Ferrugem fosse sofrer dano de eletricidade, em vez disso cura PV equivalente à metade do dano.</p>"
       }
     ],
     "atributos": {
@@ -200,7 +219,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #209",
     "paginaPdf": 90,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Gnal",
@@ -219,18 +239,20 @@
     "pvTexto": "24",
     "pm": 0,
     "deslocamento": "9m (6q), escalada 9m (6q)",
-    "corpoACorpo": "Pancada +6 (1d3+4 não letal).",
+    "corpoACorpo": "Pancada +6 (1d3+4 não letal)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aparência Inofensiva",
         "acao": null,
-        "texto": "A primeira criatura inteligente (Int –3 ou maior) que atacar Gnal em uma cena deve fazer um teste de Vontade (CD 18). Se falhar, a ignora."
+        "texto": "A primeira criatura inteligente (Int –3 ou maior) que atacar Gnal em uma cena deve fazer um teste de Vontade (CD 18). Se falhar, a ignora.",
+        "html": "<p>A primeira criatura inteligente (Int –3 ou maior) que atacar Gnal em uma cena deve fazer um teste de Vontade (CD 18). Se falhar, a ignora.</p>"
       },
       {
         "nome": "Solução Engenhosa",
         "acao": "Reação",
-        "texto": "Uma vez por cena, quando faz um teste de perícia, Gnal soma sua Inteligência no teste."
+        "texto": "Uma vez por cena, quando faz um teste de perícia, Gnal soma sua Inteligência no teste.",
+        "html": "<p>Uma vez por cena, quando faz um teste de perícia, Gnal soma sua Inteligência no teste.</p>"
       }
     ],
     "atributos": {
@@ -247,7 +269,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #209",
     "paginaPdf": 91,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Dacilda",
@@ -266,18 +289,24 @@
     "pvTexto": "50",
     "pm": 14,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Bastões +9 (1d6+6).",
+    "corpoACorpo": "Bastões +9 (1d6+6)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Arcano de Batalha",
         "acao": null,
-        "texto": "Dacilda soma sua Inteligência (+3) nas rolagens de dano com magias."
+        "texto": "Dacilda soma sua Inteligência (+3) nas rolagens de dano com magias.",
+        "html": "<p>Dacilda soma sua Inteligência (+3) nas rolagens de dano com magias.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um mago 2º nível (CD 18). • Seta Infalível de Talude (Padrão, 1 PM) Dacilda projeta 2 setas de energia distribuídas em até 2 criaturas em alcance médio. Cada seta causa 1d4+1 pontos de dano de essência (uma delas recebe +3 na rolagem de dano). • Visão Mística (Padrão, 1 PM) Até o fim da cena, Dacilda detecta todas as auras mágicas em alcance médio e recebe todas as informações sobre elas sem gastar ações. Além disso, pode gastar uma ação de movimento para descobrir se uma criatura que possa perceber em alcance médio é capaz de lançar magias e qual a aura gerada pelas magias de círculo mais alto que ela pode lançar."
+        "texto": "Como um mago 2º nível (CD 18). • Seta Infalível de Talude (Padrão, 1 PM) Dacilda projeta 2 setas de energia distribuídas em até 2 criaturas em alcance médio. Cada seta causa 1d4+1 pontos de dano de essência (uma delas recebe +3 na rolagem de dano). • Visão Mística (Padrão, 1 PM) Até o fim da cena, Dacilda detecta todas as auras mágicas em alcance médio e recebe todas as informações sobre elas sem gastar ações. Além disso, pode gastar uma ação de movimento para descobrir se uma criatura que possa perceber em alcance médio é capaz de lançar magias e qual a aura gerada pelas magias de círculo mais alto que ela pode lançar.",
+        "html": "<p>Como um mago 2º nível (CD 18).</p><ul><li><em>Seta Infalível de Talude (Padrão, 1 PM)</em> Dacilda projeta 2 setas de energia distribuídas em até 2 criaturas em alcance médio. Cada seta causa 1d4+1 pontos de dano de essência (uma delas recebe +3 na rolagem de dano).</li><li><em>Visão Mística (Padrão, 1 PM)</em> Até o fim da cena, Dacilda detecta todas as auras mágicas em alcance médio e recebe todas as informações sobre elas sem gastar ações. Além disso, pode gastar uma ação de movimento para descobrir se uma criatura que possa perceber em alcance médio é capaz de lançar magias e qual a aura gerada pelas magias de círculo mais alto que ela pode lançar.</li></ul>",
+        "itens": [
+          "Seta Infalível de Talude (Padrão, 1 PM) Dacilda projeta 2 setas de energia distribuídas em até 2 criaturas em alcance médio. Cada seta causa 1d4+1 pontos de dano de essência (uma delas recebe +3 na rolagem de dano).",
+          "Visão Mística (Padrão, 1 PM) Até o fim da cena, Dacilda detecta todas as auras mágicas em alcance médio e recebe todas as informações sobre elas sem gastar ações. Além disso, pode gastar uma ação de movimento para descobrir se uma criatura que possa perceber em alcance médio é capaz de lançar magias e qual a aura gerada pelas magias de círculo mais alto que ela pode lançar."
+        ]
       }
     ],
     "atributos": {
@@ -294,6 +323,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #209",
     "paginaPdf": 91,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   }
 ]

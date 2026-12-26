@@ -16,28 +16,32 @@
     "pvTexto": "360",
     "pm": 0,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Lança +27 (2d10+15) e garra-retrátil x2 +27 (2d8+15, 19).",
+    "corpoACorpo": "Lança +27 (2d10+15) e garra-retrátil x2 +27 (2d8+15, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Espreitador Astuto",
         "acao": null,
-        "texto": "O predador pode executar uma ação padrão adicional em seu primeiro turno de combate. Além disso, quando se move 6m ou mais, ele recebe +1d12 nas rolagens de dano de ataques corpo a corpo e à distância em alcance curto até o início do seu próximo turno."
+        "texto": "O predador pode executar uma ação padrão adicional em seu primeiro turno de combate. Além disso, quando se move 6m ou mais, ele recebe +1d12 nas rolagens de dano de ataques corpo a corpo e à distância em alcance curto até o início do seu próximo turno.",
+        "html": "<p>O predador pode executar uma ação padrão adicional em seu primeiro turno de combate. Além disso, quando se move 6m ou mais, ele recebe +1d12 nas rolagens de dano de ataques corpo a corpo e à distância em alcance curto até o início do seu próximo turno.</p>"
       },
       {
         "nome": "Invisibilidade Tecnológica",
         "acao": "Movimento",
-        "texto": "O predador fica invisível. Ele recebe camuflagem total e +10 em Furtividade (já contabilizado), e criaturas que não possam percebê-lo ficam desprevenidas. Se ele sofrer dano, fica visível, perdendo os benefícios acima até gastar uma ação, e se for molhado só pode ativar essa habilidade novamente na próxima cena."
+        "texto": "O predador fica invisível. Ele recebe camuflagem total e +10 em Furtividade (já contabilizado), e criaturas que não possam percebê-lo ficam desprevenidas. Se ele sofrer dano, fica visível, perdendo os benefícios acima até gastar uma ação, e se for molhado só pode ativar essa habilidade novamente na próxima cena.",
+        "html": "<p>O predador fica invisível. Ele recebe camuflagem total e +10 em Furtividade (já contabilizado), e criaturas que não possam percebê-lo ficam desprevenidas. Se ele sofrer dano, fica visível, perdendo os benefícios acima até gastar uma ação, e se for molhado só pode ativar essa habilidade novamente na próxima cena.</p>"
       },
       {
         "nome": "Marca da Presa",
         "acao": "Movimento",
-        "texto": "O predador analisa uma criatura em alcance curto. Até o fim da cena, recebe +1d12 em rolagens de dano contra essa criatura."
+        "texto": "O predador analisa uma criatura em alcance curto. Até o fim da cena, recebe +1d12 em rolagens de dano contra essa criatura.",
+        "html": "<p>O predador analisa uma criatura em alcance curto. Até o fim da cena, recebe +1d12 em rolagens de dano contra essa criatura.</p>"
       },
       {
         "nome": "Sequência de Autodestruição",
         "acao": "Completa",
-        "texto": "Percebendo que será derrotado (com 50 PV ou menos), o predador ativa seu bracelete para destruir todas as evidências de sua passagem. O bracelete começa a brilhar e zunir durante cinco turnos. Ao fim do quinto turno ele explode, matando o predador, destruindo todos os seus itens, e causando o efeito da magia Desintegrar (CD 28) em todas as criaturas e objetos em um raio de 30m. O bracelete pode ser desativado com uma ação completa e um teste de Ladinagem (CD 28)."
+        "texto": "Percebendo que será derrotado (com 50 PV ou menos), o predador ativa seu bracelete para destruir todas as evidências de sua passagem. O bracelete começa a brilhar e zunir durante cinco turnos. Ao fim do quinto turno ele explode, matando o predador, destruindo todos os seus itens, e causando o efeito da magia Desintegrar (CD 28) em todas as criaturas e objetos em um raio de 30m. O bracelete pode ser desativado com uma ação completa e um teste de Ladinagem (CD 28).",
+        "html": "<p>Percebendo que será derrotado (com 50 PV ou menos), o predador ativa seu bracelete para destruir todas as evidências de sua passagem. O bracelete começa a brilhar e zunir durante cinco turnos. Ao fim do quinto turno ele explode, matando o predador, destruindo todos os seus itens, e causando o efeito da magia <em>Desintegrar</em> (CD 28) em todas as criaturas e objetos em um raio de 30m. O bracelete pode ser desativado com uma ação completa e um teste de Ladinagem (CD 28).</p>"
       }
     ],
     "atributos": {
@@ -54,6 +58,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #221",
     "paginaPdf": 80,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   }
 ]

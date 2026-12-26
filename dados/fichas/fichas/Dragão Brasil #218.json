@@ -16,33 +16,38 @@
     "pvTexto": "46",
     "pm": 0,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Pistola-punhal +12 (1d6+4, 19).",
-    "aDistancia": "Pistola-punhal +10 (2d6+6, 19/x3, alcance curto).",
+    "corpoACorpo": "Pistola-punhal +12 (1d6+4, 19)",
+    "aDistancia": "Pistola-punhal +10 (2d6+6, 19/x3, alcance curto)",
     "habilidades": [
       {
-        "nome": "AUDÁCIA",
+        "nome": "Audácia",
         "acao": null,
-        "texto": "Uma vez por rodada, a bucaneira soma seu Carisma em um teste de perícia (exceto em ataque)."
+        "texto": "Uma vez por rodada, a bucaneira soma seu Carisma em um teste de perícia (exceto em ataque).",
+        "html": "<p>Uma vez por rodada, a bucaneira soma seu Carisma em um teste de perícia (exceto em ataque).</p>"
       },
       {
-        "nome": "COBRIR DE PÓLVORA",
-        "acao": "MOVIMENTO",
-        "texto": "A bucaneira joga um punhado de pólvora em um alvo em alcance curto. Até o fim da cena, o próximo ataque contra este alvo causa +1d6 pontos de dano de fogo e o deixa em chamas."
+        "nome": "Cobrir de Pólvora",
+        "acao": "Movimento",
+        "texto": "A bucaneira joga um punhado de pólvora em um alvo em alcance curto. Até o fim da cena, o próximo ataque contra este alvo causa +1d6 pontos de dano de fogo e o deixa em chamas.",
+        "html": "<p>A bucaneira joga um punhado de pólvora em um alvo em alcance curto. Até o fim da cena, o próximo ataque contra este alvo causa +1d6 pontos de dano de fogo e o deixa em chamas.</p>"
       },
       {
-        "nome": "ESTAMPIDO ENSURDECEDOR",
+        "nome": "Estampido Ensurdecedor",
         "acao": null,
-        "texto": "Quando a bucaneira dispara com sua pistola-punhal (à distância ou em corpo a corpo), todas as criaturas adjacentes a ela ficam abaladas e surdas (Fort CD 18 reduz a duração para 1 rodada)."
+        "texto": "Quando a bucaneira dispara com sua pistola-punhal (à distância ou em corpo a corpo), todas as criaturas adjacentes a ela ficam abaladas e surdas (Fort CD 18 reduz a duração para 1 rodada).",
+        "html": "<p>Quando a bucaneira dispara com sua pistola-punhal (à distância ou em corpo a corpo), todas as criaturas adjacentes a ela ficam abaladas e surdas (Fort CD 18 reduz a duração para 1 rodada).</p>"
       },
       {
-        "nome": "PISTOLA-PUNHAL",
+        "nome": "Pistola-Punhal",
         "acao": null,
-        "texto": "Quando ataca em corpo a corpo com sua pistola-punhal, a raposa bucaneira pode disparar sua bala para causar +2d6 pontos de dano de perfuração."
+        "texto": "Quando ataca em corpo a corpo com sua pistola-punhal, a raposa bucaneira pode disparar sua bala para causar +2d6 pontos de dano de perfuração.",
+        "html": "<p>Quando ataca em corpo a corpo com sua pistola-punhal, a raposa bucaneira pode disparar sua bala para causar +2d6 pontos de dano de perfuração.</p>"
       },
       {
-        "nome": "PISTOLEIRA VELOZ",
+        "nome": "Pistoleira Veloz",
         "acao": null,
-        "texto": "A bucaneira não sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo, e pode recarregar sua pistola-punhal como uma ação de movimento."
+        "texto": "A bucaneira não sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo, e pode recarregar sua pistola-punhal como uma ação de movimento.",
+        "html": "<p>A bucaneira não sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo, e pode recarregar sua pistola-punhal como uma ação de movimento.</p>"
       }
     ],
     "atributos": {
@@ -59,6 +64,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #218",
     "paginaPdf": 67,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   }
 ]

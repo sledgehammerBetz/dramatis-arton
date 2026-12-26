@@ -6,28 +6,30 @@
     "pagina": 30,
     "iniciativa": 0,
     "percepcao": 0,
-    "sentidos": ".",
+    "sentidos": "",
     "defesa": 10,
     "fort": 3,
     "ref": -1,
     "von": -4,
-    "defesas": ".",
+    "defesas": "",
     "pv": 8,
     "pvTexto": "8.",
     "pm": 0,
-    "deslocamento": "3m (2q), escalada 3m (2q).",
-    "corpoACorpo": "Pancada +5 (1d4+1).",
+    "deslocamento": "3m (2q), escalada 3m (2q)",
+    "corpoACorpo": "Pancada +5 (1d4+1)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "livre",
-        "texto": "Se o quadro animado acerta um ataque de pancada, pode fazer a manobra agarrar (bônus +6)."
+        "texto": "Se o quadro animado acerta um ataque de pancada, pode fazer a manobra agarrar (bônus +6).",
+        "html": "<p>Se o quadro animado acerta um ataque de pancada, pode fazer a manobra agarrar (bônus +6).</p>"
       },
       {
         "nome": "Imobilidade",
         "acao": null,
-        "texto": "Um quadro animado pode permanecer completamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção CD 35 para perceber que é uma criatura e não um quadro."
+        "texto": "Um quadro animado pode permanecer completamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção CD 35 para perceber que é uma criatura e não um quadro.",
+        "html": "<p>Um quadro animado pode permanecer completamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção CD 35 para perceber que é uma criatura e não um quadro.</p>"
       }
     ],
     "atributos": {
@@ -44,7 +46,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #176",
     "paginaPdf": 30,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Sargento Sasha Heighel",
@@ -63,13 +66,26 @@
     "pvTexto": "30",
     "pm": 10,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Veja Armas Conjuradas abaixo. 56 56",
+    "corpoACorpo": "Veja Armas Conjuradas abaixo",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Armas Conjuradas",
         "acao": "livre, 2 PM",
-        "texto": "Sasha invoca uma das armas abaixo, diretamente em suas mãos. A arma invocada dura pela cena ou até ser largada. • Orgulho (espada bastarda formidável) Ataque +11, dano 1d12+6, 19. • Preconceito (mangual veloz) Ataque +9, dano 1d8+4. Quando usar a ação atacar com esta arma, Sasha pode gastar 2 PM para realizar um ataque adicional com ela."
+        "texto": "Sasha invoca uma das armas abaixo, diretamente em suas mãos. A arma invocada dura pela cena ou até ser largada.",
+        "html": "<p>Sasha invoca uma das armas abaixo, diretamente em suas mãos. A arma invocada dura pela cena ou até ser largada.</p>"
+      },
+      {
+        "nome": "Orgulho",
+        "acao": "espada bastarda formidável",
+        "texto": "Ataque +11, dano 1d12+6, 19.",
+        "html": "<p>Ataque +11, dano 1d12+6, 19.</p>"
+      },
+      {
+        "nome": "Preconceito",
+        "acao": "mangual veloz",
+        "texto": "Ataque +9, dano 1d8+4. Quando usar a ação atacar com esta arma, Sasha pode gastar 2 PM para realizar um ataque adicional com ela.",
+        "html": "<p>Ataque +9, dano 1d8+4. Quando usar a ação atacar com esta arma, Sasha pode gastar 2 PM para realizar um ataque adicional com ela.</p>"
       }
     ],
     "atributos": {
@@ -86,7 +102,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #176",
     "paginaPdf": 30,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Gaspard Galuff",
@@ -105,9 +122,16 @@
     "pvTexto": "24",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": ". Florete +9 (1d6+5, 18). Desprezo. Gaspard recebe +2 na Defesa e em testes de perícia contra criaturas inteligentes com Carisma menor que o dele.",
+    "corpoACorpo": "Florete +9 (1d6+5, 18)",
     "aDistancia": "",
-    "habilidades": [],
+    "habilidades": [
+      {
+        "nome": "Desprezo",
+        "acao": null,
+        "texto": "Gaspard recebe +2 na Defesa e em testes de perícia contra criaturas inteligentes com Carisma menor que o dele.",
+        "html": "<p>Gaspard recebe +2 na Defesa e em testes de perícia contra criaturas inteligentes com Carisma menor que o dele.</p>"
+      }
+    ],
     "atributos": {
       "for": 10,
       "des": 14,
@@ -116,12 +140,13 @@
       "sab": 12,
       "car": 20
     },
-    "pericias": "",
-    "equipamento": "",
-    "tesouro": "",
+    "pericias": "Diplomacia +10, Enganação +10, Intuição +6, Nobreza +6",
+    "equipamento": "Florete pungente, traje da corte e máscara do disfarce (idêntico à um chapéu do disfarce, mas o objeto sempre assume a forma de uma máscara)",
+    "tesouro": "Padrão",
     "avisos": [],
     "fonte": "Dragão Brasil #176",
     "paginaPdf": 30,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

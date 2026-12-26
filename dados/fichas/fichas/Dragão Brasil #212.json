@@ -16,8 +16,8 @@
     "pvTexto": "6",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Lança x2 +9 (1d6+2).",
-    "aDistancia": "Lança +9 (1d6+2).",
+    "corpoACorpo": "Lança x2 +9 (1d6+2)",
+    "aDistancia": "Lança +9 (1d6+2)",
     "habilidades": [
       {
         "nome": "Sopro de Dragão",
@@ -58,18 +58,20 @@
     "pvTexto": "70",
     "pm": 0,
     "deslocamento": "12m (8q), natação 12m (8q)",
-    "corpoACorpo": "Mordida +12 (3d6+8, x3).",
+    "corpoACorpo": "Mordida +12 (3d6+8, x3)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Mordida (teste +17)."
+        "texto": "Mordida (teste +17).",
+        "html": "<p>Mordida (teste +17).</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em uma linha de 6m sofrem 2d8 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 16 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao dano total do sopro. Recarga (movimento)."
+        "texto": "Todas as criaturas em uma linha de 6m sofrem 2d8 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 16 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao dano total do sopro. Recarga (movimento).",
+        "html": "<p>Todas as criaturas em uma linha de 6m sofrem 2d8 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 16 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao dano total do sopro. <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -86,7 +88,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #212",
     "paginaPdf": 71,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Quintus",
@@ -105,28 +108,32 @@
     "pvTexto": "60",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Gládio +12 (1d6+5, 19/x3, corte) e chifres +12 (1d6+5).",
-    "aDistancia": "Lança +9 (1d6+5).",
+    "corpoACorpo": "Gládio +12 (1d6+5, 19/x3, corte) e chifres +12 (1d6+5)",
+    "aDistancia": "Lança +9 (1d6+5)",
     "habilidades": [
       {
         "nome": "Golpe Esmagador",
         "acao": "Livre",
-        "texto": "Quando Quintus acerta um ataque de chifres, pode usar a manobra derrubar (teste +17)."
+        "texto": "Quando Quintus acerta um ataque de chifres, pode usar a manobra derrubar (teste +17).",
+        "html": "<p>Quando Quintus acerta um ataque de chifres, pode usar a manobra derrubar (teste +17).</p>"
       },
       {
         "nome": "Ignorar os Covardes",
         "acao": null,
-        "texto": "Quintus sofre metade do dano de ataques e efeitos de criaturas abaladas ou apavoradas."
+        "texto": "Quintus sofre metade do dano de ataques e efeitos de criaturas abaladas ou apavoradas.",
+        "html": "<p>Quintus sofre metade do dano de ataques e efeitos de criaturas abaladas ou apavoradas.</p>"
       },
       {
         "nome": "Medo de Altura",
         "acao": null,
-        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), Quintus fica abalado."
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), Quintus fica abalado.",
+        "html": "<p>Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), Quintus fica abalado.</p>"
       },
       {
         "nome": "Prontidão",
         "acao": "Reação",
-        "texto": "Sempre que um inimigo entra ou sai por conta própria do alcance pessoal de Quintus, o minotauro pode fazer um ataque adicional contra essa criatura. Se acertar, além de causar dano, deixa o alvo imóvel até o início de seu próximo turno."
+        "texto": "Sempre que um inimigo entra ou sai por conta própria do alcance pessoal de Quintus, o minotauro pode fazer um ataque adicional contra essa criatura. Se acertar, além de causar dano, deixa o alvo imóvel até o início de seu próximo turno.",
+        "html": "<p>Sempre que um inimigo entra ou sai por conta própria do alcance pessoal de Quintus, o minotauro pode fazer um ataque adicional contra essa criatura. Se acertar, além de causar dano, deixa o alvo imóvel até o início de seu próximo turno.</p>"
       }
     ],
     "atributos": {
@@ -143,12 +150,13 @@
     "avisos": [],
     "fonte": "Dragão Brasil #212",
     "paginaPdf": 71,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Lobo Ocular",
     "nd": "1",
-    "tipo": "Monstro Médio (lacaio)",
+    "tipo": "Monstro Médio",
     "pagina": 78,
     "iniciativa": 5,
     "percepcao": 11,
@@ -162,23 +170,26 @@
     "pvTexto": "14",
     "pm": 0,
     "deslocamento": "15m (10q)",
-    "corpoACorpo": "Mordida +7 (1d6+5).",
+    "corpoACorpo": "Mordida +7 (1d6+5)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Derrubar",
         "acao": "Livre",
-        "texto": "Se o lobo ocular acerta um ataque de mordida, pode fazer a manobra derrubar (teste +7)."
+        "texto": "Se o lobo ocular acerta um ataque de mordida, pode fazer a manobra derrubar (teste +7).",
+        "html": "<p>Se o lobo ocular acerta um ataque de mordida, pode fazer a manobra derrubar (teste +7).</p>"
       },
       {
         "nome": "Raio Ocular",
         "acao": null,
-        "texto": "O lobo ocular causa 2d8 pontos de dano de eletricidade em todas as criaturas em uma linha de 15m (Reflexos CD 15 reduz à metade)."
+        "texto": "O lobo ocular causa 2d8 pontos de dano de eletricidade em todas as criaturas em uma linha de 15m (Reflexos CD 15 reduz à metade).",
+        "html": "<p>O lobo ocular causa 2d8 pontos de dano de eletricidade em todas as criaturas em uma linha de 15m (Reflexos CD 15 reduz à metade).</p>"
       },
       {
         "nome": "Táticas de Alcateia",
         "acao": null,
-        "texto": "Quando flanqueia um inimigo, o lobo ocular recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano)."
+        "texto": "Quando flanqueia um inimigo, o lobo ocular recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano).",
+        "html": "<p>Quando flanqueia um inimigo, o lobo ocular recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano).</p>"
       }
     ],
     "atributos": {
@@ -195,6 +206,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #212",
     "paginaPdf": 78,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   }
 ]

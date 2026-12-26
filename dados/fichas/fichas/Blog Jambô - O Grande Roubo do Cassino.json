@@ -16,16 +16,16 @@
     "pvTexto": "40",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Maça +15 (1d8+4).",
+    "corpoACorpo": "Maça +15 (1d8+4)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "ATAQUE EM BANDO",
+        "nome": "Ataque em Bando",
         "acao": null,
         "texto": "Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ela causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano."
       },
       {
-        "nome": "FORMA COLETIVA",
+        "nome": "Forma Coletiva",
         "acao": null,
         "texto": "O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acerte um bando pode fazer um ataque adicional."
       }

@@ -16,21 +16,21 @@
     "pvTexto": "42",
     "pm": 17,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Machado anão +9 (1d10+1).",
+    "corpoACorpo": "Machado anão +9 (1d10+1)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "AURA DE MEDO",
-        "acao": "LIVRE 2 PM",
+        "nome": "Aura de Medo",
+        "acao": "livre 2 PM",
         "texto": "Doranya cria uma aura de medo com alcance curto e duração até o fim da cena. Personagens que entrem na aura devem fazer um teste de Vontade (CD 14) ou ficam abalados até o fim da cena. Uma criatura que passe no teste de Vontade fica imune a esta habilidade por um dia."
       },
       {
-        "nome": "SERVOS DO DRAGÃO",
-        "acao": "COMPLETA 2 PM",
+        "nome": "Servos do Dragão",
+        "acao": "completa 2 PM",
         "texto": "Doranya invoca 2d4+1 kobolds em espaços desocupados em alcance curto. Ela pode usar uma ação de movimento para fazer os kobolds andarem (eles têm deslocamento 9m) ou uma ação padrão para fazê-los causar dano a criaturas adjacentes (1d6–1 pontos de dano de perfuração cada). Os kobolds têm For 8, Des 14, 1 PV, não têm valor de Defesa ou testes de resistência e falham automaticamente em qualquer teste oposto."
       },
       {
-        "nome": "MAGIAS",
+        "nome": "Magias",
         "acao": null,
         "texto": "1º — Comando, Compreensão, Curar Ferimentos, Infligir Ferimentos, Escudo da Fé (já contabilizado); 2º — Augúrio. CD 16."
       }

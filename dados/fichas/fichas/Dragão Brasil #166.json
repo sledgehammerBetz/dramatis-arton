@@ -6,36 +6,31 @@
     "pagina": 76,
     "iniciativa": 8,
     "percepcao": 11,
-    "sentidos": "; visão no escuro.",
+    "sentidos": "visão no escuro",
     "defesa": 24,
     "fort": 11,
     "ref": 8,
     "von": 7,
-    "defesas": ". Redução de dano 10; resistência à magia +2, vulnerabilidade a fogo.",
+    "defesas": "redução de dano 10, resistência à magia +2, vulnerabilidade a fogo",
     "pv": 156,
     "pvTexto": "156",
     "pm": 12,
     "deslocamento": "12m (8q), voo 18m (12q)",
-    "corpoACorpo": "",
+    "corpoACorpo": "Mordida +16 (2d6+6) e 2 garras +16 (1d8+6)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "CORPO-A-CORPO",
-        "acao": null,
-        "texto": "Mordida +16 (2d6+6) e 2 garras +16 (1d8+6)"
-      },
-      {
-        "nome": "CORPO MOLENGA",
+        "nome": "Corpo Molenga",
         "acao": null,
         "texto": "Sempre que recebe dano de fogo, o dragão de gorad perde sua redução de dano por duas rodadas."
       },
       {
-        "nome": "SOPRO DE GORAD QUENTE",
+        "nome": "Sopro de Gorad Quente",
         "acao": "Padrão, 3 PM",
         "texto": "Cone curto. Criaturas na área sofrem 3d12 de dano de fogo (Ref CD 24 reduz à metade) e devem fazer um teste de Fortitude CD 18; alvos que falham no teste são afetados por Transformação Deliciosa."
       },
       {
-        "nome": "TRANSFORMAÇÃO DELICIOSA",
+        "nome": "Transformação Deliciosa",
         "acao": null,
         "texto": "O corpo da criatura começa a se transformar lentamente em gorad sólido, inicialmente causando a condição lento. No final de cada um dos seus turnos, o personagem precisa fazer um novo teste de Fortitude (CD 18); se passar, nada acontece. Se falhar uma segunda vez, fica fraco, além de lento. Se falhar uma terceira vez, fica debilitado e imóvel. Uma quarta falha transforma o personagem totalmente em uma estátua de gorad, como a condição petrificado, mas com vulnerabilidade a fogo. Passar no teste duas vezes seguidas ou ser alvo de alguma magia ou habilidade que remova um das condições negativas cancela o efeito."
       }

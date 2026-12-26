@@ -2,11 +2,11 @@ import { juntar } from "./parser.mjs";
 
 /** Monta os campos das fichas a partir da leitura por fontes (livro-fontes.py). */
 const ROTULOS = [
-  ["iniciativa", /^Iniciativa$/], ["defesa", /^Defesa$/], ["pv", /^Pontos de [Vv]ida$/], ["deslocamento", /^Deslocamento$/], ["pm", /^Pontos de (?:Mana|Magia)$/i],
-  ["corpoACorpo", /^Corpo a Corpo(?: ?(?:\/|ou) ?À Distância)?(?: \[Bando\])?$/i], ["aDistancia", /^(?:Ataque )?[ÀA] Distância(?: \[Bando\])?$/i], ["atributos", /^For\s*[−–—-]?\s*\d*\s*,/], ["pericias", /^Perícias?$/],
+  ["iniciativa", /^Iniciativa$/], ["defesa", /^Defesa$/], ["pv", /^(?:Pontos de Vida|PVs?)$/i], ["deslocamento", /^Deslocamento$/], ["pm", /^(?:Pontos de (?:Mana|Magia)|PMs?)$/i],
+  ["corpoACorpo", /^Corpo[- ]a[- ]Corpo(?: ?(?:\/|ou) ?À Distância)?(?: \[Bando\])?$/i], ["aDistancia", /^(?:Ataque )?[ÀÁA] Distância(?: \[Bando\])?$/i], ["atributos", /^For\s*[−–—-]?\s*\d*\s*(?:,|\s*Des\b)/i], ["pericias", /^Perícias?$/],
   ["equipamento", /^Equipamentos?$/], ["tesouro", /^(?:Te)?souro$/], ["parceiro", /^(?:Parceir[oa]|Aliad[oa]|Familiar)(?:\s*\([^)]*\))?:?$/]
 ];
-const rotulo = t => ROTULOS.find(([, re]) => re.test(t.normalize("NFC").replace(/\.$/, "")))?.[0];
+const rotulo = t => ROTULOS.find(([, re]) => re.test(t.normalize("NFC").replace(/\s*[.:]$/, "")))?.[0];
 const ACOES = "(?:Padrão|Movimento|Complet[ao]|Reação|Livre)";
 const MAGIA_SOLTA = new RegExp(`^\\s*\\p{Lu}[^.]*\\(${ACOES}\\b[^)]*\\)?`, "u"), SEM_ESPACO = new RegExp(`(\\p{L})\\((?=${ACOES}\\b)`, "gu");
 const escapar = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -85,7 +85,7 @@ export function montarFicha(leitura, emendar) {
     });
     guardar();
   }
-  const ficha = { nome: leitura.nome.replace(/\s+/g, " "), papel: leitura.papel, pagina: leitura.linhas[0].p, tipo: tipo.trim().replace(/\s+/g, " "), habilidades: [] };
+  const ficha = { nome: leitura.nome.replace(/\s+/g, " "), nomeDoTexto: leitura.nomeDoTexto, papel: leitura.papel, pagina: leitura.linhas[0].p, tipo: tipo.trim().replace(/\s+/g, " "), habilidades: [] };
   // O tesouro (e o parceiro) fecham a ficha: habilidade depois deles é de uma caixa ou da seção seguinte.
   const fim = partes.findIndex(p => p.campo === "tesouro");
   const fechou = fim > 0 && partes.slice(0, fim).some(p => p.campo === "atributos");
@@ -95,7 +95,7 @@ export function montarFicha(leitura, emendar) {
     if (/\[Bando\]/i.test(p.nome)) seq.unshift(["[Bando] ", "n"]);
     if (p.campo === "tesouro") { ficha.tesouro ??= plano(seq).replace(/^[.\s]+/, "").replace(/\.?\s*\*\s*(?=Veja|Durante|Antes).*$|\.$/, ""); continue; }
     if (p.campo) { ficha[p.campo] ??= plano(seq).replace(/\.\s*Te-$/, ".").replace(/\.$/, p.campo.startsWith("corpo") || p.campo.startsWith("aDist") ? "." : ""); continue; }
-    let cab = p.nome.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
+    let cab = p.nome.match(/^(.*?)\s*\(([^)]*)\)\s*:?\s*$/);
     // A ação às vezes ficou fora do negrito do nome: "Foco em Enganação" + "(Reação, 1 PM) Quando…".
     const solta = !cab && seq[0]?.[0].match(new RegExp(`^\\s*\\((${ACOES}[^)]*)\\)\\s*`));
     if (solta) { cab = [, p.nome, solta[1]]; seq[0][0] = seq[0][0].slice(solta[0].length); }
@@ -113,7 +113,7 @@ export function montarFicha(leitura, emendar) {
     }
     const lista = itens.map(html).filter(Boolean);
     ficha.habilidades.push({
-      nome: (cab ? cab[1] : p.nome).replace(/[.\s]+$/, "").replace(/\s+/g, " "), acao: cab ? cab[2] : null, texto: plano(seq),
+      nome: (cab ? cab[1] : p.nome).replace(/[.:\s]+$/, "").replace(/\s+/g, " "), acao: cab ? cab[2] : null, texto: plano(seq),
       html: `${html(intro) ? `<p>${html(intro)}</p>` : ""}${lista.length ? `<ul>${lista.map(i => `<li>${i}</li>`).join("")}</ul>` : ""}`,
       ...(seq.some(s => s[1] === "m") ? { magica: true } : {}), ...(lista.length ? { itens: itens.map(plano).filter(Boolean) } : {})
     });
@@ -124,21 +124,31 @@ export function montarFicha(leitura, emendar) {
 const chave = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
 const itemHtml = t => `<li>${escapar(t).replace(/^([^.()]{2,60}(?: \([^)]*\)|(?=\.)))(\.?)/, (_, n, d) => `<em>${n}</em>${d}`)}</li>`;
 
+const unica = lista => lista.length === 1 ? lista[0] : null;
 const numero = pv => parseInt((pv ?? "").replace(".", ""), 10);
 
 /** Troca, na ficha lida do texto, o que a leitura por fontes traz melhor. Os números continuam os do texto. */
 export function mesclar(ficha, montadas) {
   const c = montadas.filter(m => Math.abs(m.pagina - ficha.paginaPdf) <= 1 && parseInt(m.defesa, 10) === ficha.defesa);
   const comPv = c.filter(x => ficha.pv && numero(x.pv) === ficha.pv);
-  const sozinha = c.length === 1 && (ficha.pv == null || !numero(c[0].pv) || numero(c[0].pv) === ficha.pv) ? c[0] : comPv.length === 1 ? comPv[0] : null;
+  const sozinha = c.length === 1 && (ficha.pv == null || !numero(c[0].pv) || numero(c[0].pv) === ficha.pv) ? c[0] : comPv.length === 1 ? comPv[0] : unica(comPv.filter(x => x.pagina === ficha.paginaPdf));
   const m = c.find(x => chave(x.nome) === chave(ficha.nome)) ?? sozinha;
   if (!m) return false;
   // Se o nome do texto contém o lido, a leitura por fontes perdeu uma linha do título.
   const [a, b] = [chave(m.nome), chave(ficha.nome)];
-  if (a !== b && !b.includes(a)) ficha.nome = m.nome;
+  if (!m.nomeDoTexto && a !== b && !b.includes(a)) ficha.nome = m.nome;
   ficha.papel = m.papel;
   ficha.habilidades = m.habilidades;
   for (const k of ["deslocamento", "pericias", "equipamento", "tesouro", "corpoACorpo", "aDistancia"]) if (m[k]) ficha[k] = m[k];
+  // Na Dragão Brasil o texto corrido mistura o cabeçalho da página com o fim destas linhas.
+  if (m.nomeDoTexto) {
+    const [, ini, per, sentidos] = m.iniciativa?.match(/^([+−–-]?\s*\d+)[,.;]?\s*(?:Percepção\s*([+−–-]?\s*\d+)[,.;]?\s*(.*))?$/i) ?? [];
+    const sinal = n => Number(n.replace(/[−–]/, "-").replace(/\s/g, "").replace("+", ""));
+    if (ini) ficha.iniciativa = sinal(ini);
+    if (per) { ficha.percepcao = sinal(per); ficha.sentidos = sentidos.replace(/[.\s]+$/, ""); }
+    const resto = m.defesa?.match(/Von(?:tade)?\s*[+−–-]?\s*\d+[,.;]?\s*(.*)$/i);
+    if (resto) ficha.defesas = resto[1].replace(/[.\s]+$/, "");
+  }
   return true;
 }
 

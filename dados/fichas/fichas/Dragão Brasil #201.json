@@ -16,18 +16,20 @@
     "pvTexto": "280",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida +25 (2d6+14, 19) e duas garras +25 (1d8+14, 19).",
+    "corpoACorpo": "Mordida +25 (2d6+14, 19) e duas garras +25 (1d8+14, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Fúria da Noite",
         "acao": null,
-        "texto": "Enquanto está voando, Banguela rola dois dados e escolhe o melhor ao fazer testes de ataque e testes de resistência."
+        "texto": "Enquanto está voando, Banguela rola dois dados e escolhe o melhor ao fazer testes de ataque e testes de resistência.",
+        "html": "<p>Enquanto está voando, Banguela rola dois dados e escolhe o melhor ao fazer testes de ataque e testes de resistência.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 24 reduz à metade e evita a condição). Cada vez que rolar o valor máximo em um dado do sopro, role um dado extra e some ao dano total do sopro. Recarga (movimento)."
+        "texto": "Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 24 reduz à metade e evita a condição). Cada vez que rolar o valor máximo em um dado do sopro, role um dado extra e some ao dano total do sopro. Recarga (movimento).",
+        "html": "<p>Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 24 reduz à metade e evita a condição). Cada vez que rolar o valor máximo em um dado do sopro, role um dado extra e some ao dano total do sopro. <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -44,7 +46,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 34,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Dragão Branco de Olhos Azuis",
@@ -63,28 +66,32 @@
     "pvTexto": "650",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (18q)",
-    "corpoACorpo": "Mordida +37 (4d10+31, 18) e duas garras +37 (3d10+31, 18).",
+    "corpoACorpo": "Mordida +37 (4d10+31, 18) e duas garras +37 (3d10+31, 18)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 35 evita."
+        "texto": "Vontade CD 35 evita.",
+        "html": "<p>Vontade CD 35 evita.</p>"
       },
       {
         "nome": "Azul no Olhar",
         "acao": null,
-        "texto": "Caso o dragão branco de olhos azuis seja parceiro ou familiar de uma criatura treinada em Jogatina e seja capaz de lançar magias arcanas, essa criatura passa a ter olhos azuis, soma sua Sabedoria nos pontos de mana e recebe +4 em Jogatina e Percepção."
+        "texto": "Caso o dragão branco de olhos azuis seja parceiro ou familiar de uma criatura treinada em Jogatina e seja capaz de lançar magias arcanas, essa criatura passa a ter olhos azuis, soma sua Sabedoria nos pontos de mana e recebe +4 em Jogatina e Percepção.",
+        "html": "<p>Caso o dragão branco de olhos azuis seja parceiro ou familiar de uma criatura treinada em Jogatina e seja capaz de lançar magias arcanas, essa criatura passa a ter olhos azuis, soma sua Sabedoria nos pontos de mana e recebe +4 em Jogatina e Percepção.</p>"
       },
       {
         "nome": "Luz Verdadeira",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance médio recupera 8d8+4 pontos de vida e é curada de qualquer condição. Luz. Recarga (usar Raio Explosivo da Destruição)."
+        "texto": "Uma criatura em alcance médio recupera 8d8+4 pontos de vida e é curada de qualquer condição. Luz. Recarga (usar Raio Explosivo da Destruição).",
+        "html": "<p>Uma criatura em alcance médio recupera 8d8+4 pontos de vida e é curada de qualquer condição. <em>Luz</em>. <em>Recarga (usar Raio Explosivo da Destruição)</em>.</p>"
       },
       {
         "nome": "Raio Explosivo de Destruição",
         "acao": "Padrão",
-        "texto": "Criaturas em um cone de 18m sofrem 12d12 pontos de dano de luz e ficam cegas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). Uma criatura só pode ficar cega devido a esse efeito uma vez por cena. Recarga (movimento)."
+        "texto": "Criaturas em um cone de 18m sofrem 12d12 pontos de dano de luz e ficam cegas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). Uma criatura só pode ficar cega devido a esse efeito uma vez por cena. Recarga (movimento).",
+        "html": "<p>Criaturas em um cone de 18m sofrem 12d12 pontos de dano de luz e ficam cegas por 1d4 rodadas (Ref CD 35 reduz à metade e evita a condição). Uma criatura só pode ficar cega devido a esse efeito uma vez por cena. <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -101,7 +108,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 35,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Dragonite",
@@ -120,28 +128,32 @@
     "pvTexto": "550",
     "pm": 0,
     "deslocamento": "9m (6q), voo 27m (18q)",
-    "corpoACorpo": "Pancada x2 +34 (4d12+10) e duas asas +34 (4d8+10).",
+    "corpoACorpo": "Pancada x2 +34 (4d12+10) e duas asas +34 (4d8+10)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Dança do Dragão",
         "acao": "Movimento",
-        "texto": "Dragonite recupera 5d12 pontos de vida e, até o final da rodada, rola 2d20 e escolhe o melhor resultado sempre que faz um teste de ataque. Recarga (obter um acerto crítico)."
+        "texto": "Dragonite recupera 5d12 pontos de vida e, até o final da rodada, rola 2d20 e escolhe o melhor resultado sempre que faz um teste de ataque. Recarga (obter um acerto crítico).",
+        "html": "<p>Dragonite recupera 5d12 pontos de vida e, até o final da rodada, rola 2d20 e escolhe o melhor resultado sempre que faz um teste de ataque. <em>Recarga (obter um acerto crítico)</em>.</p>"
       },
       {
         "nome": "Hiper Raio",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em uma linha de 15 metros sofrem 12d12 pontos de dano de essência (Ref CD 31 reduz à metade). Recarga (usar Dança do Dragão)."
+        "texto": "Todas as criaturas em uma linha de 15 metros sofrem 12d12 pontos de dano de essência (Ref CD 31 reduz à metade). Recarga (usar Dança do Dragão).",
+        "html": "<p>Todas as criaturas em uma linha de 15 metros sofrem 12d12 pontos de dano de essência (Ref CD 31 reduz à metade). <em>Recarga (usar Dança do Dragão)</em>.</p>"
       },
       {
         "nome": "Multiescama",
         "acao": null,
-        "texto": "Todo dano causado a dragonite enquanto ele está com todos os seus pontos de vida é reduzido pela metade."
+        "texto": "Todo dano causado a dragonite enquanto ele está com todos os seus pontos de vida é reduzido pela metade.",
+        "html": "<p>Todo dano causado a dragonite enquanto ele está com todos os seus pontos de vida é reduzido pela metade.</p>"
       },
       {
         "nome": "Velocidade Extrema",
         "acao": null,
-        "texto": "Se Dragonite for o primeiro a agir em combate, ele recebe uma ação padrão adicional. Além disso, durante viagens (Tormenta20, p. 270) seu deslocamento é multiplicado por dez."
+        "texto": "Se Dragonite for o primeiro a agir em combate, ele recebe uma ação padrão adicional. Além disso, durante viagens (Tormenta20, p. 270) seu deslocamento é multiplicado por dez.",
+        "html": "<p>Se Dragonite for o primeiro a agir em combate, ele recebe uma ação padrão adicional. Além disso, durante viagens (<em>Tormenta20</em>, p. 270) seu deslocamento é multiplicado por dez.</p>"
       }
     ],
     "atributos": {
@@ -158,7 +170,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 36,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Falkor",
@@ -177,28 +190,32 @@
     "pvTexto": "800",
     "pm": 99,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida +44 (4d12+40, 17) e duas garras +44 (3d12+40, 17).",
+    "corpoACorpo": "Mordida +44 (4d12+40, 17) e duas garras +44 (3d12+40, 17)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 40 evita."
+        "texto": "Vontade CD 40 evita.",
+        "html": "<p>Vontade CD 40 evita.</p>"
       },
       {
         "nome": "Golpe de Sorte",
         "acao": null,
-        "texto": "Quando obtém um acerto crítico, Falkor recupera 12 PM."
+        "texto": "Quando obtém um acerto crítico, Falkor recupera 12 PM.",
+        "html": "<p>Quando obtém um acerto crítico, Falkor recupera 12 PM.</p>"
       },
       {
         "nome": "Sopro de Nada",
         "acao": "Padrão, 10 PM",
-        "texto": "Todas as criaturas em uma linha de 15m curam 16d12 pontos de vida e uma condição à escolha de Falkor. Mortos-vivos sofrem 16d12 pontos de dano de luz (Ref CD 40 reduz à metade). Alternativamente, Falkor pode soprar em si mesmo e curar 16d12 pontos de vida. Recarga (movimento)."
+        "texto": "Todas as criaturas em uma linha de 15m curam 16d12 pontos de vida e uma condição à escolha de Falkor. Mortos-vivos sofrem 16d12 pontos de dano de luz (Ref CD 40 reduz à metade). Alternativamente, Falkor pode soprar em si mesmo e curar 16d12 pontos de vida. Recarga (movimento).",
+        "html": "<p>Todas as criaturas em uma linha de 15m curam 16d12 pontos de vida e uma condição à escolha de Falkor. Mortos-vivos sofrem 16d12 pontos de dano de luz (Ref CD 40 reduz à metade). Alternativamente, Falkor pode soprar em si mesmo e curar 16d12 pontos de vida. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Sorte Ilimitada",
         "acao": "Reação, 3 PM",
-        "texto": "Falkor pode rolar novamente qualquer dado rolado ou forçar qualquer criatura em alcance longo a rolar novamente um dado rolado. Caso não goste do segundo resultado, Falkor pode usar essa habilidade novamente, até obter um resultado que aceite."
+        "texto": "Falkor pode rolar novamente qualquer dado rolado ou forçar qualquer criatura em alcance longo a rolar novamente um dado rolado. Caso não goste do segundo resultado, Falkor pode usar essa habilidade novamente, até obter um resultado que aceite.",
+        "html": "<p>Falkor pode rolar novamente qualquer dado rolado ou forçar qualquer criatura em alcance longo a rolar novamente um dado rolado. Caso não goste do segundo resultado, Falkor pode usar essa habilidade novamente, até obter um resultado que aceite.</p>"
       }
     ],
     "atributos": {
@@ -215,7 +232,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 37,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Haku",
@@ -240,7 +258,8 @@
       {
         "nome": "Metamorfose Celestial",
         "acao": "Completa",
-        "texto": "Haku pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Entretanto, por enquanto, a única forma que se sente confortável em assumir é a de um menino humano."
+        "texto": "Haku pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Entretanto, por enquanto, a única forma que se sente confortável em assumir é a de um menino humano.",
+        "html": "<p>Haku pode se transformar em outras criaturas, como a magia <em>Metamorfose</em> (mas sem limitação para tamanhos menores que o seu). Entretanto, por enquanto, a única forma que se sente confortável em assumir é a de um menino humano.</p>"
       }
     ],
     "atributos": {
@@ -257,7 +276,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 38,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Harle",
@@ -276,33 +296,38 @@
     "pvTexto": "800",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida +44 (4d12+40, 17) e duas garras +44 (3d12+40, 17).",
-    "aDistancia": "Carta arremessada x4 +44 (3d10+16 perfuração e 4d6 trevas).",
+    "corpoACorpo": "Mordida +44 (4d12+40, 17) e duas garras +44 (3d12+40, 17)",
+    "aDistancia": "Carta arremessada x4 +44 (3d10+16 perfuração e 4d6 trevas)",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 40 evita."
+        "texto": "Vontade CD 40 evita.",
+        "html": "<p>Vontade CD 40 evita.</p>"
       },
       {
         "nome": "Brilho da Lua",
         "acao": "Padrão",
-        "texto": "Harle escolhe até oito criaturas em alcance médio. Ela e essas criaturas recebem redução de dano 30 até o final da cena. Recarga (completar um descanso)."
+        "texto": "Harle escolhe até oito criaturas em alcance médio. Ela e essas criaturas recebem redução de dano 30 até o final da cena. Recarga (completar um descanso).",
+        "html": "<p>Harle escolhe até oito criaturas em alcance médio. Ela e essas criaturas recebem redução de dano 30 até o final da cena. <em>Recarga (completar um descanso)</em>.</p>"
       },
       {
         "nome": "Lunarética",
         "acao": "Completa",
-        "texto": "Harle causa um eclipse localizado. Quaisquer criaturas escolhidas em alcance longo sofrem 28d6 pontos de dano de trevas e ficam debilitadas por 1d4 rodadas. Recarga (completar um descanso)."
+        "texto": "Harle causa um eclipse localizado. Quaisquer criaturas escolhidas em alcance longo sofrem 28d6 pontos de dano de trevas e ficam debilitadas por 1d4 rodadas. Recarga (completar um descanso).",
+        "html": "<p>Harle causa um eclipse localizado. Quaisquer criaturas escolhidas em alcance longo sofrem 28d6 pontos de dano de trevas e ficam debilitadas por 1d4 rodadas. <em>Recarga (completar um descanso)</em>.</p>"
       },
       {
         "nome": "Raios da Lua",
         "acao": "Padrão",
-        "texto": "Harle faz um ataque com carta arremessada contra todos os alvos escolhidos dentro do alcance médio. Esses ataques ignoram camuflagem e cobertura. Recarga (completar um descanso)."
+        "texto": "Harle faz um ataque com carta arremessada contra todos os alvos escolhidos dentro do alcance médio. Esses ataques ignoram camuflagem e cobertura. Recarga (completar um descanso).",
+        "html": "<p>Harle faz um ataque com carta arremessada contra todos os alvos escolhidos dentro do alcance médio. Esses ataques ignoram camuflagem e cobertura. <em>Recarga (completar um descanso)</em>.</p>"
       },
       {
         "nome": "Forma Verdadeira",
         "acao": null,
-        "texto": "Harle só pode usar seus ataques corpo a corpo, sua Aura Aterradora e seu Sopro em sua forma verdadeira. Como prefere se manter discreta, raramente o faz."
+        "texto": "Harle só pode usar seus ataques corpo a corpo, sua Aura Aterradora e seu Sopro em sua forma verdadeira. Como prefere se manter discreta, raramente o faz.",
+        "html": "<p>Harle só pode usar seus ataques corpo a corpo, sua Aura Aterradora e seu Sopro em sua forma verdadeira. Como prefere se manter discreta, raramente o faz.</p>"
       }
     ],
     "atributos": {
@@ -319,7 +344,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 39,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Jaguadarte",
@@ -338,23 +364,26 @@
     "pvTexto": "543",
     "pm": 0,
     "deslocamento": "12m (8q), escalada 12m (8q), natação 12m (8q), voo 24m (18q)",
-    "corpoACorpo": "Duas garras +37 (7d8+7, 19).",
+    "corpoACorpo": "Duas garras +37 (7d8+7, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Olho de Fogo",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance médio sofre 24d12 pontos de dano de fogo (Ref CD 35 reduz à metade). Recarga (usar Sorrelfiflar)."
+        "texto": "Uma criatura em alcance médio sofre 24d12 pontos de dano de fogo (Ref CD 35 reduz à metade). Recarga (usar Sorrelfiflar).",
+        "html": "<p>Uma criatura em alcance médio sofre 24d12 pontos de dano de fogo (Ref CD 35 reduz à metade). <em>Recarga (usar Sorrelfiflar)</em>.</p>"
       },
       {
         "nome": "Riso Louco",
         "acao": "Movimento",
-        "texto": "Todas as criaturas em alcance médio capazes de ouvir o Jaguadarte sofrem 28d4 pontos de dano psíquico e ficam confusas (Von CD 35 anula)."
+        "texto": "Todas as criaturas em alcance médio capazes de ouvir o Jaguadarte sofrem 28d4 pontos de dano psíquico e ficam confusas (Von CD 35 anula).",
+        "html": "<p>Todas as criaturas em alcance médio capazes de ouvir o Jaguadarte sofrem 28d4 pontos de dano psíquico e ficam confusas (Von CD 35 anula).</p>"
       },
       {
         "nome": "Sorrelfiflar",
         "acao": null,
-        "texto": "Se o Jaguadarte acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 10d8+35 pontos de dano. Esse dano extra ignora redução de dano, mas não imunidade."
+        "texto": "Se o Jaguadarte acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 10d8+35 pontos de dano. Esse dano extra ignora redução de dano, mas não imunidade.",
+        "html": "<p>Se o Jaguadarte acerta os dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 10d8+35 pontos de dano. Esse dano extra ignora redução de dano, mas não imunidade.</p>"
       }
     ],
     "atributos": {
@@ -371,7 +400,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 40,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Lockheed",
@@ -396,17 +426,19 @@
       {
         "nome": "Inimigo da Ninhada",
         "acao": null,
-        "texto": "O sopro de Lockheed causa dano dobrado contra bandos e enxames."
+        "texto": "O sopro de Lockheed causa dano dobrado contra bandos e enxames.",
+        "html": "<p>O sopro de Lockheed causa dano dobrado contra bandos e enxames.</p>"
       },
       {
-        "nome": "Omnilíngue Lockheed",
+        "nome": "Omnilíngue",
         "acao": null,
-        "texto": "é capaz de entender todos os idiomas, mas não é capaz de falar normalmente. Uma vez por cena ele pode dizer uma palavra."
+        "texto": "Lockheed é capaz de entender todos os idiomas, mas não é capaz de falar normalmente. Uma vez por cena ele pode dizer uma palavra."
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 12m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 25 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 12m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 25 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 12m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 25 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -423,7 +455,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 41,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Shou Lao",
@@ -442,23 +475,26 @@
     "pvTexto": "616",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (18q)",
-    "corpoACorpo": "Mordida +34 (4d10+25, 18) e duas garras +34 (3d10+25, 18).",
+    "corpoACorpo": "Mordida +34 (4d10+25, 18) e duas garras +34 (3d10+25, 18)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 32 evita."
+        "texto": "Vontade CD 32 evita.",
+        "html": "<p>Vontade CD 32 evita.</p>"
       },
       {
         "nome": "Cicatriz de Quan-St’ar",
         "acao": null,
-        "texto": "Se Shou Lao estiver com metade ou menos de seus pontos de vida, seu corpo começa a arder em chamas e revela a cicatriz pode onde o guerreiro Quan-St’ar arrancou seu coração (uma marca no formato de um dragão). Enquanto a cicatriz estiver visível, um personagem pode tentar usar seu próprio corpo para cobri-la. Se fizer isso por três rodadas consecutivas, o personagem reduz os PV de Shou Lao a zero e o dragão desmaia. Manter a cicatriz coberta exige vencer um teste de agarrar contra Shou Lao (teste +39) a cada rodada. Entretanto, o personagem sofre 6d6 pontos de dano de fogo por rodada em que estiver cobrindo a cicatriz desta forma."
+        "texto": "Se Shou Lao estiver com metade ou menos de seus pontos de vida, seu corpo começa a arder em chamas e revela a cicatriz pode onde o guerreiro Quan-St’ar arrancou seu coração (uma marca no formato de um dragão). Enquanto a cicatriz estiver visível, um personagem pode tentar usar seu próprio corpo para cobri-la. Se fizer isso por três rodadas consecutivas, o personagem reduz os PV de Shou Lao a zero e o dragão desmaia. Manter a cicatriz coberta exige vencer um teste de agarrar contra Shou Lao (teste +39) a cada rodada. Entretanto, o personagem sofre 6d6 pontos de dano de fogo por rodada em que estiver cobrindo a cicatriz desta forma.",
+        "html": "<p>Se Shou Lao estiver com metade ou menos de seus pontos de vida, seu corpo começa a arder em chamas e revela a cicatriz pode onde o guerreiro Quan-St’ar arrancou seu coração (uma marca no formato de um dragão). Enquanto a cicatriz estiver visível, um personagem pode tentar usar seu próprio corpo para cobri-la. Se fizer isso por três rodadas consecutivas, o personagem reduz os PV de Shou Lao a zero e o dragão desmaia. Manter a cicatriz coberta exige vencer um teste de agarrar contra Shou Lao (teste +39) a cada rodada. Entretanto, o personagem sofre 6d6 pontos de dano de fogo por rodada em que estiver cobrindo a cicatriz desta forma.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Criaturas em um cone de 18m sofrem 12d12 pontos de dano de fogo e ficam em chamas (Ref CD 32 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Criaturas em um cone de 18m sofrem 12d12 pontos de dano de fogo e ficam em chamas (Ref CD 32 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Criaturas em um cone de 18m sofrem 12d12 pontos de dano de fogo e ficam em chamas (Ref CD 32 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -475,7 +511,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 43,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Spyro",
@@ -494,18 +531,20 @@
     "pvTexto": "280",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida +26 (2d6+14, 19) e duas garras +26 (1d8+14, 19).",
+    "corpoACorpo": "Mordida +26 (2d6+14, 19) e duas garras +26 (1d8+14, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Cabeçada",
         "acao": null,
-        "texto": "Quando faz uma investida, Spyro pode atacar com uma cabeçada no lugar de seu ataque normal. A cabeçada usa as mesmas estatísticas da mordida, mas causa 4d6+14 pontos de dano de impacto em vez do dano normal. Uma criatura atingida fica atordoada por 1d4 rodadas (Fort CD 26 evita; a vítima sofre –5 no teste de Fortitude se a cabeçada foi um acerto crítico)."
+        "texto": "Quando faz uma investida, Spyro pode atacar com uma cabeçada no lugar de seu ataque normal. A cabeçada usa as mesmas estatísticas da mordida, mas causa 4d6+14 pontos de dano de impacto em vez do dano normal. Uma criatura atingida fica atordoada por 1d4 rodadas (Fort CD 26 evita; a vítima sofre –5 no teste de Fortitude se a cabeçada foi um acerto crítico).",
+        "html": "<p>Quando faz uma investida, Spyro pode atacar com uma cabeçada no lugar de seu ataque normal. A cabeçada usa as mesmas estatísticas da mordida, mas causa 4d6+14 pontos de dano de impacto em vez do dano normal. Uma criatura atingida fica atordoada por 1d4 rodadas (Fort CD 26 evita; a vítima sofre –5 no teste de Fortitude se a cabeçada foi um acerto crítico).</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 26 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. Recarga (movimento)."
+        "texto": "Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 26 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. Recarga (movimento).",
+        "html": "<p>Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 26 reduz à metade e evita a condição). Cada vez que um dado de dano do sopro rolar o valor máximo, role um dado extra e some ao total. <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -522,7 +561,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 44,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Recruta Legionário",
@@ -541,13 +581,14 @@
     "pvTexto": "9",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Lança +7 (1d6+3) e chifres +7 (1d6+3).",
+    "corpoACorpo": "Lança +7 (1d6+3) e chifres +7 (1d6+3)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Medo de Altura",
         "acao": null,
-        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o recruta fica abalado."
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o recruta fica abalado.",
+        "html": "<p>Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o recruta fica abalado.</p>"
       }
     ],
     "atributos": {
@@ -564,7 +605,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 73,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Decúria de Recrutas",
@@ -583,13 +625,14 @@
     "pvTexto": "25",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "[Bando] Lanças +14 (1d6+3) e chifres +14 (1d6+3).",
+    "corpoACorpo": "Lanças +14 (1d6+3) e chifres +14 (1d6+3)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Medo de Altura",
         "acao": null,
-        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), a decúria fica abalada."
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), a decúria fica abalada.",
+        "html": "<p>Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), a decúria fica abalada.</p>"
       }
     ],
     "atributos": {
@@ -606,7 +649,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 73,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Magnus de Tauron",
@@ -625,23 +669,26 @@
     "pvTexto": "130",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Machado de guerra +16 (3d6+6, x3) e chifres +16 (1d6+6).",
+    "corpoACorpo": "Machado de guerra +16 (3d6+6, x3) e chifres +16 (1d6+6)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Ordens",
         "acao": "Movimento",
-        "texto": "Magnus grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena."
+        "texto": "Magnus grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena.",
+        "html": "<p>Magnus grita ordens para seus aliados em alcance médio. Eles recebem +2 em testes de perícia até o fim da cena.</p>"
       },
       {
         "nome": "Tremer a Terra",
         "acao": "Movimento",
-        "texto": "Todas as criaturas em alcance curto de Magnus ficam caídas (Fort CD 18 evita)."
+        "texto": "Todas as criaturas em alcance curto de Magnus ficam caídas (Fort CD 18 evita).",
+        "html": "<p>Todas as criaturas em alcance curto de Magnus ficam caídas (Fort CD 18 evita).</p>"
       },
       {
         "nome": "Varrer",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando Magnus faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+        "texto": "Uma vez por rodada, quando Magnus faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando Magnus faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       }
     ],
     "atributos": {
@@ -658,7 +705,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 74,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Ozai, o Senhor do Fogo",
@@ -677,38 +725,50 @@
     "pvTexto": "1.400",
     "pm": 0,
     "deslocamento": "12m (8q), voo 18m (12q)",
-    "corpoACorpo": "Pancada x2 +54 (5d10+40, 17/ x3, mais 8d6 fogo).",
+    "corpoACorpo": "Pancada x2 +54 (5d10+40, 17/ x3, mais 8d6 fogo)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Dobra de Fogo",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, Ozai pode usar uma das habilidades a seguir. e • Bola de Fogo Criaturas em uma esfera de 6m em alcance médio sofrem 25d6 pontos de dano de fogo e ficam em chamas (estas chamas causam o dobro do dano normal; Ref 49 reduz à metade e evita a condição). • Explosão de Fogo Criaturas em um cone de 9m sofre 25d6 pontos de dano de fogo e ficam em chamas (estas chamas causam o dobro do dano normal; Ref 49 reduz à metade e evita a condição). • Relâmpago Criaturas em uma linha de 20m sofrem 20d8 pontos de dano de eletricidade (Ref 49 reduz à metade)."
+        "texto": "Uma vez por rodada, Ozai pode usar uma das habilidades a seguir. • Bola de Fogo Criaturas em uma esfera de 6m em alcance médio sofrem 25d6 pontos de dano de fogo e ficam em chamas (estas chamas causam o dobro do dano normal; Ref 49 reduz à metade e evita a condição). • Explosão de Fogo Criaturas em um cone de 9m sofre 25d6 pontos de dano de fogo e ficam em chamas (estas chamas causam o dobro do dano normal; Ref 49 reduz à metade e evita a condição). • Relâmpago Criaturas em uma linha de 20m sofrem 20d8 pontos de dano de eletricidade (Ref 49 reduz à metade).",
+        "html": "<p>Uma vez por rodada, Ozai pode usar uma das habilidades a seguir.</p><ul><li><em>Bola de Fogo</em> Criaturas em uma esfera de 6m em alcance médio sofrem 25d6 pontos de dano de fogo e ficam em chamas (estas chamas causam o dobro do dano normal; Ref 49 reduz à metade e evita a condição).</li><li><em>Explosão de Fogo</em> Criaturas em um cone de 9m sofre 25d6 pontos de dano de fogo e ficam em chamas (estas chamas causam o dobro do dano normal; Ref 49 reduz à metade e evita a condição).</li><li><em>Relâmpago</em> Criaturas em uma linha de 20m sofrem 20d8 pontos de dano de eletricidade (Ref 49 reduz à metade).</li></ul>",
+        "magica": true,
+        "itens": [
+          "Bola de Fogo Criaturas em uma esfera de 6m em alcance médio sofrem 25d6 pontos de dano de fogo e ficam em chamas (estas chamas causam o dobro do dano normal; Ref 49 reduz à metade e evita a condição).",
+          "Explosão de Fogo Criaturas em um cone de 9m sofre 25d6 pontos de dano de fogo e ficam em chamas (estas chamas causam o dobro do dano normal; Ref 49 reduz à metade e evita a condição).",
+          "Relâmpago Criaturas em uma linha de 20m sofrem 20d8 pontos de dano de eletricidade (Ref 49 reduz à metade)."
+        ]
       },
       {
         "nome": "Fogo Solar",
         "acao": null,
-        "texto": "A dobra de fogo tira seu poder de corpos celestes como cometas e o próprio sol. Durante um eclipse, todo o dano de fogo ou eletricidade dos ataques de Ozai é reduzido à metade. Quando um cometa ou outro corpo incandescente passa próximo ao planeta, no entanto, todo dano de fogo ou eletricidade é aumentado em 50%."
+        "texto": "A dobra de fogo tira seu poder de corpos celestes como cometas e o próprio sol. Durante um eclipse, todo o dano de fogo ou eletricidade dos ataques de Ozai é reduzido à metade. Quando um cometa ou outro corpo incandescente passa próximo ao planeta, no entanto, todo dano de fogo ou eletricidade é aumentado em 50%.",
+        "html": "<p>A dobra de fogo tira seu poder de corpos celestes como cometas e o próprio sol. Durante um eclipse, todo o dano de fogo ou eletricidade dos ataques de Ozai é reduzido à metade. Quando um cometa ou outro corpo incandescente passa próximo ao planeta, no entanto, todo dano de fogo ou eletricidade é aumentado em 50%.</p>"
       },
       {
         "nome": "Golpe Relâmpago",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando acerta um ataque corpo a corpo contra um alvo, Ozai pode fazer um segundo ataque contra ele."
+        "texto": "Uma vez por rodada, quando acerta um ataque corpo a corpo contra um alvo, Ozai pode fazer um segundo ataque contra ele.",
+        "html": "<p>Uma vez por rodada, quando acerta um ataque corpo a corpo contra um alvo, Ozai pode fazer um segundo ataque contra ele.</p>"
       },
       {
         "nome": "Obliterar",
         "acao": null,
-        "texto": "O dano de fogo de Ozai ignora 10 pontos de redução de, e causa metade do dano mesmo em personagens imunes a fogo."
+        "texto": "O dano de fogo de Ozai ignora 10 pontos de redução de, e causa metade do dano mesmo em personagens imunes a fogo.",
+        "html": "<p>O dano de fogo de Ozai ignora 10 pontos de redução de, e causa metade do dano mesmo em personagens imunes a fogo.</p>"
       },
       {
         "nome": "Presença Aterradora",
         "acao": null,
-        "texto": "Na primeira rodada de um combate, todos os adversários em alcance curto de Ozai ficam abalados (Von 49 evita)."
+        "texto": "Na primeira rodada de um combate, todos os adversários em alcance curto de Ozai ficam abalados (Von 49 evita).",
+        "html": "<p>Na primeira rodada de um combate, todos os adversários em alcance curto de Ozai ficam abalados (Von 49 evita).</p>"
       },
       {
         "nome": "Punhos de Adamante",
         "acao": null,
-        "texto": "Os ataques desarmados de Ozai ignoram 10 pontos de redução de dano."
+        "texto": "Os ataques desarmados de Ozai ignoram 10 pontos de redução de dano.",
+        "html": "<p>Os ataques desarmados de Ozai ignoram 10 pontos de redução de dano.</p>"
       }
     ],
     "atributos": {
@@ -725,6 +785,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #201",
     "paginaPdf": 94,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

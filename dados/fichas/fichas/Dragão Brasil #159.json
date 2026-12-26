@@ -11,7 +11,7 @@
     "fort": 10,
     "ref": 19,
     "von": 16,
-    "defesas": "imunidade a eletricidade CHEFE DE FASE",
+    "defesas": "imunidade a eletricidade",
     "pv": 74,
     "pvTexto": "74",
     "pm": 120,
@@ -22,37 +22,44 @@
       {
         "nome": "Poderes",
         "acao": null,
-        "texto": "Arcano de Batalha, Envolto em Mistério, Herança Aprimorada, Herança Avançada, Insolência (+3), Magia Ilimitada, Pistoleiro, Presença Paralisante, Raio Arcano, Raio Elemental, Raio Poderoso."
+        "texto": "Arcano de Batalha, Envolto em Mistério, Herança Aprimorada, Herança Avançada, Insolência (+3), Magia Ilimitada, Pistoleiro, Presença Paralisante, Raio Arcano, Raio Elemental, Raio Poderoso.",
+        "html": "<p>Arcano de Batalha, Envolto em Mistério, Herança Aprimorada, Herança Avançada, Insolência (+3), Magia Ilimitada, Pistoleiro, Presença Paralisante, Raio Arcano, Raio Elemental, Raio Poderoso.</p>"
       },
       {
         "nome": "Herança Dracônica",
         "acao": "Ar",
-        "texto": "Dillan soma o dobro do seu modificador de Carisma em seus pontos de vida e é imune a dano elétrico. Suas magias do tipo Ar ou Eletricidade –1 PM e causam +1 ponto de dano por dado. Sempre que reduz um ou mais inimigos a 0 PV ou menos com uma magia de ar ou eletricidade, recebe uma quantidade de PM temporários igual ao círculo da magia."
+        "texto": "Dillan soma o dobro do seu modificador de Carisma em seus pontos de vida e é imune a dano elétrico. Suas magias do tipo Ar ou Eletricidade –1 PM e causam +1 ponto de dano por dado. Sempre que reduz um ou mais inimigos a 0 PV ou menos com uma magia de ar ou eletricidade, recebe uma quantidade de PM temporários igual ao círculo da magia.",
+        "html": "<p>Dillan soma o dobro do seu modificador de Carisma em seus pontos de vida e é imune a dano elétrico. Suas magias do tipo Ar ou Eletricidade –1 PM e causam +1 ponto de dano por dado. Sempre que reduz um ou mais inimigos a 0 PV ou menos com uma magia de ar ou eletricidade, recebe uma quantidade de PM temporários igual ao círculo da magia.</p>"
       },
       {
         "nome": "Audácia",
         "acao": null,
-        "texto": "Quando faz um teste de perícia, Dillan pode gastar 2 PM para receber um bônus igual ao seu modificador de Carisma no teste (exceto testes de ataque)."
+        "texto": "Quando faz um teste de perícia, Dillan pode gastar 2 PM para receber um bônus igual ao seu modificador de Carisma no teste (exceto testes de ataque).",
+        "html": "<p>Quando faz um teste de perícia, Dillan pode gastar 2 PM para receber um bônus igual ao seu modificador de Carisma no teste (exceto testes de ataque).</p>"
       },
       {
         "nome": "Evasão",
         "acao": null,
-        "texto": "Quando sofre um ataque que permite um teste de Reflexos para reduzir o dano à metade, Dillan não sofre nenhum dano se passar, mas ainda sofre dano normal se falhar."
+        "texto": "Quando sofre um ataque que permite um teste de Reflexos para reduzir o dano à metade, Dillan não sofre nenhum dano se passar, mas ainda sofre dano normal se falhar.",
+        "html": "<p>Quando sofre um ataque que permite um teste de Reflexos para reduzir o dano à metade, Dillan não sofre nenhum dano se passar, mas ainda sofre dano normal se falhar.</p>"
       },
       {
         "nome": "Esquiva Sagaz",
         "acao": null,
-        "texto": "Defesa +1"
+        "texto": "Defesa +1",
+        "html": "<p>Defesa +1</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "1º — Explosão Flamejante, Queda Suave, Raio do Enfraquecimento, Seta Infalível; 2º — Montaria Arcana, Relâmpago; 3º — Âncora Dimensional, Lendas e Histórias, Voo; 4º — Raio Polar, Talho Invisível. CD 25"
+        "texto": "1º — Explosão Flamejante, Queda Suave, Raio do Enfraquecimento, Seta Infalível; 2º — Montaria Arcana, Relâmpago; 3º — Âncora Dimensional, Lendas e Histórias, Voo; 4º — Raio Polar, Talho Invisível. CD 25",
+        "html": "<p>1º — Explosão Flamejante, Queda Suave, Raio do Enfraquecimento, Seta Infalível; 2º — Montaria Arcana, Relâmpago; 3º — Âncora Dimensional, Lendas e Histórias, Voo; 4º — Raio Polar, Talho Invisível. CD 25</p>"
       },
       {
         "nome": "Alma",
         "acao": null,
-        "texto": "o golem guarda-costas está sempre ao lado de Dillan. Funciona como um aliado Veterano dos tipos Guardião e Vigilante."
+        "texto": "o golem guarda-costas está sempre ao lado de Dillan. Funciona como um aliado Veterano dos tipos Guardião e Vigilante.",
+        "html": "<p>o golem guarda-costas está sempre ao lado de Dillan. Funciona como um aliado Veterano dos tipos Guardião e Vigilante.</p>"
       }
     ],
     "atributos": {
@@ -69,6 +76,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #159",
     "paginaPdf": 45,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

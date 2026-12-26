@@ -16,18 +16,20 @@
     "pvTexto": "72",
     "pm": 0,
     "deslocamento": "3m (2q), voo 18m (12q)",
-    "corpoACorpo": "Mordida +12 (1d8+6) e garras +12 (1d6+6).",
+    "corpoACorpo": "Mordida +12 (1d8+6) e garras +12 (1d6+6)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "CÓPIA TEMPORAL",
-        "acao": "MOVIMENTO",
-        "texto": "Uma vez por dia, o falcão fatídico tenta invocar outro falcão fatídico (na verdade uma cópia de si mesmo, vinda de outro momento no tempo), com 50% de chance de sucesso. Cada cópia, por sua vez, pode tentar invocar outra cópia, e assim por diante. Todas as cópias desaparecem ao fim da cena. Se um falcão fatídico for morto, todas as cópias que surgiram a partir dele caem mortas também. Observe que as cópias não contam para propósitos de determinar os pontos de experiência e o tesouro do encontro."
+        "nome": "Cópia Temporal",
+        "acao": "Movimento",
+        "texto": "Uma vez por dia, o falcão fatídico tenta invocar outro falcão fatídico (na verdade uma cópia de si mesmo, vinda de outro momento no tempo), com 50% de chance de sucesso. Cada cópia, por sua vez, pode tentar invocar outra cópia, e assim por diante. Todas as cópias desaparecem ao fim da cena. Se um falcão fatídico for morto, todas as cópias que surgiram a partir dele caem mortas também. Observe que as cópias não contam para propósitos de determinar os pontos de experiência e o tesouro do encontro.",
+        "html": "<p>Uma vez por dia, o falcão fatídico tenta invocar outro falcão fatídico (na verdade uma cópia de si mesmo, vinda de outro momento no tempo), com 50% de chance de sucesso. Cada cópia, por sua vez, pode tentar invocar outra cópia, e assim por diante. Todas as cópias desaparecem ao fim da cena. Se um falcão fatídico for morto, todas as cópias que surgiram a partir dele caem mortas também. Observe que as cópias não contam para propósitos de determinar os pontos de experiência e o tesouro do encontro.</p>"
       },
       {
-        "nome": "VIBRAÇÃO TEMPORAL",
+        "nome": "Vibração Temporal",
         "acao": null,
-        "texto": "Qualquer ataque ou ação hostil realizado contra o falcão fatídico tem 50% de chance de não afetá-lo."
+        "texto": "Qualquer ataque ou ação hostil realizado contra o falcão fatídico tem 50% de chance de não afetá-lo.",
+        "html": "<p>Qualquer ataque ou ação hostil realizado contra o falcão fatídico tem 50% de chance de não afetá-lo.</p>"
       }
     ],
     "atributos": {
@@ -44,7 +46,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #214",
     "paginaPdf": 60,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Bandido Nezumi",
@@ -63,7 +66,7 @@
     "pvTexto": "35",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Machado de guerra +9 (3d6+3, x3) e mordida +9 (1d6+1, 19/x3).",
+    "corpoACorpo": "Machado de guerra +9 (3d6+3, x3) e mordida +9 (1d6+1, 19/x3)",
     "aDistancia": "",
     "habilidades": [],
     "atributos": {
@@ -80,7 +83,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #214",
     "paginaPdf": 59,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Kappa Negociante",
@@ -99,28 +103,32 @@
     "pvTexto": "25",
     "pm": 0,
     "deslocamento": "9m (6q), natação 9m (6q)",
-    "corpoACorpo": "Ataque desarmado x2 +5 (1d6+4).",
+    "corpoACorpo": "Ataque desarmado x2 +5 (1d6+4)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "CARAPAÇA KAPPA",
+        "nome": "Carapaça Kappa",
         "acao": null,
-        "texto": "O kappa negociante recebe cobertura leve quando está caído ou submerso."
+        "texto": "O kappa negociante recebe cobertura leve quando está caído ou submerso.",
+        "html": "<p>O kappa negociante recebe cobertura leve quando está caído ou submerso.</p>"
       },
       {
-        "nome": "CURA DAS ÁGUAS",
-        "acao": "PADRÃO",
-        "texto": "Uma vez por cena, o kappa pode lançar Curar Ferimentos para curar 2d8+2 PV de uma criatura. Ele não pode usar esta habilidade se a água de sua cabeça estiver derramada."
+        "nome": "Cura das Águas",
+        "acao": "Padrão",
+        "texto": "Uma vez por cena, o kappa pode lançar Curar Ferimentos para curar 2d8+2 PV de uma criatura. Ele não pode usar esta habilidade se a água de sua cabeça estiver derramada.",
+        "html": "<p>Uma vez por cena, o kappa pode lançar <em>Curar Ferimentos</em> para curar 2d8+2 PV de uma criatura. Ele não pode usar esta habilidade se a água de sua cabeça estiver derramada.</p>"
       },
       {
-        "nome": "DURO DE ENROLAR",
+        "nome": "Duro de Enrolar",
         "acao": null,
-        "texto": "O kappa negociante recebe +5 em Vontade para testes de barganha."
+        "texto": "O kappa negociante recebe +5 em Vontade para testes de barganha.",
+        "html": "<p>O kappa negociante recebe +5 em Vontade para testes de barganha.</p>"
       },
       {
-        "nome": "TIGELA D’ÁGUA",
+        "nome": "Tigela D’Água",
         "acao": null,
-        "texto": "Quando falha por 5 ou mais em um teste para evitar ser agarrado, derrubado ou empurrado, o kappa derrama a água de sua cabeça. Ele fica enjoado até encher a tigela novamente (o que exige uma fonte de água e uma ação padrão)."
+        "texto": "Quando falha por 5 ou mais em um teste para evitar ser agarrado, derrubado ou empurrado, o kappa derrama a água de sua cabeça. Ele fica enjoado até encher a tigela novamente (o que exige uma fonte de água e uma ação padrão).",
+        "html": "<p>Quando falha por 5 ou mais em um teste para evitar ser agarrado, derrubado ou empurrado, o kappa derrama a água de sua cabeça. Ele fica enjoado até encher a tigela novamente (o que exige uma fonte de água e uma ação padrão).</p>"
       }
     ],
     "atributos": {
@@ -137,7 +145,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #214",
     "paginaPdf": 59,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Mulher-Aranha Jovem",
@@ -156,18 +165,24 @@
     "pvTexto": "49",
     "pm": 28,
     "deslocamento": "12m (8q), escalar 12m (8q)",
-    "corpoACorpo": "Duas garras +10 (1d6+5).",
+    "corpoACorpo": "Duas garras +10 (1d6+5)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "TEIA",
-        "acao": "PADRÃO",
-        "texto": "A mulher-aranha dispara teia em um quadrado de 3m de lado em alcance curto. Criaturas na área ficam enredadas (Ref CD 18 evita). Uma criatura enredada pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20) ou cortando a teia (cada espaço de 1,5m de teia tem 5 PV e RD 5). Fogo queima a teia em duas rodadas (e liberta as criaturas), mas causa 1d6 pontos de dano de fogo por rodada a todas as criaturas nela. A mulher aranha também pode usar a teia para cobrir uma área quadrada com 6m de lado. Por sua semitransparência, a teia é difícil de ver (Percepção CD 20). Uma criatura que entre na área fica enredada. A mulher-aranha pode andar na própria teia sem se enredar. Ela percebe automaticamente (como se tivesse percepção às cegas) qualquer criatura na teia."
+        "nome": "Teia",
+        "acao": "Padrão",
+        "texto": "A mulher-aranha dispara teia em um quadrado de 3m de lado em alcance curto. Criaturas na área ficam enredadas (Ref CD 18 evita). Uma criatura enredada pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20) ou cortando a teia (cada espaço de 1,5m de teia tem 5 PV e RD 5). Fogo queima a teia em duas rodadas (e liberta as criaturas), mas causa 1d6 pontos de dano de fogo por rodada a todas as criaturas nela. A mulher aranha também pode usar a teia para cobrir uma área quadrada com 6m de lado. Por sua semitransparência, a teia é difícil de ver (Percepção CD 20). Uma criatura que entre na área fica enredada. A mulher-aranha pode andar na própria teia sem se enredar. Ela percebe automaticamente (como se tivesse percepção às cegas) qualquer criatura na teia.",
+        "html": "<p>A mulher-aranha dispara teia em um quadrado de 3m de lado em alcance curto. Criaturas na área ficam enredadas (Ref CD 18 evita). Uma criatura enredada pode se soltar com uma ação completa e um teste de Força ou Acrobacia (CD 20) ou cortando a teia (cada espaço de 1,5m de teia tem 5 PV e RD 5). Fogo queima a teia em duas rodadas (e liberta as criaturas), mas causa 1d6 pontos de dano de fogo por rodada a todas as criaturas nela. A mulher aranha também pode usar a teia para cobrir uma área quadrada com 6m de lado. Por sua semitransparência, a teia é difícil de ver (Percepção CD 20). Uma criatura que entre na área fica enredada. A mulher-aranha pode andar na própria teia sem se enredar. Ela percebe automaticamente (como se tivesse percepção às cegas) qualquer criatura na teia.</p>"
       },
       {
-        "nome": "MAGIAS",
+        "nome": "Magias",
         "acao": null,
-        "texto": "Como um feiticeiro de 2º nível (CD 18, 20 para encantamento*). • Disfarce Ilusório* (Padrão, 1 PM) Até o fim da cena, a mulher-aranha muda a própria aparência, incluindo seu equipamento, e ainda os odores e as sensações que transmite. Isso afeta altura, peso, tom de pele, cor de cabelo, timbre de voz etc. Ela recebe +10 em testes de Enganação para disfarce (Von desacredita). • Enfeitiçar* (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita)."
+        "texto": "Como um feiticeiro de 2º nível (CD 18, 20 para encantamento*). • Disfarce Ilusório* (Padrão, 1 PM) Até o fim da cena, a mulher-aranha muda a própria aparência, incluindo seu equipamento, e ainda os odores e as sensações que transmite. Isso afeta altura, peso, tom de pele, cor de cabelo, timbre de voz etc. Ela recebe +10 em testes de Enganação para disfarce (Von desacredita). • Enfeitiçar* (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita).",
+        "html": "<p>Como um feiticeiro de 2º nível (CD 18, 20 para encantamento*).</p><ul><li><em>Disfarce Ilusório* (Padrão, 1 PM)</em> Até o fim da cena, a mulher-aranha muda a própria aparência, incluindo seu equipamento, e ainda os odores e as sensações que transmite. Isso afeta altura, peso, tom de pele, cor de cabelo, timbre de voz etc. Ela recebe +10 em testes de Enganação para disfarce (Von desacredita).</li><li><em>Enfeitiçar* (Padrão, 1 PM)</em> Um humanoide em alcance curto fica enfeitiçado (Von evita).</li></ul>",
+        "itens": [
+          "Disfarce Ilusório* (Padrão, 1 PM) Até o fim da cena, a mulher-aranha muda a própria aparência, incluindo seu equipamento, e ainda os odores e as sensações que transmite. Isso afeta altura, peso, tom de pele, cor de cabelo, timbre de voz etc. Ela recebe +10 em testes de Enganação para disfarce (Von desacredita).",
+          "Enfeitiçar* (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita)."
+        ]
       }
     ],
     "atributos": {
@@ -184,7 +199,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #214",
     "paginaPdf": 59,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Jadunan",
@@ -203,28 +219,41 @@
     "pvTexto": "576",
     "pm": 84,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Ataque desarmado +36 (1d6+26).",
-    "aDistancia": "Arco longo x2 +36 (3d8+46, 19, x3).",
+    "corpoACorpo": "Ataque desarmado +36 (1d6+26)",
+    "aDistancia": "Arco longo x2 +36 (3d8+46, 19, x3)",
     "habilidades": [
       {
-        "nome": "FLECHA DE TOQUE",
+        "nome": "Flecha de Toque",
         "acao": null,
-        "texto": "Quando lança uma magia que permite fazer um ataque corpo a corpo como parte de sua execução, Jadunan pode substituir o ataque corpo a corpo por um ataque à distância com seu arco arcano. Ele costuma usar essa habilidade com Toque Chocante."
+        "texto": "Quando lança uma magia que permite fazer um ataque corpo a corpo como parte de sua execução, Jadunan pode substituir o ataque corpo a corpo por um ataque à distância com seu arco arcano. Ele costuma usar essa habilidade com Toque Chocante.",
+        "html": "<p>Quando lança uma magia que permite fazer um ataque corpo a corpo como parte de sua execução, Jadunan pode substituir o ataque corpo a corpo por um ataque à distância com seu arco arcano. Ele costuma usar essa habilidade com Toque Chocante.</p>"
       },
       {
-        "nome": "FLECHAS SUPERIORES",
+        "nome": "Flechas Superiores",
         "acao": null,
-        "texto": "Quando usa suas flechas de injeção alquímica preparadas com bombas, o ataque com arco longo causa 6d6 pontos de dano adicionais de fogo. Quando usa suas flechas maciças de adamante, o dano muda para 4d8+46 e o crítico para x4. Finalmente, quando usa suas flechas de aço-rubi, ignora 10 pontos da redução de dano do alvo."
+        "texto": "Quando usa suas flechas de injeção alquímica preparadas com bombas, o ataque com arco longo causa 6d6 pontos de dano adicionais de fogo. Quando usa suas flechas maciças de adamante, o dano muda para 4d8+46 e o crítico para x4. Finalmente, quando usa suas flechas de aço-rubi, ignora 10 pontos da redução de dano do alvo.",
+        "html": "<p>Quando usa suas flechas de injeção alquímica preparadas com bombas, o ataque com <em>arco longo</em> causa 6d6 pontos de dano adicionais de fogo. Quando usa suas flechas maciças de adamante, o dano muda para 4d8+46 e o crítico para x4. Finalmente, quando usa suas flechas de aço-rubi, ignora 10 pontos da redução de dano do alvo.</p>"
       },
       {
-        "nome": "MAGIA ACELERADA",
-        "acao": "LIVRE, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Jadunan muda a execução dela para livre."
+        "nome": "Magia Acelerada",
+        "acao": "Livre, +4 PM",
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Jadunan muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Jadunan muda a execução dela para livre.</p>"
       },
       {
-        "nome": "MAGIAS",
+        "nome": "Magias",
         "acao": null,
-        "texto": "Como um feiticeiro de 10º nível (CD 33). • Bola de Fogo (Padrão, 11 PM) Jadunan causa 14d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 7 PM) Quando sofre dano, Jadunan recebe redução de dano 50 contra esse dano. • Concentração de Combate (Padrão, 3 PM) Até o fim da cena, sempre que faz um ataque, Jadunan rola dois dados e usa o melhor resultado. • Dissipar Magia (Padrão, 3 PM) Jadunan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Salto Dimensional (Reação, 5 PM) Jadunan recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, ele salta para um espaço adjacente desocupado. • Toque Chocante (Padrão, 9 PM) Jadunan faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 8d8+8 pontos de dano de eletricidade. • Velocidade (Padrão, 3 PM, sustentada) Jadunan pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+        "texto": "Como um feiticeiro de 10º nível (CD 33). • Bola de Fogo (Padrão, 11 PM) Jadunan causa 14d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 7 PM) Quando sofre dano, Jadunan recebe redução de dano 50 contra esse dano. • Concentração de Combate (Padrão, 3 PM) Até o fim da cena, sempre que faz um ataque, Jadunan rola dois dados e usa o melhor resultado. • Dissipar Magia (Padrão, 3 PM) Jadunan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Salto Dimensional (Reação, 5 PM) Jadunan recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, ele salta para um espaço adjacente desocupado. • Toque Chocante (Padrão, 9 PM) Jadunan faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 8d8+8 pontos de dano de eletricidade. • Velocidade (Padrão, 3 PM, sustentada) Jadunan pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias.",
+        "html": "<p>Como um feiticeiro de 10º nível (CD 33).</p><ul><li><em>Bola de Fogo (Padrão, 11 PM)</em> Jadunan causa 14d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).</li><li><em>Campo de Força (Reação, 7 PM)</em> Quando sofre dano, Jadunan recebe redução de dano 50 contra esse dano.</li><li><em>Concentração de Combate (Padrão, 3 PM)</em> Até o fim da cena, sempre que faz um ataque, Jadunan rola dois dados e usa o melhor resultado.</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Jadunan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Salto Dimensional (Reação, 5 PM)</em> Jadunan recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, ele salta para um espaço adjacente desocupado.</li><li><em>Toque Chocante (Padrão, 9 PM)</em> Jadunan faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 8d8+8 pontos de dano de eletricidade.</li><li><em>Velocidade (Padrão, 3 PM, sustentada)</em> Jadunan pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias.</li></ul>",
+        "itens": [
+          "Bola de Fogo (Padrão, 11 PM) Jadunan causa 14d6 pontos de dano de fogo em todas as criaturas e objetos livres numa esfera de 6m em alcance médio (Ref reduz à metade).",
+          "Campo de Força (Reação, 7 PM) Quando sofre dano, Jadunan recebe redução de dano 50 contra esse dano.",
+          "Concentração de Combate (Padrão, 3 PM) Até o fim da cena, sempre que faz um ataque, Jadunan rola dois dados e usa o melhor resultado.",
+          "Dissipar Magia (Padrão, 3 PM) Jadunan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Salto Dimensional (Reação, 5 PM) Jadunan recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, ele salta para um espaço adjacente desocupado.",
+          "Toque Chocante (Padrão, 9 PM) Jadunan faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 8d8+8 pontos de dano de eletricidade.",
+          "Velocidade (Padrão, 3 PM, sustentada) Jadunan pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+        ]
       }
     ],
     "atributos": {
@@ -241,6 +270,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #214",
     "paginaPdf": 74,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   }
 ]
