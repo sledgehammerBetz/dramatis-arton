@@ -22,7 +22,8 @@
       {
         "nome": "Tentáculos",
         "acao": null,
-        "texto": "Os tentáculos do cativo não causam dano; a criatura os usa apenas para agarrar suas vítimas. Cada tentáculo pode ser rompido se sofrer 5 pontos de dano de corte. Um tentáculo rompido cresce novamente em 3d4 horas."
+        "texto": "Os tentáculos do cativo não causam dano; a criatura os usa apenas para agarrar suas vítimas. Cada tentáculo pode ser rompido se sofrer 5 pontos de dano de corte. Um tentáculo rompido cresce novamente em 3d4 horas.",
+        "html": "<p>Os tentáculos do cativo não causam dano; a criatura os usa apenas para agarrar suas vítimas. Cada tentáculo pode ser rompido se sofrer 5 pontos de dano de corte. Um tentáculo rompido cresce novamente em 3d4 horas.</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "T20 - Torre dos Pesadelos",
     "paginaPdf": 9,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Centro Nervoso de Arquean",
@@ -64,27 +66,36 @@
       {
         "nome": "Manifestar Pesadelo",
         "acao": null,
-        "texto": "O centro nervoso de Arquean pode lançar as magias Adaga Mental e Sonho, bem como qualquer magia de ilusão, como um feiticeiro de 10º nível sem gastar PM (CD 30, limite de PM 10)."
+        "texto": "O centro nervoso de Arquean pode lançar as magias Adaga Mental e Sonho, bem como qualquer magia de ilusão, como um feiticeiro de 10º nível sem gastar PM (CD 30, limite de PM 10).",
+        "html": "<p>O centro nervoso de Arquean pode lançar as magias <em>Adaga Mental</em> e <em>Sonho</em>, bem como qualquer magia de ilusão, como um feiticeiro de 10º nível sem gastar PM (CD 30, limite de PM 10).</p>"
       },
       {
         "nome": "Mente Alienígena",
         "acao": null,
-        "texto": "Quando uma criatura usa um efeito mental ou de encantamento contra o centro nervoso, ela é atingida por um terrível choque de retorno. A criatura sofre 9d6 pontos de dano psíquico e fica atordoada por 1 rodada e abalada (Von CD 30 reduz à metade e evita as condições)."
+        "texto": "Quando uma criatura usa um efeito mental ou de encantamento contra o centro nervoso, ela é atingida por um terrível choque de retorno. A criatura sofre 9d6 pontos de dano psíquico e fica atordoada por 1 rodada e abalada (Von CD 30 reduz à metade e evita as condições).",
+        "html": "<p>Quando uma criatura usa um efeito mental ou de encantamento contra o centro nervoso, ela é atingida por um terrível choque de retorno. A criatura sofre 9d6 pontos de dano psíquico e fica atordoada por 1 rodada e abalada (Von CD 30 reduz à metade e evita as condições).</p>"
       },
       {
         "nome": "Natureza Onírica",
         "acao": null,
-        "texto": "O centro nervoso tem 25% de chance de ignorar dano, condições e penalidades causadas por fontes não mágicas."
+        "texto": "O centro nervoso tem 25% de chance de ignorar dano, condições e penalidades causadas por fontes não mágicas.",
+        "html": "<p>O centro nervoso tem 25% de chance de ignorar dano, condições e penalidades causadas por fontes não mágicas.</p>"
       },
       {
         "nome": "Partilhar Pesadelo",
         "acao": null,
-        "texto": "O centro nervoso emana uma aura com 30m de raio. Outras criaturas do pesadelo dentro dessa área recebem a habilidade a seguir. e • Pesadelo de Desastre. Uma criatura atingida pela mordida do pesadelo fica confusa (Vontade CD igual à da habilidade Mente Alienígena do pesadelo evita; uma criatura só pode ficar confusa por esta habilidade uma vez por cena)."
+        "texto": "O centro nervoso emana uma aura com 30m de raio. Outras criaturas do pesadelo dentro dessa área recebem a habilidade a seguir. • Pesadelo de Desastre. Uma criatura atingida pela mordida do pesadelo fica confusa (Vontade CD igual à da habilidade Mente Alienígena do pesadelo evita; uma criatura só pode ficar confusa por esta habilidade uma vez por cena).",
+        "html": "<p>O centro nervoso emana uma aura com 30m de raio. Outras criaturas do pesadelo dentro dessa área recebem a habilidade a seguir.</p><ul><li><em>Pesadelo de Desastre</em>. Uma criatura atingida pela mordida do pesadelo fica confusa (Vontade CD igual à da habilidade Mente Alienígena do pesadelo evita; uma criatura só pode ficar confusa por esta habilidade uma vez por cena).</li></ul>",
+        "magica": true,
+        "itens": [
+          "Pesadelo de Desastre. Uma criatura atingida pela mordida do pesadelo fica confusa (Vontade CD igual à da habilidade Mente Alienígena do pesadelo evita; uma criatura só pode ficar confusa por esta habilidade uma vez por cena)."
+        ]
       },
       {
         "nome": "Regeneração Biomecânica",
         "acao": null,
-        "texto": "No início de cada um dos seus turnos, o centro nervoso recupera 40 PV por cada estrutura (veja a Cena 1) não destruída. A regeneração funciona mesmo que ele seja reduzido a 0 PV ou menos."
+        "texto": "No início de cada um dos seus turnos, o centro nervoso recupera 40 PV por cada estrutura (veja a Cena 1) não destruída. A regeneração funciona mesmo que ele seja reduzido a 0 PV ou menos.",
+        "html": "<p>No início de cada um dos seus turnos, o centro nervoso recupera 40 PV por cada estrutura (veja a Cena 1) não destruída. A regeneração funciona mesmo que ele seja reduzido a 0 PV ou menos.</p>"
       }
     ],
     "atributos": {
@@ -101,6 +112,7 @@
     "avisos": [],
     "fonte": "T20 - Torre dos Pesadelos",
     "paginaPdf": 11,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

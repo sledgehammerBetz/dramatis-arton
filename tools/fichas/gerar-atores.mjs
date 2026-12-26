@@ -22,6 +22,8 @@ const id = texto => [...crypto.createHash("sha256").update(texto).digest()].slic
   .map(b => "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"[b % 62]).join("");
 
 const TIPOS = { animal: "ani", construto: "con", espirito: "esp", humanoide: "hum", monstro: "mon", "morto-vivo": "mor" };
+/** Os livros variam a escrita: "Morta-viva", "Morto Vivo", "Constructo", e "Gigante" no lugar de humanoide (gigante). */
+const tipoDe = tipo => TIPOS[tipo.replace(/^mort[oa][- ]viv[oa]/, "morto-vivo").replace(/^constructo/, "construto").replace(/^gigante/, "humanoide").match(/^[a-z-]+/)[0]];
 const TAMANHOS = { minusculo: ["min", 0.5], pequeno: ["peq", 1], medio: ["med", 1], grande: ["gra", 2], enorme: ["eno", 3], colossal: ["col", 6] };
 const EXECUCOES = { padrao: "action", movimento: "move", completa: "full", completo: "full", reacao: "reaction", livre: "free" };
 const ALCANCES = { curto: "short", medio: "medium", longo: "long" };
@@ -104,6 +106,12 @@ function resistencia(texto, cd, magia) {
   return `${ROTULO[qual.toLowerCase()]} ${curto}`.trim();
 }
 
+/** Magia do compêndio do sistema, que tira o nome do dono ("Seta Infalível de Talude") ou o troca ("Soco de Arsenal"). */
+function magiaOficial(nome) {
+  const chave = semAcento(nome).replace(/^soco de arsenal$/, "soco do mestre"), nomes = Object.keys(INDICE.magias);
+  return INDICE.magias[nomes.find(k => semAcento(k) === chave) ?? nomes.find(k => chave.startsWith(`${semAcento(k)} de `))];
+}
+
 /** Rolagens de dano e cura citadas no texto. */
 function rolagens(texto) {
   const rolls = [], vistos = new Set(), dado = "(\\d+d\\d+(?:[+-]\\d+)?)";
@@ -165,7 +173,7 @@ function gerar(ficha, pasta) {
   s.attributes.sentidos.custom = [ficha.sentidos?.match(/percepção às cegas \([^)]*\)/)?.[0], ficha.sentidos?.match(/^\(([^)]*)\)/)?.[1]?.replace(/^/, "Percepção ")].filter(Boolean).join("; ");
 
   Object.assign(s.detalhes, {
-    tipo: TIPOS[tipo.match(/^[a-z-]+/)[0]], raca: ficha.tipo.match(/\(([^)]*)\)/)?.[1] ?? "", role: ficha.papel ?? "",
+    tipo: tipoDe(tipo), raca: ficha.tipo.match(/\(([^)]*)\)/)?.[1] ?? "", role: ficha.papel ?? "",
     equipamento: ficha.equipamento ?? "", tesouro: ficha.tesouro ?? "", resistencias: ficha.defesas ?? "", ataquescac: ficha.corpoACorpo ?? "", ataquesad: ficha.aDistancia ?? "",
     movimento: ficha.deslocamento
   });
@@ -220,13 +228,16 @@ function gerar(ficha, pasta) {
   juntar(porHabilidade(cac)).forEach(a => arma(a, "luta"));
   juntar(ad).forEach(a => arma(a, "pont"));
 
+  // Lista de magias, também com outro nome ("Cavaleiro Místico"): todos os itens têm execução e custo, e o sistema conhece algum.
+  const ehMagia = i => /^.+? \([^)]*\d+ PM[^)]*\)/.test(i), conhecida = i => { const n = semAcento(i.split(" (")[0]); return Object.keys(INDICE.magias).some(k => semAcento(k) === n); };
   for (const h of ficha.habilidades) {
-    const comMagias = h.nome === "Magias" && h.itens?.length;
+    const porCirculo = h.nome === "Magias" && !h.itens?.length && /\dº — /.test(h.texto);
+    const comMagias = h.itens?.length && (h.nome === "Magias" || (h.itens.every(ehMagia) && h.itens.some(conhecida)));
     item("poder", ator, h.nome, (i, p) => {
       i.img = icone(h.nome, "poder");
       p.source = fonte;
       // Cada magia vira um item próprio; aqui fica só a abertura ("Como um clérigo de 5º nível").
-      p.description.value = comMagias ? h.html.replace(/<ul>[\s\S]*$/, "") : h.html;
+      p.description.value = comMagias ? h.html.replace(/<ul>[\s\S]*$/, "") : porCirculo ? `<p>${escapar(h.texto.replace(/\s*1º — [\s\S]*$/, ""))}</p>` : h.html;
       Object.assign(p.ativacao, comMagias ? { execucao: "passive" } : execucao(h.acao));
       if (/^\+\d+ PM$|\bPV\b/.test(h.acao ?? "")) p.ativacao.special = h.acao;
       if (comMagias) return;
@@ -236,16 +247,33 @@ function gerar(ficha, pasta) {
       if (h.magica) p.description.value += "<p><em>Habilidade mágica.</em></p>";
     });
     if (comMagias) for (const linha of h.itens) magia(linha, h.nome);
+    if (porCirculo) for (const [, lista] of h.texto.matchAll(/\dº — ([^;.]+)/g)) lista.split(/,\s*/).forEach(magiaDoSistema);
+  }
+
+  // "2º — Bola de Fogo, Velocidade": o livro só dá o nome. Os números básicos e o texto são os do compêndio do sistema.
+  function magiaDoSistema(citada) {
+    const [, nome, limite] = citada.trim().match(/^(.+?)(?: \(([^)]*)\))?$/), oficial = magiaOficial(nome);
+    if (!oficial) throw new Error(`Magia fora do sistema em ${ficha.nome}: ${citada}`);
+    item("magia", ator, nome, (i, g) => {
+      i.img = oficial.img;
+      Object.assign(g, { tipo: oficial.tipo, circulo: Number(oficial.circulo), escola: oficial.escola, source: fonte, alcance: oficial.alcance, area: oficial.area });
+      g.description.value = `<p>${limite ? `${escapar(limite.replace(/^./, c => c.toUpperCase()))}. ` : ""}Efeito: @UUID[Compendium.tormenta20.magias.Item.${oficial.id}]{${nome}}.</p>`;
+      Object.assign(g.ativacao, { execucao: oficial.execucao, custo: oficial.custo });
+      g.duracao.units = oficial.duracao;
+      g.resistencia.txt = oficial.resistencia;
+      g.rolls = oficial.rolls.map((r, n) => ({ name: r.name, key: `dano${n}`, type: r.type, parts: r.parts, adaptavel: "", versatil: "" }));
+    });
   }
 
   function magia(linha) {
     const m = linha.match(/^(.+?) \(([^,)]+)(?:, (\d+) PM)?,?\s*([^)]*)\)\s*([\s\S]*)$/);
     if (!m) throw new Error(`Magia que não consegui ler em ${ficha.nome}: ${linha.slice(0, 80)}`);
     let [, nome, acao, custo, resto, texto] = m;
+    // O asterisco remete a uma nota de rodapé ("*Veja Ameaças de Arton").
+    nome = nome.replace(/\*$/, "");
     // Livro sem a execução: "Localização (12 PM)".
     if (/^\d+ PM$/.test(acao)) [acao, custo] = ["Padrão", parseInt(acao, 10)];
-    const chave = semAcento(nome);
-    const oficial = INDICE.magias[Object.keys(INDICE.magias).find(k => semAcento(k) === chave) ?? Object.keys(INDICE.magias).find(k => chave.startsWith(`${semAcento(k)} de `))];
+    const oficial = magiaOficial(nome);
     item(oficial ? "magia" : "poder", ator, nome, (i, g) => {
       i.img = oficial?.img ?? "systems/tormenta20/icons/poderes/ameacas/magias.webp";
       if (oficial) Object.assign(g, { tipo: oficial.tipo, circulo: Number(oficial.circulo), escola: oficial.escola });
@@ -271,7 +299,8 @@ function gerar(ficha, pasta) {
 /** Campanhas publicadas em várias revistas: os atores ficam juntos numa pasta com o nome da campanha. */
 const CAMPANHAS = {
   "Duelo de Dragões": n => n >= 1 && n <= 20,
-  "Fulgor dos Deuses": n => n >= 21 && n <= 29
+  "Fulgor dos Deuses": n => n >= 21 && n <= 29,
+  "Fim dos Tempos": ["T20 - Fim dos Tempos Arco 1", "T20 - Fim dos Tempos Arco 2"]
 };
 const FICHAS = path.join(ROOT, "dados", "fichas", "fichas");
 const lerLivro = f => { const d = JSON.parse(fs.readFileSync(path.join(FICHAS, f), "utf8")); return Array.isArray(d) ? d : d.fichas; };
@@ -279,7 +308,7 @@ const lerLivro = f => { const d = JSON.parse(fs.readFileSync(path.join(FICHAS, f
 const [livro, ...opcoes] = process.argv.slice(2);
 if (!livro) { console.error('Diga o livro ou a campanha: node tools/fichas/gerar-atores.mjs "T20 - Bestiário de Arton"'); process.exit(1); }
 const daCampanha = CAMPANHAS[livro];
-const arquivos = daCampanha ? fs.readdirSync(FICHAS).filter(f => daCampanha(Number(f.match(/^Revista T20 #(\d+)/)?.[1]))).sort() : [`${livro}.json`];
+const arquivos = Array.isArray(daCampanha) ? daCampanha.map(l => `${l}.json`) : daCampanha ? fs.readdirSync(FICHAS).filter(f => daCampanha(Number(f.match(/^Revista T20 #(\d+)/)?.[1]))).sort() : [`${livro}.json`];
 const fichas = arquivos.flatMap(lerLivro);
 const nomePasta = livro.replace(/^T20 - /, ""), dir = path.join(SRC, PACK, nomePasta), pasta = id(`pasta/${livro}`);
 
@@ -291,7 +320,9 @@ for (const [nome, grupo] of iguais) {
   for (const f of grupo) f.nome = `${nome} (${porNd ? `ND ${f.nd}` : f.fonte.match(/#\d+/)?.[0] ?? `pág. ${f.pagina}`})`;
 }
 // Fichas que já vieram do módulo original, em outra pasta do compêndio.
-const jaTem = new Set(listJson(path.join(SRC, PACK)).filter(a => path.dirname(a) !== dir).map(a => JSON.parse(fs.readFileSync(a, "utf8"))).filter(d => d.type === "npc").map(d => `${semAcento(d.name)}|${d.system.attributes.nd}`));
+const { noModulo } = ler("./correcoes.json"), outros = listJson(SRC).filter(a => path.dirname(a) !== dir).map(a => JSON.parse(fs.readFileSync(a, "utf8"))).filter(d => d.type === "npc");
+const chaveNome = nome => semAcento(nome).replace(/[^a-z0-9]+/g, " ").trim();
+const jaTem = f => outros.some(d => chaveNome(d.name) === chaveNome(noModulo[`${f.fonte}|${f.nome}`] ?? f.nome) && (d.system.attributes.nd === f.nd || (d.system.attributes.pv.max === f.pv && f.pv > 100)));
 
 fs.mkdirSync(dir, { recursive: true });
 const doc = { type: "Actor", folder: null, name: nomePasta, color: COR, sorting: "a", _id: pasta, description: "", sort: 0, flags: {}, _stats: copia(MODELO._stats), _key: `!folders!${pasta}` };
@@ -299,7 +330,9 @@ fs.writeFileSync(path.join(dir, "_Folder.json"), `${JSON.stringify(doc, null, 2)
 let feitos = 0, mantidos = 0;
 const deFora = [];
 for (const f of fichas) {
-  if (jaTem.has(`${semAcento(f.nome)}|${f.nd}`)) { deFora.push(f.nome); continue; }
+  if (jaTem(f)) { deFora.push(f.nome); continue; }
+  // Outra versão da mesma criatura já está no compêndio: o ND separa uma da outra.
+  if (outros.some(d => chaveNome(d.name) === chaveNome(f.nome))) f.nome += ` (ND ${f.nd})`;
   const ator = gerar(f, pasta), arquivo = path.join(dir, `${safeName(ator.name)}_${ator._id}.json`);
   if (fs.existsSync(arquivo) && !opcoes.includes("--refazer")) { mantidos++; continue; }
   fs.writeFileSync(arquivo, `${JSON.stringify(ator, null, 2)}\n`);

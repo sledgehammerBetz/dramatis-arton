@@ -4053,42 +4053,50 @@
       {
         "nome": "Contragolpe Montado",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando Optix é alvo de um ataque corpo a corpo, seu selako do vazio tenta abocanhar o atacante (teste +30, dano 4d12+10 corte, crítico 18). Se o selako acertar o ataque, o alvo fica sangrando."
+        "texto": "Uma vez por rodada, quando Optix é alvo de um ataque corpo a corpo, seu selako do vazio tenta abocanhar o atacante (teste +30, dano 4d12+10 corte, crítico 18). Se o selako acertar o ataque, o alvo fica sangrando.",
+        "html": "<p>Uma vez por rodada, quando Optix é alvo de um ataque corpo a corpo, seu selako do vazio tenta abocanhar o atacante (teste +30, dano 4d12+10 corte, crítico 18). Se o selako acertar o ataque, o alvo fica sangrando.</p>"
       },
       {
         "nome": "Detonação Final",
         "acao": "Completa",
-        "texto": "Se for reduzido a 0 PV ou menos e estiver armado com sua Espada da Galáxia, Optix enterra a lâmina em seu próprio ventre para evitar ser capturado. Isso gera uma explosão que consome o Fantasma de Aço e sua espada, causando o efeito da magia Desintegrar (CD 44) em todas as criaturas e objetos em um raio de 90m."
+        "texto": "Se for reduzido a 0 PV ou menos e estiver armado com sua Espada da Galáxia, Optix enterra a lâmina em seu próprio ventre para evitar ser capturado. Isso gera uma explosão que consome o Fantasma de Aço e sua espada, causando o efeito da magia Desintegrar (CD 44) em todas as criaturas e objetos em um raio de 90m.",
+        "html": "<p>Se for reduzido a 0 PV ou menos e estiver armado com sua <em>Espada da Galáxia</em>, Optix enterra a lâmina em seu próprio ventre para evitar ser capturado. Isso gera uma explosão que consome o Fantasma de Aço e sua espada, causando o efeito da magia <em>Desintegrar</em> (CD 44) em todas as criaturas e objetos em um raio de 90m.</p>"
       },
       {
         "nome": "Ginete de Selako do Vazio",
         "acao": null,
-        "texto": "Optix possui um selako do vazio, um parceiro montaria Enorme. Enquanto estiver montado, seu deslocamento muda para natação 18m (que pode ser usado no éter divino) e, uma vez por rodada, ele recebe +2d12 em uma rolagem de dano corpo a corpo e deixa o alvo sangrando (Fort CD 44 evita a condição)."
+        "texto": "Optix possui um selako do vazio, um parceiro montaria Enorme. Enquanto estiver montado, seu deslocamento muda para natação 18m (que pode ser usado no éter divino) e, uma vez por rodada, ele recebe +2d12 em uma rolagem de dano corpo a corpo e deixa o alvo sangrando (Fort CD 44 evita a condição).",
+        "html": "<p>Optix possui um selako do vazio, um parceiro montaria Enorme. Enquanto estiver montado, seu deslocamento muda para natação 18m (que pode ser usado no éter divino) e, uma vez por rodada, ele recebe +2d12 em uma rolagem de dano corpo a corpo e deixa o alvo sangrando (Fort CD 44 evita a condição).</p>"
       },
       {
         "nome": "Invisibilidade Natural",
         "acao": "Movimento",
-        "texto": "Optix se torna invisível. Nessa condição, recebe camuflagem total e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Ele pode se manter invisível indefinidamente e não perde sua invisibilidade se fizer alguma ação hostil contra uma criatura. Entretanto, sempre que sofre dano, deve fazer um teste de Vontade (CD igual ao dano sofrido). Se falhar, se torna visível. Recarga (movimento)."
+        "texto": "Optix se torna invisível. Nessa condição, recebe camuflagem total e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Ele pode se manter invisível indefinidamente e não perde sua invisibilidade se fizer alguma ação hostil contra uma criatura. Entretanto, sempre que sofre dano, deve fazer um teste de Vontade (CD igual ao dano sofrido). Se falhar, se torna visível. Recarga (movimento).",
+        "html": "<p>Optix se torna invisível. Nessa condição, recebe camuflagem total e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Ele pode se manter invisível indefinidamente e não perde sua invisibilidade se fizer alguma ação hostil contra uma criatura. Entretanto, sempre que sofre dano, deve fazer um teste de Vontade (CD igual ao dano sofrido). Se falhar, se torna visível. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Raio de Luz",
         "acao": "Movimento",
-        "texto": "Optix dispara luz concentrada em uma esfera de 3m de raio em alcance médio. Criaturas nessa área sofrem 6d6+30 pontos de dano de fogo e ficam em chamas (Ref CD 44 reduz à metade e evita as chamas)."
+        "texto": "Optix dispara luz concentrada em uma esfera de 3m de raio em alcance médio. Criaturas nessa área sofrem 6d6+30 pontos de dano de fogo e ficam em chamas (Ref CD 44 reduz à metade e evita as chamas).",
+        "html": "<p>Optix dispara luz concentrada em uma esfera de 3m de raio em alcance médio. Criaturas nessa área sofrem 6d6+30 pontos de dano de fogo e ficam em chamas (Ref CD 44 reduz à metade e evita as chamas).</p>"
       },
       {
         "nome": "Resiliência",
         "acao": null,
-        "texto": "Optix não fica inconsciente quando é reduzido a 0 PV ou menos e só morre quando é reduzido a –500 PV."
+        "texto": "Optix não fica inconsciente quando é reduzido a 0 PV ou menos e só morre quando é reduzido a –500 PV.",
+        "html": "<p>Optix não fica inconsciente quando é reduzido a 0 PV ou menos e só morre quando é reduzido a –500 PV.</p>"
       },
       {
         "nome": "Sentidos Especiais",
         "acao": null,
-        "texto": "Optix pode enxergar em escuridão total, mesmo mágica, pode ver criaturas e objetos invisíveis e não pode ser flanqueado. Entretanto, ele não percebe sons e odores, falhando automaticamente em testes de Percepção para ouvir e perceber cheiros."
+        "texto": "Optix pode enxergar em escuridão total, mesmo mágica, pode ver criaturas e objetos invisíveis e não pode ser flanqueado. Entretanto, ele não percebe sons e odores, falhando automaticamente em testes de Percepção para ouvir e perceber cheiros.",
+        "html": "<p>Optix pode enxergar em escuridão total, mesmo mágica, pode ver criaturas e objetos invisíveis e não pode ser flanqueado. Entretanto, ele não percebe sons e odores, falhando automaticamente em testes de Percepção para ouvir e perceber cheiros.</p>"
       },
       {
         "nome": "Vulnerabilidade a Água",
         "acao": null,
-        "texto": "Se for exposto a água, Optix sofre os mesmos efeitos de ser exposto a uma quantidade equivalente de ácido."
+        "texto": "Se for exposto a água, Optix sofre os mesmos efeitos de ser exposto a uma quantidade equivalente de ácido.",
+        "html": "<p>Se for exposto a água, Optix sofre os mesmos efeitos de ser exposto a uma quantidade equivalente de ácido.</p>"
       }
     ],
     "atributos": {

@@ -213,7 +213,8 @@
       {
         "nome": "“Presenciem o Verdadeiro Poder!”",
         "acao": "Reação, 23 PM",
-        "texto": "Quando é reduzido a 300 PV ou menos, Alastor lança a magia Transformação em Dragão (veja abaixo)."
+        "texto": "Quando é reduzido a 300 PV ou menos, Alastor lança a magia Transformação em Dragão (veja abaixo).",
+        "html": "<p>Quando é reduzido a 300 PV ou menos, Alastor lança a magia <em>Transformação em Dragão</em> (veja abaixo).</p>"
       },
       {
         "nome": "Raio Arcano",

@@ -1037,7 +1037,7 @@
       "img": "icons/magic/symbols/runes-star-magenta.webp",
       "system": {
         "description": {
-          "value": "<p>Se for reduzido a 0 PV ou menos e estiver armado com sua Espada da Galáxia, Optix enterra a lâmina em seu próprio ventre para evitar ser capturado. Isso gera uma explosão que consome o Fantasma de Aço e sua espada, causando o efeito da magia Desintegrar (CD 44) em todas as criaturas e objetos em um raio de 90m.</p>",
+          "value": "<p>Se for reduzido a 0 PV ou menos e estiver armado com sua <em>Espada da Galáxia</em>, Optix enterra a lâmina em seu próprio ventre para evitar ser capturado. Isso gera uma explosão que consome o Fantasma de Aço e sua espada, causando o efeito da magia <em>Desintegrar</em> (CD 44) em todas as criaturas e objetos em um raio de 90m.</p>",
           "unidentified": ""
         },
         "source": "Guerra Artoniana (pág. 313)",
@@ -1165,7 +1165,7 @@
       "img": "icons/magic/perception/silhouette-stealth-shadow.webp",
       "system": {
         "description": {
-          "value": "<p>Optix se torna invisível. Nessa condição, recebe camuflagem total e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Ele pode se manter invisível indefinidamente e não perde sua invisibilidade se fizer alguma ação hostil contra uma criatura. Entretanto, sempre que sofre dano, deve fazer um teste de Vontade (CD igual ao dano sofrido). Se falhar, se torna visível. Recarga (movimento).</p>",
+          "value": "<p>Optix se torna invisível. Nessa condição, recebe camuflagem total e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Ele pode se manter invisível indefinidamente e não perde sua invisibilidade se fizer alguma ação hostil contra uma criatura. Entretanto, sempre que sofre dano, deve fazer um teste de Vontade (CD igual ao dano sofrido). Se falhar, se torna visível. <em>Recarga (movimento)</em>.</p>",
           "unidentified": ""
         },
         "source": "Guerra Artoniana (pág. 313)",

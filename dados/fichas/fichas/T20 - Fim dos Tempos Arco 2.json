@@ -22,22 +22,26 @@
       {
         "nome": "Canalizar Reparos",
         "acao": "Movimento",
-        "texto": "Torgo recupera 40 PV. Recarga (movimento)."
+        "texto": "Torgo recupera 40 PV. Recarga (movimento).",
+        "html": "<p>Torgo recupera 40 PV. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Espírito Elemental",
         "acao": null,
-        "texto": "Se for sofrer dano mágico de eletricidade, em vez disso Torgo recupera uma quantidade de PV igual à metade desse dano e, até o fim de seu próximo turno, suas pancadas e seu Olhar Elétrico causam +1d6 pontos de dano de eletricidade."
+        "texto": "Se for sofrer dano mágico de eletricidade, em vez disso Torgo recupera uma quantidade de PV igual à metade desse dano e, até o fim de seu próximo turno, suas pancadas e seu Olhar Elétrico causam +1d6 pontos de dano de eletricidade.",
+        "html": "<p>Se for sofrer dano mágico de eletricidade, em vez disso Torgo recupera uma quantidade de PV igual à metade desse dano e, até o fim de seu próximo turno, suas pancadas e seu Olhar Elétrico causam +1d6 pontos de dano de eletricidade.</p>"
       },
       {
         "nome": "Fúria",
         "acao": "Livre",
-        "texto": "Torgo entra em fúria. Ele recebe +5 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade). A Fúria termina se, ao fim da rodada, Torgo não tiver atacado nem sido alvo de um efeito (ataque, habilidade, magia...) hostil. Recarga (matar uma criatura)."
+        "texto": "Torgo entra em fúria. Ele recebe +5 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade). A Fúria termina se, ao fim da rodada, Torgo não tiver atacado nem sido alvo de um efeito (ataque, habilidade, magia...) hostil. Recarga (matar uma criatura).",
+        "html": "<p>Torgo entra em fúria. Ele recebe +5 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade). A Fúria termina se, ao fim da rodada, Torgo não tiver atacado nem sido alvo de um efeito (ataque, habilidade, magia...) hostil. <em>Recarga (matar uma criatura)</em>.</p>"
       },
       {
         "nome": "Olhar Elétrico",
         "acao": "Movimento",
-        "texto": "Torgo projeta uma rajada elétrica de seus olhos em uma linha de 9m. Criaturas nesta área sofrem 12d6 pontos de dano de eletricidade (Ref CD 30 reduz à metade). Recarga (movimento)."
+        "texto": "Torgo projeta uma rajada elétrica de seus olhos em uma linha de 9m. Criaturas nesta área sofrem 12d6 pontos de dano de eletricidade (Ref CD 30 reduz à metade). Recarga (movimento).",
+        "html": "<p>Torgo projeta uma rajada elétrica de seus olhos em uma linha de 9m. Criaturas nesta área sofrem 12d6 pontos de dano de eletricidade (Ref CD 30 reduz à metade). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -54,7 +58,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 72,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Ghorskander",
@@ -79,37 +84,44 @@
       {
         "nome": "Forma Final",
         "acao": "Reação",
-        "texto": "Na primeira vez em cada cena em que é reduzido a 145 PV ou menos, Ghorskander assume sua forma final até o fim da cena. Seus PV se tornam 145 e sua cabeça gira, fazendo com que uma enorme face de relógio tome o lugar de seu rosto. Criaturas que vejam isso ficam abaladas (Von CD 35 evita). Além disso, na forma final ele recebe as habilidades abaixo. Mãos Independentes (Movimento) As mãos de Ghorskander flutuam rumo a uma criatura em alcance curto e fazem uma manobra agarrar contra ela (teste +34). Se passarem, apertam a garganta da criatura, que fica em condição terrível para lançar magias e começa a sufocar (Tormenta20, pp. 171 e 319). Se as mãos não conseguirem agarrar o alvo, ou se ele se soltar, voltam para Ghorskander. Recarga (movimento). Ghorskander: Ghorskander: conspirações, sadismo conspirações, sadismo e quase um TPK e quase um TPK"
+        "texto": "Na primeira vez em cada cena em que é reduzido a 145 PV ou menos, Ghorskander assume sua forma final até o fim da cena. Seus PV se tornam 145 e sua cabeça gira, fazendo com que uma enorme face de relógio tome o lugar de seu rosto. Criaturas que vejam isso ficam abaladas (Von CD 35 evita). Além disso, na forma final ele recebe as habilidades abaixo. Mãos Independentes (Movimento) As mãos de Ghorskander flutuam rumo a uma criatura em alcance curto e fazem uma manobra agarrar contra ela (teste +34). Se passarem, apertam a garganta da criatura, que fica em condição terrível para lançar magias e começa a sufocar (Tormenta20, pp. 171 e 319). Se as mãos não conseguirem agarrar o alvo, ou se ele se soltar, voltam para Ghorskander. Recarga (movimento). Tique-Taque Dominador (Padrão) O relógio de Ghorskander produz um som ritmado específico. Todas as criaturas em alcance médio que estejam sob efeito do Injetor Parasitário ficam confusas (apenas uma vez por cena; Von CD 35).",
+        "html": "<p>Na primeira vez em cada cena em que é reduzido a 145 PV ou menos, Ghorskander assume sua forma final até o fim da cena. Seus PV se tornam 145 e sua cabeça gira, fazendo com que uma enorme face de relógio tome o lugar de seu rosto. Criaturas que vejam isso ficam abaladas (Von CD 35 evita). Além disso, na forma final ele recebe as habilidades abaixo. <em>Mãos Independentes (Movimento)</em> As mãos de Ghorskander flutuam rumo a uma criatura em alcance curto e fazem uma manobra agarrar contra ela (teste +34). Se passarem, apertam a garganta da criatura, que fica em condição terrível para lançar magias e começa a sufocar (<em>Tormenta20</em>, pp. 171 e 319). Se as mãos não conseguirem agarrar o alvo, ou se ele se soltar, voltam para Ghorskander. <em>Recarga (movimento)</em>. <em>Tique-Taque Dominador (Padrão)</em> O relógio de Ghorskander produz um som ritmado específico. Todas as criaturas em alcance médio que estejam sob efeito do Injetor Parasitário ficam confusas (apenas uma vez por cena; Von CD 35).</p>"
       },
       {
-        "nome": "Introdução Injetor Parasitário",
+        "nome": "Injetor Parasitário",
         "acao": null,
-        "texto": "Uma criatura atingida pela garra-injetora Tique-Taque Dominador (Padrão) O relógio de Ghorskander produz um som ritmado específico. Todas as criaturas em alcance médio que estejam sob efeito do Injetor Parasitário ficam confusas (apenas uma vez por cena; Von CD 35). de Ghorskander sofre uma penalidade cumulativa de −1 em testes de perícia até o fim da cena."
+        "texto": "Uma criatura atingida pela garra-injetora de Ghorskander sofre uma penalidade cumulativa de −1 em testes de perícia até o fim da cena.",
+        "html": "<p>Uma criatura atingida pela garra-injetora de Ghorskander sofre uma penalidade cumulativa de −1 em testes de perícia até o fim da cena.</p>"
       },
       {
         "nome": "Láudano Mentagênico",
         "acao": "Padrão",
-        "texto": "Ghorskander arremessa um preparado alquímico que explode em uma esfera de 3m em alcance curto. Criaturas na área sofrem 8d8 pontos de dano psíquico e ficam alquebradas (Von CD 35 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Ghorskander arremessa um preparado alquímico que explode em uma esfera de 3m em alcance curto. Criaturas na área sofrem 8d8 pontos de dano psíquico e ficam alquebradas (Von CD 35 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Ghorskander arremessa um preparado alquímico que explode em uma esfera de 3m em alcance curto. Criaturas na área sofrem 8d8 pontos de dano psíquico e ficam alquebradas (Von CD 35 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Engenhosidade",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando faz um teste de perícia, Ghorskander soma sua Inteligência (+6) nesse teste."
+        "texto": "Uma vez por rodada, quando faz um teste de perícia, Ghorskander soma sua Inteligência (+6) nesse teste.",
+        "html": "<p>Uma vez por rodada, quando faz um teste de perícia, Ghorskander soma sua Inteligência (+6) nesse teste.</p>"
       },
       {
         "nome": "Romper Tendões",
         "acao": null,
-        "texto": "Quando Ghorskander faz um acerto crítico com sua garra-bisturi, a vítima fica lenta e vulnerável."
+        "texto": "Quando Ghorskander faz um acerto crítico com sua garra-bisturi, a vítima fica lenta e vulnerável.",
+        "html": "<p>Quando Ghorskander faz um acerto crítico com sua garra-bisturi, a vítima fica lenta e vulnerável.</p>"
       },
       {
         "nome": "Surto Serotônico",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, Ghorskander percorre até 18m instantaneamente. Ele pode percorrer superfícies verticais e ignorar terreno difícil, mas não obstáculos intransponíveis como uma parede. Recarga (acertar um ataque com garra-bisturi)."
+        "texto": "Uma vez por rodada, Ghorskander percorre até 18m instantaneamente. Ele pode percorrer superfícies verticais e ignorar terreno difícil, mas não obstáculos intransponíveis como uma parede. Recarga (acertar um ataque com garra-bisturi).",
+        "html": "<p>Uma vez por rodada, Ghorskander percorre até 18m instantaneamente. Ele pode percorrer superfícies verticais e ignorar terreno difícil, mas não obstáculos intransponíveis como uma parede. <em>Recarga (acertar um ataque com garra-bisturi)</em>.</p>"
       },
       {
         "nome": "Ossos Frágeis",
         "acao": null,
-        "texto": "Ghorskander sofre 1 ponto de dano adicional por dado de dano de impacto."
+        "texto": "Ghorskander sofre 1 ponto de dano adicional por dado de dano de impacto.",
+        "html": "<p>Ghorskander sofre 1 ponto de dano adicional por dado de dano de impacto.</p>"
       }
     ],
     "atributos": {
@@ -126,7 +138,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 71,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Bandido Descarado",
@@ -151,12 +164,14 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+2d6."
+        "texto": "+2d6.",
+        "html": "<p>+2d6.</p>"
       },
       {
         "nome": "Confiança Desavergonhada",
         "acao": "Reação",
-        "texto": "O bandido descarado passa automaticamente em seu primeiro teste de resistência em cada cena."
+        "texto": "O bandido descarado passa automaticamente em seu primeiro teste de resistência em cada cena.",
+        "html": "<p>O bandido descarado passa automaticamente em seu primeiro teste de resistência em cada cena.</p>"
       }
     ],
     "atributos": {
@@ -173,7 +188,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 91,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Barnett",
@@ -198,17 +214,20 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Confiança Desavergonhada",
         "acao": "Reação",
-        "texto": "Barnett passa automaticamente em seu primeiro teste de resistência em cada cena."
+        "texto": "Barnett passa automaticamente em seu primeiro teste de resistência em cada cena.",
+        "html": "<p>Barnett passa automaticamente em seu primeiro teste de resistência em cada cena.</p>"
       },
       {
         "nome": "Não me Pega",
         "acao": "Reação",
-        "texto": "Quando sofre dano pela primeira vez em uma rodada, Barnett sofre apenas metade desse dano."
+        "texto": "Quando sofre dano pela primeira vez em uma rodada, Barnett sofre apenas metade desse dano.",
+        "html": "<p>Quando sofre dano pela primeira vez em uma rodada, Barnett sofre apenas metade desse dano.</p>"
       }
     ],
     "atributos": {
@@ -225,7 +244,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 91,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Gárgula da Metrópole",
@@ -250,12 +270,14 @@
       {
         "nome": "Imobilidade",
         "acao": null,
-        "texto": "Uma gárgula da metrópole pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura e não uma estátua."
+        "texto": "Uma gárgula da metrópole pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura e não uma estátua.",
+        "html": "<p>Uma gárgula da metrópole pode permanecer completamente imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura e não uma estátua.</p>"
       },
       {
         "nome": "Nuvem de Detritos",
         "acao": "Livre",
-        "texto": "Na primeira rodada de combate, a gárgula despeja uma nuvem de telhas, tijolos e outros detritos urbanos que atingem uma área de 3m de raio abaixo da gárgula. Criaturas nessa área ficam atordoadas por 1 rodada (apenas uma vez por cena) e sofrem 6d6 pontos de dano de impacto (Ref CD 22 reduz à metade e evita a condição). Para cada gárgula da metrópole adicional no encontro, o raio da nuvem de detritos aumenta em +1,5m e seu dano aumenta em +2d6."
+        "texto": "Na primeira rodada de combate, a gárgula despeja uma nuvem de telhas, tijolos e outros detritos urbanos que atingem uma área de 3m de raio abaixo da gárgula. Criaturas nessa área ficam atordoadas por 1 rodada (apenas uma vez por cena) e sofrem 6d6 pontos de dano de impacto (Ref CD 22 reduz à metade e evita a condição). Para cada gárgula da metrópole adicional no encontro, o raio da nuvem de detritos aumenta em +1,5m e seu dano aumenta em +2d6.",
+        "html": "<p>Na primeira rodada de combate, a gárgula despeja uma nuvem de telhas, tijolos e outros detritos urbanos que atingem uma área de 3m de raio abaixo da gárgula. Criaturas nessa área ficam atordoadas por 1 rodada (apenas uma vez por cena) e sofrem 6d6 pontos de dano de impacto (Ref CD 22 reduz à metade e evita a condição). Para cada gárgula da metrópole adicional no encontro, o raio da nuvem de detritos aumenta em +1,5m e seu dano aumenta em +2d6.</p>"
       }
     ],
     "atributos": {
@@ -272,7 +294,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 92,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Torzogh Meio-Machado",
@@ -297,12 +320,14 @@
       {
         "nome": "Destruidor",
         "acao": null,
-        "texto": "Quando causa dano com uma arma corpo a corpo de duas mãos, Torzogh Meio-Machado pode rolar novamente qualquer resultado 1 ou 2 das rolagens de dano da arma."
+        "texto": "Quando causa dano com uma arma corpo a corpo de duas mãos, Torzogh Meio-Machado pode rolar novamente qualquer resultado 1 ou 2 das rolagens de dano da arma.",
+        "html": "<p>Quando causa dano com uma arma corpo a corpo de duas mãos, Torzogh Meio-Machado pode rolar novamente qualquer resultado 1 ou 2 das rolagens de dano da arma.</p>"
       },
       {
         "nome": "Fúria",
         "acao": "Livre",
-        "texto": "Uma vez por cena, Torzogh entra em fúria. Ele recebe +4 em testes de ataque e rolagens de dano com armas corpo a corpo e de arremesso. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (como usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil."
+        "texto": "Uma vez por cena, Torzogh entra em fúria. Ele recebe +4 em testes de ataque e rolagens de dano com armas corpo a corpo e de arremesso. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (como usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil.",
+        "html": "<p>Uma vez por cena, Torzogh entra em fúria. Ele recebe +4 em testes de ataque e rolagens de dano com armas corpo a corpo e de arremesso. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (como usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil.</p>"
       }
     ],
     "atributos": {
@@ -319,7 +344,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 99,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Ingwi",
@@ -344,27 +370,32 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+4d6."
+        "texto": "+4d6.",
+        "html": "<p>+4d6.</p>"
       },
       {
         "nome": "Emboscar",
         "acao": null,
-        "texto": "Ingwi executa uma ação padrão adicional em seu primeiro turno em cada combate."
+        "texto": "Ingwi executa uma ação padrão adicional em seu primeiro turno em cada combate.",
+        "html": "<p>Ingwi executa uma ação padrão adicional em seu primeiro turno em cada combate.</p>"
       },
       {
         "nome": "Manto de Sombras",
         "acao": "Movimento",
-        "texto": "Ingwi se cobre com sombras alquímicas, que fornecem a ela camuflagem leve até o fim da cena."
+        "texto": "Ingwi se cobre com sombras alquímicas, que fornecem a ela camuflagem leve até o fim da cena.",
+        "html": "<p>Ingwi se cobre com sombras alquímicas, que fornecem a ela camuflagem leve até o fim da cena.</p>"
       },
       {
         "nome": "Rolamento Defensivo",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando sofre dano, Ingwi pode reduzir esse dano à metade. Após usar este poder, ela fica caída."
+        "texto": "Uma vez por rodada, quando sofre dano, Ingwi pode reduzir esse dano à metade. Após usar este poder, ela fica caída.",
+        "html": "<p>Uma vez por rodada, quando sofre dano, Ingwi pode reduzir esse dano à metade. Após usar este poder, ela fica caída.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Perde 3d12 PV e fica paralisado por 1 rodada, Fort CD 24 evita a paralisia e reduz a perda de vida para 1d12."
+        "texto": "Perde 3d12 PV e fica paralisado por 1 rodada, Fort CD 24 evita a paralisia e reduz a perda de vida para 1d12.",
+        "html": "<p>Perde 3d12 PV e fica paralisado por 1 rodada, Fort CD 24 evita a paralisia e reduz a perda de vida para 1d12.</p>"
       }
     ],
     "atributos": {
@@ -381,7 +412,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 99,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Nyrimm",
@@ -406,22 +438,33 @@
       {
         "nome": "Armadura de Allihanna",
         "acao": "Movimento, 1 PM",
-        "texto": "Nyrimm transforma sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena."
+        "texto": "Nyrimm transforma sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena.",
+        "html": "<p>Nyrimm transforma sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena.</p>"
       },
       {
         "nome": "Empatia Selvagem",
         "acao": null,
-        "texto": "Nyrimm pode se comunicar com animais por meio de linguagem corporal e vocalizações. Ela pode usar Adestramento para mudar atitude e pedir favores de animais."
+        "texto": "Nyrimm pode se comunicar com animais por meio de linguagem corporal e vocalizações. Ela pode usar Adestramento para mudar atitude e pedir favores de animais.",
+        "html": "<p>Nyrimm pode se comunicar com animais por meio de linguagem corporal e vocalizações. Ela pode usar Adestramento para mudar atitude e pedir favores de animais.</p>"
       },
       {
         "nome": "Tradição Arcana",
         "acao": null,
-        "texto": "Nyrimm usa Sabedoria no lugar de Inteligência como seu atributo-chave de magias de bruxo."
+        "texto": "Nyrimm usa Sabedoria no lugar de Inteligência como seu atributo-chave de magias de bruxo.",
+        "html": "<p>Nyrimm usa Sabedoria no lugar de Inteligência como seu atributo-chave de magias de bruxo.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma bruxa de 6º nível (CD 25). Seu foco arcano é sua varinha arcana. Adaga Mental (Padrão, 5 PM) Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena) e sofre 4d6 pontos de dano psíquico (Von reduz o dano à metade e evita a condição). Armadura Arcana (Padrão, 3 PM) Nyrimm recebe +5 na Defesa por um dia. Armadura Arcana (Reação, 2 PM) Quando sofre um ataque, Nyrimm recebe +5 na Defesa contra esse ataque. Campo de Força (Reação, 4 PM) Quando sofre dano, Nyrimm recebe redução de dano 30 contra esse dano. Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo."
+        "texto": "Como uma bruxa de 6º nível (CD 25). Seu foco arcano é sua varinha arcana. • Adaga Mental (Padrão, 5 PM) Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena) e sofre 4d6 pontos de dano psíquico (Von reduz o dano à metade e evita a condição). • Armadura Arcana (Padrão, 3 PM) Nyrimm recebe +5 na Defesa por um dia. • Armadura Arcana (Reação, 2 PM) Quando sofre um ataque, Nyrimm recebe +5 na Defesa contra esse ataque. • Campo de Força (Reação, 4 PM) Quando sofre dano, Nyrimm recebe redução de dano 30 contra esse dano. • Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.",
+        "html": "<p>Como uma bruxa de 6º nível (CD 25). Seu foco arcano é sua varinha arcana.</p><ul><li><em>Adaga Mental (Padrão, 5 PM)</em> Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena) e sofre 4d6 pontos de dano psíquico (Von reduz o dano à metade e evita a condição).</li><li><em>Armadura Arcana (Padrão, 3 PM)</em> Nyrimm recebe +5 na Defesa por um dia.</li><li><em>Armadura Arcana (Reação, 2 PM)</em> Quando sofre um ataque, Nyrimm recebe +5 na Defesa contra esse ataque.</li><li><em>Campo de Força (Reação, 4 PM)</em> Quando sofre dano, Nyrimm recebe redução de dano 30 contra esse dano.</li><li><em>Controlar Plantas (Padrão, 2 PM)</em> Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.</li></ul>",
+        "itens": [
+          "Adaga Mental (Padrão, 5 PM) Uma criatura em alcance curto fica atordoada por 1 rodada (apenas uma vez por cena) e sofre 4d6 pontos de dano psíquico (Von reduz o dano à metade e evita a condição).",
+          "Armadura Arcana (Padrão, 3 PM) Nyrimm recebe +5 na Defesa por um dia.",
+          "Armadura Arcana (Reação, 2 PM) Quando sofre um ataque, Nyrimm recebe +5 na Defesa contra esse ataque.",
+          "Campo de Força (Reação, 4 PM) Quando sofre dano, Nyrimm recebe redução de dano 30 contra esse dano.",
+          "Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo."
+        ]
       }
     ],
     "atributos": {
@@ -438,7 +481,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 99,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Thurab",
@@ -463,12 +507,27 @@
       {
         "nome": "Desejos",
         "acao": null,
-        "texto": "Se Thurab lançar uma magia que alguém tenha pedido desde seu último turno, o custo da magia diminui em –1 PM."
+        "texto": "Se Thurab lançar uma magia que alguém tenha pedido desde seu último turno, o custo da magia diminui em –1 PM.",
+        "html": "<p>Se Thurab lançar uma magia que alguém tenha pedido desde seu último turno, o custo da magia diminui em –1 PM.</p>"
       },
       {
         "nome": "Espada Solar",
         "acao": "1 PM",
-        "texto": "Thurab faz uma arma corpo a corpo de corte que ele esteja empunhando causar +1d6 de dano por fogo até o fim da cena. e Magias Como um clérigo de Azgher de 6º nível (CD 18). Arma Mágica (Padrão, 5 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano e +1d6 pontos de dano de fogo. Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. Curar Ferimentos (Padrão, 6 PM) Uma criatura adjacente cura 7d8+7 PV. Soco de Arsenal (Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+3 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão)."
+        "texto": "Thurab faz uma arma corpo a corpo de corte que ele esteja empunhando causar +1d6 de dano por fogo até o fim da cena.",
+        "html": "<p>Thurab faz uma arma corpo a corpo de corte que ele esteja empunhando causar +1d6 de dano por fogo até o fim da cena.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Azgher de 6º nível (CD 18). • Arma Mágica (Padrão, 5 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano e +1d6 pontos de dano de fogo. • Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. • Curar Ferimentos (Padrão, 6 PM) Uma criatura adjacente cura 7d8+7 PV. • Soco de Arsenal (Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+3 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão).",
+        "html": "<p>Como um clérigo de Azgher de 6º nível (CD 18).</p><ul><li><em>Arma Mágica (Padrão, 5 PM)</em> Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano e +1d6 pontos de dano de fogo.</li><li><em>Bênção (Padrão, 3 PM)</em> Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.</li><li><em>Curar Ferimentos (Padrão, 6 PM)</em> Uma criatura adjacente cura 7d8+7 PV.</li><li><em>Soco de Arsenal (Padrão, 5 PM)</em> Uma criatura em alcance médio sofre 5d6+3 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão).</li></ul>",
+        "itens": [
+          "Arma Mágica (Padrão, 5 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +2 nos testes de ataque e rolagens de dano e +1d6 pontos de dano de fogo.",
+          "Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.",
+          "Curar Ferimentos (Padrão, 6 PM) Uma criatura adjacente cura 7d8+7 PV.",
+          "Soco de Arsenal (Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+3 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão)."
+        ]
       }
     ],
     "atributos": {
@@ -485,10 +544,11 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 100,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
-    "nome": "Encontro Madame Margebell",
+    "nome": "Madame Margebell",
     "nd": "7",
     "tipo": "Humanoide (humana) Média",
     "pagina": 111,
@@ -510,27 +570,40 @@
       {
         "nome": "Cólera Divina",
         "acao": "Movimento, 4 PM",
-        "texto": "Madame Margebell energiza seu símbolo sagrado até o fim da cena. Enquanto ela estiver empunhando o símbolo, ele projeta uma aura com 9m de raio. Margebell e seus aliados dentro dessa aura recebem +2 em rolagens de dano."
+        "texto": "Madame Margebell energiza seu símbolo sagrado até o fim da cena. Enquanto ela estiver empunhando o símbolo, ele projeta uma aura com 9m de raio. Margebell e seus aliados dentro dessa aura recebem +2 em rolagens de dano.",
+        "html": "<p>Madame Margebell energiza seu símbolo sagrado até o fim da cena. Enquanto ela estiver empunhando o símbolo, ele projeta uma aura com 9m de raio. Margebell e seus aliados dentro dessa aura recebem +2 em rolagens de dano.</p>"
       },
       {
         "nome": "Dom da Verdade",
         "acao": "Livre, 2 PM",
-        "texto": "Margebell recebe +5 em Intuição e em testes de Percepção contra Enganação e Furtividade até o fim da cena."
+        "texto": "Margebell recebe +5 em Intuição e em testes de Percepção contra Enganação e Furtividade até o fim da cena.",
+        "html": "<p>Margebell recebe +5 em Intuição e em testes de Percepção contra Enganação e Furtividade até o fim da cena.</p>"
       },
       {
         "nome": "Erudição",
         "acao": "Reação, 4 PM",
-        "texto": "Quando faz um teste de perícia (exceto de ataque), Madame Margebell soma o dobro de sua Inteligência (+8) nesse teste."
+        "texto": "Quando faz um teste de perícia (exceto de ataque), Madame Margebell soma o dobro de sua Inteligência (+8) nesse teste.",
+        "html": "<p>Quando faz um teste de perícia (exceto de ataque), Madame Margebell soma o dobro de sua Inteligência (+8) nesse teste.</p>"
       },
       {
         "nome": "Fé e Razão",
         "acao": "Reação, 4 PM",
-        "texto": "Quando Margebell usa uma habilidade, a CD dessa habilidade aumenta em +4."
+        "texto": "Quando Margebell usa uma habilidade, a CD dessa habilidade aumenta em +4.",
+        "html": "<p>Quando Margebell usa uma habilidade, a CD dessa habilidade aumenta em +4.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma frade de Khalmyr de 8º nível (CD 28, limite de PM 8, atributo-chave Sabedoria). Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. Curar Ferimentos (Padrão, 8 PM) Uma criatura adjacente cura 9d8+9 PV. Dissipar Magia (Padrão, 3 PM) Margebell escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. Oração (Padrão, 3 PM, sustentada) Margebell e seus aliados em alcance curto recebem +2 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto sofrem –2 em testes de perícia e rolagens de dano. Este efeito é cumulativo com outras magias. Raio Solar (Padrão, 7 PM) Criaturas em uma linha de 30m sofrem 6d8 pontos de dano de luz (ou 6d12, se forem mortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz à metade e evita a condição). Soco de Arsenal (Padrão, 7 PM) Uma criatura em alcance médio sofre 6d6 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão)."
+        "texto": "Como uma frade de Khalmyr de 8º nível (CD 28, limite de PM 8, atributo-chave Sabedoria). • Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. • Curar Ferimentos (Padrão, 8 PM) Uma criatura adjacente cura 9d8+9 PV. • Dissipar Magia (Padrão, 3 PM) Margebell escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Oração (Padrão, 3 PM, sustentada) Margebell e seus aliados em alcance curto recebem +2 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto sofrem –2 em testes de perícia e rolagens de dano. Este efeito é cumulativo com outras magias. • Raio Solar (Padrão, 7 PM) Criaturas em uma linha de 30m sofrem 6d8 pontos de dano de luz (ou 6d12, se forem mortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz à metade e evita a condição). • Soco de Arsenal (Padrão, 7 PM) Uma criatura em alcance médio sofre 6d6 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão).",
+        "html": "<p>Como uma frade de Khalmyr de 8º nível (CD 28, limite de PM 8, atributo-chave Sabedoria).</p><ul><li><em>Bênção (Padrão, 3 PM)</em> Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.</li><li><em>Curar Ferimentos (Padrão, 8 PM)</em> Uma criatura adjacente cura 9d8+9 PV.</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Margebell escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Oração (Padrão, 3 PM, sustentada)</em> Margebell e seus aliados em alcance curto recebem +2 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto sofrem –2 em testes de perícia e rolagens de dano. Este efeito é cumulativo com outras magias.</li><li><em>Raio Solar (Padrão, 7 PM)</em> Criaturas em uma linha de 30m sofrem 6d8 pontos de dano de luz (ou 6d12, se forem mortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz à metade e evita a condição).</li><li><em>Soco de Arsenal (Padrão, 7 PM)</em> Uma criatura em alcance médio sofre 6d6 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão).</li></ul>",
+        "itens": [
+          "Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.",
+          "Curar Ferimentos (Padrão, 8 PM) Uma criatura adjacente cura 9d8+9 PV.",
+          "Dissipar Magia (Padrão, 3 PM) Margebell escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Oração (Padrão, 3 PM, sustentada) Margebell e seus aliados em alcance curto recebem +2 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto sofrem –2 em testes de perícia e rolagens de dano. Este efeito é cumulativo com outras magias.",
+          "Raio Solar (Padrão, 7 PM) Criaturas em uma linha de 30m sofrem 6d8 pontos de dano de luz (ou 6d12, se forem mortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz à metade e evita a condição).",
+          "Soco de Arsenal (Padrão, 7 PM) Uma criatura em alcance médio sofre 6d6 pontos de dano de impacto e é empurrada 3m na direção oposta (Fort reduz à metade e evita o empurrão)."
+        ]
       }
     ],
     "atributos": {
@@ -547,7 +620,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 115,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Anjo Aprisionado",
@@ -572,7 +646,8 @@
       {
         "nome": "Rasante",
         "acao": null,
-        "texto": "Quando um anjo aprisionado executa uma investida voando contra um inimigo no solo, seu ataque causa +4d6 pontos de dano de luz."
+        "texto": "Quando um anjo aprisionado executa uma investida voando contra um inimigo no solo, seu ataque causa +4d6 pontos de dano de luz.",
+        "html": "<p>Quando um anjo aprisionado executa uma investida voando contra um inimigo no solo, seu ataque causa +4d6 pontos de dano de luz.</p>"
       }
     ],
     "atributos": {
@@ -589,7 +664,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 115,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Elyrionn",
@@ -614,22 +690,26 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+5d6. Elyrionn pode usar seu Ataque Furtivo em até dois ataques na mesma rodada."
+        "texto": "+5d6. Elyrionn pode usar seu Ataque Furtivo em até dois ataques na mesma rodada.",
+        "html": "<p>+5d6. Elyrionn pode usar seu Ataque Furtivo em até dois ataques na mesma rodada.</p>"
       },
       {
         "nome": "Escudo Arcano",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando sofre dano, Elyrionn cria uma proteção mística equivalente à magia Campo de Força e recebe redução de dano 30 contra esse dano."
+        "texto": "Uma vez por rodada, quando sofre dano, Elyrionn cria uma proteção mística equivalente à magia Campo de Força e recebe redução de dano 30 contra esse dano.",
+        "html": "<p>Uma vez por rodada, quando sofre dano, Elyrionn cria uma proteção mística equivalente à magia <em>Campo de Força</em> e recebe redução de dano 30 contra esse dano.</p>"
       },
       {
         "nome": "Emboscar",
         "acao": "Livre",
-        "texto": "Na primeira rodada de cada combate, Elyrionn executa uma ação padrão adicional em seu turno."
+        "texto": "Na primeira rodada de cada combate, Elyrionn executa uma ação padrão adicional em seu turno.",
+        "html": "<p>Na primeira rodada de cada combate, Elyrionn executa uma ação padrão adicional em seu turno.</p>"
       },
       {
         "nome": "Rolamento Defensivo",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando sofre dano, Elyrionn reduz esse dano à metade e fica caído."
+        "texto": "Uma vez por rodada, quando sofre dano, Elyrionn reduz esse dano à metade e fica caído.",
+        "html": "<p>Uma vez por rodada, quando sofre dano, Elyrionn reduz esse dano à metade e fica caído.</p>"
       }
     ],
     "atributos": {
@@ -646,7 +726,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 123,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Elfo Fora da Lei",
@@ -671,12 +752,14 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+4d6. O elfo fora da lei pode usar seu Ataque Furtivo em até dois ataques na mesma rodada."
+        "texto": "+4d6. O elfo fora da lei pode usar seu Ataque Furtivo em até dois ataques na mesma rodada.",
+        "html": "<p>+4d6. O elfo fora da lei pode usar seu Ataque Furtivo em até dois ataques na mesma rodada.</p>"
       },
       {
         "nome": "Rolamento Defensivo",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando sofre dano, o elfo reduz esse dano à metade e fica caído."
+        "texto": "Uma vez por rodada, quando sofre dano, o elfo reduz esse dano à metade e fica caído.",
+        "html": "<p>Uma vez por rodada, quando sofre dano, o elfo reduz esse dano à metade e fica caído.</p>"
       }
     ],
     "atributos": {
@@ -693,7 +776,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 123,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Janara",
@@ -718,27 +802,32 @@
       {
         "nome": "Audácia",
         "acao": "Reação",
-        "texto": "Uma vez por cena, quando faz um teste de perícia, Janara soma seu Carisma nesse teste."
+        "texto": "Uma vez por cena, quando faz um teste de perícia, Janara soma seu Carisma nesse teste.",
+        "html": "<p>Uma vez por cena, quando faz um teste de perícia, Janara soma seu Carisma nesse teste.</p>"
       },
       {
         "nome": "Bloqueio Resistente",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando é atingida por um ataque, Janara pode fazer um teste de ataque com seu florete. O dano desse ataque é reduzido em um valor igual ao resultado do teste de ataque de Janara."
+        "texto": "Uma vez por rodada, quando é atingida por um ataque, Janara pode fazer um teste de ataque com seu florete. O dano desse ataque é reduzido em um valor igual ao resultado do teste de ataque de Janara.",
+        "html": "<p>Uma vez por rodada, quando é atingida por um ataque, Janara pode fazer um teste de ataque com seu florete. O dano desse ataque é reduzido em um valor igual ao resultado do teste de ataque de Janara.</p>"
       },
       {
         "nome": "Estocada Perfurante",
         "acao": null,
-        "texto": "Os ataques corpo a corpo de Janara ignoram 5 pontos da redução de dano de seus alvos."
+        "texto": "Os ataques corpo a corpo de Janara ignoram 5 pontos da redução de dano de seus alvos.",
+        "html": "<p>Os ataques corpo a corpo de Janara ignoram 5 pontos da redução de dano de seus alvos.</p>"
       },
       {
         "nome": "Ferimento Profundo",
         "acao": null,
-        "texto": "Os acertos críticos de Janara deixam seus alvos sangrando."
+        "texto": "Os acertos críticos de Janara deixam seus alvos sangrando.",
+        "html": "<p>Os acertos críticos de Janara deixam seus alvos sangrando.</p>"
       },
       {
         "nome": "Mexa-se, Soldado",
         "acao": "Movimento",
-        "texto": "Janara dá um comando a um aliado em alcance médio, que pode fazer uma ação padrão imediatamente."
+        "texto": "Janara dá um comando a um aliado em alcance médio, que pode fazer uma ação padrão imediatamente.",
+        "html": "<p>Janara dá um comando a um aliado em alcance médio, que pode fazer uma ação padrão imediatamente.</p>"
       }
     ],
     "atributos": {
@@ -755,7 +844,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 123,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Humano Agente do Reinado",
@@ -780,12 +870,14 @@
       {
         "nome": "Bloqueio",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando sofre dano de um ataque, o humano agente do Reinado reduz esse dano em 5."
+        "texto": "Uma vez por rodada, quando sofre dano de um ataque, o humano agente do Reinado reduz esse dano em 5.",
+        "html": "<p>Uma vez por rodada, quando sofre dano de um ataque, o humano agente do Reinado reduz esse dano em 5.</p>"
       },
       {
         "nome": "Trabalho em Equipe",
         "acao": null,
-        "texto": "Quando flanqueia um inimigo com Janara ou outro humano agente do Reinado, o agente recebe +2 no teste de ataque e +1d8 na rolagem de dano (além do bônus normal por flanquear)."
+        "texto": "Quando flanqueia um inimigo com Janara ou outro humano agente do Reinado, o agente recebe +2 no teste de ataque e +1d8 na rolagem de dano (além do bônus normal por flanquear).",
+        "html": "<p>Quando flanqueia um inimigo com Janara ou outro humano agente do Reinado, o agente recebe +2 no teste de ataque e +1d8 na rolagem de dano (além do bônus normal por flanquear).</p>"
       }
     ],
     "atributos": {
@@ -802,10 +894,11 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 124,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
-    "nome": "Os Anões Mazynne",
+    "nome": "Mazynne",
     "nd": "4",
     "tipo": "Humanoide (anã) Médio",
     "pagina": 120,
@@ -827,7 +920,8 @@
       {
         "nome": "Alquimista Diletante",
         "acao": "Padrão",
-        "texto": "Mazynne saca e usa uma poção entre as seguintes. Bomba de Fumaça. Libera uma fumaça espessa em um raio de 6m a partir de um ponto em alcance curto; a fumaça obscurece toda visão, fornece camuflagem para criaturas a até 1,5m e camuflagem total para criaturas a partir de 3m e dura até o fim da cena. Estalinho Gury. Criaturas num raio de 3m em alcance curto sofrem 4d6 pontos de dano de impacto e ficam surdas (Fort CD 20 reduz à metade e evita a condição). Granada de Fogo. Causa 8d6 pontos de dano de fogo num raio de 6m em alcance curto (Ref CD 20 reduz à metade). Visco Persistente. Uma criatura em alcance curto sofre 4d4 pontos de dano de ácido e fica enredada (Fort CD 20 reduz à metade e evita a condição). Uma criatura enredada pode se soltar com uma ação padrão e um teste de Atletismo contra a CD do visco."
+        "texto": "Mazynne saca e usa uma poção entre as seguintes. Bomba de Fumaça. Libera uma fumaça espessa em um raio de 6m a partir de um ponto em alcance curto; a fumaça obscurece toda visão, fornece camuflagem para criaturas a até 1,5m e camuflagem total para criaturas a partir de 3m e dura até o fim da cena. Estalinho Gury. Criaturas num raio de 3m em alcance curto sofrem 4d6 pontos de dano de impacto e ficam surdas (Fort CD 20 reduz à metade e evita a condição). Granada de Fogo. Causa 8d6 pontos de dano de fogo num raio de 6m em alcance curto (Ref CD 20 reduz à metade). Visco Persistente. Uma criatura em alcance curto sofre 4d4 pontos de dano de ácido e fica enredada (Fort CD 20 reduz à metade e evita a condição). Uma criatura enredada pode se soltar com uma ação padrão e um teste de Atletismo contra a CD do visco.",
+        "html": "<p>Mazynne saca e usa uma poção entre as seguintes. <em>Bomba de Fumaça</em>. Libera uma fumaça espessa em um raio de 6m a partir de um ponto em alcance curto; a fumaça obscurece toda visão, fornece camuflagem para criaturas a até 1,5m e camuflagem total para criaturas a partir de 3m e dura até o fim da cena. <em>Estalinho Gury</em>. Criaturas num raio de 3m em alcance curto sofrem 4d6 pontos de dano de impacto e ficam surdas (Fort CD 20 reduz à metade e evita a condição). <em>Granada de Fogo</em>. Causa 8d6 pontos de dano de fogo num raio de 6m em alcance curto (Ref CD 20 reduz à metade). <em>Visco Persistente</em>. Uma criatura em alcance curto sofre 4d4 pontos de dano de ácido e fica enredada (Fort CD 20 reduz à metade e evita a condição). Uma criatura enredada pode se soltar com uma ação padrão e um teste de Atletismo contra a CD do visco.</p>"
       }
     ],
     "atributos": {
@@ -844,7 +938,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 124,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Rolthurr",
@@ -869,7 +964,8 @@
       {
         "nome": "Martelo e Bigorna",
         "acao": null,
-        "texto": "Quando usa a manobra quebrar ou ataca um objeto ou construto, Rolthurr recebe +2 no teste de ataque e na rolagem de dano."
+        "texto": "Quando usa a manobra quebrar ou ataca um objeto ou construto, Rolthurr recebe +2 no teste de ataque e na rolagem de dano.",
+        "html": "<p>Quando usa a manobra quebrar ou ataca um objeto ou construto, Rolthurr recebe +2 no teste de ataque e na rolagem de dano.</p>"
       }
     ],
     "atributos": {
@@ -886,7 +982,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 124,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Sir Androwe Heribran",
@@ -911,27 +1008,32 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+4d6."
+        "texto": "+4d6.",
+        "html": "<p>+4d6.</p>"
       },
       {
         "nome": "Bloqueio com Escudo",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando sofre dano de um ataque, sir Androwe Heribran reduz esse dano em 5."
+        "texto": "Uma vez por rodada, quando sofre dano de um ataque, sir Androwe Heribran reduz esse dano em 5.",
+        "html": "<p>Uma vez por rodada, quando sofre dano de um ataque, <em>sir</em> Androwe Heribran reduz esse dano em 5.</p>"
       },
       {
         "nome": "Cavaleiro Experiente",
         "acao": null,
-        "texto": "Sir Androwe passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida Aventura Dois montada, ele causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento."
+        "texto": "Sir Androwe passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.",
+        "html": "<p><em>Sir</em> Androwe passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.</p>"
       },
       {
         "nome": "Duelo",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, sir Androwe escolhe um oponente em alcance curto e recebe +4 em testes de ataque e rolagens de dano contra ele até o fim da cena ou até atacar outro oponente."
+        "texto": "Uma vez por rodada, sir Androwe escolhe um oponente em alcance curto e recebe +4 em testes de ataque e rolagens de dano contra ele até o fim da cena ou até atacar outro oponente.",
+        "html": "<p>Uma vez por rodada, <em>sir</em> Androwe escolhe um oponente em alcance curto e recebe +4 em testes de ataque e rolagens de dano contra ele até o fim da cena ou até atacar outro oponente.</p>"
       },
       {
         "nome": "Simbionte",
         "acao": null,
-        "texto": "Se tiver usando o pterodraco, sir Androwe recebe deslocamento de voo 9m. Além disso, devido ao fluxo de adrenalina ao se ligar ao simbionte, Androwe recebe +2 em testes de ataque e +1d6 em rolagens de dano com armas até o fim do primeiro combate após se ligar ao pterodraco."
+        "texto": "Se tiver usando o pterodraco, sir Androwe recebe deslocamento de voo 9m. Além disso, devido ao fluxo de adrenalina ao se ligar ao simbionte, Androwe recebe +2 em testes de ataque e +1d6 em rolagens de dano com armas até o fim do primeiro combate após se ligar ao pterodraco.",
+        "html": "<p>Se tiver usando o pterodraco, <em>sir</em> Androwe recebe deslocamento de voo 9m. Além disso, devido ao fluxo de adrenalina ao se ligar ao simbionte, Androwe recebe +2 em testes de ataque e +1d6 em rolagens de dano com armas até o fim do primeiro combate após se ligar ao pterodraco.</p>"
       }
     ],
     "atributos": {
@@ -948,7 +1050,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 124,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Cavaleiro Corrompido",
@@ -973,17 +1076,20 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+2d6."
+        "texto": "+2d6.",
+        "html": "<p>+2d6.</p>"
       },
       {
         "nome": "Cavaleiro Experiente",
         "acao": null,
-        "texto": "O cavaleiro corrompido passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento."
+        "texto": "O cavaleiro corrompido passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.",
+        "html": "<p>O cavaleiro corrompido passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele causa +2d8 pontos de dano e pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.</p>"
       },
       {
         "nome": "Duelo",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, o cavaleiro escolhe um oponente em alcance curto e recebe +4 em testes de ataque e rolagens de dano contra ele até o fim da cena ou até atacar outro oponente."
+        "texto": "Uma vez por rodada, o cavaleiro escolhe um oponente em alcance curto e recebe +4 em testes de ataque e rolagens de dano contra ele até o fim da cena ou até atacar outro oponente.",
+        "html": "<p>Uma vez por rodada, o cavaleiro escolhe um oponente em alcance curto e recebe +4 em testes de ataque e rolagens de dano contra ele até o fim da cena ou até atacar outro oponente.</p>"
       }
     ],
     "atributos": {
@@ -1000,7 +1106,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 125,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Bandido da Floresta e das Montanhas",
@@ -1025,17 +1132,20 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Bloqueio com Escudo",
         "acao": "Reação",
-        "texto": "Quando sofre dano pela primeira vez em cada rodada, o bandido da Floresta e das Montanhas recebe redução de dano 5 contra esse dano. Ele só pode usar esta habilidade se estiver empunhando um escudo."
+        "texto": "Quando sofre dano pela primeira vez em cada rodada, o bandido da Floresta e das Montanhas recebe redução de dano 5 contra esse dano. Ele só pode usar esta habilidade se estiver empunhando um escudo.",
+        "html": "<p>Quando sofre dano pela primeira vez em cada rodada, o bandido da Floresta e das Montanhas recebe redução de dano 5 contra esse dano. Ele só pode usar esta habilidade se estiver empunhando um escudo.</p>"
       },
       {
         "nome": "Saque Rápido",
         "acao": null,
-        "texto": "O bandido pode sacar e guardar itens como uma ação livre."
+        "texto": "O bandido pode sacar e guardar itens como uma ação livre.",
+        "html": "<p>O bandido pode sacar e guardar itens como uma ação livre.</p>"
       }
     ],
     "atributos": {
@@ -1052,7 +1162,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 135,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Prisioneiro Bandido",
@@ -1077,12 +1188,14 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+2d6."
+        "texto": "+2d6.",
+        "html": "<p>+2d6.</p>"
       },
       {
         "nome": "Estocada nos Rins",
         "acao": null,
-        "texto": "Uma criatura desprevenida que seja atingida por um ataque do prisioneiro bandido fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 14 evita)."
+        "texto": "Uma criatura desprevenida que seja atingida por um ataque do prisioneiro bandido fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 14 evita).",
+        "html": "<p>Uma criatura desprevenida que seja atingida por um ataque do prisioneiro bandido fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 14 evita).</p>"
       }
     ],
     "atributos": {
@@ -1099,7 +1212,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 163,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Carcereiro Comum",
@@ -1118,18 +1232,20 @@
     "pvTexto": "40",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Cassetete (conta como clava) x2 +16 (1d6+8).",
+    "corpoACorpo": "Cassetete x2 +16 (1d6+8).",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Nas Costelas",
         "acao": null,
-        "texto": "Uma criatura atingida por um ataque de cassetete do carcereiro fica atordoada por 1 rodada (apenas uma vez por cena, Fort CD 17 evita)."
+        "texto": "Uma criatura atingida por um ataque de cassetete do carcereiro fica atordoada por 1 rodada (apenas uma vez por cena, Fort CD 17 evita).",
+        "html": "<p>Uma criatura atingida por um ataque de cassetete do carcereiro fica atordoada por 1 rodada (apenas uma vez por cena, Fort CD 17 evita).</p>"
       },
       {
         "nome": "Olhos nas Galerias",
         "acao": null,
-        "texto": "O carcereiro nunca fica surpreendido."
+        "texto": "O carcereiro nunca fica surpreendido.",
+        "html": "<p>O carcereiro nunca fica surpreendido.</p>"
       }
     ],
     "atributos": {
@@ -1146,7 +1262,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 163,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Chefe do Corredor",
@@ -1171,17 +1288,20 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+2d6."
+        "texto": "+2d6.",
+        "html": "<p>+2d6.</p>"
       },
       {
         "nome": "Crimes Tatuados",
         "acao": null,
-        "texto": "Uma criatura que veja o chefe do corredor pela primeira vez em uma cena fica abalada por 1 rodada (Von CD 18 evita)."
+        "texto": "Uma criatura que veja o chefe do corredor pela primeira vez em uma cena fica abalada por 1 rodada (Von CD 18 evita).",
+        "html": "<p>Uma criatura que veja o chefe do corredor pela primeira vez em uma cena fica abalada por 1 rodada (Von CD 18 evita).</p>"
       },
       {
         "nome": "Estocada nos Rins",
         "acao": null,
-        "texto": "Uma criatura desprevenida que seja atingida por um ataque do chefe fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 18 evita)."
+        "texto": "Uma criatura desprevenida que seja atingida por um ataque do chefe fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 18 evita).",
+        "html": "<p>Uma criatura desprevenida que seja atingida por um ataque do chefe fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 18 evita).</p>"
       }
     ],
     "atributos": {
@@ -1198,7 +1318,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 163,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Nerisha",
@@ -1223,17 +1344,27 @@
       {
         "nome": "Aparência Inofensiva",
         "acao": null,
-        "texto": "A primeira criatura inteligente (Int –3 ou maior) que atacar Nerisha em uma cena deve fazer um teste de Vontade (CD 22). Se falhar, perderá sua ação."
+        "texto": "A primeira criatura inteligente (Int –3 ou maior) que atacar Nerisha em uma cena deve fazer um teste de Vontade (CD 22). Se falhar, perderá sua ação.",
+        "html": "<p>A primeira criatura inteligente (Int –3 ou maior) que atacar Nerisha em uma cena deve fazer um teste de Vontade (CD 22). Se falhar, perderá sua ação.</p>"
       },
       {
         "nome": "Foco em Enganação",
         "acao": "Reação, 1 PM",
-        "texto": "Quando faz um teste de Enganação, Nerisha rola dois dados e usa o melhor resultado."
+        "texto": "Quando faz um teste de Enganação, Nerisha rola dois dados e usa o melhor resultado.",
+        "html": "<p>Quando faz um teste de Enganação, Nerisha rola dois dados e usa o melhor resultado.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma feiticeira de 7º nível (CD 22, limite de 7 PM). Adaga Mental (Padrão, 6 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. Nerisha lança esta magia sem gesticular ou pronunciar palavras e sem efeitos visuais. Aparência Perfeita (Padrão, 3 PM) Até o fim da cena, Nerisha recebe +2 em Carisma e +5 em Diplomacia e Enganação. Ela pode “renovar” esta magia como uma ação livre pagando seu custo no início de cada cena. Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado por Nerisha até o fim da cena (Von evita). Escuridão (Padrão, 5 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 6m, bloqueando a visão na área e através dela. Erupção Glacial (Padrão, 6 PM) Estacas de gelo irrompem do chão em um quadrado de 6m de lado em alcance médio. Criaturas na área sofrem 4d6 pontos de dano de corte, 4d6 pontos de dano de frio e ficam caídas (Ref evita o dano de corte e a condição). As estacas duram pela cena, o que torna a área afetada terreno difícil, e concedem cobertura para criaturas dentro da área ou atrás dela. As estacas são destruídas caso sofram qualquer quantidade de dano por fogo mágico."
+        "texto": "Como uma feiticeira de 7º nível (CD 22, limite de 7 PM). • Adaga Mental (Padrão, 6 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. Nerisha lança esta magia sem gesticular ou pronunciar palavras e sem efeitos visuais. • Aparência Perfeita (Padrão, 3 PM) Até o fim da cena, Nerisha recebe +2 em Carisma e +5 em Diplomacia e Enganação. Ela pode “renovar” esta magia como uma ação livre pagando seu custo no início de cada cena. • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado por Nerisha até o fim da cena (Von evita). • Escuridão (Padrão, 5 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 6m, bloqueando a visão na área e através dela. • Erupção Glacial (Padrão, 6 PM) Estacas de gelo irrompem do chão em um quadrado de 6m de lado em alcance médio. Criaturas na área sofrem 4d6 pontos de dano de corte, 4d6 pontos de dano de frio e ficam caídas (Ref evita o dano de corte e a condição). As estacas duram pela cena, o que torna a área afetada terreno difícil, e concedem cobertura para criaturas dentro da área ou atrás dela. As estacas são destruídas caso sofram qualquer quantidade de dano por fogo mágico.",
+        "html": "<p>Como uma feiticeira de 7º nível (CD 22, limite de 7 PM).</p><ul><li><em>Adaga Mental (Padrão, 6 PM)</em> Uma criatura em alcance curto sofre 4d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. Nerisha lança esta magia sem gesticular ou pronunciar palavras e sem efeitos visuais.</li><li><em>Aparência Perfeita (Padrão, 3 PM)</em> Até o fim da cena, Nerisha recebe +2 em Carisma e +5 em Diplomacia e Enganação. Ela pode “renovar” esta magia como uma ação livre pagando seu custo no início de cada cena.</li><li><em>Enfeitiçar (Padrão, 1 PM)</em> Um humanoide em alcance curto fica enfeitiçado por Nerisha até o fim da cena (Von evita).</li><li><em>Escuridão (Padrão, 5 PM)</em> Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 6m, bloqueando a visão na área e através dela.</li><li><em>Erupção Glacial (Padrão, 6 PM)</em> Estacas de gelo irrompem do chão em um quadrado de 6m de lado em alcance médio. Criaturas na área sofrem 4d6 pontos de dano de corte, 4d6 pontos de dano de frio e ficam caídas (Ref evita o dano de corte e a condição). As estacas duram pela cena, o que torna a área afetada terreno difícil, e concedem cobertura para criaturas dentro da área ou atrás dela. As estacas são destruídas caso sofram qualquer quantidade de dano por fogo mágico.</li></ul>",
+        "itens": [
+          "Adaga Mental (Padrão, 6 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. Nerisha lança esta magia sem gesticular ou pronunciar palavras e sem efeitos visuais.",
+          "Aparência Perfeita (Padrão, 3 PM) Até o fim da cena, Nerisha recebe +2 em Carisma e +5 em Diplomacia e Enganação. Ela pode “renovar” esta magia como uma ação livre pagando seu custo no início de cada cena.",
+          "Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado por Nerisha até o fim da cena (Von evita).",
+          "Escuridão (Padrão, 5 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 6m, bloqueando a visão na área e através dela.",
+          "Erupção Glacial (Padrão, 6 PM) Estacas de gelo irrompem do chão em um quadrado de 6m de lado em alcance médio. Criaturas na área sofrem 4d6 pontos de dano de corte, 4d6 pontos de dano de frio e ficam caídas (Ref evita o dano de corte e a condição). As estacas duram pela cena, o que torna a área afetada terreno difícil, e concedem cobertura para criaturas dentro da área ou atrás dela. As estacas são destruídas caso sofram qualquer quantidade de dano por fogo mágico."
+        ]
       }
     ],
     "atributos": {
@@ -1250,7 +1381,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 164,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Turba de Prisioneiros",
@@ -1275,12 +1407,14 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+4d6."
+        "texto": "+4d6.",
+        "html": "<p>+4d6.</p>"
       },
       {
         "nome": "Estocada nos Rins",
         "acao": null,
-        "texto": "Uma criatura desprevenida que seja atingida por um ataque da turba de prisioneiros fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 22 evita)."
+        "texto": "Uma criatura desprevenida que seja atingida por um ataque da turba de prisioneiros fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 22 evita).",
+        "html": "<p>Uma criatura desprevenida que seja atingida por um ataque da turba de prisioneiros fica atordoada por uma rodada (apenas uma vez por cena) e sangrando (Fort CD 22 evita).</p>"
       }
     ],
     "atributos": {
@@ -1297,7 +1431,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 164,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Carcereiro Stoke",
@@ -1322,7 +1457,8 @@
       {
         "nome": "Prazer na Dor",
         "acao": null,
-        "texto": "Stoke se diverte com a dor de seus prisioneiros. Sempre que rola pelo menos um “6” na rolagem de dano com sua clava, Stoke pode fazer um ataque adicional contra qualquer oponente em seu alcance."
+        "texto": "Stoke se diverte com a dor de seus prisioneiros. Sempre que rola pelo menos um “6” na rolagem de dano com sua clava, Stoke pode fazer um ataque adicional contra qualquer oponente em seu alcance.",
+        "html": "<p>Stoke se diverte com a dor de seus prisioneiros. Sempre que rola pelo menos um “6” na rolagem de dano com sua clava, Stoke pode fazer um ataque adicional contra qualquer oponente em seu alcance.</p>"
       }
     ],
     "atributos": {
@@ -1339,7 +1475,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 164,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Rakkas",
@@ -1364,22 +1501,26 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Lealdade Criminosa",
         "acao": null,
-        "texto": "Rakkas é totalmente leal ao Benfeitor. Quando faz um teste de perícia para evitar trair ou revelar algum segredo do minotauro, ele rola dois dados e usa o melhor resultado."
+        "texto": "Rakkas é totalmente leal ao Benfeitor. Quando faz um teste de perícia para evitar trair ou revelar algum segredo do minotauro, ele rola dois dados e usa o melhor resultado.",
+        "html": "<p>Rakkas é totalmente leal ao Benfeitor. Quando faz um teste de perícia para evitar trair ou revelar algum segredo do minotauro, ele rola dois dados e usa o melhor resultado.</p>"
       },
       {
         "nome": "Mau Cheiro",
         "acao": "Padrão",
-        "texto": "Rakkas expele um gás fétido. Todas as criaturas (exceto trogs) em um raio de 9m ficam enjoadas por 1d6 rodadas (Fort CD 24 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno."
+        "texto": "Rakkas expele um gás fétido. Todas as criaturas (exceto trogs) em um raio de 9m ficam enjoadas por 1d6 rodadas (Fort CD 24 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno.",
+        "html": "<p>Rakkas expele um gás fétido. Todas as criaturas (exceto trogs) em um raio de 9m ficam enjoadas por 1d6 rodadas (Fort CD 24 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno.</p>"
       },
       {
         "nome": "Sangue Frio",
         "acao": null,
-        "texto": "Rakkas sofre 1 ponto de dano adicional por dado de dano de frio."
+        "texto": "Rakkas sofre 1 ponto de dano adicional por dado de dano de frio.",
+        "html": "<p>Rakkas sofre 1 ponto de dano adicional por dado de dano de frio.</p>"
       }
     ],
     "atributos": {
@@ -1396,7 +1537,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 164,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "O Benfeitor",
@@ -1421,42 +1563,44 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Charuto",
         "acao": "Movimento",
-        "texto": "O Benfeitor cospe seu charuto na face de um oponente adjacente, que fica cego por 1d3+1 rodadas (Ref CD 26 reduz para 1 rodada). O Benfeitor só pode usar esta habilidade uma vez por cena, e apenas se tiver um charuto."
+        "texto": "O Benfeitor cospe seu charuto na face de um oponente adjacente, que fica cego por 1d3+1 rodadas (Ref CD 26 reduz para 1 rodada). O Benfeitor só pode usar esta habilidade uma vez por cena, e apenas se tiver um charuto.",
+        "html": "<p>O Benfeitor cospe seu charuto na face de um oponente adjacente, que fica cego por 1d3+1 rodadas (Ref CD 26 reduz para 1 rodada). O Benfeitor só pode usar esta habilidade uma vez por cena, e apenas se tiver um charuto.</p>"
       },
       {
         "nome": "Coquetel Ilegal",
         "acao": "Movimento",
-        "texto": "O Benfeitor arremessa um frasco de líquido explosivo em um ponto em alcance curto. Criaturas a até 1,5m deste ponto sofrem 4d6 pontos de dano de fogo (Ref CD 26 reduz à metade) e a área fica em chamas por 1d4 rodadas; qualquer criatura que entre na área sofre o efeito acima (apenas uma vez por rodada). Recarga (movimento)."
+        "texto": "O Benfeitor arremessa um frasco de líquido explosivo em um ponto em alcance curto. Criaturas a até 1,5m deste ponto sofrem 4d6 pontos de dano de fogo (Ref CD 26 reduz à metade) e a área fica em chamas por 1d4 rodadas; qualquer criatura que entre na área sofre o efeito acima (apenas uma vez por rodada). Recarga (movimento).",
+        "html": "<p>O Benfeitor arremessa um frasco de líquido explosivo em um ponto em alcance curto. Criaturas a até 1,5m deste ponto sofrem 4d6 pontos de dano de fogo (Ref CD 26 reduz à metade) e a área fica em chamas por 1d4 rodadas; qualquer criatura que entre na área sofre o efeito acima (apenas uma vez por rodada). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Ha, ha, ha, ha",
         "acao": null,
-        "texto": "Sempre que um personagem erra um ataque contra o Benfeitor, o Benfeitor recebe um bônus cumulativo de +2 nas rolagens de dano de seus ataques corpo a corpo em sua próxima rodada."
+        "texto": "Sempre que um personagem erra um ataque contra o Benfeitor, o Benfeitor recebe um bônus cumulativo de +2 nas rolagens de dano de seus ataques corpo a corpo em sua próxima rodada.",
+        "html": "<p>Sempre que um personagem erra um ataque contra o Benfeitor, o Benfeitor recebe um bônus cumulativo de +2 nas rolagens de dano de seus ataques corpo a corpo em sua próxima rodada.</p>"
       },
       {
         "nome": "Investida Poderosa",
         "acao": "Completa",
-        "texto": "O Benfeitor executa uma investida com seus chifres. Se acertar o ataque, ele ergue o alvo acima de sua cabeça (Ref CD 26 evita). Se erguer o alvo desta forma, o Benfeitor pode desferir seus dois ataques desarmados contra ele e, após isso, o alvo fica caído."
+        "texto": "O Benfeitor executa uma investida com seus chifres. Se acertar o ataque, ele ergue o alvo acima de sua cabeça (Ref CD 26 evita). Se erguer o alvo desta forma, o Benfeitor pode desferir seus dois ataques desarmados contra ele e, após isso, o alvo fica caído.",
+        "html": "<p>O Benfeitor executa uma investida com seus chifres. Se acertar o ataque, ele ergue o alvo acima de sua cabeça (Ref CD 26 evita). Se erguer o alvo desta forma, o Benfeitor pode desferir seus dois ataques desarmados contra ele e, após isso, o alvo fica caído.</p>"
       },
       {
         "nome": "Um, Dois",
         "acao": null,
-        "texto": "Uma criatura que seja atingida pelos dois ataques desarmados do Benfeitor na mesma rodada fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 26 evita)."
+        "texto": "Uma criatura que seja atingida pelos dois ataques desarmados do Benfeitor na mesma rodada fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 26 evita).",
+        "html": "<p>Uma criatura que seja atingida pelos dois ataques desarmados do Benfeitor na mesma rodada fica atordoada por 1 rodada (apenas uma vez por cena; Fort CD 26 evita).</p>"
       },
       {
         "nome": "Medo de Altura",
         "acao": null,
-        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o Benfeitor fica abalado (mesmo que seja imune a esta condição)."
-      },
-      {
-        "nome": "Jaydill ou Jaydill?",
-        "acao": null,
-        "texto": "Caso os aventureiros façam amizade com Jaydill e usem-no como parceiro, ele é um assassino mestre, como descrito na página"
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o Benfeitor fica abalado (mesmo que seja imune a esta condição).",
+        "html": "<p>Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), o Benfeitor fica abalado (mesmo que seja imune a esta condição).</p>"
       }
     ],
     "atributos": {
@@ -1467,13 +1611,14 @@
       "sab": 1,
       "car": 2
     },
-    "pericias": "",
+    "pericias": "Atletismo +14, Enganação +12, Ladinagem +12, Misticismo +11, Intimidação +16, Intuição +11",
     "equipamento": "",
-    "tesouro": "",
+    "tesouro": "Padrão",
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 165,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Jaydill",
@@ -1498,32 +1643,38 @@
       {
         "nome": "Assassinar",
         "acao": "Movimento",
-        "texto": "Jaydill analisa uma criatura em alcance curto. Até o fim de seu próximo turno, ele dobra os dados de dano extras por Ataque Furtivo em seu primeiro Ataque Furtivo que causar dano contra essa criatura."
+        "texto": "Jaydill analisa uma criatura em alcance curto. Até o fim de seu próximo turno, ele dobra os dados de dano extras por Ataque Furtivo em seu primeiro Ataque Furtivo que causar dano contra essa criatura.",
+        "html": "<p>Jaydill analisa uma criatura em alcance curto. Até o fim de seu próximo turno, ele dobra os dados de dano extras por Ataque Furtivo em seu primeiro Ataque Furtivo que causar dano contra essa criatura.</p>"
       },
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+4d6."
+        "texto": "+4d6.",
+        "html": "<p>+4d6.</p>"
       },
       {
         "nome": "Canção dos Mares",
         "acao": null,
-        "texto": "Jaydill pode lançar as seguintes magias como um conjurador de 8º nível (CD 26). Amedrontar (Padrão, 5 PM) Uma criatura em alcance curto fica apavorada por 1d4+1 rodadas e depois abalada (Vont reduz para abalado por 1d4 rodadas). Sono (Padrão, 5 PM) Uma criatura em alcance curto fica exausta por 1d4+1 rodadas e depois fatigada (Fort reduz para fatigado por 1d4 rodadas)."
+        "texto": "Jaydill pode lançar as seguintes magias como um conjurador de 8º nível (CD 26). Amedrontar (Padrão, 5 PM) Uma criatura em alcance curto fica apavorada por 1d4+1 rodadas e depois abalada (Vont reduz para abalado por 1d4 rodadas). Sono (Padrão, 5 PM) Uma criatura em alcance curto fica exausta por 1d4+1 rodadas e depois fatigada (Fort reduz para fatigado por 1d4 rodadas).",
+        "html": "<p>Jaydill pode lançar as seguintes magias como um conjurador de 8º nível (CD 26). <em>Amedrontar (Padrão, 5 PM)</em> Uma criatura em alcance curto fica apavorada por 1d4+1 rodadas e depois abalada (Vont reduz para abalado por 1d4 rodadas). <em>Sono (Padrão, 5 PM)</em> Uma criatura em alcance curto fica exausta por 1d4+1 rodadas e depois fatigada (Fort reduz para fatigado por 1d4 rodadas).</p>"
       },
       {
         "nome": "Jogos Mentais",
         "acao": "Movimento",
-        "texto": "Todas as criaturas a até 9m sofrem –12 em testes de ataque até o fim da cena (Von CD 26 reduz para –6). Toda vez que uma criatura erra um ataque contra Jaydill, sua própria penalidade diminui em 2. Uma criatura só pode ser afetada por esta habilidade uma vez por cena. Mental."
+        "texto": "Todas as criaturas a até 9m sofrem –12 em testes de ataque até o fim da cena (Von CD 26 reduz para –6). Toda vez que uma criatura erra um ataque contra Jaydill, sua própria penalidade diminui em 2. Uma criatura só pode ser afetada por esta habilidade uma vez por cena. Mental.",
+        "html": "<p>Todas as criaturas a até 9m sofrem –12 em testes de ataque até o fim da cena (Von CD 26 reduz para –6). Toda vez que uma criatura erra um ataque contra Jaydill, sua própria penalidade diminui em 2. Uma criatura só pode ser afetada por esta habilidade uma vez por cena. <em>Mental</em>.</p>"
       },
       {
         "nome": "Grande Arte",
         "acao": null,
-        "texto": "Quando Jaydill acerta um ataque de adaga, a vítima deve fazer um teste de Reflexos (CD igual ao resultado do teste de ataque de Jaydill). Se falhar, ela fica desprevenida contra o próximo ataque de Jaydill feito neste turno."
+        "texto": "Quando Jaydill acerta um ataque de adaga, a vítima deve fazer um teste de Reflexos (CD igual ao resultado do teste de ataque de Jaydill). Se falhar, ela fica desprevenida contra o próximo ataque de Jaydill feito neste turno.",
+        "html": "<p>Quando Jaydill acerta um ataque de adaga, a vítima deve fazer um teste de Reflexos (CD igual ao resultado do teste de ataque de Jaydill). Se falhar, ela fica desprevenida contra o próximo ataque de Jaydill feito neste turno.</p>"
       },
       {
         "nome": "Rolamento Defensivo",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando sofre dano, Jaydill reduz esse dano à metade e fica caído."
+        "texto": "Uma vez por rodada, quando sofre dano, Jaydill reduz esse dano à metade e fica caído.",
+        "html": "<p>Uma vez por rodada, quando sofre dano, Jaydill reduz esse dano à metade e fica caído.</p>"
       }
     ],
     "atributos": {
@@ -1540,7 +1691,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 165,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Dragão do Esgoto",
@@ -1565,17 +1717,20 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+2d6."
+        "texto": "+2d6.",
+        "html": "<p>+2d6.</p>"
       },
       {
         "nome": "Emboscada Selvagem",
         "acao": "Completa",
-        "texto": "O dragão do esgoto avança correndo e saltando, e ataca todas as criaturas em seu caminho. Ele percorre até o dobro de seu deslocamento e pode passar por espaços ocupados por criaturas Grandes ou menores, mas não pode passar duas vezes pelo mesmo espaço. Ao fim do movimento ele faz um ataque de mordida e compara o resultado com a Defesa de todas as criaturas nos espaços por onde passou, causando dano normal de mordida em cada acerto. Recarga (movimento)."
+        "texto": "O dragão do esgoto avança correndo e saltando, e ataca todas as criaturas em seu caminho. Ele percorre até o dobro de seu deslocamento e pode passar por espaços ocupados por criaturas Grandes ou menores, mas não pode passar duas vezes pelo mesmo espaço. Ao fim do movimento ele faz um ataque de mordida e compara o resultado com a Defesa de todas as criaturas nos espaços por onde passou, causando dano normal de mordida em cada acerto. Recarga (movimento).",
+        "html": "<p>O dragão do esgoto avança correndo e saltando, e ataca todas as criaturas em seu caminho. Ele percorre até o dobro de seu deslocamento e pode passar por espaços ocupados por criaturas Grandes ou menores, mas não pode passar duas vezes pelo mesmo espaço. Ao fim do movimento ele faz um ataque de mordida e compara o resultado com a Defesa de todas as criaturas nos espaços por onde passou, causando dano normal de mordida em cada acerto. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Invisibilidade Natural",
         "acao": "Livre",
-        "texto": "O dragão fica invisível. Ele recebe camuflagem total, +10 em Furtividade e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. O dragão não se torna visível quando ataca, mas sua invisibilidade apresenta falhas sutis; uma criatura envolvida em combate contra um dragão do esgoto pode gastar uma ação de movimento e 1 PM para ignorar a invisibilidade do dragão até o início de seu próximo turno."
+        "texto": "O dragão fica invisível. Ele recebe camuflagem total, +10 em Furtividade e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. O dragão não se torna visível quando ataca, mas sua invisibilidade apresenta falhas sutis; uma criatura envolvida em combate contra um dragão do esgoto pode gastar uma ação de movimento e 1 PM para ignorar a invisibilidade do dragão até o início de seu próximo turno.",
+        "html": "<p>O dragão fica invisível. Ele recebe camuflagem total, +10 em Furtividade e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. O dragão não se torna visível quando ataca, mas sua invisibilidade apresenta falhas sutis; uma criatura envolvida em combate contra um dragão do esgoto pode gastar uma ação de movimento e 1 PM para ignorar a invisibilidade do dragão até o início de seu próximo turno.</p>"
       }
     ],
     "atributos": {
@@ -1586,13 +1741,14 @@
       "sab": 2,
       "car": -3
     },
-    "pericias": "",
+    "pericias": "Furtividade +11 (+21 quando invisível), Sobrevivência +7",
     "equipamento": "",
     "tesouro": "Nenhum",
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 202,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Enxame de Dragões do Esgoto",
@@ -1617,22 +1773,26 @@
       {
         "nome": "Enxame",
         "acao": null,
-        "texto": "6d6+6 pontos de dano de perfuração."
+        "texto": "6d6+6 pontos de dano de perfuração.",
+        "html": "<p>6d6+6 pontos de dano de perfuração.</p>"
       },
       {
         "nome": "Emboscada Selvagem",
         "acao": "Completa",
-        "texto": "O enxame de dragões do esgoto avança correndo e saltando, e ataca todas as criaturas em seu caminho. Ele percorre até o dobro de seu deslocamento e pode passar por espaços ocupados por criaturas Grandes ou menores, mas não pode passar duas vezes pelo mesmo espaço. Ao fim do movimento ele causa 3d6+3 pontos de dano de perfuração em todas as criaturas nos espaços por onde passou. Recarga (movimento)."
+        "texto": "O enxame de dragões do esgoto avança correndo e saltando, e ataca todas as criaturas em seu caminho. Ele percorre até o dobro de seu deslocamento e pode passar por espaços ocupados por criaturas Grandes ou menores, mas não pode passar duas vezes pelo mesmo espaço. Ao fim do movimento ele causa 3d6+3 pontos de dano de perfuração em todas as criaturas nos espaços por onde passou. Recarga (movimento).",
+        "html": "<p>O enxame de dragões do esgoto avança correndo e saltando, e ataca todas as criaturas em seu caminho. Ele percorre até o dobro de seu deslocamento e pode passar por espaços ocupados por criaturas Grandes ou menores, mas não pode passar duas vezes pelo mesmo espaço. Ao fim do movimento ele causa 3d6+3 pontos de dano de perfuração em todas as criaturas nos espaços por onde passou. <em>Recarga (movimento)</em>.</p>"
       },
       {
-        "nome": "Aventura Cinco Invisibilidade Natural",
+        "nome": "Invisibilidade Natural",
         "acao": "Livre",
-        "texto": "O enxame fica invisível. Ele recebe camuflagem total, +10 em Furtividade e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. O enxame não se torna visível quando ataca, mas sua invisibilidade apresenta falhas sutis; uma criatura envolvida em combate contra um enxame de dragões pode gastar uma ação de movimento e 2 PM para ignorar a invisibilidade do enxame até o início de seu próximo turno."
+        "texto": "O enxame fica invisível. Ele recebe camuflagem total, +10 em Furtividade e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. O enxame não se torna visível quando ataca, mas sua invisibilidade apresenta falhas sutis; uma criatura envolvida em combate contra um enxame de dragões pode gastar uma ação de movimento e 2 PM para ignorar a invisibilidade do enxame até o início de seu próximo turno.",
+        "html": "<p>O enxame fica invisível. Ele recebe camuflagem total, +10 em Furtividade e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. O enxame não se torna visível quando ataca, mas sua invisibilidade apresenta falhas sutis; uma criatura envolvida em combate contra um enxame de dragões pode gastar uma ação de movimento e 2 PM para ignorar a invisibilidade do enxame até o início de seu próximo turno.</p>"
       },
       {
         "nome": "Predadores Oportunistas",
         "acao": null,
-        "texto": "O enxame causa o dobro de dano contra criaturas desprevenidas."
+        "texto": "O enxame causa o dobro de dano contra criaturas desprevenidas.",
+        "html": "<p>O enxame causa o dobro de dano contra criaturas desprevenidas.</p>"
       }
     ],
     "atributos": {
@@ -1643,13 +1803,14 @@
       "sab": 2,
       "car": -3
     },
-    "pericias": "",
+    "pericias": "Furtividade +9 (+19 quando invisível), Sobrevivência +9",
     "equipamento": "",
     "tesouro": "Nenhum",
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 202,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Enxame de Dragões do Esgoto Alfa",
@@ -1674,22 +1835,26 @@
       {
         "nome": "Enxame",
         "acao": null,
-        "texto": "8d6+8 pontos de dano de perfuração."
+        "texto": "8d6+8 pontos de dano de perfuração.",
+        "html": "<p>8d6+8 pontos de dano de perfuração.</p>"
       },
       {
         "nome": "Emboscada Selvagem",
         "acao": "Completa",
-        "texto": "O enxame de dragões do esgoto alfa avança correndo e saltando, e ataca todas as criaturas em seu caminho. Ele percorre até o dobro de seu deslocamento e pode passar por espaços ocupados por criaturas Grandes ou menores, mas não pode passar duas vezes pelo mesmo espaço. Ao fim do movimento ele causa 4d6+4 pontos de dano de perfuração em todas as criaturas nos espaços por onde passou. Recarga (movimento)."
+        "texto": "O enxame de dragões do esgoto alfa avança correndo e saltando, e ataca todas as criaturas em seu caminho. Ele percorre até o dobro de seu deslocamento e pode passar por espaços ocupados por criaturas Grandes ou menores, mas não pode passar duas vezes pelo mesmo espaço. Ao fim do movimento ele causa 4d6+4 pontos de dano de perfuração em todas as criaturas nos espaços por onde passou. Recarga (movimento).",
+        "html": "<p>O enxame de dragões do esgoto alfa avança correndo e saltando, e ataca todas as criaturas em seu caminho. Ele percorre até o dobro de seu deslocamento e pode passar por espaços ocupados por criaturas Grandes ou menores, mas não pode passar duas vezes pelo mesmo espaço. Ao fim do movimento ele causa 4d6+4 pontos de dano de perfuração em todas as criaturas nos espaços por onde passou. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Invisibilidade Natural",
         "acao": "Livre",
-        "texto": "O enxame fica invisível. Ele recebe camuflagem total, +10 em Furtividade e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. O enxame não se torna visível quando ataca, mas sua invisibilidade apresenta falhas sutis; uma criatura envolvida em combate contra um enxame de dragões pode gastar uma ação de movimento e 2 PM para ignorar a invisibilidade do enxame até o início de seu próximo turno."
+        "texto": "O enxame fica invisível. Ele recebe camuflagem total, +10 em Furtividade e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. O enxame não se torna visível quando ataca, mas sua invisibilidade apresenta falhas sutis; uma criatura envolvida em combate contra um enxame de dragões pode gastar uma ação de movimento e 2 PM para ignorar a invisibilidade do enxame até o início de seu próximo turno.",
+        "html": "<p>O enxame fica invisível. Ele recebe camuflagem total, +10 em Furtividade e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. O enxame não se torna visível quando ataca, mas sua invisibilidade apresenta falhas sutis; uma criatura envolvida em combate contra um enxame de dragões pode gastar uma ação de movimento e 2 PM para ignorar a invisibilidade do enxame até o início de seu próximo turno.</p>"
       },
       {
         "nome": "Predadores Oportunistas",
         "acao": null,
-        "texto": "O enxame causa o dobro de dano contra criaturas desprevenidas."
+        "texto": "O enxame causa o dobro de dano contra criaturas desprevenidas.",
+        "html": "<p>O enxame causa o dobro de dano contra criaturas desprevenidas.</p>"
       }
     ],
     "atributos": {
@@ -1700,13 +1865,14 @@
       "sab": 2,
       "car": -3
     },
-    "pericias": "",
+    "pericias": "Furtividade +12 (+22 quando invisível), Sobrevivência +12",
     "equipamento": "",
     "tesouro": "Nenhum",
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 203,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Khenzarr",
@@ -1731,37 +1897,53 @@
       {
         "nome": "Arcano de Batalha",
         "acao": null,
-        "texto": "Quando lança uma magia ou usa seu Raio Arcano, Khenzarr soma sua Inteligência na rolagem de dano (já contabilizado)."
+        "texto": "Quando lança uma magia ou usa seu Raio Arcano, Khenzarr soma sua Inteligência na rolagem de dano (já contabilizado).",
+        "html": "<p>Quando lança uma magia ou usa seu Raio Arcano, Khenzarr soma sua Inteligência na rolagem de dano (já contabilizado).</p>"
       },
       {
         "nome": "Fluxo de Mana",
         "acao": null,
-        "texto": "Khenzarr pode manter dois efeitos sustentados ativos simultaneamente com apenas uma ação livre, pagando o custo de cada efeito separadamente."
+        "texto": "Khenzarr pode manter dois efeitos sustentados ativos simultaneamente com apenas uma ação livre, pagando o custo de cada efeito separadamente.",
+        "html": "<p>Khenzarr pode manter dois efeitos sustentados ativos simultaneamente com apenas uma ação livre, pagando o custo de cada efeito separadamente.</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, 4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor ou usa seu Raio Arcano, Khenzarr muda sua execução para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor ou usa seu Raio Arcano, Khenzarr muda sua execução para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor ou usa seu Raio Arcano, Khenzarr muda sua execução para livre.</p>"
       },
       {
         "nome": "Natureza Vegetal",
         "acao": null,
-        "texto": "Khenzarr é imune a atordoamento e metamorfose, mas é afetado especificamente por efeitos que afetem plantas monstruosas (para magias sem teste de resistência, ele tem direito a um teste de Fortitude contra a CD da magia para evitar o efeito)."
+        "texto": "Khenzarr é imune a atordoamento e metamorfose, mas é afetado especificamente por efeitos que afetem plantas monstruosas (para magias sem teste de resistência, ele tem direito a um teste de Fortitude contra a CD da magia para evitar o efeito).",
+        "html": "<p>Khenzarr é imune a atordoamento e metamorfose, mas é afetado especificamente por efeitos que afetem plantas monstruosas (para magias sem teste de resistência, ele tem direito a um teste de Fortitude contra a CD da magia para evitar o efeito).</p>"
       },
       {
         "nome": "Raio Arcano",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance médio sofre 3d12+7 pontos de dano de trevas e não pode recuperar PV por 1 rodada (Ref CD 30 reduz à metade e evita a restrição de cura)."
+        "texto": "Uma criatura em alcance médio sofre 3d12+7 pontos de dano de trevas e não pode recuperar PV por 1 rodada (Ref CD 30 reduz à metade e evita a restrição de cura).",
+        "html": "<p>Uma criatura em alcance médio sofre 3d12+7 pontos de dano de trevas e não pode recuperar PV por 1 rodada (Ref CD 30 reduz à metade e evita a restrição de cura).</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um mago de 10º nível (CD 31, limite de PM 10). Armadura Arcana (Reação, 2 PM) Quando sofre um ataque, Khenzarr recebe +5 na Defesa contra esse ataque. Campo de Força (Reação, 4 PM) Quando sofre dano, Khenzarr recebe redução de dano 30 contra esse dano. Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas (Von reduz para 1 rodada). Dissipar Magia (Padrão, 3 PM) Khenzarr escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. Ferver Sangue (Padrão, 10 PM, sustentada) Khenzarr faz o sangue de uma criatura em alcance curto aquecer até entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 6d8 (+7 quando a magia é lançada, apenas) pontos de dano de fogo e fica enjoado por 1 rodada (Fort reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Ref reduz à metade). Não afeta criaturas sem sangue, como construtos ou mortos-vivos. Imobilizar (Padrão, 6 PM) Um humanoide ou animal em alcance curto fica paralisado (Vont reduz para lento). A cada rodada, ele pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, se liberta do efeito. Metamorfose (Padrão, 6 PM) Uma criatura em alcance médio se transforma em um lagarto inofensivo (Vont evita). A criatura não pode atacar, falar e lançar magias; seu deslocamento vira 3m e sua Defesa vira 10. Suas outras características não mudam. No início de seus turnos, o alvo pode fazer um teste de Vontade; se passar, retorna à sua forma normal e a magia termina."
+        "texto": "Como um mago de 10º nível (CD 31, limite de PM 10). • Armadura Arcana (Reação, 2 PM) Quando sofre um ataque, Khenzarr recebe +5 na Defesa contra esse ataque. • Campo de Força (Reação, 4 PM) Quando sofre dano, Khenzarr recebe redução de dano 30 contra esse dano. • Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas (Von reduz para 1 rodada). • Dissipar Magia (Padrão, 3 PM) Khenzarr escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. • Ferver Sangue (Padrão, 10 PM, sustentada) Khenzarr faz o sangue de uma criatura em alcance curto aquecer até entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 6d8 (+7 quando a magia é lançada, apenas) pontos de dano de fogo e fica enjoado por 1 rodada (Fort reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Ref reduz à metade). Não afeta criaturas sem sangue, como construtos ou mortos-vivos. • Imobilizar (Padrão, 6 PM) Um humanoide ou animal em alcance curto fica paralisado (Vont reduz para lento). A cada rodada, ele pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, se liberta do efeito. • Metamorfose (Padrão, 6 PM) Uma criatura em alcance médio se transforma em um lagarto inofensivo (Vont evita). A criatura não pode atacar, falar e lançar magias; seu deslocamento vira 3m e sua Defesa vira 10. Suas outras características não mudam. No início de seus turnos, o alvo pode fazer um teste de Vontade; se passar, retorna à sua forma normal e a magia termina.",
+        "html": "<p>Como um mago de 10º nível (CD 31, limite de PM 10).</p><ul><li><em>Armadura Arcana (Reação, 2 PM)</em> Quando sofre um ataque, Khenzarr recebe +5 na Defesa contra esse ataque.</li><li><em>Campo de Força (Reação, 4 PM)</em> Quando sofre dano, Khenzarr recebe redução de dano 30 contra esse dano.</li><li><em>Desespero Esmagador (Padrão, 8 PM)</em> Criaturas num cone de 6m ficam debilitadas e esmorecidas (Von reduz para 1 rodada).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Khenzarr escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas.</li><li><em>Ferver Sangue (Padrão, 10 PM, sustentada)</em> Khenzarr faz o sangue de uma criatura em alcance curto aquecer até entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 6d8 (+7 quando a magia é lançada, apenas) pontos de dano de fogo e fica enjoado por 1 rodada (Fort reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Ref reduz à metade). Não afeta criaturas sem sangue, como construtos ou mortos-vivos.</li><li><em>Imobilizar (Padrão, 6 PM)</em> Um humanoide ou animal em alcance curto fica paralisado (Vont reduz para lento). A cada rodada, ele pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, se liberta do efeito.</li><li><em>Metamorfose (Padrão, 6 PM)</em> Uma criatura em alcance médio se transforma em um lagarto inofensivo (Vont evita). A criatura não pode atacar, falar e lançar magias; seu deslocamento vira 3m e sua Defesa vira 10. Suas outras características não mudam. No início de seus turnos, o alvo pode fazer um teste de Vontade; se passar, retorna à sua forma normal e a magia termina.</li></ul>",
+        "itens": [
+          "Armadura Arcana (Reação, 2 PM) Quando sofre um ataque, Khenzarr recebe +5 na Defesa contra esse ataque.",
+          "Campo de Força (Reação, 4 PM) Quando sofre dano, Khenzarr recebe redução de dano 30 contra esse dano.",
+          "Desespero Esmagador (Padrão, 8 PM) Criaturas num cone de 6m ficam debilitadas e esmorecidas (Von reduz para 1 rodada).",
+          "Dissipar Magia (Padrão, 3 PM) Khenzarr escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas.",
+          "Ferver Sangue (Padrão, 10 PM, sustentada) Khenzarr faz o sangue de uma criatura em alcance curto aquecer até entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 6d8 (+7 quando a magia é lançada, apenas) pontos de dano de fogo e fica enjoado por 1 rodada (Fort reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Ref reduz à metade). Não afeta criaturas sem sangue, como construtos ou mortos-vivos.",
+          "Imobilizar (Padrão, 6 PM) Um humanoide ou animal em alcance curto fica paralisado (Vont reduz para lento). A cada rodada, ele pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, se liberta do efeito.",
+          "Metamorfose (Padrão, 6 PM) Uma criatura em alcance médio se transforma em um lagarto inofensivo (Vont evita). A criatura não pode atacar, falar e lançar magias; seu deslocamento vira 3m e sua Defesa vira 10. Suas outras características não mudam. No início de seus turnos, o alvo pode fazer um teste de Vontade; se passar, retorna à sua forma normal e a magia termina."
+        ]
       },
       {
         "nome": "Intolerância a Luz",
         "acao": null,
-        "texto": "Khenzarr possui sensibilidade a luz e, quando exposto à luz do sol ou similar, não consegue usar sua cura acelerada."
+        "texto": "Khenzarr possui sensibilidade a luz e, quando exposto à luz do sol ou similar, não consegue usar sua cura acelerada.",
+        "html": "<p>Khenzarr possui sensibilidade a luz e, quando exposto à luz do sol ou similar, não consegue usar sua cura acelerada.</p>"
       }
     ],
     "atributos": {
@@ -1778,10 +1960,11 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 203,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
-    "nome": "Duquesa Alfraye",
+    "nome": "Lakshrimi, Replicoide da Duquesa Alfraye",
     "nd": "10",
     "tipo": "Construto Médio",
     "pagina": 226,
@@ -1803,32 +1986,44 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+5d6."
+        "texto": "+5d6.",
+        "html": "<p>+5d6.</p>"
       },
       {
         "nome": "Armamento Embutido",
         "acao": null,
-        "texto": "Na primeira vez em cada cena em que Lakshrimi ataca com seu canhão peitoral, seu alvo fica surpreendido contra esse ataque."
+        "texto": "Na primeira vez em cada cena em que Lakshrimi ataca com seu canhão peitoral, seu alvo fica surpreendido contra esse ataque.",
+        "html": "<p>Na primeira vez em cada cena em que Lakshrimi ataca com seu canhão peitoral, seu alvo fica surpreendido contra esse ataque.</p>"
       },
       {
         "nome": "Convidar Amigos",
         "acao": "Completa",
-        "texto": "Lakshrimi usa o cristal rosado em seu corpo para invocar um replicoide convidado (veja a seguir) que ainda não esteja em combate. O replicoide surge em um espaço desocupado em até 9m e pode atacar a partir da próxima rodada. Recarga (movimento)."
+        "texto": "Lakshrimi usa o cristal rosado em seu corpo para invocar um replicoide convidado (veja a seguir) que ainda não esteja em combate. O replicoide surge em um espaço desocupado em até 9m e pode atacar a partir da próxima rodada. Recarga (movimento).",
+        "html": "<p>Lakshrimi usa o cristal rosado em seu corpo para invocar um replicoide convidado (veja a seguir) que ainda não esteja em combate. O replicoide surge em um espaço desocupado em até 9m e pode atacar a partir da próxima rodada. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Gravação Estridente",
         "acao": "Reação",
-        "texto": "Na primeira vez em que sofre dano em combate, Lakshrimi emite um grito estridente em um raio de 9m. Outras criaturas inteligentes nessa área sofrem 6d12 pontos de dano psíquico e ficam atordoadas por 1 rodada (Von CD 32 reduz à metade e evita a condição). Mental."
+        "texto": "Na primeira vez em que sofre dano em combate, Lakshrimi emite um grito estridente em um raio de 9m. Outras criaturas inteligentes nessa área sofrem 6d12 pontos de dano psíquico e ficam atordoadas por 1 rodada (Von CD 32 reduz à metade e evita a condição). Mental.",
+        "html": "<p>Na primeira vez em que sofre dano em combate, Lakshrimi emite um grito estridente em um raio de 9m. Outras criaturas inteligentes nessa área sofrem 6d12 pontos de dano psíquico e ficam atordoadas por 1 rodada (Von CD 32 reduz à metade e evita a condição). <em>Mental</em>.</p>"
       },
       {
         "nome": "Mão a Jato",
         "acao": "Padrão",
-        "texto": "Lakshrimi dispara sua mão inábil contra a garganta de uma criatura em alcance curto. A criatura sofre 6d6 pontos de dano de impacto mais 3d6 pontos de dano de eletricidade e fica agarrada pela mão (Ref CD 32 reduz à metade e evita o agarrão). Uma criatura agarrada dessa forma pode se mover normalmente, mas estará sufocando enquanto estiver agarrada. A criatura pode se libertar da mão vencendo um teste oposto de agarrar (teste +23). Recarga (movimento; isso faz a mão soltar qualquer criatura que já esteja agarrando)."
+        "texto": "Lakshrimi dispara sua mão inábil contra a garganta de uma criatura em alcance curto. A criatura sofre 6d6 pontos de dano de impacto mais 3d6 pontos de dano de eletricidade e fica agarrada pela mão (Ref CD 32 reduz à metade e evita o agarrão). Uma criatura agarrada dessa forma pode se mover normalmente, mas estará sufocando enquanto estiver agarrada. A criatura pode se libertar da mão vencendo um teste oposto de agarrar (teste +23). Recarga (movimento; isso faz a mão soltar qualquer criatura que já esteja agarrando).",
+        "html": "<p>Lakshrimi dispara sua mão inábil contra a garganta de uma criatura em alcance curto. A criatura sofre 6d6 pontos de dano de impacto mais 3d6 pontos de dano de eletricidade e fica agarrada pela mão (Ref CD 32 reduz à metade e evita o agarrão). Uma criatura agarrada dessa forma pode se mover normalmente, mas estará sufocando enquanto estiver agarrada. A criatura pode se libertar da mão vencendo um teste oposto de agarrar (teste +23). <em>Recarga (movimento; isso faz a mão soltar qualquer criatura que já esteja agarrando)</em>.</p>"
       },
       {
         "nome": "Sopro Cáustico",
         "acao": "Movimento",
-        "texto": "Lakshrimi expele uma nuvem de gás venenoso que preenche um cubo de 3m de lado. Criaturas dentro da área perdem 4d12 pontos de vida e ficam enjoadas (Fort CD 32 reduz à metade e evita a condição). Recarga (movimento), veneno."
+        "texto": "Lakshrimi expele uma nuvem de gás venenoso que preenche um cubo de 3m de lado. Criaturas dentro da área perdem 4d12 pontos de vida e ficam enjoadas (Fort CD 32 reduz à metade e evita a condição). Recarga (movimento), veneno.",
+        "html": "<p>Lakshrimi expele uma nuvem de gás venenoso que preenche um cubo de 3m de lado. Criaturas dentro da área perdem 4d12 pontos de vida e ficam enjoadas (Fort CD 32 reduz à metade e evita a condição). <em>Recarga (movimento), veneno</em>.</p>"
+      },
+      {
+        "nome": "Cópia Programada",
+        "acao": null,
+        "texto": "O replicoide é programado para emular de forma quase perfeita uma vítima específica. Ele recebe +10 em Diplomacia, Enganação e Nobreza e +10 adicional em testes de Enganação para se passar por essa vítima (já contabilizados). A critério do mestre, um replicoide pode receber esses bônus em perícias diferentes que representem as habilidades da criatura que ele está replicando.",
+        "html": "<p>O replicoide é programado para emular de forma quase perfeita uma vítima específica. Ele recebe +10 em Diplomacia, Enganação e Nobreza e +10 adicional em testes de Enganação para se passar por essa vítima (já contabilizados). A critério do mestre, um replicoide pode receber esses bônus em perícias diferentes que representem as habilidades da criatura que ele está replicando.</p>"
       }
     ],
     "atributos": {
@@ -1845,7 +2040,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 230,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Replicoide Convidado",
@@ -1870,17 +2066,26 @@
       {
         "nome": "Armamento Embutido",
         "acao": null,
-        "texto": "Cada replicoide convidado possui um armamento embutido entre os descritos a seguir. Na Aventura Seis primeira vez em cada cena em que ele usa esse armamento, seus alvos ficam surpreendidos contra o armamento. Canhão Peitoral (Padrão). O replicoide possui o seguinte ataque à distância: ataque +25 x2 (4d12 impacto, 19/x3, alcance curto). Granada Ocular (Padrão). O replicoide projeta um de seus globos oculares, que explode em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 6d6 pontos de dano de impacto (Ref CD 24 reduz à metade). Criaturas surpreendidas que falhem no teste de Reflexos sofrem também o dano de Ataque Furtivo do replicoide. O replicoide tem duas granadas oculares. Usar as granadas oculares não prejudica a visão do replicoide. Mandíbula de Ferro. O replicoide possui um ataque natural de mordida (ataque +25, 1d6+12 mais 3d6 eletricidade) que se soma aos seus ataques corpo a corpo. Mão a Jato (Padrão). O replicoide dispara sua mão inábil contra a garganta de uma criatura em alcance curto. A criatura sofre 3d6 pontos de dano de impacto mais 3d6 pontos de dano de eletricidade e fica agarrada pela mão (Ref CD 24 reduz à metade e evita o agarrão). Uma criatura agarrada dessa forma pode se mover normalmente, mas estará sufocando enquanto estiver agarrada. A criatura pode se libertar da mão vencendo um teste oposto de agarrar (teste +22). Recarga (movimento; isso faz a mão soltar qualquer criatura que já esteja agarrando). Sopro Cáustico (Movimento). O replicoide expele uma nuvem de gás venenoso que preenche um cubo de 3m de lado. Criaturas dentro da área perdem 2d12 pontos de vida e ficam enjoadas (Fort CD 24 reduz à metade e evita a condição). Recarga (movimento), veneno."
+        "texto": "Cada replicoide convidado possui um armamento embutido entre os descritos a seguir. Na primeira vez em cada cena em que ele usa esse armamento, seus alvos ficam surpreendidos contra o armamento. Canhão Peitoral (Padrão). O replicoide possui o seguinte ataque à distância: ataque +25 x2 (4d12 impacto, 19/x3, alcance curto). Granada Ocular (Padrão). O replicoide projeta um de seus globos oculares, que explode em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 6d6 pontos de dano de impacto (Ref CD 24 reduz à metade). Criaturas surpreendidas que falhem no teste de Reflexos sofrem também o dano de Ataque Furtivo do replicoide. O replicoide tem duas granadas oculares. Usar as granadas oculares não prejudica a visão do replicoide. Mandíbula de Ferro. O replicoide possui um ataque natural de mordida (ataque +25, 1d6+12 mais 3d6 eletricidade) que se soma aos seus ataques corpo a corpo. Mão a Jato (Padrão). O replicoide dispara sua mão inábil contra a garganta de uma criatura em alcance curto. A criatura sofre 3d6 pontos de dano de impacto mais 3d6 pontos de dano de eletricidade e fica agarrada pela mão (Ref CD 24 reduz à metade e evita o agarrão). Uma criatura agarrada dessa forma pode se mover normalmente, mas estará sufocando enquanto estiver agarrada. A criatura pode se libertar da mão vencendo um teste oposto de agarrar (teste +22). Recarga (movimento; isso faz a mão soltar qualquer criatura que já esteja agarrando). Sopro Cáustico (Movimento). O replicoide expele uma nuvem de gás venenoso que preenche um cubo de 3m de lado. Criaturas dentro da área perdem 2d12 pontos de vida e ficam enjoadas (Fort CD 24 reduz à metade e evita a condição). Recarga (movimento), veneno.",
+        "html": "<p>Cada replicoide convidado possui um armamento embutido entre os descritos a seguir. Na primeira vez em cada cena em que ele usa esse armamento, seus alvos ficam surpreendidos contra o armamento. <em>Canhão Peitoral (Padrão)</em>. O replicoide possui o seguinte ataque à distância: ataque +25 x2 (4d12 impacto, 19/x3, alcance curto). <em>Granada Ocular (Padrão)</em>. O replicoide projeta um de seus globos oculares, que explode em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 6d6 pontos de dano de impacto (Ref CD 24 reduz à metade). Criaturas surpreendidas que falhem no teste de Reflexos sofrem também o dano de Ataque Furtivo do replicoide. O replicoide tem duas granadas oculares. Usar as granadas oculares não prejudica a visão do replicoide. <em>Mandíbula de Ferro</em>. O replicoide possui um ataque natural de mordida (ataque +25, 1d6+12 mais 3d6 eletricidade) que se soma aos seus ataques corpo a corpo. <em>Mão a Jato (Padrão)</em>. O replicoide dispara sua mão inábil contra a garganta de uma criatura em alcance curto. A criatura sofre 3d6 pontos de dano de impacto mais 3d6 pontos de dano de eletricidade e fica agarrada pela mão (Ref CD 24 reduz à metade e evita o agarrão). Uma criatura agarrada dessa forma pode se mover normalmente, mas estará sufocando enquanto estiver agarrada. A criatura pode se libertar da mão vencendo um teste oposto de agarrar (teste +22). <em>Recarga (movimento; isso faz a mão soltar qualquer criatura que já esteja agarrando). Sopro Cáustico (Movimento)</em>. O replicoide expele uma nuvem de gás venenoso que preenche um cubo de 3m de lado. Criaturas dentro da área perdem 2d12 pontos de vida e ficam enjoadas (Fort CD 24 reduz à metade e evita a condição). <em>Recarga (movimento), veneno</em>.</p>"
       },
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+4d6."
+        "texto": "+4d6.",
+        "html": "<p>+4d6.</p>"
       },
       {
         "nome": "Convidar Amigos",
         "acao": "Completa",
-        "texto": "O replicoide usa o cristal rosado em seu corpo para invocar um replicoide convidado que ainda não esteja em combate. O replicoide surge em um espaço desocupado em até 9m e pode atacar a partir da próxima rodada. Recarga (movimento)."
+        "texto": "O replicoide usa o cristal rosado em seu corpo para invocar um replicoide convidado que ainda não esteja em combate. O replicoide surge em um espaço desocupado em até 9m e pode atacar a partir da próxima rodada. Recarga (movimento).",
+        "html": "<p>O replicoide usa o cristal rosado em seu corpo para invocar um replicoide convidado que ainda não esteja em combate. O replicoide surge em um espaço desocupado em até 9m e pode atacar a partir da próxima rodada. <em>Recarga (movimento)</em>.</p>"
+      },
+      {
+        "nome": "Cópia Programada",
+        "acao": null,
+        "texto": "O replicoide é programado para emular de forma quase perfeita uma vítima específica. Ele recebe +10 em Diplomacia, Enganação e Nobreza e +10 adicional em testes de Enganação para se passar por essa vítima (já contabilizados). A critério do mestre, um replicoide pode receber esses bônus em perícias diferentes que representem as habilidades da criatura que ele está replicando.",
+        "html": "<p>O replicoide é programado para emular de forma quase perfeita uma vítima específica. Ele recebe +10 em Diplomacia, Enganação e Nobreza e +10 adicional em testes de Enganação para se passar por essa vítima (já contabilizados). A critério do mestre, um replicoide pode receber esses bônus em perícias diferentes que representem as habilidades da criatura que ele está replicando.</p>"
       }
     ],
     "atributos": {
@@ -1897,7 +2102,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 230,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Guerreiro Capanga",
@@ -1922,7 +2128,8 @@
       {
         "nome": "Sequência Debilitante",
         "acao": null,
-        "texto": "Uma criatura atingida pelos dois ataques corpo a corpo do guerreiro capanga na mesma rodada sofre –5 em testes de perícia por 1 rodada."
+        "texto": "Uma criatura atingida pelos dois ataques corpo a corpo do guerreiro capanga na mesma rodada sofre –5 em testes de perícia por 1 rodada.",
+        "html": "<p>Uma criatura atingida pelos dois ataques corpo a corpo do guerreiro capanga na mesma rodada sofre –5 em testes de perícia por 1 rodada.</p>"
       }
     ],
     "atributos": {
@@ -1939,7 +2146,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 261,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Ladino Capanga",
@@ -1964,12 +2172,14 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+3d6."
+        "texto": "+3d6.",
+        "html": "<p>+3d6.</p>"
       },
       {
         "nome": "Estocada Atordoante",
         "acao": null,
-        "texto": "Uma criatura atingida pelo Ataque Furtivo do ladino capanga fica atordoada por 1 rodada (apenas uma vez por cena, Fort CD 20 evita)."
+        "texto": "Uma criatura atingida pelo Ataque Furtivo do ladino capanga fica atordoada por 1 rodada (apenas uma vez por cena, Fort CD 20 evita).",
+        "html": "<p>Uma criatura atingida pelo Ataque Furtivo do ladino capanga fica atordoada por 1 rodada (apenas uma vez por cena, Fort CD 20 evita).</p>"
       }
     ],
     "atributos": {
@@ -1986,7 +2196,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 261,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Mago Capanga",
@@ -2011,12 +2222,16 @@
       {
         "nome": "Escudo Arcano",
         "acao": null,
-        "texto": "O mago capanga tem redução de dano 30, mas apenas contra dano mundano. Se ele sofrer dano mágico, perde essa redução de dano por 1 rodada. e"
+        "texto": "O mago capanga tem redução de dano 30, mas apenas contra dano mundano. Se ele sofrer dano mágico, perde essa redução de dano por 1 rodada.",
+        "html": "<p>O mago capanga tem redução de dano 30, mas apenas contra dano mundano. Se ele sofrer dano mágico, perde essa redução de dano por 1 rodada.</p>",
+        "magica": true
       },
       {
         "nome": "Raio Arcano",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance médio sofre 3d12 pontos de dano de fogo e fica em chamas (Ref CD 22 reduz à metade e evita a condição). e"
+        "texto": "Uma criatura em alcance médio sofre 3d12 pontos de dano de fogo e fica em chamas (Ref CD 22 reduz à metade e evita a condição).",
+        "html": "<p>Uma criatura em alcance médio sofre 3d12 pontos de dano de fogo e fica em chamas (Ref CD 22 reduz à metade e evita a condição).</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -2033,7 +2248,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 261,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Clérigo Capanga",
@@ -2058,7 +2274,9 @@
       {
         "nome": "Curar Ferimentos",
         "acao": "Movimento",
-        "texto": "O clérigo capanga lança Curar Ferimentos como uma magia divina, curando 4d8+4 PV de uma criatura em até 9m. e"
+        "texto": "O clérigo capanga lança Curar Ferimentos como uma magia divina, curando 4d8+4 PV de uma criatura em até 9m.",
+        "html": "<p>O clérigo capanga lança <em>Curar Ferimentos</em> como uma magia divina, curando 4d8+4 PV de uma criatura em até 9m.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -2075,7 +2293,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 261,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Caçador Capanga",
@@ -2100,7 +2319,8 @@
       {
         "nome": "Disparo Retardante",
         "acao": null,
-        "texto": "Uma criatura atingida pelo ataque à distância do caçador capanga é empurrada 3m na direção oposta. Movimento."
+        "texto": "Uma criatura atingida pelo ataque à distância do caçador capanga é empurrada 3m na direção oposta. Movimento.",
+        "html": "<p>Uma criatura atingida pelo ataque à distância do caçador capanga é empurrada 3m na direção oposta. <em>Movimento</em>.</p>"
       }
     ],
     "atributos": {
@@ -2117,7 +2337,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 261,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Cavaleiro Capanga",
@@ -2142,12 +2363,14 @@
       {
         "nome": "Chifrada Oportuna",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando uma criatura erra um ataque corpo a corpo contra o cavaleiro capanga, ele faz um ataque de chifres contra essa criatura."
+        "texto": "Uma vez por rodada, quando uma criatura erra um ataque corpo a corpo contra o cavaleiro capanga, ele faz um ataque de chifres contra essa criatura.",
+        "html": "<p>Uma vez por rodada, quando uma criatura erra um ataque corpo a corpo contra o cavaleiro capanga, ele faz um ataque de chifres contra essa criatura.</p>"
       },
       {
         "nome": "Guarda Aberta",
         "acao": null,
-        "texto": "Quando o cavaleiro erra um ataque com uma arma empunhada, ele sofre –10 na Defesa contra o alvo deste ataque por 1 rodada."
+        "texto": "Quando o cavaleiro erra um ataque com uma arma empunhada, ele sofre –10 na Defesa contra o alvo deste ataque por 1 rodada.",
+        "html": "<p>Quando o cavaleiro erra um ataque com uma arma empunhada, ele sofre –10 na Defesa contra o alvo deste ataque por 1 rodada.</p>"
       }
     ],
     "atributos": {
@@ -2164,7 +2387,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 261,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Cobrador",
@@ -2189,32 +2413,45 @@
       {
         "nome": "Analisar Suspeito",
         "acao": "Completa",
-        "texto": "O Cobrador analisa uma criatura em alcance médio. Até o fim do dia, ele recebe +2 em testes de perícia contra ela."
+        "texto": "O Cobrador analisa uma criatura em alcance médio. Até o fim do dia, ele recebe +2 em testes de perícia contra ela.",
+        "html": "<p>O Cobrador analisa uma criatura em alcance médio. Até o fim do dia, ele recebe +2 em testes de perícia contra ela.</p>"
       },
       {
         "nome": "Encontrar o Culpado",
         "acao": null,
-        "texto": "O Cobrador sempre sabe a localização da criatura que deve caçar, como se estivesse permanentemente sob efeito da magia Localização com área equivalente a toda Arton. e"
+        "texto": "O Cobrador sempre sabe a localização da criatura que deve caçar, como se estivesse permanentemente sob efeito da magia Localização com área equivalente a toda Arton.",
+        "html": "<p>O Cobrador sempre sabe a localização da criatura que deve caçar, como se estivesse permanentemente sob efeito da magia <em>Localização</em> com área equivalente a toda Arton.</p>",
+        "magica": true
       },
       {
         "nome": "Ler Seus Direitos",
         "acao": "Movimento, 3 PM",
-        "texto": "Uma criatura em alcance curto fica pasma por 1 rodada, ou atordoada por 1 rodada se for a criatura que o Cobrador deve caçar (Fort CD 28 evita)."
+        "texto": "Uma criatura em alcance curto fica pasma por 1 rodada, ou atordoada por 1 rodada se for a criatura que o Cobrador deve caçar (Fort CD 28 evita).",
+        "html": "<p>Uma criatura em alcance curto fica pasma por 1 rodada, ou atordoada por 1 rodada se for a criatura que o Cobrador deve caçar (Fort CD 28 evita).</p>"
       },
       {
         "nome": "Negar Recurso",
         "acao": "Movimento, 3 PM",
-        "texto": "Uma criatura em alcance médio do Cobrador faz um teste de Vontade (CD 28). Se falhar, não pode utilizar uma habilidade à escolha do Cobrador até o fim da cena (para esse efeito, cada magia da criatura conta como uma habilidade). Uma mesma criatura só pode ter uma habilidade negada por vez."
+        "texto": "Uma criatura em alcance médio do Cobrador faz um teste de Vontade (CD 28). Se falhar, não pode utilizar uma habilidade à escolha do Cobrador até o fim da cena (para esse efeito, cada magia da criatura conta como uma habilidade). Uma mesma criatura só pode ter uma habilidade negada por vez.",
+        "html": "<p>Uma criatura em alcance médio do Cobrador faz um teste de Vontade (CD 28). Se falhar, não pode utilizar uma habilidade à escolha do Cobrador até o fim da cena (para esse efeito, cada magia da criatura conta como uma habilidade). Uma mesma criatura só pode ter uma habilidade negada por vez.</p>"
       },
       {
         "nome": "Visão da Justiça",
         "acao": null,
-        "texto": "O Cobrador está permanentemente sob o efeito básico da magia Visão da Verdade."
+        "texto": "O Cobrador está permanentemente sob o efeito básico da magia Visão da Verdade.",
+        "html": "<p>O Cobrador está permanentemente sob o efeito básico da magia <em>Visão da Verdade</em>.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um clérigo de 9º nível (CD 28). Disfarce Ilusório (Padrão, 3 PM) Até o fim da cena, o Cobrador muda a própria aparência, incluindo seu equipamento e os odores e as sensações que transmite. Isso afeta altura, peso, tom de pele, cor de cabelo, timbre de voz etc. Ele recebe +20 em testes de Enganação para disfarce (Von desacredita). Dissipar Magia (Padrão, 3 PM) O Cobrador escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. Imobilizar (Padrão, 7 PM) Uma criatura em alcance curto fica paralisada (Von muda para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito. Silêncio (Padrão, 3 PM, sustentada) O Cobrador cria uma esfera de 6m em alcance médio. Criaturas nessa área ficam surdas e não podem lançar magias."
+        "texto": "Como um clérigo de 9º nível (CD 28). • Disfarce Ilusório (Padrão, 3 PM) Até o fim da cena, o Cobrador muda a própria aparência, incluindo seu equipamento e os odores e as sensações que transmite. Isso afeta altura, peso, tom de pele, cor de cabelo, timbre de voz etc. Ele recebe +20 em testes de Enganação para disfarce (Von desacredita). • Dissipar Magia (Padrão, 3 PM) O Cobrador escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Imobilizar (Padrão, 7 PM) Uma criatura em alcance curto fica paralisada (Von muda para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito. • Silêncio (Padrão, 3 PM, sustentada) O Cobrador cria uma esfera de 6m em alcance médio. Criaturas nessa área ficam surdas e não podem lançar magias.",
+        "html": "<p>Como um clérigo de 9º nível (CD 28).</p><ul><li><em>Disfarce Ilusório (Padrão, 3 PM)</em> Até o fim da cena, o Cobrador muda a própria aparência, incluindo seu equipamento e os odores e as sensações que transmite. Isso afeta altura, peso, tom de pele, cor de cabelo, timbre de voz etc. Ele recebe +20 em testes de Enganação para disfarce (Von desacredita).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> O Cobrador escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Imobilizar (Padrão, 7 PM)</em> Uma criatura em alcance curto fica paralisada (Von muda para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito.</li><li><em>Silêncio (Padrão, 3 PM, sustentada)</em> O Cobrador cria uma esfera de 6m em alcance médio. Criaturas nessa área ficam surdas e não podem lançar magias.</li></ul>",
+        "itens": [
+          "Disfarce Ilusório (Padrão, 3 PM) Até o fim da cena, o Cobrador muda a própria aparência, incluindo seu equipamento e os odores e as sensações que transmite. Isso afeta altura, peso, tom de pele, cor de cabelo, timbre de voz etc. Ele recebe +20 em testes de Enganação para disfarce (Von desacredita).",
+          "Dissipar Magia (Padrão, 3 PM) O Cobrador escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Imobilizar (Padrão, 7 PM) Uma criatura em alcance curto fica paralisada (Von muda para lenta). A cada rodada, a vítima pode gastar uma ação completa para fazer um novo teste de Vontade. Se passar, liberta-se do efeito.",
+          "Silêncio (Padrão, 3 PM, sustentada) O Cobrador cria uma esfera de 6m em alcance médio. Criaturas nessa área ficam surdas e não podem lançar magias."
+        ]
       }
     ],
     "atributos": {
@@ -2231,7 +2468,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 263,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Arcano Brutal",
@@ -2256,17 +2494,27 @@
       {
         "nome": "Arcano de Batalha",
         "acao": null,
-        "texto": "O arcano brutal soma sua Inteligência nas rolagens de dano quando lança magias (já contabilizado)."
+        "texto": "O arcano brutal soma sua Inteligência nas rolagens de dano quando lança magias (já contabilizado).",
+        "html": "<p>O arcano brutal soma sua Inteligência nas rolagens de dano quando lança magias (já contabilizado).</p>"
       },
       {
         "nome": "Conjurador Brutamontes",
         "acao": null,
-        "texto": "O arcano brutal pode lançar magias vestindo armadura pesada sem precisar de testes de Misticismo e, sempre que faz um teste de Misticismo, rola dois dados e usa o melhor resultado."
+        "texto": "O arcano brutal pode lançar magias vestindo armadura pesada sem precisar de testes de Misticismo e, sempre que faz um teste de Misticismo, rola dois dados e usa o melhor resultado.",
+        "html": "<p>O arcano brutal pode lançar magias vestindo armadura pesada sem precisar de testes de Misticismo e, sempre que faz um teste de Misticismo, rola dois dados e usa o melhor resultado.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um arcanista de 6º nível (CD 24, limite de PM 12). Campo de Força (Reação, 4 PM) Quando sofre dano, o arcano brutal recebe RD 30 contra esse dano. Névoa (Padrão, 3 PM) Uma nuvem quase sólida de 6m de raio e 6m de altura eleva-se de um ponto em alcance curto. Criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total (quando lança a magia, o arcano pode escolher criaturas no alcance; as criaturas escolhidas enxergam através desse efeito). Salto Dimensional (Reação, 5 PM) O arcano recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, ele salta para um espaço adjacente desocupado. Sopro das Uivantes (Padrão, 11 PM) Criaturas em um cone de 9m sofrem 12d6+6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fortitude reduz à metade e evita a condição caído e o empurrão). Toque Chocante (Padrão, 11 PM) O arcano faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 10d8+16 pontos de dano de eletricidade."
+        "texto": "Como um arcanista de 6º nível (CD 24, limite de PM 12). • Campo de Força (Reação, 4 PM) Quando sofre dano, o arcano brutal recebe RD 30 contra esse dano. • Névoa (Padrão, 3 PM) Uma nuvem quase sólida de 6m de raio e 6m de altura eleva-se de um ponto em alcance curto. Criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total (quando lança a magia, o arcano pode escolher criaturas no alcance; as criaturas escolhidas enxergam através desse efeito). • Salto Dimensional (Reação, 5 PM) O arcano recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, ele salta para um espaço adjacente desocupado. • Sopro das Uivantes (Padrão, 11 PM) Criaturas em um cone de 9m sofrem 12d6+6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fortitude reduz à metade e evita a condição caído e o empurrão). • Toque Chocante (Padrão, 11 PM) O arcano faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 10d8+16 pontos de dano de eletricidade.",
+        "html": "<p>Como um arcanista de 6º nível (CD 24, limite de PM 12).</p><ul><li><em>Campo de Força (Reação, 4 PM)</em> Quando sofre dano, o arcano brutal recebe RD 30 contra esse dano.</li><li><em>Névoa (Padrão, 3 PM)</em> Uma nuvem quase sólida de 6m de raio e 6m de altura eleva-se de um ponto em alcance curto. Criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total (quando lança a magia, o arcano pode escolher criaturas no alcance; as criaturas escolhidas enxergam através desse efeito).</li><li><em>Salto Dimensional (Reação, 5 PM)</em> O arcano recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, ele salta para um espaço adjacente desocupado.</li><li><em>Sopro das Uivantes (Padrão, 11 PM)</em> Criaturas em um cone de 9m sofrem 12d6+6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fortitude reduz à metade e evita a condição caído e o empurrão).</li><li><em>Toque Chocante (Padrão, 11 PM)</em> O arcano faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 10d8+16 pontos de dano de eletricidade.</li></ul>",
+        "itens": [
+          "Campo de Força (Reação, 4 PM) Quando sofre dano, o arcano brutal recebe RD 30 contra esse dano.",
+          "Névoa (Padrão, 3 PM) Uma nuvem quase sólida de 6m de raio e 6m de altura eleva-se de um ponto em alcance curto. Criaturas a até 1,5m têm camuflagem leve e criaturas a partir de 3m têm camuflagem total (quando lança a magia, o arcano pode escolher criaturas no alcance; as criaturas escolhidas enxergam através desse efeito).",
+          "Salto Dimensional (Reação, 5 PM) O arcano recebe +5 na Defesa e em testes de Reflexos contra um ataque ou efeito que esteja prestes a atingi-lo. Após a resolução do efeito, ele salta para um espaço adjacente desocupado.",
+          "Sopro das Uivantes (Padrão, 11 PM) Criaturas em um cone de 9m sofrem 12d6+6 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fortitude reduz à metade e evita a condição caído e o empurrão).",
+          "Toque Chocante (Padrão, 11 PM) O arcano faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 10d8+16 pontos de dano de eletricidade."
+        ]
       }
     ],
     "atributos": {
@@ -2283,7 +2531,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 267,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Replicoide Paollus",
@@ -2308,27 +2557,38 @@
       {
         "nome": "Armamento Embutido",
         "acao": null,
-        "texto": "Na primeira vez em cada cena em que o Replicoide Paollus ataca com sua pistola, seu alvo fica surpreendido contra esse ataque."
+        "texto": "Na primeira vez em cada cena em que o Replicoide Paollus ataca com sua pistola, seu alvo fica surpreendido contra esse ataque.",
+        "html": "<p>Na primeira vez em cada cena em que o Replicoide Paollus ataca com sua pistola, seu alvo fica surpreendido contra esse ataque.</p>"
       },
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+6d6."
+        "texto": "+6d6.",
+        "html": "<p>+6d6.</p>"
       },
       {
         "nome": "Criar Vulnerabilidade",
         "acao": "Reação",
-        "texto": "Quando faz um Ataque Furtivo, o Replicoide Paollus pode escolher não causar o dano adicional do Ataque Furtivo. Se fizer isso, ele impõe uma penalidade de –5 na Defesa do alvo até o fim da cena."
+        "texto": "Quando faz um Ataque Furtivo, o Replicoide Paollus pode escolher não causar o dano adicional do Ataque Furtivo. Se fizer isso, ele impõe uma penalidade de –5 na Defesa do alvo até o fim da cena.",
+        "html": "<p>Quando faz um Ataque Furtivo, o Replicoide Paollus pode escolher não causar o dano adicional do Ataque Furtivo. Se fizer isso, ele impõe uma penalidade de –5 na Defesa do alvo até o fim da cena.</p>"
       },
       {
         "nome": "Explorar Capangas",
         "acao": "Livre",
-        "texto": "O Replicoide Paollus escolhe um de seus comandados em alcance médio. O comandado escolhido perde sua ação padrão nessa rodada e, até o fim da rodada, todos os ataques de Paollus são Ataques Furtivos."
+        "texto": "O Replicoide Paollus escolhe um de seus comandados em alcance médio. O comandado escolhido perde sua ação padrão nessa rodada e, até o fim da rodada, todos os ataques de Paollus são Ataques Furtivos.",
+        "html": "<p>O Replicoide Paollus escolhe um de seus comandados em alcance médio. O comandado escolhido perde sua ação padrão nessa rodada e, até o fim da rodada, todos os ataques de Paollus são Ataques Furtivos.</p>"
       },
       {
         "nome": "Sacrifício Involuntário",
         "acao": "Reação",
-        "texto": "Sempre que o Replicoide Paollus sofrer dano ou um efeito negativo, pode escolher sacrificar um de seus comandados em alcance curto que não tenha sido também alvo deste efeito. Se fizer isso, o comandado sofre o efeito em vez do Replicoide Paollus. Recarga (movimento)."
+        "texto": "Sempre que o Replicoide Paollus sofrer dano ou um efeito negativo, pode escolher sacrificar um de seus comandados em alcance curto que não tenha sido também alvo deste efeito. Se fizer isso, o comandado sofre o efeito em vez do Replicoide Paollus. Recarga (movimento).",
+        "html": "<p>Sempre que o Replicoide Paollus sofrer dano ou um efeito negativo, pode escolher sacrificar um de seus comandados em alcance curto que não tenha sido também alvo deste efeito. Se fizer isso, o comandado sofre o efeito em vez do Replicoide Paollus. <em>Recarga (movimento)</em>.</p>"
+      },
+      {
+        "nome": "Cópia Programada",
+        "acao": null,
+        "texto": "O replicoide é programado para emular de forma quase perfeita uma vítima específica. Ele recebe +10 em Diplomacia, Enganação e Nobreza e +10 adicional em testes de Enganação para se passar por essa vítima (já contabilizados). A critério do mestre, um replicoide pode receber esses bônus em perícias diferentes que representem as habilidades da criatura que ele está replicando.",
+        "html": "<p>O replicoide é programado para emular de forma quase perfeita uma vítima específica. Ele recebe +10 em Diplomacia, Enganação e Nobreza e +10 adicional em testes de Enganação para se passar por essa vítima (já contabilizados). A critério do mestre, um replicoide pode receber esses bônus em perícias diferentes que representem as habilidades da criatura que ele está replicando.</p>"
       }
     ],
     "atributos": {
@@ -2345,7 +2605,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 267,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Mirminoide Trabalhador",
@@ -2370,17 +2631,20 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Mordida (teste +8)."
+        "texto": "Mordida (teste +8).",
+        "html": "<p>Mordida (teste +8).</p>"
       },
       {
         "nome": "Força de Operário",
         "acao": null,
-        "texto": "O mirminoide trabalhador pode se mover enquanto agarra uma criatura Média ou menor sem redução em seu deslocamento."
+        "texto": "O mirminoide trabalhador pode se mover enquanto agarra uma criatura Média ou menor sem redução em seu deslocamento.",
+        "html": "<p>O mirminoide trabalhador pode se mover enquanto agarra uma criatura Média ou menor sem redução em seu deslocamento.</p>"
       },
       {
         "nome": "Mentalidade do Formigueiro",
         "acao": null,
-        "texto": "Todos os mirminoides a até 20 quilômetros de sua rainha estão em comunicação constante. Se um deles estiver ciente de um perigo em particular, todos estarão. Se um deles não estiver surpreso ou flanqueado por um perigo específico, nenhum estará."
+        "texto": "Todos os mirminoides a até 20 quilômetros de sua rainha estão em comunicação constante. Se um deles estiver ciente de um perigo em particular, todos estarão. Se um deles não estiver surpreso ou flanqueado por um perigo específico, nenhum estará.",
+        "html": "<p>Todos os mirminoides a até 20 quilômetros de sua rainha estão em comunicação constante. Se um deles estiver ciente de um perigo em particular, todos estarão. Se um deles não estiver surpreso ou flanqueado por um perigo específico, nenhum estará.</p>"
       }
     ],
     "atributos": {
@@ -2397,7 +2661,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 308,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Mirminoide Soldado",
@@ -2422,17 +2687,20 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Mordida (teste +20)."
+        "texto": "Mordida (teste +20).",
+        "html": "<p>Mordida (teste +20).</p>"
       },
       {
         "nome": "Descarga Bioelétrica",
         "acao": null,
-        "texto": "Quando acerta um ataque corpo a corpo, o mirminoide soldado causa +2d8 pontos de dano de eletricidade. Recarga (movimento)."
+        "texto": "Quando acerta um ataque corpo a corpo, o mirminoide soldado causa +2d8 pontos de dano de eletricidade. Recarga (movimento).",
+        "html": "<p>Quando acerta um ataque corpo a corpo, o mirminoide soldado causa +2d8 pontos de dano de eletricidade. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Mentalidade do Formigueiro",
         "acao": null,
-        "texto": "Todos os mirminoides a até 20 quilômetros de sua rainha estão em comunicação constante. Se um deles estiver ciente de um perigo em particular, todos estarão. Se um deles não estiver surpreso ou flanqueado por um perigo específico, nenhum estará."
+        "texto": "Todos os mirminoides a até 20 quilômetros de sua rainha estão em comunicação constante. Se um deles estiver ciente de um perigo em particular, todos estarão. Se um deles não estiver surpreso ou flanqueado por um perigo específico, nenhum estará.",
+        "html": "<p>Todos os mirminoides a até 20 quilômetros de sua rainha estão em comunicação constante. Se um deles estiver ciente de um perigo em particular, todos estarão. Se um deles não estiver surpreso ou flanqueado por um perigo específico, nenhum estará.</p>"
       }
     ],
     "atributos": {
@@ -2449,7 +2717,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 308,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Trilha Mirminoide",
@@ -2474,17 +2743,20 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Mordida (teste +36)."
+        "texto": "Mordida (teste +36).",
+        "html": "<p>Mordida (teste +36).</p>"
       },
       {
         "nome": "Mentalidade do Formigueiro",
         "acao": null,
-        "texto": "Todos os mirminoides a até 20 quilômetros de sua rainha estão em comunicação constante. Se um deles estiver ciente de um perigo em particular, todos estarão. Se um deles não estiver surpreso ou flanqueado por um perigo específico, nenhum estará."
+        "texto": "Todos os mirminoides a até 20 quilômetros de sua rainha estão em comunicação constante. Se um deles estiver ciente de um perigo em particular, todos estarão. Se um deles não estiver surpreso ou flanqueado por um perigo específico, nenhum estará.",
+        "html": "<p>Todos os mirminoides a até 20 quilômetros de sua rainha estão em comunicação constante. Se um deles estiver ciente de um perigo em particular, todos estarão. Se um deles não estiver surpreso ou flanqueado por um perigo específico, nenhum estará.</p>"
       },
       {
         "nome": "Puxar para Retaguarda",
         "acao": "Movimento",
-        "texto": "A trilha mirminoide faz um teste de agarrar contra uma criatura Média ou menor que esteja agarrando. Se vencer, puxa a criatura para o meio do bando. Nesse local, a criatura continua agarrada e sofre 6d8+16 pontos de dano de perfuração, mais 4d8 pontos de dano de eletricidade, no início de cada turno da trilha. A trilha pode manter até duas criaturas Médias ou menores agarradas dessa forma por vez. Uma criatura no meio do bando pode escapar vencendo um teste de agarrar. Isso faz com que a criatura escape para um espaço livre adjacente à trilha a sua escolha."
+        "texto": "A trilha mirminoide faz um teste de agarrar contra uma criatura Média ou menor que esteja agarrando. Se vencer, puxa a criatura para o meio do bando. Nesse local, a criatura continua agarrada e sofre 6d8+16 pontos de dano de perfuração, mais 4d8 pontos de dano de eletricidade, no início de cada turno da trilha. A trilha pode manter até duas criaturas Médias ou menores agarradas dessa forma por vez. Uma criatura no meio do bando pode escapar vencendo um teste de agarrar. Isso faz com que a criatura escape para um espaço livre adjacente à trilha a sua escolha.",
+        "html": "<p>A trilha mirminoide faz um teste de agarrar contra uma criatura Média ou menor que esteja agarrando. Se vencer, puxa a criatura para o meio do bando. Nesse local, a criatura continua agarrada e sofre 6d8+16 pontos de dano de perfuração, mais 4d8 pontos de dano de eletricidade, no início de cada turno da trilha. A trilha pode manter até duas criaturas Médias ou menores agarradas dessa forma por vez. Uma criatura no meio do bando pode escapar vencendo um teste de agarrar. Isso faz com que a criatura escape para um espaço livre adjacente à trilha a sua escolha.</p>"
       }
     ],
     "atributos": {
@@ -2501,7 +2773,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 308,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Rainha Mirminoide",
@@ -2526,27 +2799,41 @@
       {
         "nome": "Arcano de Batalha",
         "acao": null,
-        "texto": "A rainha mirminoide soma seu Carisma nas rolagens de dano de suas magias (já contabilizado)."
+        "texto": "A rainha mirminoide soma seu Carisma nas rolagens de dano de suas magias (já contabilizado).",
+        "html": "<p>A rainha mirminoide soma seu Carisma nas rolagens de dano de suas magias (já contabilizado).</p>"
       },
       {
         "nome": "Centro do Formigueiro",
         "acao": null,
-        "texto": "A rainha está em comunicação constante com todos os mirminoides de sua colônia a até 20 quilômetros. Se um deles estiver ciente de um perigo em Espaço de Masmorra particular, ela estará. Se um deles não estiver surpreso ou flanqueado por um perigo específico, ela também não estará."
+        "texto": "A rainha está em comunicação constante com todos os mirminoides de sua colônia a até 20 quilômetros. Se um deles estiver ciente de um perigo em particular, ela estará. Se um deles não estiver surpreso ou flanqueado por um perigo específico, ela também não estará.",
+        "html": "<p>A rainha está em comunicação constante com todos os mirminoides de sua colônia a até 20 quilômetros. Se um deles estiver ciente de um perigo em particular, ela estará. Se um deles não estiver surpreso ou flanqueado por um perigo específico, ela também não estará.</p>"
       },
       {
         "nome": "Mãe Gentil",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, a rainha pode lançar uma magia que afete um ou mais de seus mirminoides."
+        "texto": "Uma vez por rodada, a rainha pode lançar uma magia que afete um ou mais de seus mirminoides.",
+        "html": "<p>Uma vez por rodada, a rainha pode lançar uma magia que afete um ou mais de seus mirminoides.</p>"
       },
       {
         "nome": "Protegida",
         "acao": null,
-        "texto": "Todos os outros mirminoides em alcance longo da rainha recebem +5 em testes de ataque e rolagens de dano."
+        "texto": "Todos os outros mirminoides em alcance longo da rainha recebem +5 em testes de ataque e rolagens de dano.",
+        "html": "<p>Todos os outros mirminoides em alcance longo da rainha recebem +5 em testes de ataque e rolagens de dano.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma feiticeira de 15º nível (CD 42). Campo de Força (Reação, 7 PM) Quando sofre dano, a rainha recebe redução de dano 50 contra esse dano. Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV. Desespero Esmagador (Padrão, 6 PM) Criaturas na área ficam fracas e frustradas até o fim da cena (Vontade reduz para uma rodada). Dissipar Magia (Padrão, 3 PM) A rainha escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. Relâmpago (Padrão, 9 PM) Criaturas escolhidas em alcance médio sofrem 12d6+6 pontos de dano de eletricidade (Reflexos reduz à metade). Soco de Arsenal (Padrão, 9 PM) Uma criatura em alcance médio sofre 5d6+6 pontos de dano de impacto e é empurrada 6m na direção oposta (Reflexos reduz o dano à metade e evita o empurrão). Telecinesia (Padrão, 6 PM) Veja Tormenta20, p. 208."
+        "texto": "Como uma feiticeira de 15º nível (CD 42). • Campo de Força (Reação, 7 PM) Quando sofre dano, a rainha recebe redução de dano 50 contra esse dano. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV. • Desespero Esmagador (Padrão, 6 PM) Criaturas na área ficam fracas e frustradas até o fim da cena (Vontade reduz para uma rodada). • Dissipar Magia (Padrão, 3 PM) A rainha escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas. • Relâmpago (Padrão, 9 PM) Criaturas escolhidas em alcance médio sofrem 12d6+6 pontos de dano de eletricidade (Reflexos reduz à metade). • Soco de Arsenal (Padrão, 9 PM) Uma criatura em alcance médio sofre 5d6+6 pontos de dano de impacto e é empurrada 6m na direção oposta (Reflexos reduz o dano à metade e evita o empurrão). • Telecinesia (Padrão, 6 PM) Veja Tormenta20, p. 208.",
+        "html": "<p>Como uma feiticeira de 15º nível (CD 42).</p><ul><li><em>Campo de Força (Reação, 7 PM)</em> Quando sofre dano, a rainha recebe redução de dano 50 contra esse dano.</li><li><em>Curar Ferimentos (Padrão, 15 PM)</em> Uma criatura adjacente cura 16d8+16 PV.</li><li><em>Desespero Esmagador (Padrão, 6 PM)</em> Criaturas na área ficam fracas e frustradas até o fim da cena (Vontade reduz para uma rodada).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> A rainha escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas.</li><li><em>Relâmpago (Padrão, 9 PM)</em> Criaturas escolhidas em alcance médio sofrem 12d6+6 pontos de dano de eletricidade (Reflexos reduz à metade).</li><li><em>Soco de Arsenal (Padrão, 9 PM)</em> Uma criatura em alcance médio sofre 5d6+6 pontos de dano de impacto e é empurrada 6m na direção oposta (Reflexos reduz o dano à metade e evita o empurrão).</li><li><em>Telecinesia (Padrão, 6 PM)</em> Veja <em>Tormenta20</em>, p. 208.</li></ul>",
+        "itens": [
+          "Campo de Força (Reação, 7 PM) Quando sofre dano, a rainha recebe redução de dano 50 contra esse dano.",
+          "Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV.",
+          "Desespero Esmagador (Padrão, 6 PM) Criaturas na área ficam fracas e frustradas até o fim da cena (Vontade reduz para uma rodada).",
+          "Dissipar Magia (Padrão, 3 PM) A rainha escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas.",
+          "Relâmpago (Padrão, 9 PM) Criaturas escolhidas em alcance médio sofrem 12d6+6 pontos de dano de eletricidade (Reflexos reduz à metade).",
+          "Soco de Arsenal (Padrão, 9 PM) Uma criatura em alcance médio sofre 5d6+6 pontos de dano de impacto e é empurrada 6m na direção oposta (Reflexos reduz o dano à metade e evita o empurrão).",
+          "Telecinesia (Padrão, 6 PM) Veja Tormenta20, p. 208."
+        ]
       }
     ],
     "atributos": {
@@ -2563,7 +2850,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 308,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Metaliano",
@@ -2588,37 +2876,44 @@
       {
         "nome": "Detonação Final",
         "acao": "Completa",
-        "texto": "Se for reduzido a 0 PV ou menos e estiver armado com sua Espada da Galáxia, o metaliano enterra a lâmina em seu próprio ventre para evitar ser capturado. Isso gera uma explosão que consome o metaliano e sua espada e causa o efeito da magia Desintegrar (CD 33) em todas as criaturas e objetos em um raio de 90m."
+        "texto": "Se for reduzido a 0 PV ou menos e estiver armado com sua Espada da Galáxia, o metaliano enterra a lâmina em seu próprio ventre para evitar ser capturado. Isso gera uma explosão que consome o metaliano e sua espada e causa o efeito da magia Desintegrar (CD 33) em todas as criaturas e objetos em um raio de 90m.",
+        "html": "<p>Se for reduzido a 0 PV ou menos e estiver armado com sua Espada da Galáxia, o metaliano enterra a lâmina em seu próprio ventre para evitar ser capturado. Isso gera uma explosão que consome o metaliano e sua espada e causa o efeito da magia <em>Desintegrar</em> (CD 33) em todas as criaturas e objetos em um raio de 90m.</p>"
       },
       {
         "nome": "Espada da Galáxia",
         "acao": null,
-        "texto": "A espada empunhada pelo metaliano ignora qualquer tipo de redução de dano. Cada metaliano possui uma ligação com sua espada e pode gastar uma ação de movimento para invocá-la de qualquer ponto no mesmo Plano."
+        "texto": "A espada empunhada pelo metaliano ignora qualquer tipo de redução de dano. Cada metaliano possui uma ligação com sua espada e pode gastar uma ação de movimento para invocá-la de qualquer ponto no mesmo Plano.",
+        "html": "<p>A espada empunhada pelo metaliano ignora qualquer tipo de redução de dano. Cada metaliano possui uma ligação com sua espada e pode gastar uma ação de movimento para invocá-la de qualquer ponto no mesmo Plano.</p>"
       },
       {
         "nome": "Invisibilidade Natural",
         "acao": "Movimento",
-        "texto": "O metaliano se torna invisível. Nessa condição, recebe camuflagem total e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Ele pode se manter invisível indefinidamente e não perde sua invisibilidade se fizer alguma ação hostil contra uma criatura. Entretanto, sempre que sofre dano, deve fazer um teste de Vontade (CD igual ao dano sofrido). Se falhar, se torna visível. Recarga (movimento)."
+        "texto": "O metaliano se torna invisível. Nessa condição, recebe camuflagem total e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Ele pode se manter invisível indefinidamente e não perde sua invisibilidade se fizer alguma ação hostil contra uma criatura. Entretanto, sempre que sofre dano, deve fazer um teste de Vontade (CD igual ao dano sofrido). Se falhar, se torna visível. Recarga (movimento).",
+        "html": "<p>O metaliano se torna invisível. Nessa condição, recebe camuflagem total e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Ele pode se manter invisível indefinidamente e não perde sua invisibilidade se fizer alguma ação hostil contra uma criatura. Entretanto, sempre que sofre dano, deve fazer um teste de Vontade (CD igual ao dano sofrido). Se falhar, se torna visível. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Raio de Luz",
         "acao": "Movimento",
-        "texto": "O metaliano dispara luz concentrada em uma esfera de 3m de raio em alcance médio. Criaturas nessa área sofrem 6d6+20 pontos de dano de fogo e ficam em chamas (Ref CD 33 reduz à metade e evita as chamas)."
+        "texto": "O metaliano dispara luz concentrada em uma esfera de 3m de raio em alcance médio. Criaturas nessa área sofrem 6d6+20 pontos de dano de fogo e ficam em chamas (Ref CD 33 reduz à metade e evita as chamas).",
+        "html": "<p>O metaliano dispara luz concentrada em uma esfera de 3m de raio em alcance médio. Criaturas nessa área sofrem 6d6+20 pontos de dano de fogo e ficam em chamas (Ref CD 33 reduz à metade e evita as chamas).</p>"
       },
       {
-        "nome": "O Labirinto Liberto Resiliência",
+        "nome": "Resiliência",
         "acao": null,
-        "texto": "O metaliano não fica inconsciente quando é reduzido a 0 PV ou menos e só morre quando é reduzido a –270 PV."
+        "texto": "O metaliano não fica inconsciente quando é reduzido a 0 PV ou menos e só morre quando é reduzido a –270 PV.",
+        "html": "<p>O metaliano não fica inconsciente quando é reduzido a 0 PV ou menos e só morre quando é reduzido a –270 PV.</p>"
       },
       {
         "nome": "Sentidos Especiais",
         "acao": null,
-        "texto": "O metaliano pode enxergar em escuridão total, mesmo mágica, pode ver criaturas e objetos invisíveis e não pode ser flanqueado. Entretanto, ele não percebe sons e odores, falhando automaticamente em testes de Percepção para ouvir e perceber cheiros."
+        "texto": "O metaliano pode enxergar em escuridão total, mesmo mágica, pode ver criaturas e objetos invisíveis e não pode ser flanqueado. Entretanto, ele não percebe sons e odores, falhando automaticamente em testes de Percepção para ouvir e perceber cheiros.",
+        "html": "<p>O metaliano pode enxergar em escuridão total, mesmo mágica, pode ver criaturas e objetos invisíveis e não pode ser flanqueado. Entretanto, ele não percebe sons e odores, falhando automaticamente em testes de Percepção para ouvir e perceber cheiros.</p>"
       },
       {
         "nome": "Vulnerabilidade a Água",
         "acao": null,
-        "texto": "Se for exposto a água, o metaliano sofre os mesmos efeitos de ser exposto a uma quantidade equivalente de ácido."
+        "texto": "Se for exposto a água, o metaliano sofre os mesmos efeitos de ser exposto a uma quantidade equivalente de ácido.",
+        "html": "<p>Se for exposto a água, o metaliano sofre os mesmos efeitos de ser exposto a uma quantidade equivalente de ácido.</p>"
       }
     ],
     "atributos": {
@@ -2635,7 +2930,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 309,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Aurumvorax",
@@ -2660,22 +2956,26 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": null,
-        "texto": "Mordida (teste +30)."
+        "texto": "Mordida (teste +30).",
+        "html": "<p>Mordida (teste +30).</p>"
       },
       {
         "nome": "Entristecer Azgher",
         "acao": "Padrão",
-        "texto": "O aurumvorax devora até 5d10 tibares de ouro, ou um item de ouro de até 1 espaço, que esteja solto ou em uma criatura que ele esteja agarrando. Quando devora ouro dessa forma, ele recebe 10 PV temporários. Não há limite de quanto ouro um aurumvorax pode devorar."
+        "texto": "O aurumvorax devora até 5d10 tibares de ouro, ou um item de ouro de até 1 espaço, que esteja solto ou em uma criatura que ele esteja agarrando. Quando devora ouro dessa forma, ele recebe 10 PV temporários. Não há limite de quanto ouro um aurumvorax pode devorar.",
+        "html": "<p>O aurumvorax devora até 5d10 tibares de ouro, ou um item de ouro de até 1 espaço, que esteja solto ou em uma criatura que ele esteja agarrando. Quando devora ouro dessa forma, ele recebe 10 PV temporários. Não há limite de quanto ouro um aurumvorax pode devorar.</p>"
       },
       {
         "nome": "Fome de Ouro",
         "acao": null,
-        "texto": "O aurumvorax pode farejar a presença e quantidade de ouro em alcance médio. Ele recebe +2 em testes de ataque e rolagens de dano contra qualquer criatura que esteja carregando pelo menos TO 50 (ou equivalente em ouro)."
+        "texto": "O aurumvorax pode farejar a presença e quantidade de ouro em alcance médio. Ele recebe +2 em testes de ataque e rolagens de dano contra qualquer criatura que esteja carregando pelo menos TO 50 (ou equivalente em ouro).",
+        "html": "<p>O aurumvorax pode farejar a presença e quantidade de ouro em alcance médio. Ele recebe +2 em testes de ataque e rolagens de dano contra qualquer criatura que esteja carregando pelo menos TO 50 (ou equivalente em ouro).</p>"
       },
       {
         "nome": "Frenesi de Garras",
         "acao": null,
-        "texto": "Enquanto está agarrando uma criatura, o aurumvorax não pode atacar outros oponentes. Entretanto, ele ganha dois ataques adicionais de garra contra a criatura agarrada."
+        "texto": "Enquanto está agarrando uma criatura, o aurumvorax não pode atacar outros oponentes. Entretanto, ele ganha dois ataques adicionais de garra contra a criatura agarrada.",
+        "html": "<p>Enquanto está agarrando uma criatura, o aurumvorax não pode atacar outros oponentes. Entretanto, ele ganha dois ataques adicionais de garra contra a criatura agarrada.</p>"
       }
     ],
     "atributos": {
@@ -2692,7 +2992,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 311,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Anônimo",
@@ -2717,12 +3018,14 @@
       {
         "nome": "Apagamento",
         "acao": null,
-        "texto": "Uma criatura atingida pelo toque apagador do anônimo perde 1 ponto de Carisma (Von CD 28 evita). Para cada ponto de Carisma perdido pelas habilidades do anônimo, a criatura sofre uma penalidade de –1 em todos os testes. Pontos de Carisma perdidos são recuperados à taxa de 1 por dia. Se a criatura tiver seu Carisma reduzido a –5 pelo anônimo, ela desaparece da história e se transforma em um anônimo."
+        "texto": "Uma criatura atingida pelo toque apagador do anônimo perde 1 ponto de Carisma (Von CD 28 evita). Para cada ponto de Carisma perdido pelas habilidades do anônimo, a criatura sofre uma penalidade de –1 em todos os testes. Pontos de Carisma perdidos são recuperados à taxa de 1 por dia. Se a criatura tiver seu Carisma reduzido a –5 pelo anônimo, ela desaparece da história e se transforma em um anônimo.",
+        "html": "<p>Uma criatura atingida pelo toque apagador do anônimo perde 1 ponto de Carisma (Von CD 28 evita). Para cada ponto de Carisma perdido pelas habilidades do anônimo, a criatura sofre uma penalidade de –1 em todos os testes. Pontos de Carisma perdidos são recuperados à taxa de 1 por dia. Se a criatura tiver seu Carisma reduzido a –5 pelo anônimo, ela desaparece da história e se transforma em um anônimo.</p>"
       },
       {
         "nome": "Aura de Oblívio",
         "acao": null,
-        "texto": "Uma criatura que comece seu turno em alcance médio do anônimo sofre 6d6 pontos de dano de frio e perde 1 ponto de Carisma (For CD 28 reduz à metade, evita a perda de Carisma e a criatura não pode mais perder Carisma para a aura deste anônimo nessa cena)."
+        "texto": "Uma criatura que comece seu turno em alcance médio do anônimo sofre 6d6 pontos de dano de frio e perde 1 ponto de Carisma (For CD 28 reduz à metade, evita a perda de Carisma e a criatura não pode mais perder Carisma para a aura deste anônimo nessa cena).",
+        "html": "<p>Uma criatura que comece seu turno em alcance médio do anônimo sofre 6d6 pontos de dano de frio e perde 1 ponto de Carisma (For CD 28 reduz à metade, evita a perda de Carisma e a criatura não pode mais perder Carisma para a aura deste anônimo nessa cena).</p>"
       }
     ],
     "atributos": {
@@ -2739,7 +3042,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 311,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Bibliotecário",
@@ -2764,22 +3068,26 @@
       {
         "nome": "Conhecimento Acumulado",
         "acao": null,
-        "texto": "O bibliotecário passa automaticamente em testes de Conhecimento, Misticismo e Religião para informação (desde que a informação esteja contida em sua biblioteca) e em testes de Misticismo para identificar criaturas, itens mágicos e magias."
+        "texto": "O bibliotecário passa automaticamente em testes de Conhecimento, Misticismo e Religião para informação (desde que a informação esteja contida em sua biblioteca) e em testes de Misticismo para identificar criaturas, itens mágicos e magias.",
+        "html": "<p>O bibliotecário passa automaticamente em testes de Conhecimento, Misticismo e Religião para informação (desde que a informação esteja contida em sua biblioteca) e em testes de Misticismo para identificar criaturas, itens mágicos e magias.</p>"
       },
       {
         "nome": "Raio Desintegrador",
         "acao": "Padrão",
-        "texto": "O bibliotecário dispara um raio de energia em uma criatura em alcance médio. A vítima perde 20d12 pontos de vida e fica enjoada (Fort CD 46 reduz a perda à metade e evita a condição)."
+        "texto": "O bibliotecário dispara um raio de energia em uma criatura em alcance médio. A vítima perde 20d12 pontos de vida e fica enjoada (Fort CD 46 reduz a perda à metade e evita a condição).",
+        "html": "<p>O bibliotecário dispara um raio de energia em uma criatura em alcance médio. A vítima perde 20d12 pontos de vida e fica enjoada (Fort CD 46 reduz a perda à metade e evita a condição).</p>"
       },
       {
         "nome": "Visão Defensiva",
         "acao": "Reação",
-        "texto": "Quando percebe uma criatura ou objeto que não pertence a sua biblioteca dentro dela, em alcance médio, o bibliotecário usa seu Raio Desintegrador contra o “intruso”. Este efeito pode acontecer infinitas vezes a cada rodada, não importa a quantidade de intrusos que esteja presente. O bibliotecário não pode escolher não utilizar este efeito."
+        "texto": "Quando percebe uma criatura ou objeto que não pertence a sua biblioteca dentro dela, em alcance médio, o bibliotecário usa seu Raio Desintegrador contra o “intruso”. Este efeito pode acontecer infinitas vezes a cada rodada, não importa a quantidade de intrusos que esteja presente. O bibliotecário não pode escolher não utilizar este efeito.",
+        "html": "<p>Quando percebe uma criatura ou objeto que não pertence a sua biblioteca dentro dela, em alcance médio, o bibliotecário usa seu Raio Desintegrador contra o “intruso”. Este efeito pode acontecer infinitas vezes a cada rodada, não importa a quantidade de intrusos que esteja presente. O bibliotecário não pode escolher não utilizar este efeito.</p>"
       },
       {
         "nome": "Visão Total",
         "acao": null,
-        "texto": "O bibliotecário não pode ser flanqueado nem surpreendido e pode ver através de camuflagem e escuridão normais e mágicas, assim como efeitos de ilusão e transmutação (enxergando a verdade como formas translúcidas ou sobrepostas)."
+        "texto": "O bibliotecário não pode ser flanqueado nem surpreendido e pode ver através de camuflagem e escuridão normais e mágicas, assim como efeitos de ilusão e transmutação (enxergando a verdade como formas translúcidas ou sobrepostas).",
+        "html": "<p>O bibliotecário não pode ser flanqueado nem surpreendido e pode ver através de camuflagem e escuridão normais e mágicas, assim como efeitos de ilusão e transmutação (enxergando a verdade como formas translúcidas ou sobrepostas).</p>"
       }
     ],
     "atributos": {
@@ -2796,7 +3104,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 312,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Chama Funesta, Dragão Adulto",
@@ -2821,22 +3130,36 @@
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 32 evita."
+        "texto": "Vontade CD 32 evita.",
+        "html": "<p>Vontade CD 32 evita.</p>"
       },
       {
         "nome": "Imposição Avassaladora",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando Chama Funesta reduz os pontos de vida de um inimigo para 0 ou menos, os outros inimigos em alcance médio sofrem 4d12 pontos de dano psíquico (Von CD 32 reduz à metade). Medo."
+        "texto": "Uma vez por rodada, quando Chama Funesta reduz os pontos de vida de um inimigo para 0 ou menos, os outros inimigos em alcance médio sofrem 4d12 pontos de dano psíquico (Von CD 32 reduz à metade). Medo.",
+        "html": "<p>Uma vez por rodada, quando Chama Funesta reduz os pontos de vida de um inimigo para 0 ou menos, os outros inimigos em alcance médio sofrem 4d12 pontos de dano psíquico (Von CD 32 reduz à metade). <em>Medo</em>.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Criaturas em um cone de 12m sofrem 12d12 pontos de dano de fogo e ficam em chamas (Ref CD 32 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Criaturas em um cone de 12m sofrem 12d12 pontos de dano de fogo e ficam em chamas (Ref CD 32 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Criaturas em um cone de 12m sofrem 12d12 pontos de dano de fogo e ficam em chamas (Ref CD 32 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um conjurador arcano de 11º nível (CD 32). Campo de Força (Reação, 4 PM) Quando sofre dano, o dragão recebe redução de dano 30 contra esse dano. Curar Ferimentos (Padrão, 11 PM) Uma criatura adjacente cura 12d8+12 PV. Desespero Esmagador (Padrão, 11 PM) Criaturas em um cone de 6m ficam debilitadas e esmorecidas até o fim da cena e pasmas por 1 rodada (Von evita a condição pasmo e reduz as demais para 1 rodada). Dissipar Magia (Padrão, 3 PM) O dragão escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. Metamorfose (Padrão, 5 PM) Uma criatura em alcance médio se transforma em uma galinha que não pode atacar, falar ou lançar magias, com Defesa 10 e deslocamento 3m. No início de cada um de seus turnos, a criatura faz um teste de Vontade. Se passar, a magia termina. Vontade anula. Selo de Mana (Padrão, 3 PM) O dragão toca uma criatura, que faz um teste de Vontade. Em caso de falha, a criatura precisa fazer um teste de Von sempre que tentar usar uma habilidade que gaste PM. Em caso de falha, os PM são gastos, mas a habilidade não funciona. Dura por uma cena. Toque Vampírico (Padrão, 5 PM) Como parte da execução da magia, o dragão faz um ataque de mordida. Se acertar, causa o dano do ataque e o dano da magia (6d6 trevas), além de recuperar PV iguais à metade do dano da magia. Velocidade (Padrão, 3 PM, sustentada) O dragão pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+        "texto": "Como um conjurador arcano de 11º nível (CD 32). • Campo de Força (Reação, 4 PM) Quando sofre dano, o dragão recebe redução de dano 30 contra esse dano. • Curar Ferimentos (Padrão, 11 PM) Uma criatura adjacente cura 12d8+12 PV. • Desespero Esmagador (Padrão, 11 PM) Criaturas em um cone de 6m ficam debilitadas e esmorecidas até o fim da cena e pasmas por 1 rodada (Von evita a condição pasmo e reduz as demais para 1 rodada). • Dissipar Magia (Padrão, 3 PM) O dragão escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Metamorfose (Padrão, 5 PM) Uma criatura em alcance médio se transforma em uma galinha que não pode atacar, falar ou lançar magias, com Defesa 10 e deslocamento 3m. No início de cada um de seus turnos, a criatura faz um teste de Vontade. Se passar, a magia termina. Vontade anula. • Selo de Mana (Padrão, 3 PM) O dragão toca uma criatura, que faz um teste de Vontade. Em caso de falha, a criatura precisa fazer um teste de Von sempre que tentar usar uma habilidade que gaste PM. Em caso de falha, os PM são gastos, mas a habilidade não funciona. Dura por uma cena. • Toque Vampírico (Padrão, 5 PM) Como parte da execução da magia, o dragão faz um ataque de mordida. Se acertar, causa o dano do ataque e o dano da magia (6d6 trevas), além de recuperar PV iguais à metade do dano da magia. • Velocidade (Padrão, 3 PM, sustentada) O dragão pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias.",
+        "html": "<p>Como um conjurador arcano de 11º nível (CD 32).</p><ul><li><em>Campo de Força (Reação, 4 PM)</em> Quando sofre dano, o dragão recebe redução de dano 30 contra esse dano.</li><li><em>Curar Ferimentos (Padrão, 11 PM)</em> Uma criatura adjacente cura 12d8+12 PV.</li><li><em>Desespero Esmagador (Padrão, 11 PM)</em> Criaturas em um cone de 6m ficam debilitadas e esmorecidas até o fim da cena e pasmas por 1 rodada (Von evita a condição pasmo e reduz as demais para 1 rodada).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> O dragão escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Metamorfose (Padrão, 5 PM)</em> Uma criatura em alcance médio se transforma em uma galinha que não pode atacar, falar ou lançar magias, com Defesa 10 e deslocamento 3m. No início de cada um de seus turnos, a criatura faz um teste de Vontade. Se passar, a magia termina. Vontade anula.</li><li><em>Selo de Mana (Padrão, 3 PM)</em> O dragão toca uma criatura, que faz um teste de Vontade. Em caso de falha, a criatura precisa fazer um teste de Von sempre que tentar usar uma habilidade que gaste PM. Em caso de falha, os PM são gastos, mas a habilidade não funciona. Dura por uma cena.</li><li><em>Toque Vampírico (Padrão, 5 PM)</em> Como parte da execução da magia, o dragão faz um ataque de mordida. Se acertar, causa o dano do ataque e o dano da magia (6d6 trevas), além de recuperar PV iguais à metade do dano da magia.</li><li><em>Velocidade (Padrão, 3 PM, sustentada)</em> O dragão pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias.</li></ul>",
+        "itens": [
+          "Campo de Força (Reação, 4 PM) Quando sofre dano, o dragão recebe redução de dano 30 contra esse dano.",
+          "Curar Ferimentos (Padrão, 11 PM) Uma criatura adjacente cura 12d8+12 PV.",
+          "Desespero Esmagador (Padrão, 11 PM) Criaturas em um cone de 6m ficam debilitadas e esmorecidas até o fim da cena e pasmas por 1 rodada (Von evita a condição pasmo e reduz as demais para 1 rodada).",
+          "Dissipar Magia (Padrão, 3 PM) O dragão escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Metamorfose (Padrão, 5 PM) Uma criatura em alcance médio se transforma em uma galinha que não pode atacar, falar ou lançar magias, com Defesa 10 e deslocamento 3m. No início de cada um de seus turnos, a criatura faz um teste de Vontade. Se passar, a magia termina. Vontade anula.",
+          "Selo de Mana (Padrão, 3 PM) O dragão toca uma criatura, que faz um teste de Vontade. Em caso de falha, a criatura precisa fazer um teste de Von sempre que tentar usar uma habilidade que gaste PM. Em caso de falha, os PM são gastos, mas a habilidade não funciona. Dura por uma cena.",
+          "Toque Vampírico (Padrão, 5 PM) Como parte da execução da magia, o dragão faz um ataque de mordida. Se acertar, causa o dano do ataque e o dano da magia (6d6 trevas), além de recuperar PV iguais à metade do dano da magia.",
+          "Velocidade (Padrão, 3 PM, sustentada) O dragão pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+        ]
       }
     ],
     "atributos": {
@@ -2853,6 +3176,7 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 2",
     "paginaPdf": 312,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

@@ -3,10 +3,12 @@ import { juntar } from "./parser.mjs";
 /** Monta os campos das fichas a partir da leitura por fontes (livro-fontes.py). */
 const ROTULOS = [
   ["iniciativa", /^Iniciativa$/], ["defesa", /^Defesa$/], ["pv", /^Pontos de [Vv]ida$/], ["deslocamento", /^Deslocamento$/], ["pm", /^Pontos de (?:Mana|Magia)$/i],
-  ["corpoACorpo", /^Corpo a Corpo(?: ?(?:\/|ou) ?À Distância)?(?: \[Bando\])?$/i], ["aDistancia", /^[ÀA] Distância(?: \[Bando\])?$/i], ["atributos", /^For\s*[−–—-]?\s*\d*\s*,/], ["pericias", /^Perícias$/],
-  ["equipamento", /^Equipamentos?$/], ["tesouro", /^Tesouro$/], ["parceiro", /^(?:Parceir[oa]|Aliad[oa]|Familiar)(?:\s*\([^)]*\))?:?$/]
+  ["corpoACorpo", /^Corpo a Corpo(?: ?(?:\/|ou) ?À Distância)?(?: \[Bando\])?$/i], ["aDistancia", /^(?:Ataque )?[ÀA] Distância(?: \[Bando\])?$/i], ["atributos", /^For\s*[−–—-]?\s*\d*\s*,/], ["pericias", /^Perícias?$/],
+  ["equipamento", /^Equipamentos?$/], ["tesouro", /^(?:Te)?souro$/], ["parceiro", /^(?:Parceir[oa]|Aliad[oa]|Familiar)(?:\s*\([^)]*\))?:?$/]
 ];
-const rotulo = t => ROTULOS.find(([, re]) => re.test(t))?.[0];
+const rotulo = t => ROTULOS.find(([, re]) => re.test(t.normalize("NFC").replace(/\.$/, "")))?.[0];
+const ACOES = "(?:Padrão|Movimento|Complet[ao]|Reação|Livre)";
+const MAGIA_SOLTA = new RegExp(`^\\s*\\p{Lu}[^.]*\\(${ACOES}\\b[^)]*\\)?`, "u"), SEM_ESPACO = new RegExp(`(\\p{L})\\((?=${ACOES}\\b)`, "gu");
 const escapar = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 /** Junta linhas partidas. Um hífen no fim da linha só fica se a palavra com hífen existir no livro. */
@@ -53,8 +55,12 @@ const html = seq => seq.filter(s => s[1] !== "m").map(([t, e]) => {
 /** Uma leitura por fontes vira { nome, papel, campos em texto, habilidades: [{nome, acao, texto, html, magica, itens}] }. */
 export function montarFicha(leitura, emendar) {
   const partes = [];
-  let tipo = "";
-  for (const { t } of leitura.linhas) {
+  let tipo = "", anterior;
+  for (const l of leitura.linhas) {
+    const { t } = l, longe = anterior && (l.p !== anterior.p || l.c !== anterior.c || l.y - anterior.y > 16);
+    anterior = l;
+    // Depois do tesouro, um salto na página já é outra coisa (caixa, legenda ou a ficha seguinte sem título).
+    if (longe && partes.at(-1)?.campo === "tesouro" && partes.at(-1).linhas.length && partes.some(p => p.campo === "atributos") && !t.some(s => s[1] === "r" && rotulo(s[0].trim()))) break;
     const linha = [];
     for (const s of t.filter(s => s[1] === "m" || s[0].trim())) {
       const u = linha.at(-1);
@@ -80,11 +86,24 @@ export function montarFicha(leitura, emendar) {
     guardar();
   }
   const ficha = { nome: leitura.nome.replace(/\s+/g, " "), papel: leitura.papel, pagina: leitura.linhas[0].p, tipo: tipo.trim().replace(/\s+/g, " "), habilidades: [] };
-  for (const p of partes) {
+  // O tesouro (e o parceiro) fecham a ficha: habilidade depois deles é de uma caixa ou da seção seguinte.
+  const fim = partes.findIndex(p => p.campo === "tesouro");
+  const fechou = fim > 0 && partes.slice(0, fim).some(p => p.campo === "atributos");
+  if (fechou && process.env.DEPURAR) for (const p of partes.slice(fim + 1).filter(p => !p.campo)) console.warn(`Depois do tesouro: ${leitura.nome} (${leitura.linhas[0].p}): ${p.nome}`);
+  for (const p of partes.filter((p, i) => !fechou || i <= fim || p.campo)) {
     const seq = sequencia(p.linhas, emendar);
     if (/\[Bando\]/i.test(p.nome)) seq.unshift(["[Bando] ", "n"]);
-    if (p.campo) { ficha[p.campo] ??= plano(seq).replace(/\.$/, p.campo.startsWith("corpo") || p.campo.startsWith("aDist") ? "." : ""); continue; }
-    const cab = p.nome.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
+    if (p.campo === "tesouro") { ficha.tesouro ??= plano(seq).replace(/^[.\s]+/, "").replace(/\.?\s*\*\s*(?=Veja|Durante|Antes).*$|\.$/, ""); continue; }
+    if (p.campo) { ficha[p.campo] ??= plano(seq).replace(/\.\s*Te-$/, ".").replace(/\.$/, p.campo.startsWith("corpo") || p.campo.startsWith("aDist") ? "." : ""); continue; }
+    let cab = p.nome.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
+    // A ação às vezes ficou fora do negrito do nome: "Foco em Enganação" + "(Reação, 1 PM) Quando…".
+    const solta = !cab && seq[0]?.[0].match(new RegExp(`^\\s*\\((${ACOES}[^)]*)\\)\\s*`));
+    if (solta) { cab = [, p.nome, solta[1]]; seq[0][0] = seq[0][0].slice(solta[0].length); }
+    // Lista de magias em texto corrido: cada nome em itálico com a execução começa um item.
+    if (/^Magias/.test(p.nome) && !seq.some(s => s[0].includes("•"))) {
+      for (let i = seq.length - 1; i >= 0; i--) if (seq[i][1] === "i" && MAGIA_SOLTA.test(seq[i][0])) seq.splice(i, 0, [" • ", "n"]);
+    }
+    for (const s of seq) s[0] = s[0].replace(SEM_ESPACO, "$1 (");
     const itens = [];
     let alvo = [];
     const intro = alvo;
@@ -94,7 +113,7 @@ export function montarFicha(leitura, emendar) {
     }
     const lista = itens.map(html).filter(Boolean);
     ficha.habilidades.push({
-      nome: (cab ? cab[1] : p.nome).replace(/[.\s]+$/, ""), acao: cab ? cab[2] : null, texto: plano(seq),
+      nome: (cab ? cab[1] : p.nome).replace(/[.\s]+$/, "").replace(/\s+/g, " "), acao: cab ? cab[2] : null, texto: plano(seq),
       html: `${html(intro) ? `<p>${html(intro)}</p>` : ""}${lista.length ? `<ul>${lista.map(i => `<li>${i}</li>`).join("")}</ul>` : ""}`,
       ...(seq.some(s => s[1] === "m") ? { magica: true } : {}), ...(lista.length ? { itens: itens.map(plano).filter(Boolean) } : {})
     });
@@ -110,7 +129,8 @@ const numero = pv => parseInt((pv ?? "").replace(".", ""), 10);
 /** Troca, na ficha lida do texto, o que a leitura por fontes traz melhor. Os números continuam os do texto. */
 export function mesclar(ficha, montadas) {
   const c = montadas.filter(m => Math.abs(m.pagina - ficha.paginaPdf) <= 1 && parseInt(m.defesa, 10) === ficha.defesa);
-  const sozinha = c.length === 1 && (ficha.pv == null || !numero(c[0].pv) || numero(c[0].pv) === ficha.pv) ? c[0] : null;
+  const comPv = c.filter(x => ficha.pv && numero(x.pv) === ficha.pv);
+  const sozinha = c.length === 1 && (ficha.pv == null || !numero(c[0].pv) || numero(c[0].pv) === ficha.pv) ? c[0] : comPv.length === 1 ? comPv[0] : null;
   const m = c.find(x => chave(x.nome) === chave(ficha.nome)) ?? sozinha;
   if (!m) return false;
   // Se o nome do texto contém o lido, a leitura por fontes perdeu uma linha do título.
@@ -131,7 +151,7 @@ export function porQuadros(ficha, quadros) {
       const html = `<p>${escapar(h.texto)}</p>${h.itens ? `<ul>${h.itens.map(itemHtml).join("")}</ul>` : ""}`;
       const tem = ficha.habilidades.find(x => chave(x.nome) === chave(h.nome));
       if (/^Veja (?:a )?página \d+\.?$/.test(tem?.texto ?? "")) Object.assign(tem, { texto: h.texto, html });
-      else if (tem) { tem.texto = `${tem.texto.replace(/ \(veja o quadro[^)]*\)/, "")} ${h.texto}`; tem.html = `${tem.html.replace(/ \(veja o quadro[^)]*\)/, "")}${html}`; }
+      else if (tem) { tem.texto = `${tem.texto.replace(/ \(veja o quadro[^)]*\)/, "")} ${h.texto}`; tem.html = `${tem.html.replace(/ \(veja o quadro[^)]*\)/, "")}${html}`; if (h.itens) { tem.itens = [...(tem.itens ?? []), ...h.itens]; tem.texto += h.itens.map(i => ` • ${i}`).join(""); } }
       else ficha.habilidades.push({ nome: h.nome, acao: h.acao, texto: [h.texto, ...(h.itens ?? []).map(i => `• ${i}`)].join(" "), html, ...(h.magica ? { magica: true } : {}), ...(h.itens ? { itens: h.itens } : {}) });
     }
     const magias = q.magias && ficha.habilidades.find(h => h.nome === "Magias");

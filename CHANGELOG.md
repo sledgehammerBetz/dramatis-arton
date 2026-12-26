@@ -2,6 +2,18 @@
 
 Da versão mais nova para a mais antiga.
 
+## 1.3.0
+
+- Compêndio Bestiário de Arton: 440 atores novos, as fichas dos livros oficiais que ainda faltavam. Pastas novas: `Guia de NPCs` (93), `Fim dos Tempos` (79, arcos 1 e 2), `Só Aventuras` (73), `A Libertação de Valkaria` (66), `Deuses de Arton` (62), `Coração de Rubi` (51), `Uma Visita a Vectora` (6), `Encartes` (4) e `Torre dos Pesadelos` (2). As 4 de Ameaças de Arton foram para as pastas que já existiam: Dragão Bicéfalo, Bispo do Forte Sagrado, Dejeto Vivo e Cardume de Aquin'ne.
+- Uma ficha que já estava no compêndio não foi repetida, mesmo que venha de um desses livros.
+- Magias que o livro cita só pelo nome (*Coração de Rubi*) viram itens com o custo, o alcance e a rolagem básicos do sistema, e um link para o texto no compêndio Magias.
+- Gigante Máximo tem os 1.000 PV da cabeça, porque a queda dela derruba o gigante. Os PV das outras partes estão na habilidade Grande Demais.
+- Erros de impressão dos livros ficaram como estão: Percepção +63 (Inigo), Iniciativa +53 (Soldado de Ahlen), Fortitude +206 (Pirohidra) e o dano da espada do Capitão da Guarda de Malpetrim.
+- Cavaleiro do Leopardo Sargento agora se chama Cavaleiro do Leopardo Sangrento, como no livro.
+- Magias que estavam só no texto de "Magia" viraram itens próprios em 5 fichas de Duelo de Dragões (Dragão Venerável da Ruína, Mzzileyn, Thalassa, Ullgrivizztan e Zadbblein). Soco de Arsenal e as magias com asterisco no livro também são itens de magia agora.
+- 4 itens das fichas novas têm como origem o item igual da Biblioteca de Arton. São 94 ao todo.
+- `dados/fichas`: todos os livros oficiais do Jogo do Ano foram relidos direto do PDF.
+
 ## 1.2.0
 
 - 90 itens de 80 fichas que são iguais aos da Biblioteca de Arton (Éter Elemental, Natureza Vegetal, Manto Pesado, Arpão e outros) agora têm como origem o item de lá. Antes, quase todos apontavam para compêndios que não existem mais. Só a origem mudou: CD, dano, custo e texto de cada criatura são os mesmos.

@@ -22,7 +22,8 @@
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "O cão do inferno cospe fogo em um cone de 6m. Criaturas na área sofrem 4d6+4 pontos de dano de fogo (Ref CD 17 reduz à metade). Recarga (movimento)."
+        "texto": "O cão do inferno cospe fogo em um cone de 6m. Criaturas na área sofrem 4d6+4 pontos de dano de fogo (Ref CD 17 reduz à metade). Recarga (movimento).",
+        "html": "<p>O cão do inferno cospe fogo em um cone de 6m. Criaturas na área sofrem 4d6+4 pontos de dano de fogo (Ref CD 17 reduz à metade). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 126,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Syvarian",
@@ -64,42 +66,44 @@
       {
         "nome": "Engenhosidade",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, Syvarian pode somar sua Inteligência em um teste de perícia (exceto em testes de ataque)."
+        "texto": "Uma vez por rodada, Syvarian pode somar sua Inteligência em um teste de perícia (exceto em testes de ataque).",
+        "html": "<p>Uma vez por rodada, Syvarian pode somar sua Inteligência em um teste de perícia (exceto em testes de ataque).</p>"
       },
       {
         "nome": "Evasão Blindada",
         "acao": null,
-        "texto": "Quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, Syvarian não sofre dano algum se passar, mas ainda sofre dano normal se falhar. Ele não pode usar esta habilidade se estiver imóvel."
+        "texto": "Quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, Syvarian não sofre dano algum se passar, mas ainda sofre dano normal se falhar. Ele não pode usar esta habilidade se estiver imóvel.",
+        "html": "<p>Quando sofre um efeito que permite um teste de Reflexos para reduzir o dano à metade, Syvarian não sofre dano algum se passar, mas ainda sofre dano normal se falhar. Ele não pode usar esta habilidade se estiver imóvel.</p>"
       },
       {
         "nome": "Forma Final",
         "acao": "Reação",
-        "texto": "Se for reduzido a 60 PV ou menos, Syvarian se transforma, adquirindo tentáculos que emergem de todo o seu corpo. Seu escafandro se adapta a essa transformação horrenda, abrindo dutos para os novos apêndices. Nesta forma final, Syvarian adquire as características a seguir. Monstro Seu tipo de criatura muda para monstro. Corpo a Corpo: três pancadas +17 (1d8+9, alcance 3m). Ele perde todos os outros ataques e habilidades."
-      },
-      {
-        "nome": "Transformação Enlouquecedora",
-        "acao": null,
-        "texto": "Uma criatura que testemunhe a transformação de Syvarian fica alquebrada até o fim da cena (Von CD 20 evita)."
+        "texto": "Se for reduzido a 60 PV ou menos, Syvarian se transforma, adquirindo tentáculos que emergem de todo o seu corpo. Seu escafandro se adapta a essa transformação horrenda, abrindo dutos para os novos apêndices. Nesta forma final, Syvarian adquire as características a seguir. Monstro Seu tipo de criatura muda para monstro. Corpo a corpo Três pancadas +17 (1d8+9, alcance 3m). Transformação Enlouquecedora Uma criatura que testemunhe a transformação de Syvarian fica alquebrada até o fim da cena (Von CD 20 evita). Ele perde todos os outros ataques e habilidades.",
+        "html": "<p>Se for reduzido a 60 PV ou menos, Syvarian se transforma, adquirindo tentáculos que emergem de todo o seu corpo. Seu escafandro se adapta a essa transformação horrenda, abrindo dutos para os novos apêndices. Nesta forma final, Syvarian adquire as características a seguir. <em>Monstro</em> Seu tipo de criatura muda para monstro. <em>Corpo a corpo</em> Três pancadas +17 (1d8+9, alcance 3m). <em>Transformação Enlouquecedora</em> Uma criatura que testemunhe a transformação de Syvarian fica alquebrada até o fim da cena (Von CD 20 evita). Ele perde todos os outros ataques e habilidades.</p>"
       },
       {
         "nome": "Granada Sônica",
         "acao": "Padrão",
-        "texto": "Syvarian arremessa uma granada em um ponto em alcance médio. Criaturas a até 3 m desse ponto sofrem 4d6 pontos de dano de impacto e ficam atordoadas por 1 rodada (Ref CD 20 reduz à metade e evita a condição atordoado)."
+        "texto": "Syvarian arremessa uma granada em um ponto em alcance médio. Criaturas a até 3 m desse ponto sofrem 4d6 pontos de dano de impacto e ficam atordoadas por 1 rodada (Ref CD 20 reduz à metade e evita a condição atordoado).",
+        "html": "<p>Syvarian arremessa uma granada em um ponto em alcance médio. Criaturas a até 3 m desse ponto sofrem 4d6 pontos de dano de impacto e ficam atordoadas por 1 rodada (Ref CD 20 reduz à metade e evita a condição atordoado).</p>"
       },
       {
         "nome": "Lançador de Arpões",
         "acao": null,
-        "texto": "Uma criatura atingida pelo lançador de arpões é empurrada 4,5 m para trás (Fort CD 20 evita). Se for empurrada até um objeto como uma árvore ou parede, a criatura fica imóvel, presa pelo arpão. Uma criatura presa desta forma pode gastar uma ação padrão e fazer um teste de Força (CD 15). Se passar, se solta. Recarregar o lançador de arpões é uma ação de movimento."
+        "texto": "Uma criatura atingida pelo lançador de arpões é empurrada 4,5 m para trás (Fort CD 20 evita). Se for empurrada até um objeto como uma árvore ou parede, a criatura fica imóvel, presa pelo arpão. Uma criatura presa desta forma pode gastar uma ação padrão e fazer um teste de Força (CD 15). Se passar, se solta. Recarregar o lançador de arpões é uma ação de movimento.",
+        "html": "<p>Uma criatura atingida pelo lançador de arpões é empurrada 4,5 m para trás (Fort CD 20 evita). Se for empurrada até um objeto como uma árvore ou parede, a criatura fica imóvel, presa pelo arpão. Uma criatura presa desta forma pode gastar uma ação padrão e fazer um teste de Força (CD 15). Se passar, se solta. Recarregar o lançador de arpões é uma ação de movimento.</p>"
       },
       {
         "nome": "Serra Giratória",
         "acao": null,
-        "texto": "Quando ataca com sua serra giratória, Syvarian rola dois dados e usa o melhor resultado. Se o ataque exceder a Defesa do alvo por 10 ou mais, a serra causa +2d6 pontos de dano."
+        "texto": "Quando ataca com sua serra giratória, Syvarian rola dois dados e usa o melhor resultado. Se o ataque exceder a Defesa do alvo por 10 ou mais, a serra causa +2d6 pontos de dano.",
+        "html": "<p>Quando ataca com sua serra giratória, Syvarian rola dois dados e usa o melhor resultado. Se o ataque exceder a Defesa do alvo por 10 ou mais, a serra causa +2d6 pontos de dano.</p>"
       },
       {
         "nome": "Ossos Frágeis",
         "acao": null,
-        "texto": "Syvarian sofre 1 ponto de dano adicional por dado de dano de impacto."
+        "texto": "Syvarian sofre 1 ponto de dano adicional por dado de dano de impacto.",
+        "html": "<p>Syvarian sofre 1 ponto de dano adicional por dado de dano de impacto.</p>"
       }
     ],
     "atributos": {
@@ -116,7 +120,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 60,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Torgo",
@@ -141,17 +146,20 @@
       {
         "nome": "Elemental Elétrico",
         "acao": null,
-        "texto": "Se for sofrer dano mágico de eletricidade, em vez disso Torgo recupera uma quantidade de PV igual à metade do dano que seria causado e, até o fim de seu próximo turno, suas pancadas e seu Olhar Elétrico causam +1d6 pontos de dano de eletricidade."
+        "texto": "Se for sofrer dano mágico de eletricidade, em vez disso Torgo recupera uma quantidade de PV igual à metade do dano que seria causado e, até o fim de seu próximo turno, suas pancadas e seu Olhar Elétrico causam +1d6 pontos de dano de eletricidade.",
+        "html": "<p>Se for sofrer dano mágico de eletricidade, em vez disso Torgo recupera uma quantidade de PV igual à metade do dano que seria causado e, até o fim de seu próximo turno, suas pancadas e seu Olhar Elétrico causam +1d6 pontos de dano de eletricidade.</p>"
       },
       {
         "nome": "Fúria",
         "acao": "Movimento",
-        "texto": "Torgo entra em fúria. Ele recebe +2 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer ações que exijam calma e concentração. A Fúria termina se, ao fim da rodada, Torgo não tiver atacado nem sido alvo de um efeito hostil. Ele pode entrar em fúria uma vez por cena."
+        "texto": "Torgo entra em fúria. Ele recebe +2 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer ações que exijam calma e concentração. A Fúria termina se, ao fim da rodada, Torgo não tiver atacado nem sido alvo de um efeito hostil. Ele pode entrar em fúria uma vez por cena.",
+        "html": "<p>Torgo entra em fúria. Ele recebe +2 em testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer ações que exijam calma e concentração. A Fúria termina se, ao fim da rodada, Torgo não tiver atacado nem sido alvo de um efeito hostil. Ele pode entrar em fúria uma vez por cena.</p>"
       },
       {
         "nome": "Olhar Elétrico",
         "acao": "Movimento",
-        "texto": "Torgo projeta uma rajada elétrica de seus olhos que afeta uma linha de 1,5 m com alcance curto. Criaturas nesta área sofrem 4d6 pontos de dano de eletricidade (Ref CD 20 reduz à metade). Recarga (acertar um ataque de pancada em uma criatura viva)."
+        "texto": "Torgo projeta uma rajada elétrica de seus olhos que afeta uma linha de 1,5 m com alcance curto. Criaturas nesta área sofrem 4d6 pontos de dano de eletricidade (Ref CD 20 reduz à metade). Recarga (acertar um ataque de pancada em uma criatura viva).",
+        "html": "<p>Torgo projeta uma rajada elétrica de seus olhos que afeta uma linha de 1,5 m com alcance curto. Criaturas nesta área sofrem 4d6 pontos de dano de eletricidade (Ref CD 20 reduz à metade). Recarga (acertar um ataque de pancada em uma criatura viva).</p>"
       }
     ],
     "atributos": {
@@ -168,7 +176,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 61,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Orc Canibal",
@@ -204,7 +213,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 70,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Aharadak",
@@ -240,7 +250,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 74,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Chupacabra da Tormenta",
@@ -265,17 +276,20 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Se o chupacabra da Tormenta acerta um ataque de mordida, pode fazer a manobra agarrar (teste +12)."
+        "texto": "Se o chupacabra da Tormenta acerta um ataque de mordida, pode fazer a manobra agarrar (teste +12).",
+        "html": "<p>Se o chupacabra da Tormenta acerta um ataque de mordida, pode fazer a manobra agarrar (teste +12).</p>"
       },
       {
         "nome": "Drenar Sangue",
         "acao": "Livre",
-        "texto": "No início de cada um de seus turnos, o chupacabra da Tormenta faz com que qualquer criatura que ele esteja agarrando perca 1d6 pontos de vida (este é um efeito de metabolismo). O chupacabra ganha uma quantidade de PV temporários igual à perda de pontos de vida que ele causar."
+        "texto": "No início de cada um de seus turnos, o chupacabra da Tormenta faz com que qualquer criatura que ele esteja agarrando perca 1d6 pontos de vida (este é um efeito de metabolismo). O chupacabra ganha uma quantidade de PV temporários igual à perda de pontos de vida que ele causar.",
+        "html": "<p>No início de cada um de seus turnos, o chupacabra da Tormenta faz com que qualquer criatura que ele esteja agarrando perca 1d6 pontos de vida (este é um efeito de metabolismo). O chupacabra ganha uma quantidade de PV temporários igual à perda de pontos de vida que ele causar.</p>"
       },
       {
         "nome": "Insanidade da Tormenta",
         "acao": null,
-        "texto": "CD 14"
+        "texto": "CD 14",
+        "html": "<p>CD 14</p>"
       }
     ],
     "atributos": {
@@ -292,7 +306,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 86,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "X’illirienn",
@@ -317,12 +332,14 @@
       {
         "nome": "Incendiar",
         "acao": null,
-        "texto": "Ao sofrer dano de fogo de X’illirienn, a vítima fica em chamas (Reflexos CD 18 evita)."
+        "texto": "Ao sofrer dano de fogo de X’illirienn, a vítima fica em chamas (Reflexos CD 18 evita).",
+        "html": "<p>Ao sofrer dano de fogo de X’illirienn, a vítima fica em chamas (Reflexos CD 18 evita).</p>"
       },
       {
         "nome": "Pirotecnia",
         "acao": "livre",
-        "texto": "Sempre que X’illirienn acerta um ataque com sua língua de fogo, fagulhas de um brilho intenso explodem pelo ar. Outras criaturas capazes de ver a criatura atingida ficam ofuscadas por 1 rodada (Reflexos CD 18 evita)."
+        "texto": "Sempre que X’illirienn acerta um ataque com sua língua de fogo, fagulhas de um brilho intenso explodem pelo ar. Outras criaturas capazes de ver a criatura atingida ficam ofuscadas por 1 rodada (Reflexos CD 18 evita).",
+        "html": "<p>Sempre que X’illirienn acerta um ataque com sua língua de fogo, fagulhas de um brilho intenso explodem pelo ar. Outras criaturas capazes de ver a criatura atingida ficam ofuscadas por 1 rodada (Reflexos CD 18 evita).</p>"
       }
     ],
     "atributos": {
@@ -339,7 +356,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 92,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Bhuluk",
@@ -364,22 +382,26 @@
       {
         "nome": "Armadura de Insetos",
         "acao": null,
-        "texto": "Os insetos ao redor de Bhuluk concedem +6 na Defesa. Quando Bhuluk sofre dano, o dano é reduzido à metade e o bônus dos insetos é reduzido em 2. Se o bônus chegar a zero, esta habilidade deixa de fazer efeito."
+        "texto": "Os insetos ao redor de Bhuluk concedem +6 na Defesa. Quando Bhuluk sofre dano, o dano é reduzido à metade e o bônus dos insetos é reduzido em 2. Se o bônus chegar a zero, esta habilidade deixa de fazer efeito.",
+        "html": "<p>Os insetos ao redor de Bhuluk concedem +6 na Defesa. Quando Bhuluk sofre dano, o dano é reduzido à metade e o bônus dos insetos é reduzido em 2. Se o bônus chegar a zero, esta habilidade deixa de fazer efeito.</p>"
       },
       {
         "nome": "Escudo de Insetos",
         "acao": "reação",
-        "texto": "Os insetos no braço de Bhuluk o protegem como um escudo vivo. Na primeira vez a cada turno em que uma criatura errar um ataque em corpo a corpo contra Bhuluk, a criatura perde 1d4 pontos de vida por veneno."
+        "texto": "Os insetos no braço de Bhuluk o protegem como um escudo vivo. Na primeira vez a cada turno em que uma criatura errar um ataque em corpo a corpo contra Bhuluk, a criatura perde 1d4 pontos de vida por veneno.",
+        "html": "<p>Os insetos no braço de Bhuluk o protegem como um escudo vivo. Na primeira vez a cada turno em que uma criatura errar um ataque em corpo a corpo contra Bhuluk, a criatura perde 1d4 pontos de vida por veneno.</p>"
       },
       {
         "nome": "Enxame",
         "acao": "movimento",
-        "texto": "Bhuluk invoca 1d4+1 pequenos enxames de insetos corrompidos em espaços desocupados em alcance curto. Ele pode usar uma ação de movimento para fazer os enxames andarem (eles têm deslocamento de voo 9m) ou uma ação padrão para fazê-los envenenar criaturas adjacentes (perda de 1d4 PV por veneno cada). Os enxames têm For 1, Des 14, 1 PV, não têm valor de Defesa ou testes de resistência e falham automaticamente em qualquer teste oposto. Eles desaparecem quando morrem ou no fim da cena."
+        "texto": "Bhuluk invoca 1d4+1 pequenos enxames de insetos corrompidos em espaços desocupados em alcance curto. Ele pode usar uma ação de movimento para fazer os enxames andarem (eles têm deslocamento de voo 9m) ou uma ação padrão para fazê-los envenenar criaturas adjacentes (perda de 1d4 PV por veneno cada). Os enxames têm For 1, Des 14, 1 PV, não têm valor de Defesa ou testes de resistência e falham automaticamente em qualquer teste oposto. Eles desaparecem quando morrem ou no fim da cena.",
+        "html": "<p>Bhuluk invoca 1d4+1 pequenos enxames de insetos corrompidos em espaços desocupados em alcance curto. Ele pode usar uma ação de movimento para fazer os enxames andarem (eles têm deslocamento de voo 9m) ou uma ação padrão para fazê-los envenenar criaturas adjacentes (perda de 1d4 PV por veneno cada). Os enxames têm For 1, Des 14, 1 PV, não têm valor de Defesa ou testes de resistência e falham automaticamente em qualquer teste oposto. Eles desaparecem quando morrem ou no fim da cena.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Perde 1d4 PV."
+        "texto": "Perde 1d4 PV.",
+        "html": "<p>Perde 1d4 PV.</p>"
       }
     ],
     "atributos": {
@@ -396,7 +418,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 93,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Gronko",
@@ -421,22 +444,26 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Se Gronko acerta um ataque de bocarra estomacal, pode fazer a manobra agarrar (teste +16)."
+        "texto": "Se Gronko acerta um ataque de bocarra estomacal, pode fazer a manobra agarrar (teste +16).",
+        "html": "<p>Se Gronko acerta um ataque de bocarra estomacal, pode fazer a manobra agarrar (teste +16).</p>"
       },
       {
         "nome": "Digestão Insana",
         "acao": null,
-        "texto": "Gronko mastiga suas presas de boca aberta, revelando os horrores de sua alimentação. No início de seu turno, se Gronko estiver engolindo uma criatura, cada personagem em alcance curto deve fazer um teste de Vontade (CD 20). Se falhar, passa mal e fica pasmo por um turno. Cada personagem só pode ser afetado por esta habilidade uma vez por cena."
+        "texto": "Gronko mastiga suas presas de boca aberta, revelando os horrores de sua alimentação. No início de seu turno, se Gronko estiver engolindo uma criatura, cada personagem em alcance curto deve fazer um teste de Vontade (CD 20). Se falhar, passa mal e fica pasmo por um turno. Cada personagem só pode ser afetado por esta habilidade uma vez por cena.",
+        "html": "<p>Gronko mastiga suas presas de boca aberta, revelando os horrores de sua alimentação. No início de seu turno, se Gronko estiver engolindo uma criatura, cada personagem em alcance curto deve fazer um teste de Vontade (CD 20). Se falhar, passa mal e fica pasmo por um turno. Cada personagem só pode ser afetado por esta habilidade uma vez por cena.</p>"
       },
       {
         "nome": "Engolir",
         "acao": "padrão",
-        "texto": "Se Gronko começar seu turno agarrando uma criatura Média ou menor, poderá realizar um teste de agarrar contra ela. Se vencer, engolirá a criatura. Uma vez dentro do monstro, a criatura continua agarrada e sofre 1d4+6 pontos de dano de esmagamento, mais 2d4 pontos de dano de ácido, no início de cada rodada. Uma criatura engolida pode escapar com um teste de agarrar bem-sucedido ou causando 15 pontos de dano ao estômago de Gronko (Defesa 17). Isso faz com que a criatura seja regurgitada e fique caída na frente de Gronko."
+        "texto": "Se Gronko começar seu turno agarrando uma criatura Média ou menor, poderá realizar um teste de agarrar contra ela. Se vencer, engolirá a criatura. Uma vez dentro do monstro, a criatura continua agarrada e sofre 1d4+6 pontos de dano de esmagamento, mais 2d4 pontos de dano de ácido, no início de cada rodada. Uma criatura engolida pode escapar com um teste de agarrar bem-sucedido ou causando 15 pontos de dano ao estômago de Gronko (Defesa 17). Isso faz com que a criatura seja regurgitada e fique caída na frente de Gronko.",
+        "html": "<p>Se Gronko começar seu turno agarrando uma criatura Média ou menor, poderá realizar um teste de agarrar contra ela. Se vencer, engolirá a criatura. Uma vez dentro do monstro, a criatura continua agarrada e sofre 1d4+6 pontos de dano de esmagamento, mais 2d4 pontos de dano de ácido, no início de cada rodada. Uma criatura engolida pode escapar com um teste de agarrar bem-sucedido ou causando 15 pontos de dano ao estômago de Gronko (Defesa 17). Isso faz com que a criatura seja regurgitada e fique caída na frente de Gronko.</p>"
       },
       {
         "nome": "Regurgitar",
         "acao": "padrão",
-        "texto": "Gronko expele parte de seu conteúdo estomacal em um cone de 9m. Criaturas na área sofrem 4d4 pontos de dano de ácido e ficam enjoadas por uma rodada (Reflexos CD 20 reduz o dano à metade e evita a condição enjoado). Recarga (usar a habilidade Engolir)."
+        "texto": "Gronko expele parte de seu conteúdo estomacal em um cone de 9m. Criaturas na área sofrem 4d4 pontos de dano de ácido e ficam enjoadas por uma rodada (Reflexos CD 20 reduz o dano à metade e evita a condição enjoado). Recarga (usar a habilidade Engolir).",
+        "html": "<p>Gronko expele parte de seu conteúdo estomacal em um cone de 9m. Criaturas na área sofrem 4d4 pontos de dano de ácido e ficam enjoadas por uma rodada (Reflexos CD 20 reduz o dano à metade e evita a condição enjoado). <em>Recarga (usar a habilidade Engolir)</em>.</p>"
       }
     ],
     "atributos": {
@@ -453,7 +480,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 94,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Gaspar",
@@ -478,17 +506,19 @@
       {
         "nome": "Anatomia Insana",
         "acao": null,
-        "texto": "Gaspar tem 25% de chance de ignorar o dano adicional de um acerto crítico ou ataque furtivo"
+        "texto": "Gaspar tem 25% de chance de ignorar o dano adicional de um acerto crítico ou ataque furtivo."
       },
       {
         "nome": "Golpe Avassalador",
         "acao": "Livre",
-        "texto": "Quando acerta um ataque de tacape, Gaspar arremessa a vítima 1d4 x 1,5m em uma direção à escolha dele. A vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada (Fortitude CD 18 evita o arremesso)."
+        "texto": "Quando acerta um ataque de tacape, Gaspar arremessa a vítima 1d4 x 1,5m em uma direção à escolha dele. A vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada (Fortitude CD 18 evita o arremesso).",
+        "html": "<p>Quando acerta um ataque de tacape, Gaspar arremessa a vítima 1d4 x 1,5m em uma direção à escolha dele. A vítima fica caída e, se atingir algum obstáculo, sofre 1d6 pontos de dano de impacto para cada 1,5m que foi arremessada (Fortitude CD 18 evita o arremesso).</p>"
       },
       {
         "nome": "Garotinho Assustado",
         "acao": null,
-        "texto": "Gaspar sofre −5 em testes de resistência contra efeitos de medo."
+        "texto": "Gaspar sofre −5 em testes de resistência contra efeitos de medo.",
+        "html": "<p>Gaspar sofre −5 em testes de resistência contra efeitos de medo.</p>"
       }
     ],
     "atributos": {
@@ -505,7 +535,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 94,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Zardu",
@@ -530,22 +561,33 @@
       {
         "nome": "Bombas Ilusórias",
         "acao": "Padrão",
-        "texto": "Zardu arremessa uma bomba em uma criatura em alcance curto, causando 4d6 pontos de dano de impacto (Reflexos CD 20 reduz à metade)."
+        "texto": "Zardu arremessa uma bomba em uma criatura em alcance curto, causando 4d6 pontos de dano de impacto (Reflexos CD 20 reduz à metade).",
+        "html": "<p>Zardu arremessa uma bomba em uma criatura em alcance curto, causando 4d6 pontos de dano de impacto (Reflexos CD 20 reduz à metade).</p>"
       },
       {
         "nome": "Engenhosidade",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, Zardu pode somar sua Inteligência em um teste de perícia (exceto em testes de ataque)."
+        "texto": "Uma vez por rodada, Zardu pode somar sua Inteligência em um teste de perícia (exceto em testes de ataque).",
+        "html": "<p>Uma vez por rodada, Zardu pode somar sua Inteligência em um teste de perícia (exceto em testes de ataque).</p>"
       },
       {
         "nome": "Meu Palco",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, Zardu pode alterar a configuração do terreno do circo de forma ilusória, criando um dos seguintes efeitos: • Buraco. O palco se abre sob os pés de uma criatura em alcance médio. A criatura sofre 1d6 pontos de dano de impacto e fica caída (Vontade CD 20 evita o dano e a condição). • Fogos de Artificio. Uma explosão de luz e cores enche o palco, ofuscando todas as criaturas por 1 rodada. • Fumaça. Zardu fica envolto em brumas, recebendo camuflagem total (ataques contra ele têm 50% de chance de falha) até o início de seu próximo turno. • Palhaço Sinistro. Uma imagem ilusória (ou não?) de Ralphus surge adjacente a uma criatura em alcance médio e a golpeia com um porrete. A criatura sofre 2d6 pontos de dano de impacto (Vontade CD 20 evita o dano). • Mil Faces. Zardu desaparece e quatro cópias dele surgem em vários pontos do palco. Quaisquer efeitos gerados por Zardu parecem se originar de todas as cópias ao mesmo tempo. Sempre que uma cópia sofrer dano, ela desaparece. A última cópia será o Zardu verdadeiro. Zardu só pode usar este poder uma vez por cena."
+        "texto": "Uma vez por rodada, Zardu pode alterar a configuração do terreno do circo de forma ilusória, criando um dos seguintes efeitos: • Buraco. O palco se abre sob os pés de uma criatura em alcance médio. A criatura sofre 1d6 pontos de dano de impacto e fica caída (Vontade CD 20 evita o dano e a condição). • Fogos de Artificio. Uma explosão de luz e cores enche o palco, ofuscando todas as criaturas por 1 rodada. • Fumaça. Zardu fica envolto em brumas, recebendo camuflagem total (ataques contra ele têm 50% de chance de falha) até o início de seu próximo turno. • Palhaço Sinistro. Uma imagem ilusória (ou não?) de Ralphus surge adjacente a uma criatura em alcance médio e a golpeia com um porrete. A criatura sofre 2d6 pontos de dano de impacto (Vontade CD 20 evita o dano). • Mil Faces. Zardu desaparece e quatro cópias dele surgem em vários pontos do palco. Quaisquer efeitos gerados por Zardu parecem se originar de todas as cópias ao mesmo tempo. Sempre que uma cópia sofrer dano, ela desaparece. A última cópia será o Zardu verdadeiro. Zardu só pode usar este poder uma vez por cena.",
+        "html": "<p>Uma vez por rodada, Zardu pode alterar a configuração do terreno do circo de forma ilusória, criando um dos seguintes efeitos:</p><ul><li><em>Buraco</em>. O palco se abre sob os pés de uma criatura em alcance médio. A criatura sofre 1d6 pontos de dano de impacto e fica caída (Vontade CD 20 evita o dano e a condição).</li><li><em>Fogos de Artificio</em>. Uma explosão de luz e cores enche o palco, ofuscando todas as criaturas por 1 rodada.</li><li><em>Fumaça</em>. Zardu fica envolto em brumas, recebendo camuflagem total (ataques contra ele têm 50% de chance de falha) até o início de seu próximo turno.</li><li><em>Palhaço Sinistro</em>. Uma imagem ilusória (ou não?) de Ralphus surge adjacente a uma criatura em alcance médio e a golpeia com um porrete. A criatura sofre 2d6 pontos de dano de impacto (Vontade CD 20 evita o dano).</li><li><em>Mil Faces</em>. Zardu desaparece e quatro cópias dele surgem em vários pontos do palco. Quaisquer efeitos gerados por Zardu parecem se originar de todas as cópias ao mesmo tempo. Sempre que uma cópia sofrer dano, ela desaparece. A última cópia será o Zardu verdadeiro. Zardu só pode usar este poder uma vez por cena.</li></ul>",
+        "itens": [
+          "Buraco. O palco se abre sob os pés de uma criatura em alcance médio. A criatura sofre 1d6 pontos de dano de impacto e fica caída (Vontade CD 20 evita o dano e a condição).",
+          "Fogos de Artificio. Uma explosão de luz e cores enche o palco, ofuscando todas as criaturas por 1 rodada.",
+          "Fumaça. Zardu fica envolto em brumas, recebendo camuflagem total (ataques contra ele têm 50% de chance de falha) até o início de seu próximo turno.",
+          "Palhaço Sinistro. Uma imagem ilusória (ou não?) de Ralphus surge adjacente a uma criatura em alcance médio e a golpeia com um porrete. A criatura sofre 2d6 pontos de dano de impacto (Vontade CD 20 evita o dano).",
+          "Mil Faces. Zardu desaparece e quatro cópias dele surgem em vários pontos do palco. Quaisquer efeitos gerados por Zardu parecem se originar de todas as cópias ao mesmo tempo. Sempre que uma cópia sofrer dano, ela desaparece. A última cópia será o Zardu verdadeiro. Zardu só pode usar este poder uma vez por cena."
+        ]
       },
       {
         "nome": "Ossos Frágeis",
         "acao": null,
-        "texto": "Zardu sofre 1 ponto de dano adicional por dado de dano de impacto."
+        "texto": "Zardu sofre 1 ponto de dano adicional por dado de dano de impacto.",
+        "html": "<p>Zardu sofre 1 ponto de dano adicional por dado de dano de impacto.</p>"
       }
     ],
     "atributos": {
@@ -562,7 +604,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 96,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Guarda de Dornbach",
@@ -598,7 +641,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 106,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Aldeão de Dornbach",
@@ -634,7 +678,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 106,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Zagar, Cobaia “Purificada”",
@@ -659,7 +704,8 @@
       {
         "nome": "Desajeitado",
         "acao": null,
-        "texto": "A Destreza de Zagar está temporariamente reduzida em 3, enquanto ele se acostuma a sua nova forma."
+        "texto": "A Destreza de Zagar está temporariamente reduzida em 3, enquanto ele se acostuma a sua nova forma.",
+        "html": "<p>A Destreza de Zagar está temporariamente reduzida em 3, enquanto ele se acostuma a sua nova forma.</p>"
       }
     ],
     "atributos": {
@@ -676,10 +722,11 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 107,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
-    "nome": "Soldados de Lorelei",
+    "nome": "Soldado de Lorelei",
     "nd": "2",
     "tipo": "Humanoide (humano) Médio",
     "pagina": 103,
@@ -701,12 +748,14 @@
       {
         "nome": "Lutar em Formação",
         "acao": null,
-        "texto": "Se o soldado de Lorelei estiver adjacente a um aliado que também possua este poder, recebe +1 em testes de ataque e na Defesa."
+        "texto": "Se o soldado de Lorelei estiver adjacente a um aliado que também possua este poder, recebe +1 em testes de ataque e na Defesa.",
+        "html": "<p>Se o soldado de Lorelei estiver adjacente a um aliado que também possua este poder, recebe +1 em testes de ataque e na Defesa.</p>"
       },
       {
         "nome": "Ódio Puro",
         "acao": null,
-        "texto": "Enquanto estiver seguindo ordens de um purista de ND 3 ou maior, o soldado de Lorelei recebe +5 em Vontade e +2 em rolagens de dano contra humanoides não humanos."
+        "texto": "Enquanto estiver seguindo ordens de um purista de ND 3 ou maior, o soldado de Lorelei recebe +5 em Vontade e +2 em rolagens de dano contra humanoides não humanos.",
+        "html": "<p>Enquanto estiver seguindo ordens de um purista de ND 3 ou maior, o soldado de Lorelei recebe +5 em Vontade e +2 em rolagens de dano contra humanoides não humanos.</p>"
       }
     ],
     "atributos": {
@@ -723,7 +772,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 107,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Capelã de Guerra Lorelei Wulff",
@@ -737,7 +787,7 @@
     "fort": 10,
     "ref": 7,
     "von": 15,
-    "defesas": "+imunidade a medo, resistência a magia divina +5, resistência a Tormenta +10",
+    "defesas": "imunidade a medo, resistência a magia divina +5, resistência a Tormenta +10",
     "pv": 110,
     "pvTexto": "110",
     "pm": 24,
@@ -748,7 +798,13 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Lorelei lança magias como um clérigo de 5º nível (CD 18). • Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Soco de Arsenal (Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão)."
+        "texto": "Lorelei lança magias como um clérigo de 5º nível (CD 18). • Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Soco de Arsenal (Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão).",
+        "html": "<p>Lorelei lança magias como um clérigo de 5º nível (CD 18).</p><ul><li><em>Bênção (Padrão, 3 PM)</em> Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.</li><li><em>Curar Ferimentos (Padrão, 5 PM)</em> Uma criatura adjacente cura 6d8+6 PV.</li><li><em>Soco de Arsenal (Padrão, 5 PM)</em> Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão).</li></ul>",
+        "itens": [
+          "Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.",
+          "Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV.",
+          "Soco de Arsenal (Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão)."
+        ]
       }
     ],
     "atributos": {
@@ -765,7 +821,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 107,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Bandoleiro",
@@ -790,7 +847,8 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, o bandoleiro causa +1d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+        "texto": "Uma vez por rodada, o bandoleiro causa +1d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, o bandoleiro causa +1d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.</p>"
       }
     ],
     "atributos": {
@@ -807,7 +865,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 126,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Irmão da Companhia",
@@ -832,12 +891,14 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, o irmão da Companhia causa +2d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+        "texto": "Uma vez por rodada, o irmão da Companhia causa +2d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, o irmão da Companhia causa +2d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.</p>"
       },
       {
         "nome": "Bomba",
         "acao": "Completa",
-        "texto": "O irmão da Companhia arremessa uma bomba que explode em uma área de 3m de raio em alcance curto. Criaturas na área sofrem 6d6 pontos de dano de impacto (Reflexos CD 16 reduz à metade). (Apenas um em cada quatro irmãos da Companhia carrega uma bomba.)"
+        "texto": "O irmão da Companhia arremessa uma bomba que explode em uma área de 3m de raio em alcance curto. Criaturas na área sofrem 6d6 pontos de dano de impacto (Reflexos CD 16 reduz à metade). (Apenas um em cada quatro irmãos da Companhia carrega uma bomba.)",
+        "html": "<p>O irmão da Companhia arremessa uma bomba que explode em uma área de 3m de raio em alcance curto. Criaturas na área sofrem 6d6 pontos de dano de impacto (Reflexos CD 16 reduz à metade). <em>(Apenas um em cada quatro irmãos da Companhia carrega uma bomba.)</em></p>"
       }
     ],
     "atributos": {
@@ -854,7 +915,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 161,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Bando Desesperado",
@@ -879,22 +941,26 @@
       {
         "nome": "Ataque em Bando",
         "acao": null,
-        "texto": "Se um ataque do bando desesperado exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano."
+        "texto": "Se um ataque do bando desesperado exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano.",
+        "html": "<p>Se um ataque do bando desesperado exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano.</p>"
       },
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, o bando desesperado causa +4d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que esteja flanqueando."
+        "texto": "Uma vez por rodada, o bando desesperado causa +4d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, o bando desesperado causa +4d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que esteja flanqueando.</p>"
       },
       {
         "nome": "Bomba",
         "acao": "Completa",
-        "texto": "Uma vez por cena, o bando desesperado arremessa bombas que explodem em uma área de 4,5m de raio em alcance curto. Criaturas na área sofrem 12d6 pontos de dano de impacto (Reflexos CD 18 reduz à metade)."
+        "texto": "Uma vez por cena, o bando desesperado arremessa bombas que explodem em uma área de 4,5m de raio em alcance curto. Criaturas na área sofrem 12d6 pontos de dano de impacto (Reflexos CD 18 reduz à metade).",
+        "html": "<p>Uma vez por cena, o bando desesperado arremessa bombas que explodem em uma área de 4,5m de raio em alcance curto. Criaturas na área sofrem 12d6 pontos de dano de impacto (Reflexos CD 18 reduz à metade).</p>"
       },
       {
         "nome": "Forma Coletiva",
         "acao": null,
-        "texto": "O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como Bola de Fogo. Um personagem com o poder Trespassar que acerte o bando pode usá-lo para fazer um ataque adicional contra ele (mas apenas uma vez por turno)."
+        "texto": "O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como Bola de Fogo. Um personagem com o poder Trespassar que acerte o bando pode usá-lo para fazer um ataque adicional contra ele (mas apenas uma vez por turno).",
+        "html": "<p>O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia <em>Raio do Enfraquecimento</em>, mas sofre 50% a mais de dano de efeitos de área, como <em>Bola de Fogo</em>. Um personagem com o poder Trespassar que acerte o bando pode usá-lo para fazer um ataque adicional contra ele (mas apenas uma vez por turno).</p>"
       }
     ],
     "atributos": {
@@ -911,7 +977,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 170,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Ameba Gigante Jovem",
@@ -936,22 +1003,26 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Quando a ameba gigante acerta um ataque de pesudópodo, pode usar a manobra agarrar (teste +14)."
+        "texto": "Quando a ameba gigante acerta um ataque de pesudópodo, pode usar a manobra agarrar (teste +14).",
+        "html": "<p>Quando a ameba gigante acerta um ataque de pesudópodo, pode usar a manobra agarrar (teste +14).</p>"
       },
       {
         "nome": "Engolir",
         "acao": "Padrão",
-        "texto": "Se a ameba começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 2d6+8 pontos de dano de ácido, no início de cada turno da ameba. Uma criatura engolida pode escapar causando 10 pontos de dano à membrana da ameba (Defesa 10). Isso faz com que a criatura seja expelida e fique caída na frente da ameba."
+        "texto": "Se a ameba começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 2d6+8 pontos de dano de ácido, no início de cada turno da ameba. Uma criatura engolida pode escapar causando 10 pontos de dano à membrana da ameba (Defesa 10). Isso faz com que a criatura seja expelida e fique caída na frente da ameba.",
+        "html": "<p>Se a ameba começar seu turno agarrando uma criatura Média ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 2d6+8 pontos de dano de ácido, no início de cada turno da ameba. Uma criatura engolida pode escapar causando 10 pontos de dano à membrana da ameba (Defesa 10). Isso faz com que a criatura seja expelida e fique caída na frente da ameba.</p>"
       },
       {
         "nome": "Núcleo",
         "acao": null,
-        "texto": "Uma criatura engolida pode tentar atacar o núcleo da ameba (Defesa 12) em vez de escapar. Ataques contra o núcleo ignoram a redução de dano da ameba gigante e causam o dobro de dano."
+        "texto": "Uma criatura engolida pode tentar atacar o núcleo da ameba (Defesa 12) em vez de escapar. Ataques contra o núcleo ignoram a redução de dano da ameba gigante e causam o dobro de dano.",
+        "html": "<p>Uma criatura engolida pode tentar atacar o núcleo da ameba (Defesa 12) em vez de escapar. Ataques contra o núcleo ignoram a redução de dano da ameba gigante e causam o dobro de dano.</p>"
       },
       {
         "nome": "Paralisia",
         "acao": null,
-        "texto": "Uma criatura engolida pela ameba fica paralisada por 1 minuto (Fortitude CD 18 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia."
+        "texto": "Uma criatura engolida pela ameba fica paralisada por 1 minuto (Fortitude CD 18 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia.",
+        "html": "<p>Uma criatura engolida pela ameba fica paralisada por 1 minuto (Fortitude CD 18 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia.</p>"
       }
     ],
     "atributos": {
@@ -968,7 +1039,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 206,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Ameba Gigante Adulta",
@@ -993,22 +1065,26 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Quando a ameba gigante acerta um ataque de pesudópodo, pode usar a manobra agarrar (teste +20)."
+        "texto": "Quando a ameba gigante acerta um ataque de pesudópodo, pode usar a manobra agarrar (teste +20).",
+        "html": "<p>Quando a ameba gigante acerta um ataque de pesudópodo, pode usar a manobra agarrar (teste +20).</p>"
       },
       {
         "nome": "Engolir",
         "acao": "Padrão",
-        "texto": "Se a ameba começar seu turno agarrando uma criatura Grande ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 2d6+9 pontos de dano de ácido, no início de cada turno da ameba. Uma criatura engolida pode escapar causando 10 pontos de dano à membrana da ameba (Defesa 10). Isso faz com que a criatura seja expelida e fique caída na frente da ameba."
+        "texto": "Se a ameba começar seu turno agarrando uma criatura Grande ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 2d6+9 pontos de dano de ácido, no início de cada turno da ameba. Uma criatura engolida pode escapar causando 10 pontos de dano à membrana da ameba (Defesa 10). Isso faz com que a criatura seja expelida e fique caída na frente da ameba.",
+        "html": "<p>Se a ameba começar seu turno agarrando uma criatura Grande ou menor, poderá fazer um teste de agarrar contra ela. Se vencer, engole a criatura. Uma criatura engolida continua agarrada e sofre 2d6+9 pontos de dano de ácido, no início de cada turno da ameba. Uma criatura engolida pode escapar causando 10 pontos de dano à membrana da ameba (Defesa 10). Isso faz com que a criatura seja expelida e fique caída na frente da ameba.</p>"
       },
       {
         "nome": "Núcleo",
         "acao": null,
-        "texto": "Uma criatura engolida pode tentar atacar o núcleo da ameba (Defesa 12) em vez de escapar. Ataques contra o núcleo ignoram a redução de dano da ameba gigante e causam o dobro de dano."
+        "texto": "Uma criatura engolida pode tentar atacar o núcleo da ameba (Defesa 12) em vez de escapar. Ataques contra o núcleo ignoram a redução de dano da ameba gigante e causam o dobro de dano.",
+        "html": "<p>Uma criatura engolida pode tentar atacar o núcleo da ameba (Defesa 12) em vez de escapar. Ataques contra o núcleo ignoram a redução de dano da ameba gigante e causam o dobro de dano.</p>"
       },
       {
         "nome": "Paralisia",
         "acao": null,
-        "texto": "Uma criatura engolida pela ameba fica paralisada por 1 minuto (Fortitude CD 21 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia."
+        "texto": "Uma criatura engolida pela ameba fica paralisada por 1 minuto (Fortitude CD 21 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia.",
+        "html": "<p>Uma criatura engolida pela ameba fica paralisada por 1 minuto (Fortitude CD 21 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia.</p>"
       }
     ],
     "atributos": {
@@ -1025,7 +1101,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 206,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Cardume Carnívoro",
@@ -1050,17 +1127,20 @@
       {
         "nome": "Enxame",
         "acao": null,
-        "texto": "Um enxame é uma aglomeração de criaturas que agem em conjunto. Em termos de regras, pode entrar no espaço ocupado por um personagem. No fim de seu turno, o enxame causa 2d6 pontos de dano de corte a qualquer personagem em seu espaço, automaticamente. Um enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofre apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área."
+        "texto": "Um enxame é uma aglomeração de criaturas que agem em conjunto. Em termos de regras, pode entrar no espaço ocupado por um personagem. No fim de seu turno, o enxame causa 2d6 pontos de dano de corte a qualquer personagem em seu espaço, automaticamente. Um enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofre apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área.",
+        "html": "<p>Um enxame é uma aglomeração de criaturas que agem em conjunto. Em termos de regras, pode entrar no espaço ocupado por um personagem. No fim de seu turno, o enxame causa 2d6 pontos de dano de corte a qualquer personagem em seu espaço, automaticamente. Um enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, e sofre apenas metade do dano de ataques com armas. Porém, sofre 50% a mais de dano por efeitos de área.</p>"
       },
       {
         "nome": "Morte por Mil Dentes",
         "acao": null,
-        "texto": "Sempre que rola um resultado 6 em um dado de dano, o cardume causa +1d6 pontos de dano."
+        "texto": "Sempre que rola um resultado 6 em um dado de dano, o cardume causa +1d6 pontos de dano.",
+        "html": "<p>Sempre que rola um resultado 6 em um dado de dano, o cardume causa +1d6 pontos de dano.</p>"
       },
       {
         "nome": "Sangrar",
         "acao": null,
-        "texto": "Uma criatura que sofra 10 ou mais pontos de dano do cardume na mesma rodada fica sangrando."
+        "texto": "Uma criatura que sofra 10 ou mais pontos de dano do cardume na mesma rodada fica sangrando.",
+        "html": "<p>Uma criatura que sofra 10 ou mais pontos de dano do cardume na mesma rodada fica sangrando.</p>"
       }
     ],
     "atributos": {
@@ -1077,7 +1157,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 206,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Mecanículo",
@@ -1102,7 +1183,8 @@
       {
         "nome": "Descarregar",
         "acao": "Reação",
-        "texto": "Quando é reduzido a 0 ou menos pontos de vida, o mecanículo faz um ataque de picareta contra uma criatura adjacente (geralmente, aquela que causou dano a ele por último)."
+        "texto": "Quando é reduzido a 0 ou menos pontos de vida, o mecanículo faz um ataque de picareta contra uma criatura adjacente (geralmente, aquela que causou dano a ele por último).",
+        "html": "<p>Quando é reduzido a 0 ou menos pontos de vida, o mecanículo faz um ataque de picareta contra uma criatura adjacente (geralmente, aquela que causou dano a ele por último).</p>"
       }
     ],
     "atributos": {
@@ -1119,7 +1201,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 207,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Monstro da Ferrugem",
@@ -1144,7 +1227,8 @@
       {
         "nome": "Ferrugem",
         "acao": null,
-        "texto": "A antena do monstro da ferrugem corrói qualquer objeto de metal atingido, quebrando-o em pedaços imediatamente. Uma arma de metal que cause dano a um monstro da ferrugem também é corroída imediatamente. Itens mágicos empunhados têm direito a um teste de Fortitude (CD 17) para resistir à ferrugem."
+        "texto": "A antena do monstro da ferrugem corrói qualquer objeto de metal atingido, quebrando-o em pedaços imediatamente. Uma arma de metal que cause dano a um monstro da ferrugem também é corroída imediatamente. Itens mágicos empunhados têm direito a um teste de Fortitude (CD 17) para resistir à ferrugem.",
+        "html": "<p>A antena do monstro da ferrugem corrói qualquer objeto de metal atingido, quebrando-o em pedaços imediatamente. Uma arma de metal que cause dano a um monstro da ferrugem também é corroída imediatamente. Itens mágicos empunhados têm direito a um teste de Fortitude (CD 17) para resistir à ferrugem.</p>"
       }
     ],
     "atributos": {
@@ -1161,7 +1245,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 207,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Tirano das Águas",
@@ -1186,7 +1271,8 @@
       {
         "nome": "Frenesi Sangrento",
         "acao": null,
-        "texto": "Sempre que causa dano com sua mordida, o tirano das águas recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena."
+        "texto": "Sempre que causa dano com sua mordida, o tirano das águas recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena.",
+        "html": "<p>Sempre que causa dano com sua mordida, o tirano das águas recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena.</p>"
       }
     ],
     "atributos": {
@@ -1203,7 +1289,8 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 207,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Tirano das Águas Barão",
@@ -1226,19 +1313,22 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Monstro da Ferrugem vs. Golem",
-        "acao": null,
-        "texto": "Quando o monstro da ferrugem usa sua antena contra um construto de metal, como um golem, obriga-o a fazer um teste de Fortitude (CD 17). Em caso de falha, o construto fica fatigado, então exausto, então paralisado. Estas condições só podem ser removidas com reparos específicos (como aqueles feitos pelas estátuas no Templo ou testes de Ofício [artesão])."
-      },
-      {
         "nome": "Frenesi Sangrento",
         "acao": null,
-        "texto": "Sempre que causa dano com sua mordida, o tirano das águas recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena."
+        "texto": "Sempre que causa dano com sua mordida, o tirano das águas recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena.",
+        "html": "<p>Sempre que causa dano com sua mordida, o tirano das águas recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena.</p>"
       },
       {
         "nome": "Mutação Rubra",
         "acao": null,
-        "texto": "O tirano das águas barão recebe o benefício de uma mutação, escolhida entre as seguintes. Duas Cabeças Um ataque adicional de mordida e não pode • ser flanqueado. • Escamas Reforçadas Sua Defesa se torna 28. • Quatro Braços Dois ataques adicionais de garra. • Vômito Cáustico (Movimento) O tirano das águas barão regurgita um líquido cáustico em uma criatura adjacente, que sofre 4d4 pontos de dano de ácido, mais 2d4 pontos de dano de ácido na rodada seguinte (Reflexos CD 18 reduz o dano inicial e subsequente à metade). Recarga (acertar um ataque de mordida)."
+        "texto": "O tirano das águas barão recebe o benefício de uma mutação, escolhida entre as seguintes. •Duas Cabeças Um ataque adicional de mordida e não pode ser flanqueado. • Escamas Reforçadas Sua Defesa se torna 28. • Quatro Braços Dois ataques adicionais de garra. • Vômito Cáustico (Movimento) O tirano das águas barão regurgita um líquido cáustico em uma criatura adjacente, que sofre 4d4 pontos de dano de ácido, mais 2d4 pontos de dano de ácido na rodada seguinte (Reflexos CD 18 reduz o dano inicial e subsequente à metade). Recarga (acertar um ataque de mordida).",
+        "html": "<p>O tirano das águas barão recebe o benefício de uma mutação, escolhida entre as seguintes.</p><ul><li><em>Duas Cabeças</em> Um ataque adicional de mordida e não pode ser flanqueado.</li><li><em>Escamas Reforçadas</em> Sua Defesa se torna 28.</li><li><em>Quatro Braços</em> Dois ataques adicionais de garra.</li><li><em>Vômito Cáustico (Movimento)</em> O tirano das águas barão regurgita um líquido cáustico em uma criatura adjacente, que sofre 4d4 pontos de dano de ácido, mais 2d4 pontos de dano de ácido na rodada seguinte (Reflexos CD 18 reduz o dano inicial e subsequente à metade). <em>Recarga (acertar um ataque de mordida)</em>.</li></ul>",
+        "itens": [
+          "Duas Cabeças Um ataque adicional de mordida e não pode ser flanqueado.",
+          "Escamas Reforçadas Sua Defesa se torna 28.",
+          "Quatro Braços Dois ataques adicionais de garra.",
+          "Vômito Cáustico (Movimento) O tirano das águas barão regurgita um líquido cáustico em uma criatura adjacente, que sofre 4d4 pontos de dano de ácido, mais 2d4 pontos de dano de ácido na rodada seguinte (Reflexos CD 18 reduz o dano inicial e subsequente à metade). Recarga (acertar um ataque de mordida)."
+        ]
       }
     ],
     "atributos": {
@@ -1255,6 +1345,7 @@
     "avisos": [],
     "fonte": "T20 - Fim dos Tempos Arco 1",
     "paginaPdf": 207,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]
