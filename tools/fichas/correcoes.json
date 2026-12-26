@@ -6,6 +6,10 @@
   "T20 - Ameaças de Arton|Dracomante Superior": "Dracomante Superior do Fogo"
  },
  "fichas": {
+  "T20 - A Libertação de Valkaria|180|57|360": {"depois": {"aDistancia": ""}},
+  "T20 - A Libertação de Valkaria|167|14|50": {"depois": {"corpoACorpo": "Genkotsu +54 (???d6+???, veja Realidade Alternativa).", "habilidades": {"Realidade Alternativa": {"texto": "Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de ???."}}}},
+  "T20 - A Libertação de Valkaria|143|45|690": {"depois": {"defesas": "evasão, redução de dano 10/trevas, imunidade a doenças, fogo e medo"}},
+  "T20 - A Libertação de Valkaria|142|39|412": {"depois": {"defesas": "imunidade a encantamento e fogo"}},
   "T20 - Só Aventuras|68|19|70": {"depois": {"defesas": "imunidade a paralisia e a magia Teia, redução de fogo 10"}},
   "T20 - Só Aventuras|149|34|360": {"depois": {"defesas": "imunidade a fogo, vulnerabilidade a frio"}},
   "T20 - Só Aventuras|150|50|775": {"depois": {"defesas": "redução de dano 5"}},
@@ -186,7 +190,7 @@
   "Revista T20 #24 - O Jardim e o Tumor|28|13|6#2": {"aceitar":["sem Iniciativa"]},
   "Revista T20 #26 - Forja da Vingança|20|25|168": {"ref":17,"aceitar":["sem Ref"]},
   "Revista T20 #27 - Dia e Noite|19|23|200": {"nomeDoTexto":true,"depois":{"habilidades":{"Sange Frio":{"nome":"Sangue Frio"}}}},
-  "T20 - A Libertação de Valkaria|179|63|3800": {"nome":"Avatar de Valkaria","nd":"S"},
+  "T20 - A Libertação de Valkaria|179|63|3800": {"nome": "Avatar de Valkaria", "nd": "S", "depois": {"sentidos": ""}},
   "T20 - A Libertação de Valkaria|67|17|35": {"habilidades":{"Helendira":{"nome":"Destruidor de Infiéis","cortar":[["Como tudo na masmorra","Graordek causa"]]}}},
   "T20 - A Libertação de Valkaria|68|19|80": {"aceitar":["nome pela posição"]},
   "T20 - Ameaças de Arton|115|63|1300": {"nd":"20"},

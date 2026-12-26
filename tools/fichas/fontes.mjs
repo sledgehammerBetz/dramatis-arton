@@ -4,9 +4,9 @@ import { juntar } from "./parser.mjs";
 const ROTULOS = [
   ["iniciativa", /^Iniciativa$/], ["defesa", /^Defesa$/], ["pv", /^Pontos de [Vv]ida$/], ["deslocamento", /^Deslocamento$/], ["pm", /^Pontos de (?:Mana|Magia)$/i],
   ["corpoACorpo", /^Corpo a Corpo(?: ?(?:\/|ou) ?À Distância)?(?: \[Bando\])?$/i], ["aDistancia", /^(?:Ataque )?[ÀA] Distância(?: \[Bando\])?$/i], ["atributos", /^For\s*[−–—-]?\s*\d*\s*,/], ["pericias", /^Perícias?$/],
-  ["equipamento", /^Equipamentos?$/], ["tesouro", /^Tesouro$/], ["parceiro", /^(?:Parceir[oa]|Aliad[oa]|Familiar)(?:\s*\([^)]*\))?:?$/]
+  ["equipamento", /^Equipamentos?$/], ["tesouro", /^(?:Te)?souro$/], ["parceiro", /^(?:Parceir[oa]|Aliad[oa]|Familiar)(?:\s*\([^)]*\))?:?$/]
 ];
-const rotulo = t => ROTULOS.find(([, re]) => re.test(t.normalize("NFC")))?.[0];
+const rotulo = t => ROTULOS.find(([, re]) => re.test(t.normalize("NFC").replace(/\.$/, "")))?.[0];
 const ACOES = "(?:Padrão|Movimento|Complet[ao]|Reação|Livre)";
 const MAGIA_SOLTA = new RegExp(`^\\s*\\p{Lu}[^.]*\\(${ACOES}\\b[^)]*\\)?`, "u"), SEM_ESPACO = new RegExp(`(\\p{L})\\((?=${ACOES}\\b)`, "gu");
 const escapar = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -94,7 +94,7 @@ export function montarFicha(leitura, emendar) {
     const seq = sequencia(p.linhas, emendar);
     if (/\[Bando\]/i.test(p.nome)) seq.unshift(["[Bando] ", "n"]);
     if (p.campo === "tesouro") { ficha.tesouro ??= plano(seq).replace(/^[.\s]+/, "").replace(/\.?\s*\*\s*(?=Veja|Durante|Antes).*$|\.$/, ""); continue; }
-    if (p.campo) { ficha[p.campo] ??= plano(seq).replace(/\.$/, p.campo.startsWith("corpo") || p.campo.startsWith("aDist") ? "." : ""); continue; }
+    if (p.campo) { ficha[p.campo] ??= plano(seq).replace(/\.\s*Te-$/, ".").replace(/\.$/, p.campo.startsWith("corpo") || p.campo.startsWith("aDist") ? "." : ""); continue; }
     let cab = p.nome.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
     // A ação às vezes ficou fora do negrito do nome: "Foco em Enganação" + "(Reação, 1 PM) Quando…".
     const solta = !cab && seq[0]?.[0].match(new RegExp(`^\\s*\\((${ACOES}[^)]*)\\)\\s*`));
@@ -129,7 +129,8 @@ const numero = pv => parseInt((pv ?? "").replace(".", ""), 10);
 /** Troca, na ficha lida do texto, o que a leitura por fontes traz melhor. Os números continuam os do texto. */
 export function mesclar(ficha, montadas) {
   const c = montadas.filter(m => Math.abs(m.pagina - ficha.paginaPdf) <= 1 && parseInt(m.defesa, 10) === ficha.defesa);
-  const sozinha = c.length === 1 && (ficha.pv == null || !numero(c[0].pv) || numero(c[0].pv) === ficha.pv) ? c[0] : null;
+  const comPv = c.filter(x => ficha.pv && numero(x.pv) === ficha.pv);
+  const sozinha = c.length === 1 && (ficha.pv == null || !numero(c[0].pv) || numero(c[0].pv) === ficha.pv) ? c[0] : comPv.length === 1 ? comPv[0] : null;
   const m = c.find(x => chave(x.nome) === chave(ficha.nome)) ?? sozinha;
   if (!m) return false;
   // Se o nome do texto contém o lido, a leitura por fontes perdeu uma linha do título.

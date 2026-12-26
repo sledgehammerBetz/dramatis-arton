@@ -7,6 +7,9 @@ const POR_NOME = Object.fromEntries(Object.entries(PERICIAS).map(([k, p]) => [se
 export function lerPericias(texto) {
   const saida = { conhecidas: {}, oficios: [], notas: [], sobra: "" };
   let resto = texto.replace(/[−–]/g, "-");
+  // "Todas +23": luta e pontaria ficam de fora, porque vêm dos ataques.
+  const todas = resto.match(/^Todas \+(\d+)/);
+  if (todas) for (const k of Object.values(POR_NOME)) if (k !== "luta" && k !== "pont") saida.conhecidas[k] = Number(todas[1]);
   for (const m of resto.matchAll(/([A-ZÀ-Ú][a-zà-ú]+)((?:\s*\([^)]*\))?)\s*([+-])\s*(\d+)(\s*\([^)]*\))?/g)) {
     const nome = semAcento(m[1]), valor = Number(m[4]) * (m[3] === "-" ? -1 : 1);
     if (POR_NOME[nome] && !m[2]) saida.conhecidas[POR_NOME[nome]] = valor;

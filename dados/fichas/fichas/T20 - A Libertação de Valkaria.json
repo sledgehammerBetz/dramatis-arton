@@ -414,12 +414,6 @@
           "Disfarce Ilusório (Padrão, 3 PM) Chiisaku muda de aparência e odor, ganhando um bônus de +20 em testes de Enganação para disfarce.",
           "Dardo Gélido (Padrão, 3 PM) Uma criatura em alcance curto sofre 4d6 pontos de dano de frio e fica lenta por uma rodada (Fort reduz à metade e evita a condição)."
         ]
-      },
-      {
-        "nome": "souro",
-        "acao": null,
-        "texto": "Padrão.",
-        "html": "<p>Padrão.</p>"
       }
     ],
     "atributos": {
@@ -431,7 +425,7 @@
       "car": -2
     },
     "pericias": "Enganação +5, Intimidação +6, Misticismo +6",
-    "equipamento": "Essência de mana, maça, robe místico. Te-",
+    "equipamento": "Essência de mana, maça, robe místico",
     "tesouro": "Padrão",
     "avisos": [],
     "fonte": "T20 - A Libertação de Valkaria",
@@ -718,12 +712,6 @@
           "Arma Mágica (Padrão, 3 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +1 nos testes de ataque e rolagens de dano e +1d6 pontos de dano de frio.",
           "Escudo da Fé (Reação, 3 PM) Quando sofre um ataque, Rornagar recebe +3 na Defesa até seu próximo turno."
         ]
-      },
-      {
-        "nome": "Perícias",
-        "acao": null,
-        "texto": "Intimidação +4, Misticismo +4, Religião +7.",
-        "html": "<p>Intimidação +4, Misticismo +4, Religião +7.</p>"
       }
     ],
     "atributos": {
@@ -734,7 +722,7 @@
       "sab": 4,
       "car": -1
     },
-    "pericias": "",
+    "pericias": "Intimidação +4, Misticismo +4, Religião +7",
     "equipamento": "Brunea reforçada, machado de batalha aumentado, pergaminho de Arma Espiritual, pergaminho de Crânio Voador de Vladislav x2, símbolo sagrado de Ragnar",
     "tesouro": "Padrão",
     "avisos": [],
@@ -879,12 +867,6 @@
         "acao": null,
         "texto": "O menestrel pode sacar armas de arremesso como uma ação livre e recebe +2 nas rolagens de dano com elas (já contabilizado).",
         "html": "<p>O menestrel pode sacar armas de arremesso como uma ação livre e recebe +2 nas rolagens de dano com elas (já contabilizado).</p>"
-      },
-      {
-        "nome": "souro",
-        "acao": null,
-        "texto": "Metade.",
-        "html": "<p>Metade.</p>"
       }
     ],
     "atributos": {
@@ -896,7 +878,7 @@
       "car": 2
     },
     "pericias": "Atuação +6, Enganação +6, Diplomacia +6, Jogatina +6",
-    "equipamento": "Adaga x2, instrumento musical. Te-",
+    "equipamento": "Adaga x2, instrumento musical",
     "tesouro": "Metade",
     "avisos": [],
     "fonte": "T20 - A Libertação de Valkaria",
@@ -3112,7 +3094,7 @@
     "fort": 11,
     "ref": 27,
     "von": 19,
-    "defesas": "imunidade a encantamento e fogo.",
+    "defesas": "imunidade a encantamento e fogo",
     "pv": 412,
     "pvTexto": "412",
     "pm": 85,
@@ -3237,7 +3219,7 @@
     "fort": 18,
     "ref": 24,
     "von": 22,
-    "defesas": "evasão, redução de dano 10/trevas, imunidade a doenças, fogo e medo.",
+    "defesas": "evasão, redução de dano 10/trevas, imunidade a doenças, fogo e medo",
     "pv": 690,
     "pvTexto": "690",
     "pm": 0,
@@ -3860,32 +3842,46 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": null,
-        "texto": "Tentáculo (teste +56)."
+        "texto": "Tentáculo (teste +56).",
+        "html": "<p>Tentáculo (teste +56).</p>"
       },
       {
         "nome": "Completar Digestão",
         "acao": null,
-        "texto": "Quando uma criatura é engolida por duas rodadas, Vorakking copia uma de suas habilidades (para esse efeito, cada magia da criatura conta como uma habilidade). Ele pode conter até 5 habilidades copiadas ao mesmo tempo, usando-as com suas próprias características (CD 42 quando aplicável), sem pagar custos de mana (limite de PM 16)."
+        "texto": "Quando uma criatura é engolida por duas rodadas, Vorakking copia uma de suas habilidades (para esse efeito, cada magia da criatura conta como uma habilidade). Ele pode conter até 5 habilidades copiadas ao mesmo tempo, usando-as com suas próprias características (CD 42 quando aplicável), sem pagar custos de mana (limite de PM 16).",
+        "html": "<p>Quando uma criatura é engolida por duas rodadas, Vorakking copia uma de suas habilidades (para esse efeito, cada magia da criatura conta como uma habilidade). Ele pode conter até 5 habilidades copiadas ao mesmo tempo, usando-as com suas próprias características (CD 42 quando aplicável), sem pagar custos de mana (limite de PM 16).</p>"
       },
       {
         "nome": "Engolir",
         "acao": null,
-        "texto": "No início de cada um dos turnos de Vorakking, a criatura engolida sofre 4d20+40 pontos de dano de corte mais 8d8+30 pontos de dano de ácido. Ela pode escapar causando 150 pontos de dano (Defesa 30, redução de dano 10) ao interior do Vorakking (Defesa 25, redução de dano 5)."
+        "texto": "No início de cada um dos turnos de Vorakking, a criatura engolida sofre 4d20+40 pontos de dano de corte mais 8d8+30 pontos de dano de ácido. Ela pode escapar causando 150 pontos de dano (Defesa 30, redução de dano 10) ao interior do Vorakking (Defesa 25, redução de dano 5).",
+        "html": "<p>No início de cada um dos turnos de Vorakking, a criatura engolida sofre 4d20+40 pontos de dano de corte mais 8d8+30 pontos de dano de ácido. Ela pode escapar causando 150 pontos de dano (Defesa 30, redução de dano 10) ao interior do Vorakking (Defesa 25, redução de dano 5).</p>"
       },
       {
         "nome": "Metamorfose Digestiva",
         "acao": null,
-        "texto": "Vorakking começa o combate com três habilidades diferentes de monstros, conforme os monstros que ele devorou (veja a p. 153). • Armadura de Espinhos Quando uma criatura causar dano em Vorakking com um ataque corpo a corpo, ela sofre 8d6 pontos de dano de perfuração. • Aura Oxidante No início de cada turno do Vorakking, todas as outras criaturas e objetos soltos em um raio de 9m sofrem 10d6 pontos de dano de essência e ficam fatigadas por 1 rodada. • Brutalidade Incontida Sempre que Vorakking rola o resultado máximo em um dado de dano, ele rola um dado extra de dano do mesmo tipo. • Cauda Avassaladora Vorakking ganha um ataque de cauda (ataque +40, dano 6d8+35). Quando acerta esse ataque ele arremessa a vítima 1d10 x 1,5m em uma direção à sua escolha (Fort CD 42 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 2d6 pontos de dano de impacto para cada 1,5m que foi arremessada. • Crueldade Se acertar seus dois ataques de tentáculo no mesmo turno, Vorakking pode continuar atacando com a mordida, com uma penalidade cumulativa de –5 em cada ataque adicional no mesmo turno, até errar um ataque. • Investida Imparável Vorakking se move até o dobro do deslocamento, passando por qualquer criatura Enorme ou menor. Criaturas em seu caminho sofrem 6d20+47 pontos de dano de corte, são empurradas até o fim do deslocamento de Vorakking e ficam caídas diante dele (Ref CD 42 reduz à metade e evita o empurrão, mas não a queda). Recarga (movimento)."
+        "texto": "Vorakking começa o combate com três habilidades diferentes de monstros, conforme os monstros que ele devorou (veja a p. 153). •Armadura de Espinhos Quando uma criatura causar dano em Vorakking com um ataque corpo a corpo, ela sofre 8d6 pontos de dano de perfuração. • Aura Oxidante No início de cada turno do Vorakking, todas as outras criaturas e objetos soltos em um raio de 9m sofrem 10d6 pontos de dano de essência e ficam fatigadas por 1 rodada. •Brutalidade Incontida Sempre que Vorakking rola o resultado máximo em um dado de dano, ele rola um dado extra de dano do mesmo tipo. •Cauda Avassaladora Vorakking ganha um ataque de cauda (ataque +40, dano 6d8+35). Quando acerta esse ataque ele arremessa a vítima 1d10 x 1,5m em uma direção à sua escolha (Fort CD 42 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 2d6 pontos de dano de impacto para cada 1,5m que foi arremessada. •Crueldade Se acertar seus dois ataques de tentáculo no mesmo turno, Vorakking pode continuar atacando com a mordida, com uma penalidade cumulativa de –5 em cada ataque adicional no mesmo turno, até errar um ataque. •Investida Imparável Vorakking se move até o dobro do deslocamento, passando por qualquer criatura Enorme ou menor. Criaturas em seu caminho sofrem 6d20+47 pontos de dano de corte, são empurradas até o fim do deslocamento de Vorakking e ficam caídas diante dele (Ref CD 42 reduz à metade e evita o empurrão, mas não a queda). Recarga (movimento).",
+        "html": "<p>Vorakking começa o combate com três habilidades diferentes de monstros, conforme os monstros que ele devorou (veja a p. 153).</p><ul><li><em>Armadura de Espinhos</em> Quando uma criatura causar dano em Vorakking com um ataque corpo a corpo, ela sofre 8d6 pontos de dano de perfuração.</li><li><em>Aura Oxidante</em> No início de cada turno do Vorakking, todas as outras criaturas e objetos soltos em um raio de 9m sofrem 10d6 pontos de dano de essência e ficam fatigadas por 1 rodada.</li><li><em>Brutalidade Incontida</em> Sempre que Vorakking rola o resultado máximo em um dado de dano, ele rola um dado extra de dano do mesmo tipo.</li><li><em>Cauda Avassaladora</em> Vorakking ganha um ataque de cauda (ataque +40, dano 6d8+35). Quando acerta esse ataque ele arremessa a vítima 1d10 x 1,5m em uma direção à sua escolha (Fort CD 42 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 2d6 pontos de dano de impacto para cada 1,5m que foi arremessada.</li><li><em>Crueldade</em> Se acertar seus dois ataques de tentáculo no mesmo turno, Vorakking pode continuar atacando com a mordida, com uma penalidade cumulativa de –5 em cada ataque adicional no mesmo turno, até errar um ataque.</li><li><em>Investida Imparável</em> Vorakking se move até o dobro do deslocamento, passando por qualquer criatura Enorme ou menor. Criaturas em seu caminho sofrem 6d20+47 pontos de dano de corte, são empurradas até o fim do deslocamento de Vorakking e ficam caídas diante dele (Ref CD 42 reduz à metade e evita o empurrão, mas não a queda). <em>Recarga (movimento)</em>.</li></ul>",
+        "itens": [
+          "Armadura de Espinhos Quando uma criatura causar dano em Vorakking com um ataque corpo a corpo, ela sofre 8d6 pontos de dano de perfuração.",
+          "Aura Oxidante No início de cada turno do Vorakking, todas as outras criaturas e objetos soltos em um raio de 9m sofrem 10d6 pontos de dano de essência e ficam fatigadas por 1 rodada.",
+          "Brutalidade Incontida Sempre que Vorakking rola o resultado máximo em um dado de dano, ele rola um dado extra de dano do mesmo tipo.",
+          "Cauda Avassaladora Vorakking ganha um ataque de cauda (ataque +40, dano 6d8+35). Quando acerta esse ataque ele arremessa a vítima 1d10 x 1,5m em uma direção à sua escolha (Fort CD 42 evita). A vítima fica caída e, se atingir algum obstáculo, sofre 2d6 pontos de dano de impacto para cada 1,5m que foi arremessada.",
+          "Crueldade Se acertar seus dois ataques de tentáculo no mesmo turno, Vorakking pode continuar atacando com a mordida, com uma penalidade cumulativa de –5 em cada ataque adicional no mesmo turno, até errar um ataque.",
+          "Investida Imparável Vorakking se move até o dobro do deslocamento, passando por qualquer criatura Enorme ou menor. Criaturas em seu caminho sofrem 6d20+47 pontos de dano de corte, são empurradas até o fim do deslocamento de Vorakking e ficam caídas diante dele (Ref CD 42 reduz à metade e evita o empurrão, mas não a queda). Recarga (movimento)."
+        ]
       },
       {
         "nome": "Olho Desintegrador",
         "acao": "Padrão",
-        "texto": "Vorakking causa 16d12 pontos de dano de essência em uma criatura ou objeto em até 30m. Se o alvo for reduzido a 0 PV ou menos dessa forma, se torna pó (Fort CD 42 reduz o dano para 5d12). Recarga (Padrão)."
+        "texto": "Vorakking causa 16d12 pontos de dano de essência em uma criatura ou objeto em até 30m. Se o alvo for reduzido a 0 PV ou menos dessa forma, se torna pó (Fort CD 42 reduz o dano para 5d12). Recarga (Padrão).",
+        "html": "<p>Vorakking causa 16d12 pontos de dano de essência em uma criatura ou objeto em até 30m. Se o alvo for reduzido a 0 PV ou menos dessa forma, se torna pó (Fort CD 42 reduz o dano para 5d12). <em>Recarga (Padrão)</em>.</p>"
       },
       {
         "nome": "Saco Sem Fundo",
         "acao": "Completa",
-        "texto": "Vorakking inspira profundamente, sugando o ar em um cone de 30m. Todas as criaturas nessa área são arrastadas em sua direção (Fort CD 42 evita). Uma criatura arrastada deve fazer um teste de agarrar contra Vorakking; se falhar é engolida por ele. Recarga (usar Completar Digestão)."
+        "texto": "Vorakking inspira profundamente, sugando o ar em um cone de 30m. Todas as criaturas nessa área são arrastadas em sua direção (Fort CD 42 evita). Uma criatura arrastada deve fazer um teste de agarrar contra Vorakking; se falhar é engolida por ele. Recarga (usar Completar Digestão).",
+        "html": "<p>Vorakking inspira profundamente, sugando o ar em um cone de 30m. Todas as criaturas nessa área são arrastadas em sua direção (Fort CD 42 evita). Uma criatura arrastada deve fazer um teste de agarrar contra Vorakking; se falhar é engolida por ele. <em>Recarga (usar Completar Digestão)</em>.</p>"
       }
     ],
     "atributos": {
@@ -3902,7 +3898,8 @@
     "avisos": [],
     "fonte": "T20 - A Libertação de Valkaria",
     "paginaPdf": 161,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Hit, a Guardiã de Nimb",
@@ -3921,7 +3918,7 @@
     "pvTexto": "50",
     "pm": 32,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Genkotsu +54 (d6+).",
+    "corpoACorpo": "Genkotsu +54 (???d6+???, veja Realidade Alternativa).",
     "aDistancia": "",
     "habilidades": [
       {
@@ -3933,8 +3930,7 @@
       {
         "nome": "Realidade Alternativa",
         "acao": null,
-        "texto": "Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de.",
-        "html": "<p>Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de.</p>"
+        "texto": "Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de ???."
       },
       {
         "nome": "Sacrifício Inconstante",
@@ -4236,7 +4232,7 @@
     "pagina": 175,
     "iniciativa": 31,
     "percepcao": 22,
-    "sentidos": "ND s Desafio de Valkaria",
+    "sentidos": "",
     "defesa": 63,
     "fort": 30,
     "ref": 22,
@@ -4355,13 +4351,41 @@
     "pm": 0,
     "deslocamento": "9m (6q), sem redução por terreno difícil",
     "corpoACorpo": "Veja Guardião Replicado.",
-    "aDistancia": "Rede +54 (enredar, veja Tormenta20, p. 150).",
+    "aDistancia": "",
     "habilidades": [
       {
         "nome": "Guardião Replicado",
         "acao": null,
         "texto": "Cada réplica de guardião é encontrada como uma cópia de um dos guardiões anteriores. Ele possui a forma e aparência desse guardião e as características modificadas indicadas em sua forma. Para determinar qual guardião está sendo replicado, role 1d20 e consulte Características de Réplicas a seguir.",
         "html": "<p>Cada réplica de guardião é encontrada como uma cópia de um dos guardiões anteriores. Ele possui a forma e aparência desse guardião e as características modificadas indicadas em sua forma. Para determinar qual guardião está sendo replicado, role 1d20 e consulte Características de Réplicas a seguir.</p>"
+      },
+      {
+        "nome": "Características de Réplicas",
+        "acao": null,
+        "texto": "Role 1d20 para saber qual guardião a réplica copia. As mudanças abaixo valem por cima desta ficha. • 1) Réplica de Fallandi (Allihanna). Corpo a Corpo: Cimitarra x3 +54 (2d8+32, 18, mais 2d8). Coluna de Chamas (Padrão): Um cilindro de fogo com 6m de raio e 30m de altura em alcance longo causa 10d6 pontos de dano de fogo e 10d6 pontos de dano de luz em criaturas e objetos livres na área (Ref CD 47 reduz à metade). Recarga (fazer um acerto crítico). Feras Vegetais: A réplica de Fallandi é acompanhada por duas feras vegetais. Cada uma tem deslocamento 9m e podem gastar uma ação padrão para causar 4d20 pontos de dano de corte em uma criatura adjacente. As feras têm For 4, Des 4, Defesa 55, 1 PV e imunidade a todo tipo de dano (exceto fogo), falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas. Equipamento: Armadura de couro, cimitarra de madeira de Tollon. • 2) Réplica de Rornagar (Ragnar). Recebe imunidade a medo e trevas e resistência a elfos +2. Corpo a Corpo: Machado de batalha aumentado x3 +54 (2d12+30, x3). Expurgo dos Elfos: Contra elfos, a réplica causa um dado extra de dano e a margem de ameaça de seus ataques aumenta em +1. Fúria Divina (Livre): Uma vez por cena, a réplica entra em fúria divina. Ele recebe +4 em testes de ataque e rolagens de dano. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (como usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil. Saborear o Medo: Se estiver até 9m de outra criatura abalada ou apavorada, a réplica recebe um bônus em testes de ataque igual à penalidade causada pela condição. Equipamento: Brunea reforçada, machado de batalha aumentado, símbolo sagrado de Ragnar. • 3) Réplica de Sharin (Glórienn). Recebe imunidade a atordoamento e medo e resistência a magia +2. Corpo a Corpo: Cajado arcano x2 +54 (10d6+20 essência, 19). Explosão Flamejante (Reação): Quando faz um acerto crítico com seu cajado, a réplica de Sharin causa 18d6 pontos de dano de fogo em todas as demais criaturas em um raio de 9m (Ref CD 47 reduz à metade). Imagem Espelhada: A réplica de Sharin começa o combate cercada por dez cópias ilusórias que concedem +20 na Defesa. Cada vez que um ataque erra a réplica, uma das cópias desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada. Memórias da Queda (Livre): No início de cada um dos seus turnos, a réplica de Sharin pode invocar lembranças da tristeza élfica sobre até duas criaturas em alcance curto. Cada criatura escolhida perde 1d4 PM ou, se tiver 0 PM, sofre uma penalidade cumulativa de –1 em testes até o fim da cena (Von CD 47 reduz a perda de PM à metade ou evita a penalidade). Para cada resultado 4 nesse dado, a réplica recupera 5 PV. Equipamento: Cajado arcano canalizador energético, robe místico aprimorado. • 4) Réplica de Tandan (Lena). Muda o tamanho para Grande e recebe imunidade a cansaço e movimento e resistência a magia +2. Corpo a Corpo: Duas garras +54 (2d6+4, 18, mais 2d20 essência) e mordida +54 (2d4+4, 18, mais 2d20 essência). Inversão de Dano: Tandan converte qualquer dano recebido em cura. Sopro Sonífero (Padrão): Tandan sopra pó sonífero em um cone de 9m. Criaturas na área ficam exaustas (Von CD 47 reduz para fatigado). As condições causadas por essa habilidade são cumulativas. Ilusão. Recarga (movimento). Vulnerabilidade a Cura: Efeitos de cura causam dano a Tandan (em vez de curar PV). Itens alquímicos podem ser usados como granadas (Reflexos contra a CD do item reduz à metade). • 5) Réplica de Tigre Primordial (Hyninn). Muda o tamanho para Grande e ganha imunidade a efeitos mentais e metamorfose. Corpo a Corpo: Duas garras +54 (8d8+40) e 2d4+2 tentáculos +54 (6d6+50). Borrão: 25% de chance de ignorar ataques e efeitos (incluindo de área) contra ele. • 6) Réplica de Prislanya (Marah). Imunidade a efeitos mentais. Apoteose Pacificadora: No início de cada turno da réplica, todas as criaturas em um raio de 30m perdem 2d8 PM e ficam fascinadas por 1 rodada (Von CD 47 reduz à metade e evita a condição). • 7) Réplica de Rarvarimm (Tenebra). Corpo a Corpo: Machado Anão x3 +54 (8d10+40, 19/x3). Drenar Vida (Padrão): A réplica drena sangue de uma criatura viva em alcance curto. A vítima perde 20d6 pontos de vida e a réplica recupera a mesma quantidade de PV. Recarga (movimento). • 8) Réplica de Al-khab (Azgher). Muda o tamanho para Grande. Corpo a Corpo: Mordida +54 (10d8+40, 19) e cauda +54 (10d6+55, 19). Aura de Luz: No início de cada turno da réplica, todas as criaturas adjacentes sofrem 10d6 pontos de dano de luz. • 9) Réplica de Potentius (Tauron). Imunidade a medo. Corpo a Corpo: Tridente x2 +54 (8d8+70) e chifres +58 (4d6+92). À Distância: Rede +54 (enredar, veja Tormenta20, p. 150). Estilo Espetacular (Completa): A réplica faz todos os seus ataques corpo a corpo e à distância contra uma mesma criatura. Se enredar o alvo com a rede, faz um ataque extra de tridente contra ele. • 10) Réplica de Sathane (Tanna-Toh). Muda o tamanho para Grande e ganha imunidade a magia com as seguintes exceções: efeitos mágicos de eletricidade deixam a réplica lenta por 1d6 rodadas e efeitos mágicos de fogo removem a condição lento e curam 1 PV para cada 3 pontos de dano que causariam. Corpo a Corpo: Espada longa +54 (10d10+105, 19). • 11) Réplica de Yon-Ude (Lin-Wu). Corpo a Corpo: Ataque desarmado x4 +54 (1d10+10, 19/x3). Mestre de Manobras (Livre): Uma vez por rodada, quando a réplica acerta um ataque, pode fazer uma manobra de combate (teste +64) contra a criatura atingida. • 12) Réplica de Darkazimm (Wynna). Muda o tamanho para Enorme. Corpo a Corpo: Cimitarra x2 +54 (8d10+110, 18). “Cuidado com o que deseja…” (Reação): Uma vez por rodada, quando uma criatura a até 30m de Darkazimm lança uma magia, ele altera um ou mais alvos da magia ou a área afetada por ela (Von CD 47 evita). • 13) Réplica de Coriphena (Oceano). Muda o tamanho para Enorme e ganha imunidade a ácido e vulnerabilidade a eletricidade. Corpo a Corpo: Mordida +54 (12d12+30, 18) e duas garras +54 (10d12+40, 18). Aura Aterradora: Como um dragão (Von CD 47 evita). • 14) Réplica de Reyjane (Thyatis). Muda o tamanho para Grande e ganha imunidade a fogo. Corpo a Corpo: Garras +54 (15d6+25, 18, mais +15d6 fogo). Canção da Fênix: Quando a réplica morre, ela explode em uma bola de fogo que causa 20d6 pontos de dano de fogo e todas as criaturas em um raio de 9m (Ref CD 47 reduz à metade). • 15) Réplica do Guardião de Sszzaas. A réplica possui a aparência (mas não as estatísticas) de um personagem do grupo escolhido aleatoriamente. Seus ataques possuem a margem e o multiplicador de ameaça e o tipo de dano do principal ataque do personagem copiado, mas com as estatísticas abaixo. Corpo a Corpo/À Distância: Garras x3 +54 (4d20+40). Espelhar: Sempre que a réplica é alvo de uma habilidade mágica, essa habilidade é refletida para um dos personagens no alcance, determinado aleatoriamente (Von CD 47 do usuário da habilidade evita o redirecionamento). • 16) Réplica de Turukuto (Keenn). Corpo a Corpo: Machado de Batalha +54 (20d8+200, 19, x4). Celeridade Transcendente: Quando faz um teste de ataque, a réplica rola dois dados e usa o melhor resultado. • 17) Réplica de Vorakking (Megalokk). Corpo a Corpo: Mordida +54 (20d20+120). Digestor Campeão: A réplica começa o combate com três habilidades determinadas aleatoriamente entre as descritas em Metamorfose Digestiva (p. 157). • 18) Réplica de Hit (Nimb). Corpo a Corpo: Genkotsu +54 (???d6+???). Pancada Desnorteadora: Uma criatura atingida pelo genkotsu de Hit fica confusa (Von CD 47 evita). Realidade Alternativa: Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de ???. • 19) Réplica de Thomar (Khalmyr). Corpo a Corpo: Espada bastarda x3 +54 (4d8+27, 19/x3, mais 2d8 trevas). Chamas Sombrias: No início de cada turno da réplica, todas as criaturas adjacentes sofrem 4d10 pontos de dano de fogo e 4d10 pontos de dano de trevas. • 20) Amálgama Guardião. Esta réplica é um amálgama de dois guardiões diferentes. Role dois tipos de réplica (ignorando quaisquer resultados 20 ou iguais) e combine as habilidades de ambos (incluindo ataques).",
+        "html": "<p>Role 1d20 para saber qual guardião a réplica copia. As mudanças abaixo valem por cima desta ficha.</p><ul><li>1) Réplica de Fallandi (Allihanna). Corpo a Corpo: Cimitarra x3 +54 (2d8+32, 18, mais 2d8). Coluna de Chamas (Padrão): Um cilindro de fogo com 6m de raio e 30m de altura em alcance longo causa 10d6 pontos de dano de fogo e 10d6 pontos de dano de luz em criaturas e objetos livres na área (Ref CD 47 reduz à metade). Recarga (fazer um acerto crítico). Feras Vegetais: A réplica de Fallandi é acompanhada por duas feras vegetais. Cada uma tem deslocamento 9m e podem gastar uma ação padrão para causar 4d20 pontos de dano de corte em uma criatura adjacente. As feras têm For 4, Des 4, Defesa 55, 1 PV e imunidade a todo tipo de dano (exceto fogo), falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas. Equipamento: Armadura de couro, cimitarra de madeira de Tollon.</li><li>2) Réplica de Rornagar (Ragnar). Recebe imunidade a medo e trevas e resistência a elfos +2. Corpo a Corpo: Machado de batalha aumentado x3 +54 (2d12+30, x3). Expurgo dos Elfos: Contra elfos, a réplica causa um dado extra de dano e a margem de ameaça de seus ataques aumenta em +1. Fúria Divina (Livre): Uma vez por cena, a réplica entra em fúria divina. Ele recebe +4 em testes de ataque e rolagens de dano. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (como usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil. Saborear o Medo: Se estiver até 9m de outra criatura abalada ou apavorada, a réplica recebe um bônus em testes de ataque igual à penalidade causada pela condição. Equipamento: Brunea reforçada, machado de batalha aumentado, símbolo sagrado de Ragnar.</li><li>3) Réplica de Sharin (Glórienn). Recebe imunidade a atordoamento e medo e resistência a magia +2. Corpo a Corpo: Cajado arcano x2 +54 (10d6+20 essência, 19). Explosão Flamejante (Reação): Quando faz um acerto crítico com seu cajado, a réplica de Sharin causa 18d6 pontos de dano de fogo em todas as demais criaturas em um raio de 9m (Ref CD 47 reduz à metade). Imagem Espelhada: A réplica de Sharin começa o combate cercada por dez cópias ilusórias que concedem +20 na Defesa. Cada vez que um ataque erra a réplica, uma das cópias desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada. Memórias da Queda (Livre): No início de cada um dos seus turnos, a réplica de Sharin pode invocar lembranças da tristeza élfica sobre até duas criaturas em alcance curto. Cada criatura escolhida perde 1d4 PM ou, se tiver 0 PM, sofre uma penalidade cumulativa de –1 em testes até o fim da cena (Von CD 47 reduz a perda de PM à metade ou evita a penalidade). Para cada resultado 4 nesse dado, a réplica recupera 5 PV. Equipamento: Cajado arcano canalizador energético, robe místico aprimorado.</li><li>4) Réplica de Tandan (Lena). Muda o tamanho para Grande e recebe imunidade a cansaço e movimento e resistência a magia +2. Corpo a Corpo: Duas garras +54 (2d6+4, 18, mais 2d20 essência) e mordida +54 (2d4+4, 18, mais 2d20 essência). Inversão de Dano: Tandan converte qualquer dano recebido em cura. Sopro Sonífero (Padrão): Tandan sopra pó sonífero em um cone de 9m. Criaturas na área ficam exaustas (Von CD 47 reduz para fatigado). As condições causadas por essa habilidade são cumulativas. Ilusão. Recarga (movimento). Vulnerabilidade a Cura: Efeitos de cura causam dano a Tandan (em vez de curar PV). Itens alquímicos podem ser usados como granadas (Reflexos contra a CD do item reduz à metade).</li><li>5) Réplica de Tigre Primordial (Hyninn). Muda o tamanho para Grande e ganha imunidade a efeitos mentais e metamorfose. Corpo a Corpo: Duas garras +54 (8d8+40) e 2d4+2 tentáculos +54 (6d6+50). Borrão: 25% de chance de ignorar ataques e efeitos (incluindo de área) contra ele.</li><li>6) Réplica de Prislanya (Marah). Imunidade a efeitos mentais. Apoteose Pacificadora: No início de cada turno da réplica, todas as criaturas em um raio de 30m perdem 2d8 PM e ficam fascinadas por 1 rodada (Von CD 47 reduz à metade e evita a condição).</li><li>7) Réplica de Rarvarimm (Tenebra). Corpo a Corpo: Machado Anão x3 +54 (8d10+40, 19/x3). Drenar Vida (Padrão): A réplica drena sangue de uma criatura viva em alcance curto. A vítima perde 20d6 pontos de vida e a réplica recupera a mesma quantidade de PV. Recarga (movimento).</li><li>8) Réplica de Al-khab (Azgher). Muda o tamanho para Grande. Corpo a Corpo: Mordida +54 (10d8+40, 19) e cauda +54 (10d6+55, 19). Aura de Luz: No início de cada turno da réplica, todas as criaturas adjacentes sofrem 10d6 pontos de dano de luz.</li><li>9) Réplica de Potentius (Tauron). Imunidade a medo. Corpo a Corpo: Tridente x2 +54 (8d8+70) e chifres +58 (4d6+92). À Distância: Rede +54 (enredar, veja Tormenta20, p. 150). Estilo Espetacular (Completa): A réplica faz todos os seus ataques corpo a corpo e à distância contra uma mesma criatura. Se enredar o alvo com a rede, faz um ataque extra de tridente contra ele.</li><li>10) Réplica de Sathane (Tanna-Toh). Muda o tamanho para Grande e ganha imunidade a magia com as seguintes exceções: efeitos mágicos de eletricidade deixam a réplica lenta por 1d6 rodadas e efeitos mágicos de fogo removem a condição lento e curam 1 PV para cada 3 pontos de dano que causariam. Corpo a Corpo: Espada longa +54 (10d10+105, 19).</li><li>11) Réplica de Yon-Ude (Lin-Wu). Corpo a Corpo: Ataque desarmado x4 +54 (1d10+10, 19/x3). Mestre de Manobras (Livre): Uma vez por rodada, quando a réplica acerta um ataque, pode fazer uma manobra de combate (teste +64) contra a criatura atingida.</li><li>12) Réplica de Darkazimm (Wynna). Muda o tamanho para Enorme. Corpo a Corpo: Cimitarra x2 +54 (8d10+110, 18). “Cuidado com o que deseja…” (Reação): Uma vez por rodada, quando uma criatura a até 30m de Darkazimm lança uma magia, ele altera um ou mais alvos da magia ou a área afetada por ela (Von CD 47 evita).</li><li>13) Réplica de Coriphena (Oceano). Muda o tamanho para Enorme e ganha imunidade a ácido e vulnerabilidade a eletricidade. Corpo a Corpo: Mordida +54 (12d12+30, 18) e duas garras +54 (10d12+40, 18). Aura Aterradora: Como um dragão (Von CD 47 evita).</li><li>14) Réplica de Reyjane (Thyatis). Muda o tamanho para Grande e ganha imunidade a fogo. Corpo a Corpo: Garras +54 (15d6+25, 18, mais +15d6 fogo). Canção da Fênix: Quando a réplica morre, ela explode em uma bola de fogo que causa 20d6 pontos de dano de fogo e todas as criaturas em um raio de 9m (Ref CD 47 reduz à metade).</li><li>15) Réplica do Guardião de Sszzaas. A réplica possui a aparência (mas não as estatísticas) de um personagem do grupo escolhido aleatoriamente. Seus ataques possuem a margem e o multiplicador de ameaça e o tipo de dano do principal ataque do personagem copiado, mas com as estatísticas abaixo. Corpo a Corpo/À Distância: Garras x3 +54 (4d20+40). Espelhar: Sempre que a réplica é alvo de uma habilidade mágica, essa habilidade é refletida para um dos personagens no alcance, determinado aleatoriamente (Von CD 47 do usuário da habilidade evita o redirecionamento).</li><li>16) Réplica de Turukuto (Keenn). Corpo a Corpo: Machado de Batalha +54 (20d8+200, 19, x4). Celeridade Transcendente: Quando faz um teste de ataque, a réplica rola dois dados e usa o melhor resultado.</li><li>17) Réplica de Vorakking (Megalokk). Corpo a Corpo: Mordida +54 (20d20+120). Digestor Campeão: A réplica começa o combate com três habilidades determinadas aleatoriamente entre as descritas em Metamorfose Digestiva (p. 157).</li><li>18) Réplica de Hit (Nimb). Corpo a Corpo: Genkotsu +54 (???d6+???). Pancada Desnorteadora: Uma criatura atingida pelo genkotsu de Hit fica confusa (Von CD 47 evita). Realidade Alternativa: Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de ???.</li><li>19) Réplica de Thomar (Khalmyr). Corpo a Corpo: Espada bastarda x3 +54 (4d8+27, 19/x3, mais 2d8 trevas). Chamas Sombrias: No início de cada turno da réplica, todas as criaturas adjacentes sofrem 4d10 pontos de dano de fogo e 4d10 pontos de dano de trevas.</li><li>20) Amálgama Guardião. Esta réplica é um amálgama de dois guardiões diferentes. Role dois tipos de réplica (ignorando quaisquer resultados 20 ou iguais) e combine as habilidades de ambos (incluindo ataques).</li></ul>",
+        "itens": [
+          "1) Réplica de Fallandi (Allihanna). Corpo a Corpo: Cimitarra x3 +54 (2d8+32, 18, mais 2d8). Coluna de Chamas (Padrão): Um cilindro de fogo com 6m de raio e 30m de altura em alcance longo causa 10d6 pontos de dano de fogo e 10d6 pontos de dano de luz em criaturas e objetos livres na área (Ref CD 47 reduz à metade). Recarga (fazer um acerto crítico). Feras Vegetais: A réplica de Fallandi é acompanhada por duas feras vegetais. Cada uma tem deslocamento 9m e podem gastar uma ação padrão para causar 4d20 pontos de dano de corte em uma criatura adjacente. As feras têm For 4, Des 4, Defesa 55, 1 PV e imunidade a todo tipo de dano (exceto fogo), falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas. Equipamento: Armadura de couro, cimitarra de madeira de Tollon.",
+          "2) Réplica de Rornagar (Ragnar). Recebe imunidade a medo e trevas e resistência a elfos +2. Corpo a Corpo: Machado de batalha aumentado x3 +54 (2d12+30, x3). Expurgo dos Elfos: Contra elfos, a réplica causa um dado extra de dano e a margem de ameaça de seus ataques aumenta em +1. Fúria Divina (Livre): Uma vez por cena, a réplica entra em fúria divina. Ele recebe +4 em testes de ataque e rolagens de dano. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (como usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil. Saborear o Medo: Se estiver até 9m de outra criatura abalada ou apavorada, a réplica recebe um bônus em testes de ataque igual à penalidade causada pela condição. Equipamento: Brunea reforçada, machado de batalha aumentado, símbolo sagrado de Ragnar.",
+          "3) Réplica de Sharin (Glórienn). Recebe imunidade a atordoamento e medo e resistência a magia +2. Corpo a Corpo: Cajado arcano x2 +54 (10d6+20 essência, 19). Explosão Flamejante (Reação): Quando faz um acerto crítico com seu cajado, a réplica de Sharin causa 18d6 pontos de dano de fogo em todas as demais criaturas em um raio de 9m (Ref CD 47 reduz à metade). Imagem Espelhada: A réplica de Sharin começa o combate cercada por dez cópias ilusórias que concedem +20 na Defesa. Cada vez que um ataque erra a réplica, uma das cópias desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada. Memórias da Queda (Livre): No início de cada um dos seus turnos, a réplica de Sharin pode invocar lembranças da tristeza élfica sobre até duas criaturas em alcance curto. Cada criatura escolhida perde 1d4 PM ou, se tiver 0 PM, sofre uma penalidade cumulativa de –1 em testes até o fim da cena (Von CD 47 reduz a perda de PM à metade ou evita a penalidade). Para cada resultado 4 nesse dado, a réplica recupera 5 PV. Equipamento: Cajado arcano canalizador energético, robe místico aprimorado.",
+          "4) Réplica de Tandan (Lena). Muda o tamanho para Grande e recebe imunidade a cansaço e movimento e resistência a magia +2. Corpo a Corpo: Duas garras +54 (2d6+4, 18, mais 2d20 essência) e mordida +54 (2d4+4, 18, mais 2d20 essência). Inversão de Dano: Tandan converte qualquer dano recebido em cura. Sopro Sonífero (Padrão): Tandan sopra pó sonífero em um cone de 9m. Criaturas na área ficam exaustas (Von CD 47 reduz para fatigado). As condições causadas por essa habilidade são cumulativas. Ilusão. Recarga (movimento). Vulnerabilidade a Cura: Efeitos de cura causam dano a Tandan (em vez de curar PV). Itens alquímicos podem ser usados como granadas (Reflexos contra a CD do item reduz à metade).",
+          "5) Réplica de Tigre Primordial (Hyninn). Muda o tamanho para Grande e ganha imunidade a efeitos mentais e metamorfose. Corpo a Corpo: Duas garras +54 (8d8+40) e 2d4+2 tentáculos +54 (6d6+50). Borrão: 25% de chance de ignorar ataques e efeitos (incluindo de área) contra ele.",
+          "6) Réplica de Prislanya (Marah). Imunidade a efeitos mentais. Apoteose Pacificadora: No início de cada turno da réplica, todas as criaturas em um raio de 30m perdem 2d8 PM e ficam fascinadas por 1 rodada (Von CD 47 reduz à metade e evita a condição).",
+          "7) Réplica de Rarvarimm (Tenebra). Corpo a Corpo: Machado Anão x3 +54 (8d10+40, 19/x3). Drenar Vida (Padrão): A réplica drena sangue de uma criatura viva em alcance curto. A vítima perde 20d6 pontos de vida e a réplica recupera a mesma quantidade de PV. Recarga (movimento).",
+          "8) Réplica de Al-khab (Azgher). Muda o tamanho para Grande. Corpo a Corpo: Mordida +54 (10d8+40, 19) e cauda +54 (10d6+55, 19). Aura de Luz: No início de cada turno da réplica, todas as criaturas adjacentes sofrem 10d6 pontos de dano de luz.",
+          "9) Réplica de Potentius (Tauron). Imunidade a medo. Corpo a Corpo: Tridente x2 +54 (8d8+70) e chifres +58 (4d6+92). À Distância: Rede +54 (enredar, veja Tormenta20, p. 150). Estilo Espetacular (Completa): A réplica faz todos os seus ataques corpo a corpo e à distância contra uma mesma criatura. Se enredar o alvo com a rede, faz um ataque extra de tridente contra ele.",
+          "10) Réplica de Sathane (Tanna-Toh). Muda o tamanho para Grande e ganha imunidade a magia com as seguintes exceções: efeitos mágicos de eletricidade deixam a réplica lenta por 1d6 rodadas e efeitos mágicos de fogo removem a condição lento e curam 1 PV para cada 3 pontos de dano que causariam. Corpo a Corpo: Espada longa +54 (10d10+105, 19).",
+          "11) Réplica de Yon-Ude (Lin-Wu). Corpo a Corpo: Ataque desarmado x4 +54 (1d10+10, 19/x3). Mestre de Manobras (Livre): Uma vez por rodada, quando a réplica acerta um ataque, pode fazer uma manobra de combate (teste +64) contra a criatura atingida.",
+          "12) Réplica de Darkazimm (Wynna). Muda o tamanho para Enorme. Corpo a Corpo: Cimitarra x2 +54 (8d10+110, 18). “Cuidado com o que deseja…” (Reação): Uma vez por rodada, quando uma criatura a até 30m de Darkazimm lança uma magia, ele altera um ou mais alvos da magia ou a área afetada por ela (Von CD 47 evita).",
+          "13) Réplica de Coriphena (Oceano). Muda o tamanho para Enorme e ganha imunidade a ácido e vulnerabilidade a eletricidade. Corpo a Corpo: Mordida +54 (12d12+30, 18) e duas garras +54 (10d12+40, 18). Aura Aterradora: Como um dragão (Von CD 47 evita).",
+          "14) Réplica de Reyjane (Thyatis). Muda o tamanho para Grande e ganha imunidade a fogo. Corpo a Corpo: Garras +54 (15d6+25, 18, mais +15d6 fogo). Canção da Fênix: Quando a réplica morre, ela explode em uma bola de fogo que causa 20d6 pontos de dano de fogo e todas as criaturas em um raio de 9m (Ref CD 47 reduz à metade).",
+          "15) Réplica do Guardião de Sszzaas. A réplica possui a aparência (mas não as estatísticas) de um personagem do grupo escolhido aleatoriamente. Seus ataques possuem a margem e o multiplicador de ameaça e o tipo de dano do principal ataque do personagem copiado, mas com as estatísticas abaixo. Corpo a Corpo/À Distância: Garras x3 +54 (4d20+40). Espelhar: Sempre que a réplica é alvo de uma habilidade mágica, essa habilidade é refletida para um dos personagens no alcance, determinado aleatoriamente (Von CD 47 do usuário da habilidade evita o redirecionamento).",
+          "16) Réplica de Turukuto (Keenn). Corpo a Corpo: Machado de Batalha +54 (20d8+200, 19, x4). Celeridade Transcendente: Quando faz um teste de ataque, a réplica rola dois dados e usa o melhor resultado.",
+          "17) Réplica de Vorakking (Megalokk). Corpo a Corpo: Mordida +54 (20d20+120). Digestor Campeão: A réplica começa o combate com três habilidades determinadas aleatoriamente entre as descritas em Metamorfose Digestiva (p. 157).",
+          "18) Réplica de Hit (Nimb). Corpo a Corpo: Genkotsu +54 (???d6+???). Pancada Desnorteadora: Uma criatura atingida pelo genkotsu de Hit fica confusa (Von CD 47 evita). Realidade Alternativa: Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de ???.",
+          "19) Réplica de Thomar (Khalmyr). Corpo a Corpo: Espada bastarda x3 +54 (4d8+27, 19/x3, mais 2d8 trevas). Chamas Sombrias: No início de cada turno da réplica, todas as criaturas adjacentes sofrem 4d10 pontos de dano de fogo e 4d10 pontos de dano de trevas.",
+          "20) Amálgama Guardião. Esta réplica é um amálgama de dois guardiões diferentes. Role dois tipos de réplica (ignorando quaisquer resultados 20 ou iguais) e combine as habilidades de ambos (incluindo ataques)."
+        ]
       }
     ],
     "atributos": {

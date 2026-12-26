@@ -379,7 +379,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 320,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Alastor Vert",
@@ -445,7 +445,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 125,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aldeão de Dornbach",
@@ -816,7 +816,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 30,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #173",
@@ -836,7 +836,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 189,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Anjo Aprisionado",
@@ -975,7 +975,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aranha Engenhoca",
@@ -1017,7 +1017,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aranha-Óssea",
@@ -1181,7 +1181,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 130,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Armeiro de Tenebra Clérigo",
@@ -1236,7 +1236,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 23,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Arqueiro Élfico",
@@ -1419,7 +1419,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 360,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aspecto de Aharadak",
@@ -1657,7 +1657,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 260,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aucharai",
@@ -2088,7 +2088,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 18,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bandido Descarado",
@@ -2110,7 +2110,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 6,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bandido Ligeiro",
@@ -2163,7 +2163,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 750,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bando de Boguns",
@@ -2271,7 +2271,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 30,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bando de Mestres Assassinos",
@@ -2304,7 +2304,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 175,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bando de Rebeldes",
@@ -2563,7 +2563,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 20,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Belkor",
@@ -2585,7 +2585,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 35,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Beluhga",
@@ -2689,7 +2689,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 550,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Besouro Gigante",
@@ -2700,7 +2700,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Besteiro",
@@ -3059,7 +3059,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 140,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cabeças Voadoras",
@@ -3114,7 +3114,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 6,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Caçador de Impuros",
@@ -3167,7 +3167,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 35,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Camaleão Feral",
@@ -3276,7 +3276,7 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 120,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Canifado",
@@ -3471,7 +3471,7 @@
    "nivel": 1,
    "defesa": 10,
    "pv": 4,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Capelã de Guerra Lorelei Wulff",
@@ -3593,7 +3593,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 110,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Capitão do Conclave Pirata",
@@ -4410,7 +4410,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cemitério Infinito",
@@ -4841,7 +4841,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 30,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Chupacabra da Tormenta",
@@ -5288,7 +5288,7 @@
    "nivel": 1,
    "defesa": 40,
    "pv": 1044,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Corneteiros Amaldiçoados",
@@ -5354,7 +5354,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 20,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cortesão",
@@ -5630,7 +5630,7 @@
    "nivel": 1,
    "defesa": 11,
    "pv": 5,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cultista Zumbi",
@@ -5641,7 +5641,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 28,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Dabbus",
@@ -5889,7 +5889,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 420,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Decúria",
@@ -6281,7 +6281,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 70,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #183",
@@ -6513,7 +6513,7 @@
    "nivel": 1,
    "defesa": 48,
    "pv": 675,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Dragão Filhote",
@@ -6932,7 +6932,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 45,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #173",
@@ -7167,7 +7167,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 400,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Elfo-do-mar Caçador",
@@ -7178,7 +7178,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 90,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Elfo-do-Mar Chefe",
@@ -7350,7 +7350,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ente",
@@ -7436,7 +7436,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Enxame de Dragões do Esgoto",
@@ -7511,7 +7511,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 88,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Enxame Estirge",
@@ -7731,7 +7731,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 140,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Esguinho",
@@ -7841,7 +7841,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 35,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Esqueleto",
@@ -8147,7 +8147,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 72,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Falso Vidente",
@@ -8189,7 +8189,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 70,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Fantasma",
@@ -8648,7 +8648,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 35,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Galhada Fêmea",
@@ -8714,7 +8714,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gambá",
@@ -9270,7 +9270,7 @@
    "nivel": 1,
    "defesa": 39,
    "pv": 412,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gladiador Táurico",
@@ -9587,7 +9587,7 @@
    "nivel": 1,
    "defesa": 12,
    "pv": 5,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Goblin de Ferro",
@@ -9999,7 +9999,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 300,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Górgona",
@@ -10119,7 +10119,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Governador Corrupto",
@@ -10174,7 +10174,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 35,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gregor Vahn",
@@ -10359,7 +10359,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 32,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Guarda de Cidade",
@@ -10408,7 +10408,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 18,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #161",
@@ -10428,7 +10428,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 35,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Guarda de Yuvalin",
@@ -10815,7 +10815,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 800,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Harle",
@@ -10890,7 +10890,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 160,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Hellaron Danificado (Primeira Forma)",
@@ -10934,7 +10934,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 44,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Hermann Von Krauser",
@@ -11159,7 +11159,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 50,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Hobgoblin Atirador",
@@ -11223,7 +11223,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 63,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Hobgoblin Soldado",
@@ -11254,7 +11254,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 700,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Homem-Piranha",
@@ -11675,7 +11675,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Instrumento Divino",
@@ -11794,7 +11794,7 @@
    "nivel": 1,
    "defesa": 40,
    "pv": 535,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ishtar",
@@ -12072,7 +12072,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 140,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Judara, Soberana do Pesadelo",
@@ -12428,7 +12428,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 756,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Karmen Roth",
@@ -12481,7 +12481,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 260,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Katrina",
@@ -12970,7 +12970,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 480,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lacedon",
@@ -13599,7 +13599,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 70,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Líder dos Ladrões de Túmulos",
@@ -13696,7 +13696,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 149,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Liriavel, Forma de Quimera",
@@ -13855,7 +13855,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 20,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lobo da Tormenta Alfa",
@@ -13866,7 +13866,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 180,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lobo das Uivantes",
@@ -14040,7 +14040,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 360,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lursh-Lyin Barão",
@@ -14219,7 +14219,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 130,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "MAGO Matador",
@@ -14609,7 +14609,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 11,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Maryx",
@@ -14887,7 +14887,7 @@
    "nivel": 1,
    "defesa": 12,
    "pv": 10,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mercador",
@@ -15161,7 +15161,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 105,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Milana, a Lâmina Dançante",
@@ -15172,7 +15172,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 230,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Milícia Arcana",
@@ -15430,7 +15430,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 70,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Molosso Deheoni",
@@ -15452,7 +15452,7 @@
    "nivel": 1,
    "defesa": 29,
    "pv": 196,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Monstro da Ferrugem",
@@ -15615,7 +15615,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 95,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Nagah Defensor",
@@ -15750,7 +15750,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 45,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Nahtia, Filha do Vulcão",
@@ -15825,7 +15825,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 98,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Nargom Mandíbula",
@@ -16116,7 +16116,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 190,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Nosferatu",
@@ -16237,7 +16237,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 230,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Oficial da Guarda de Malpetrim",
@@ -16248,7 +16248,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 110,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Oficial Klaus",
@@ -16308,7 +16308,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 290,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ogro Caçador",
@@ -16350,7 +16350,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 15,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ogro das Montanhas Sanguinárias",
@@ -16418,7 +16418,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 165,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Oni",
@@ -16573,7 +16573,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 10,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Orc Mutante",
@@ -16958,7 +16958,7 @@
    "nivel": 1,
    "defesa": 10,
    "pv": 6,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #174",
@@ -17110,7 +17110,7 @@
    "nivel": 1,
    "defesa": 43,
    "pv": 600,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Pistoleiro",
@@ -17218,7 +17218,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 390,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Povo-Escorpião",
@@ -17273,7 +17273,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Primus, Centurião de Outrora",
@@ -17337,7 +17337,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 144,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Probo",
@@ -17436,7 +17436,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 32,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Pteros Ceifador",
@@ -17531,7 +17531,7 @@
    "nivel": 1,
    "defesa": 38,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Quadro Animado",
@@ -17756,7 +17756,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 224,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Razza’Kham",
@@ -17794,7 +17794,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 36,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Reator de Tormenta",
@@ -17929,7 +17929,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 775,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Rei-tirano Primordial",
@@ -17940,7 +17940,7 @@
    "nivel": 1,
    "defesa": 52,
    "pv": 850,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Reinner",
@@ -18000,7 +18000,7 @@
    "nivel": 1,
    "defesa": 57,
    "pv": 360,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Replicoide Convidado",
@@ -18099,7 +18099,7 @@
    "nivel": 1,
    "defesa": 45,
    "pv": 690,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Rhaenyra Targaryen",
@@ -18273,7 +18273,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 80,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Rovert Naidr, Taverneiro Traiçoeiro",
@@ -18556,7 +18556,7 @@
    "nivel": 1,
    "defesa": 29,
    "pv": 360,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sandro Galtran, o “Ladrão”",
@@ -18792,7 +18792,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 190,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sargento Mercenário",
@@ -18913,7 +18913,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 400,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sátiro Arqueiro",
@@ -18935,7 +18935,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 360,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sayekk, Encouraçado",
@@ -18946,7 +18946,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sayekk, Lefou",
@@ -18957,7 +18957,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 60,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sayekk, Névoa Viva",
@@ -18968,7 +18968,7 @@
    "nivel": 1,
    "defesa": 29,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sckhar, Dragão-Rei do Fogo",
@@ -19085,7 +19085,7 @@
    "nivel": 1,
    "defesa": 39,
    "pv": 575,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Senhor das Múmias",
@@ -19160,7 +19160,7 @@
    "nivel": 1,
    "defesa": 38,
    "pv": 275,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Serpe",
@@ -19291,7 +19291,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 560,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Serval",
@@ -19302,7 +19302,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 35,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Servo da Noite",
@@ -19324,7 +19324,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 74,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Shatrur",
@@ -19432,7 +19432,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 80,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sílfide Encantadora",
@@ -19737,7 +19737,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 20,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Soldado de Lorelei",
@@ -20261,7 +20261,7 @@
    "nivel": 1,
    "defesa": 37,
    "pv": 460,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tanaloom",
@@ -20292,7 +20292,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 180,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tannara",
@@ -20327,7 +20327,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tarso, Dragão-Rei dos Mortos",
@@ -20635,7 +20635,7 @@
    "nivel": 1,
    "defesa": 56,
    "pv": 1080,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Thorgan Punho de Bronze",
@@ -20699,7 +20699,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 400,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tigre",
@@ -21297,7 +21297,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 30,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tumarkhân",
@@ -21319,7 +21319,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 70,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tuntram",
@@ -21436,7 +21436,7 @@
    "nivel": 1,
    "defesa": 53,
    "pv": 1600,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Typhonn, Sacerdote Sahuagin",
@@ -21665,7 +21665,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Urso-Coruja",
@@ -21696,7 +21696,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Vaghar",
@@ -22068,7 +22068,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 168,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Veskaranda",
@@ -22178,7 +22178,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Vitrúvio",
@@ -22211,7 +22211,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 190,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Voracis Caçadora",
@@ -22244,7 +22244,7 @@
    "nivel": 1,
    "defesa": 52,
    "pv": 1000,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Vorgorr",
@@ -22482,7 +22482,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 550,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Yon-Ude, o Monge",
@@ -22493,7 +22493,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 450,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zadbblein, Dragoa-Rainha das Florestas",
@@ -22526,7 +22526,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 105,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zakkrad",
@@ -22579,7 +22579,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 170,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zannis",
@@ -22685,7 +22685,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 105,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zumbi",
@@ -22723,7 +22723,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 120,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zumbi fantasmagórico",

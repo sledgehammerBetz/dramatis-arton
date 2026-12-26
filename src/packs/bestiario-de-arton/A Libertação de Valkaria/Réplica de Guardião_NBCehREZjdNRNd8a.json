@@ -1,0 +1,1077 @@
+{
+  "folder": "v4FLDf2DuajmLqUQ",
+  "name": "Réplica de Guardião",
+  "type": "npc",
+  "img": "icons/creatures/magical/spirit-fire-orange.webp",
+  "system": {
+    "atributos": {
+      "for": {
+        "value": 0,
+        "bonus": 0,
+        "base": 6,
+        "racial": 0
+      },
+      "des": {
+        "value": 0,
+        "bonus": 0,
+        "base": 6,
+        "racial": 0
+      },
+      "con": {
+        "value": 0,
+        "bonus": 0,
+        "base": 6,
+        "racial": 0
+      },
+      "int": {
+        "value": 0,
+        "bonus": 0,
+        "base": 6,
+        "racial": 0
+      },
+      "sab": {
+        "value": 0,
+        "bonus": 0,
+        "base": 6,
+        "racial": 0
+      },
+      "car": {
+        "value": 0,
+        "bonus": 0,
+        "base": 6,
+        "racial": 0
+      }
+    },
+    "attributes": {
+      "cd": 47,
+      "pv": {
+        "value": 360,
+        "min": 0,
+        "max": 360,
+        "temp": 0
+      },
+      "pm": {
+        "value": 0,
+        "min": 0,
+        "max": 0,
+        "temp": 0
+      },
+      "movement": {
+        "burrow": 0,
+        "climb": 0,
+        "fly": 0,
+        "swim": 0,
+        "walk": 9,
+        "unit": "m",
+        "hover": false
+      },
+      "defesa": {
+        "base": 51,
+        "value": 10,
+        "outros": 0,
+        "atributo": "des",
+        "pda": 0,
+        "bonus": [],
+        "condi": 0
+      },
+      "sentidos": {
+        "value": [
+          "escuro"
+        ],
+        "custom": ""
+      },
+      "conjuracao": "int",
+      "nivel": {
+        "value": 0,
+        "xp": {
+          "value": 0,
+          "pct": 0,
+          "proximo": 0
+        }
+      },
+      "carga": {
+        "value": 0,
+        "base": 10,
+        "bonus": [],
+        "max": 0,
+        "pct": 0,
+        "encumbered": false,
+        "atributo": "for",
+        "limit": 0
+      },
+      "treino": 0,
+      "nd": "19"
+    },
+    "detalhes": {
+      "biography": {
+        "value": "",
+        "public": ""
+      },
+      "raca": "",
+      "tipo": "esp",
+      "divindade": "",
+      "equipamento": "Veja Guardião Replicado",
+      "resistencias": "evasão, fortificação 25%, redução de dano 10",
+      "tesouro": "Nenhum",
+      "role": "lackey",
+      "origem": "",
+      "movimento": "9m (6q), sem redução por terreno difícil",
+      "ataquescac": "Veja Guardião Replicado.",
+      "ataquesad": ""
+    },
+    "tracos": {
+      "tamanho": "med",
+      "resistencias": {
+        "perda": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "acido": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "corte": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "eletricidade": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "essencia": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "fogo": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "frio": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "impacto": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "luz": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "psiquico": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "perfuracao": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "trevas": {
+          "value": 0,
+          "base": 0,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        },
+        "dano": {
+          "value": 0,
+          "base": 10,
+          "bonus": [],
+          "imunidade": false,
+          "vulnerabilidade": false,
+          "excecao": 0,
+          "danoPorDado": false
+        }
+      },
+      "ic": {
+        "value": [],
+        "custom": ""
+      },
+      "idiomas": {
+        "value": []
+      },
+      "profArmaduras": {
+        "value": []
+      },
+      "profArmas": {
+        "value": []
+      }
+    },
+    "dinheiro": {
+      "tl": 0,
+      "to": 0,
+      "tp": 0,
+      "tc": 0
+    },
+    "resources": {
+      "primary": {
+        "value": 0,
+        "max": 0,
+        "label": ""
+      },
+      "secondary": {
+        "value": 0,
+        "max": 0,
+        "label": ""
+      },
+      "tertiary": {
+        "value": 0,
+        "max": 0,
+        "label": ""
+      },
+      "deathsave": {
+        "value": 0,
+        "max": 3,
+        "label": ""
+      },
+      "shadow": {
+        "value": 0,
+        "max": 5,
+        "label": ""
+      },
+      "catarse": {
+        "value": 0,
+        "max": 3,
+        "label": ""
+      }
+    },
+    "pericias": {
+      "acro": {
+        "value": 0,
+        "atributo": "des",
+        "outros": 2,
+        "treinado": true,
+        "st": true,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "ades": {
+        "value": 0,
+        "atributo": "car",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": true,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "atle": {
+        "value": 0,
+        "atributo": "for",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "atua": {
+        "value": 0,
+        "atributo": "car",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "cava": {
+        "value": 0,
+        "atributo": "des",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "conh": {
+        "value": 0,
+        "atributo": "int",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": true,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "cura": {
+        "value": 0,
+        "atributo": "sab",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "dipl": {
+        "value": 0,
+        "atributo": "car",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "enga": {
+        "value": 0,
+        "atributo": "car",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "fort": {
+        "value": 0,
+        "atributo": "con",
+        "outros": 5,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "furt": {
+        "value": 0,
+        "atributo": "des",
+        "outros": 2,
+        "treinado": true,
+        "st": true,
+        "pda": false,
+        "size": true,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "guer": {
+        "value": 0,
+        "atributo": "int",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": true,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "inic": {
+        "value": 0,
+        "atributo": "des",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "inti": {
+        "value": 0,
+        "atributo": "car",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "intu": {
+        "value": 0,
+        "atributo": "sab",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "inve": {
+        "value": 0,
+        "atributo": "int",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "joga": {
+        "value": 0,
+        "atributo": "car",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "ladi": {
+        "value": 0,
+        "atributo": "des",
+        "outros": 2,
+        "treinado": true,
+        "st": true,
+        "pda": true,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "luta": {
+        "value": 0,
+        "atributo": "for",
+        "outros": 0,
+        "treinado": false,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "mist": {
+        "value": 0,
+        "atributo": "int",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": true,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "nobr": {
+        "value": 0,
+        "atributo": "int",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": true,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "ofi0": {
+        "value": 0,
+        "atributo": "int",
+        "outros": 2,
+        "treinado": true,
+        "st": true,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": true,
+        "label": "Todas"
+      },
+      "perc": {
+        "value": 0,
+        "atributo": "sab",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "pilo": {
+        "value": 0,
+        "atributo": "des",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": true,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "pont": {
+        "value": 0,
+        "atributo": "des",
+        "outros": 0,
+        "treinado": false,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "refl": {
+        "value": 0,
+        "atributo": "des",
+        "outros": 5,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "reli": {
+        "value": 0,
+        "atributo": "sab",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": true,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "sobr": {
+        "value": 0,
+        "atributo": "sab",
+        "outros": 2,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "vont": {
+        "value": 0,
+        "atributo": "sab",
+        "outros": 5,
+        "treinado": true,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      },
+      "_pc0": {
+        "value": 0,
+        "atributo": "for",
+        "outros": 0,
+        "treinado": false,
+        "st": false,
+        "pda": false,
+        "size": false,
+        "condi": 0,
+        "bonus": [],
+        "custom": false,
+        "label": ""
+      }
+    },
+    "modificadores": {
+      "atributos": {
+        "for": [],
+        "des": [],
+        "con": [],
+        "int": [],
+        "sab": [],
+        "car": [],
+        "fisicos": [],
+        "mentais": [],
+        "geral": []
+      },
+      "ataque": {
+        "geral": [],
+        "cac": [],
+        "ad": []
+      },
+      "dano": {
+        "ad": [],
+        "alq": [],
+        "cac": [],
+        "geral": [],
+        "mag": []
+      },
+      "pericias": {
+        "geral": [],
+        "resistencia": [],
+        "semataque": [],
+        "ataque": [],
+        "atr": {
+          "for": [],
+          "des": [],
+          "con": [],
+          "int": [],
+          "sab": [],
+          "car": []
+        }
+      },
+      "custoPM": 0,
+      "cura": {
+        "geral": [],
+        "mag": []
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Réplica de Guardião",
+    "displayName": 0,
+    "actorLink": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "texture": {
+      "src": "icons/creatures/magical/spirit-fire-orange.webp",
+      "scaleX": 1,
+      "scaleY": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "alphaThreshold": 0.75
+    },
+    "width": 1,
+    "height": 1,
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.pv"
+    },
+    "bar2": {
+      "attribute": "attributes.pm"
+    },
+    "light": {
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      },
+      "color": null,
+      "negative": false,
+      "priority": 0
+    },
+    "sight": {
+      "enabled": true,
+      "range": 30,
+      "angle": 360,
+      "visionMode": "basic",
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "color": null
+    },
+    "detectionModes": [],
+    "flags": {},
+    "randomImg": false,
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null
+  },
+  "items": [
+    {
+      "type": "poder",
+      "name": "Guardião Replicado",
+      "img": "icons/magic/symbols/runes-star-magenta.webp",
+      "system": {
+        "description": {
+          "value": "<p>Cada réplica de guardião é encontrada como uma cópia de um dos guardiões anteriores. Ele possui a forma e aparência desse guardião e as características modificadas indicadas em sua forma. Para determinar qual guardião está sendo replicado, role 1d20 e consulte Características de Réplicas a seguir.</p>",
+          "unidentified": ""
+        },
+        "source": "A Libertação de Valkaria (pág. 176)",
+        "ativacao": {
+          "execucao": "passive",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "efeito": "",
+        "alcance": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "ability",
+        "subtipo": "",
+        "origin": "",
+        "tags": [],
+        "rolltags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "automationtags": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "AyLqAOJBFXZlgMMA",
+      "_key": "!actors.items!NBCehREZjdNRNd8a.AyLqAOJBFXZlgMMA"
+    },
+    {
+      "type": "poder",
+      "name": "Características de Réplicas",
+      "img": "icons/magic/symbols/runes-star-magenta.webp",
+      "system": {
+        "description": {
+          "value": "<p>Role 1d20 para saber qual guardião a réplica copia. As mudanças abaixo valem por cima desta ficha.</p><ul><li>1) Réplica de Fallandi (Allihanna). Corpo a Corpo: Cimitarra x3 +54 (2d8+32, 18, mais 2d8). Coluna de Chamas (Padrão): Um cilindro de fogo com 6m de raio e 30m de altura em alcance longo causa 10d6 pontos de dano de fogo e 10d6 pontos de dano de luz em criaturas e objetos livres na área (Ref CD 47 reduz à metade). Recarga (fazer um acerto crítico). Feras Vegetais: A réplica de Fallandi é acompanhada por duas feras vegetais. Cada uma tem deslocamento 9m e podem gastar uma ação padrão para causar 4d20 pontos de dano de corte em uma criatura adjacente. As feras têm For 4, Des 4, Defesa 55, 1 PV e imunidade a todo tipo de dano (exceto fogo), falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas. Equipamento: Armadura de couro, cimitarra de madeira de Tollon.</li><li>2) Réplica de Rornagar (Ragnar). Recebe imunidade a medo e trevas e resistência a elfos +2. Corpo a Corpo: Machado de batalha aumentado x3 +54 (2d12+30, x3). Expurgo dos Elfos: Contra elfos, a réplica causa um dado extra de dano e a margem de ameaça de seus ataques aumenta em +1. Fúria Divina (Livre): Uma vez por cena, a réplica entra em fúria divina. Ele recebe +4 em testes de ataque e rolagens de dano. Nesse estado ele não pode fazer nenhuma ação que exija calma e concentração (como usar Furtividade). A fúria termina se, ao fim da rodada, ele não tiver atacado nem sido alvo de um efeito hostil. Saborear o Medo: Se estiver até 9m de outra criatura abalada ou apavorada, a réplica recebe um bônus em testes de ataque igual à penalidade causada pela condição. Equipamento: Brunea reforçada, machado de batalha aumentado, símbolo sagrado de Ragnar.</li><li>3) Réplica de Sharin (Glórienn). Recebe imunidade a atordoamento e medo e resistência a magia +2. Corpo a Corpo: Cajado arcano x2 +54 (10d6+20 essência, 19). Explosão Flamejante (Reação): Quando faz um acerto crítico com seu cajado, a réplica de Sharin causa 18d6 pontos de dano de fogo em todas as demais criaturas em um raio de 9m (Ref CD 47 reduz à metade). Imagem Espelhada: A réplica de Sharin começa o combate cercada por dez cópias ilusórias que concedem +20 na Defesa. Cada vez que um ataque erra a réplica, uma das cópias desaparece e o bônus na Defesa diminui em 2. Quando uma cópia é destruída, a criatura que a destruiu fica ofuscada por 1 rodada. Memórias da Queda (Livre): No início de cada um dos seus turnos, a réplica de Sharin pode invocar lembranças da tristeza élfica sobre até duas criaturas em alcance curto. Cada criatura escolhida perde 1d4 PM ou, se tiver 0 PM, sofre uma penalidade cumulativa de –1 em testes até o fim da cena (Von CD 47 reduz a perda de PM à metade ou evita a penalidade). Para cada resultado 4 nesse dado, a réplica recupera 5 PV. Equipamento: Cajado arcano canalizador energético, robe místico aprimorado.</li><li>4) Réplica de Tandan (Lena). Muda o tamanho para Grande e recebe imunidade a cansaço e movimento e resistência a magia +2. Corpo a Corpo: Duas garras +54 (2d6+4, 18, mais 2d20 essência) e mordida +54 (2d4+4, 18, mais 2d20 essência). Inversão de Dano: Tandan converte qualquer dano recebido em cura. Sopro Sonífero (Padrão): Tandan sopra pó sonífero em um cone de 9m. Criaturas na área ficam exaustas (Von CD 47 reduz para fatigado). As condições causadas por essa habilidade são cumulativas. Ilusão. Recarga (movimento). Vulnerabilidade a Cura: Efeitos de cura causam dano a Tandan (em vez de curar PV). Itens alquímicos podem ser usados como granadas (Reflexos contra a CD do item reduz à metade).</li><li>5) Réplica de Tigre Primordial (Hyninn). Muda o tamanho para Grande e ganha imunidade a efeitos mentais e metamorfose. Corpo a Corpo: Duas garras +54 (8d8+40) e 2d4+2 tentáculos +54 (6d6+50). Borrão: 25% de chance de ignorar ataques e efeitos (incluindo de área) contra ele.</li><li>6) Réplica de Prislanya (Marah). Imunidade a efeitos mentais. Apoteose Pacificadora: No início de cada turno da réplica, todas as criaturas em um raio de 30m perdem 2d8 PM e ficam fascinadas por 1 rodada (Von CD 47 reduz à metade e evita a condição).</li><li>7) Réplica de Rarvarimm (Tenebra). Corpo a Corpo: Machado Anão x3 +54 (8d10+40, 19/x3). Drenar Vida (Padrão): A réplica drena sangue de uma criatura viva em alcance curto. A vítima perde 20d6 pontos de vida e a réplica recupera a mesma quantidade de PV. Recarga (movimento).</li><li>8) Réplica de Al-khab (Azgher). Muda o tamanho para Grande. Corpo a Corpo: Mordida +54 (10d8+40, 19) e cauda +54 (10d6+55, 19). Aura de Luz: No início de cada turno da réplica, todas as criaturas adjacentes sofrem 10d6 pontos de dano de luz.</li><li>9) Réplica de Potentius (Tauron). Imunidade a medo. Corpo a Corpo: Tridente x2 +54 (8d8+70) e chifres +58 (4d6+92). À Distância: Rede +54 (enredar, veja Tormenta20, p. 150). Estilo Espetacular (Completa): A réplica faz todos os seus ataques corpo a corpo e à distância contra uma mesma criatura. Se enredar o alvo com a rede, faz um ataque extra de tridente contra ele.</li><li>10) Réplica de Sathane (Tanna-Toh). Muda o tamanho para Grande e ganha imunidade a magia com as seguintes exceções: efeitos mágicos de eletricidade deixam a réplica lenta por 1d6 rodadas e efeitos mágicos de fogo removem a condição lento e curam 1 PV para cada 3 pontos de dano que causariam. Corpo a Corpo: Espada longa +54 (10d10+105, 19).</li><li>11) Réplica de Yon-Ude (Lin-Wu). Corpo a Corpo: Ataque desarmado x4 +54 (1d10+10, 19/x3). Mestre de Manobras (Livre): Uma vez por rodada, quando a réplica acerta um ataque, pode fazer uma manobra de combate (teste +64) contra a criatura atingida.</li><li>12) Réplica de Darkazimm (Wynna). Muda o tamanho para Enorme. Corpo a Corpo: Cimitarra x2 +54 (8d10+110, 18). “Cuidado com o que deseja…” (Reação): Uma vez por rodada, quando uma criatura a até 30m de Darkazimm lança uma magia, ele altera um ou mais alvos da magia ou a área afetada por ela (Von CD 47 evita).</li><li>13) Réplica de Coriphena (Oceano). Muda o tamanho para Enorme e ganha imunidade a ácido e vulnerabilidade a eletricidade. Corpo a Corpo: Mordida +54 (12d12+30, 18) e duas garras +54 (10d12+40, 18). Aura Aterradora: Como um dragão (Von CD 47 evita).</li><li>14) Réplica de Reyjane (Thyatis). Muda o tamanho para Grande e ganha imunidade a fogo. Corpo a Corpo: Garras +54 (15d6+25, 18, mais +15d6 fogo). Canção da Fênix: Quando a réplica morre, ela explode em uma bola de fogo que causa 20d6 pontos de dano de fogo e todas as criaturas em um raio de 9m (Ref CD 47 reduz à metade).</li><li>15) Réplica do Guardião de Sszzaas. A réplica possui a aparência (mas não as estatísticas) de um personagem do grupo escolhido aleatoriamente. Seus ataques possuem a margem e o multiplicador de ameaça e o tipo de dano do principal ataque do personagem copiado, mas com as estatísticas abaixo. Corpo a Corpo/À Distância: Garras x3 +54 (4d20+40). Espelhar: Sempre que a réplica é alvo de uma habilidade mágica, essa habilidade é refletida para um dos personagens no alcance, determinado aleatoriamente (Von CD 47 do usuário da habilidade evita o redirecionamento).</li><li>16) Réplica de Turukuto (Keenn). Corpo a Corpo: Machado de Batalha +54 (20d8+200, 19, x4). Celeridade Transcendente: Quando faz um teste de ataque, a réplica rola dois dados e usa o melhor resultado.</li><li>17) Réplica de Vorakking (Megalokk). Corpo a Corpo: Mordida +54 (20d20+120). Digestor Campeão: A réplica começa o combate com três habilidades determinadas aleatoriamente entre as descritas em Metamorfose Digestiva (p. 157).</li><li>18) Réplica de Hit (Nimb). Corpo a Corpo: Genkotsu +54 (???d6+???). Pancada Desnorteadora: Uma criatura atingida pelo genkotsu de Hit fica confusa (Von CD 47 evita). Realidade Alternativa: Quando Hit ataca com seu genkotsu, role 1d20 e use o resultado como o valor de ???.</li><li>19) Réplica de Thomar (Khalmyr). Corpo a Corpo: Espada bastarda x3 +54 (4d8+27, 19/x3, mais 2d8 trevas). Chamas Sombrias: No início de cada turno da réplica, todas as criaturas adjacentes sofrem 4d10 pontos de dano de fogo e 4d10 pontos de dano de trevas.</li><li>20) Amálgama Guardião. Esta réplica é um amálgama de dois guardiões diferentes. Role dois tipos de réplica (ignorando quaisquer resultados 20 ou iguais) e combine as habilidades de ambos (incluindo ataques).</li></ul>",
+          "unidentified": ""
+        },
+        "source": "A Libertação de Valkaria (pág. 176)",
+        "ativacao": {
+          "execucao": "passive",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "efeito": "",
+        "alcance": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [
+          {
+            "name": "Dano",
+            "key": "dano0",
+            "type": "dano",
+            "parts": [
+              [
+                "10d6",
+                "fogo"
+              ],
+              [
+                "10d6",
+                "luz"
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          },
+          {
+            "name": "Dano 2",
+            "key": "dano1",
+            "type": "dano",
+            "parts": [
+              [
+                "4d20",
+                "corte"
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          },
+          {
+            "name": "Dano 3",
+            "key": "dano2",
+            "type": "dano",
+            "parts": [
+              [
+                "18d6",
+                "fogo"
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          },
+          {
+            "name": "Perda",
+            "key": "dano3",
+            "type": "dano",
+            "parts": [
+              [
+                "20d6",
+                "perda"
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          },
+          {
+            "name": "Dano 4",
+            "key": "dano4",
+            "type": "dano",
+            "parts": [
+              [
+                "10d6",
+                "luz"
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          },
+          {
+            "name": "Dano 5",
+            "key": "dano5",
+            "type": "dano",
+            "parts": [
+              [
+                "20d6",
+                "fogo"
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          },
+          {
+            "name": "Dano 6",
+            "key": "dano6",
+            "type": "dano",
+            "parts": [
+              [
+                "4d10",
+                "fogo"
+              ],
+              [
+                "4d10",
+                "trevas"
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          }
+        ],
+        "tipo": "ability",
+        "subtipo": "",
+        "origin": "",
+        "tags": [],
+        "rolltags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "automationtags": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "2m3URPIzxD3RjEQj",
+      "_key": "!actors.items!NBCehREZjdNRNd8a.2m3URPIzxD3RjEQj"
+    }
+  ],
+  "effects": [],
+  "flags": {
+    "dramatis-arton": {
+      "fonte": "A Libertação de Valkaria (pág. 176)"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "tormenta20",
+    "systemVersion": "1.5.012",
+    "lastModifiedBy": null
+  },
+  "ownership": {
+    "default": 0
+  },
+  "_id": "NBCehREZjdNRNd8a",
+  "sort": 0,
+  "_key": "!actors!NBCehREZjdNRNd8a"
+}

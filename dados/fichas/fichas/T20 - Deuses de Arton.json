@@ -1109,18 +1109,6 @@
         "acao": null,
         "texto": "Peçonha de Serpe Divina (fica fraco e perde 4d12 pontos de vida por rodada durante 10 rodadas, Fort CD 48 reduz para 1 rodada). Este veneno ignora qualquer imunidade a venenos.",
         "html": "<p>Peçonha de Serpe Divina (fica fraco e perde 4d12 pontos de vida por rodada durante 10 rodadas, Fort CD 48 reduz para 1 rodada). Este veneno ignora qualquer imunidade a venenos.</p>"
-      },
-      {
-        "nome": "Tesouro",
-        "acao": null,
-        "texto": "Nenhum. desfere um golpe com ela. Inimigos em uma linha de 15m sofrem 12d10+10d8 pontos de dano psíquico e ficam confusos (Von CD 55 reduz à metade e evita a condição). 4) Um animal muito fofinho se materializa em pleno ar e abraça o Avatar. Ele (o Avatar, não o animal fofinho) recupera 20d10 PV e cura uma das condições que o esteja afetando. 5) Um dragão de duas cabeças sai de uma das mangas do Avatar e sopra tibares em um cone em de 18m (se o Avatar não tinha mangas, uma roupa com mangas se materializa em sua forma… você, hein, se apegando a detalhes!). Cada criatura na área sofre 10d12 pontos de dano de fogo e 10d12 pontos de dano de impacto e recebe uma quantidade de tibares igual ao dano causado (Ref CD 55 reduz o dano e a quantidade de tibares à metade). 6) Todos os efeitos de 2 a 5 ocorrem ao mesmo tempo. 7) Todos os efeitos acima e o Avatar de Nimb ainda ganha um queijo.",
-        "html": "<p>Nenhum. desfere um golpe com ela. Inimigos em uma linha de 15m sofrem 12d10+10d8 pontos de dano psíquico e ficam confusos (Von CD 55 reduz à metade e evita a condição). 4) Um animal muito fofinho se materializa em pleno ar e abraça o Avatar. Ele (o Avatar, não o animal fofinho) recupera 20d10 PV e cura uma das condições que o esteja afetando. 5) Um dragão de duas cabeças sai de uma das mangas do Avatar e sopra tibares em um cone em de 18m (se o Avatar não tinha mangas, uma roupa com mangas se materializa em sua forma… você, hein, se apegando a detalhes!). Cada criatura na área sofre 10d12 pontos de dano de fogo e 10d12 pontos de dano de impacto e recebe uma quantidade de tibares igual ao dano causado (Ref CD 55 reduz o dano e a quantidade de tibares à metade). 6) Todos os efeitos de 2 a 5 ocorrem ao mesmo tempo. 7) Todos os efeitos acima e o Avatar de Nimb ainda ganha um queijo.</p>"
-      },
-      {
-        "nome": "óDiO aO PRevIsíVEl",
-        "acao": null,
-        "texto": "O Avatar odeia previsibilidade e pune quem não guarda nenhuma surpresa. Sempre que uma criatura em",
-        "html": "<p>O Avatar odeia previsibilidade e pune quem não guarda nenhuma surpresa. Sempre que uma criatura em</p>"
       }
     ],
     "atributos": {
@@ -1133,7 +1121,7 @@
     },
     "pericias": "Atletismo +39, Intimidação +32, Sobrevivência +32",
     "equipamento": "",
-    "tesouro": "",
+    "tesouro": "Nenhum",
     "avisos": [],
     "fonte": "T20 - Deuses de Arton",
     "paginaPdf": 193,
