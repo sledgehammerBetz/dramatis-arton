@@ -4,7 +4,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 
 | Nível | Lidas | Valem | Já no módulo | Com aviso |
 |---|---|---|---|---|
-| 1. Oficial, Jogo do Ano | 1502 | 1357 | 1238 | 0 |
+| 1. Oficial, Jogo do Ano | 1502 | 1357 | 1299 | 0 |
 | 2. Extra, Jogo do Ano | 314 | 253 | 0 | 0 |
 | 3. Oficial, Tormenta20 | 195 | 31 | 0 | 0 |
 | 4. Extra, Tormenta20 | 144 | 120 | 0 | 0 |
@@ -14,7 +14,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | A Besta da Floresta | 2 | Dragão Brasil #207 (pág. 73) | 2 |  |  |  |
 | A Cavaleira Esquecida | 2 | Blog Jambô - A Cripta da Cavaleira Esquecida (pág. 5) | 4 |  |  |  |
 | Aaron Sauer | 11 | T20 - Coração de Rubi (pág. 79) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 81), números diferentes |  |
-| Abahddon | S | T20 - Deuses de Arton (pág. 260) | 1 |  |  |  |
+| Abahddon | S | T20 - Deuses de Arton (pág. 260) | 1 | sim |  |  |
 | Abelha-Grifo | 4 | T20 - Bestiário de Arton (pág. 19) | 1 | sim |  |  |
 | Abominação Rubi | 8 | T20 - Coração de Rubi (pág. 42) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 44), números diferentes |  |
 | Abraçador | 3 | Dragão Brasil #210 (pág. 92) | 2 |  |  |  |
@@ -50,7 +50,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Aldeão de Dornbach | 1/4 | T20 - Fim dos Tempos Arco 1 (pág. 102) | 1 | sim |  |  |
 | Alenka | 10 | Dragão Brasil #162 (pág. 33) | 4 |  |  |  |
 | Alghari | 4 | T20 - Bestiário de Arton (pág. 22) | 1 | sim |  |  |
-| Allaraz | 14 | T20 - Deuses de Arton (pág. 302) | 1 |  |  |  |
+| Allaraz | 14 | T20 - Deuses de Arton (pág. 302) | 1 | sim |  |  |
 | Alma Acorrentada | 7 | T20 - Ameaças de Arton (pág. 18) | 1 | sim |  |  |
 | Alto Ceifeiro Sombrio | 12 | T20 - Bestiário de Arton (pág. 46) | 1 | sim |  |  |
 | Alto Clérigo de Kally | 13 | T20 - Ameaças de Arton (pág. 146) | 1 | sim |  |  |
@@ -123,18 +123,18 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Asmithar Martelo-Mudo | 9 | Revista T20 #26 - Forja da Vingança (pág. 19) | 1 | sim |  |  |
 | Aspecto da Divina Serpente | 9 | T20 - A Libertação de Valkaria (pág. 104) | 1 | sim |  |  |
 | Aspecto de Aharadak | 10 | T20 - Ameaças de Arton (pág. 54) | 1 | sim |  |  |
-| Aspecto de Allihanna | 5 | T20 - Deuses de Arton (pág. 265) | 1 |  |  |  |
+| Aspecto de Allihanna | 5 | T20 - Deuses de Arton (pág. 265) | 1 | sim |  |  |
 | Aspecto de Azgher | 5 | T20 - Bestiário de Arton (pág. 27) | 1 | sim |  |  |
 | Aspecto de Hyninn | 4 | T20 - Bestiário de Arton (pág. 28) | 1 | sim |  |  |
-| Aspecto de Kallyadranoch | 6 | T20 - Deuses de Arton (pág. 267) | 1 |  |  |  |
-| Aspecto de Khalmyr | 5 | T20 - Deuses de Arton (pág. 269) | 1 |  |  |  |
-| Aspecto de Lin-Wu | 4 | T20 - Deuses de Arton (pág. 269) | 1 |  |  |  |
-| Aspecto de Marah | 4 | T20 - Deuses de Arton (pág. 271) | 1 |  |  |  |
+| Aspecto de Kallyadranoch | 6 | T20 - Deuses de Arton (pág. 267) | 1 | sim |  |  |
+| Aspecto de Khalmyr | 5 | T20 - Deuses de Arton (pág. 269) | 1 | sim |  |  |
+| Aspecto de Lin-Wu | 4 | T20 - Deuses de Arton (pág. 269) | 1 | sim |  |  |
+| Aspecto de Marah | 4 | T20 - Deuses de Arton (pág. 271) | 1 | sim |  |  |
 | Aspecto de Megalokk | 5 | T20 - Bestiário de Arton (pág. 28) | 1 | sim |  |  |
 | Aspecto de Sszzaas | 5 | T20 - Bestiário de Arton (pág. 32) | 1 | sim |  |  |
 | Aspecto de Tenebra | 5 | T20 - Bestiário de Arton (pág. 33) | 1 | sim |  |  |
 | Aspecto de Thwor | 4 | T20 - Bestiário de Arton (pág. 34) | 1 | sim |  |  |
-| Aspecto de Valkaria | 5 | T20 - Deuses de Arton (pág. 273) | 1 |  |  |  |
+| Aspecto de Valkaria | 5 | T20 - Deuses de Arton (pág. 273) | 1 | sim |  |  |
 | Assassino | 3 | T20 - Guia de NPCs (pág. 72) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 6), números diferentes |  |
 | Assassino do Graath | 12 | T20 - Guerra Artoniana (pág. 245) | 1 | sim |  |  |
 | Assassino Espinha | 12 | T20 - Guerra Artoniana (pág. 243) | 1 | sim |  |  |
@@ -148,28 +148,28 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Avatar da Promessa | 3 | Revista T20 #22 - Promessa de Cinzas (pág. 25) | 1 | sim |  |  |
 | Avatar de Aharadak | S | T20 - Ameaças de Arton (pág. 62) | 1 | sim |  |  |
 | Avatar de Aharadak | S | T20 - Deuses de Arton (pág. 151) | 1 | sim |  |  |
-| Avatar de Allihanna | 20 | T20 - Deuses de Arton (pág. 155) | 1 |  |  |  |
-| Avatar de Arsenal | 18 | T20 - Deuses de Arton (pág. 159) | 1 |  |  |  |
-| Avatar de Azgher | S | T20 - Deuses de Arton (pág. 163) | 1 |  |  |  |
-| Avatar de Hyninn | 19 | T20 - Deuses de Arton (pág. 167) | 1 |  |  |  |
+| Avatar de Allihanna | 20 | T20 - Deuses de Arton (pág. 155) | 1 | sim |  |  |
+| Avatar de Arsenal | 18 | T20 - Deuses de Arton (pág. 159) | 1 | sim |  |  |
+| Avatar de Azgher | S | T20 - Deuses de Arton (pág. 163) | 1 | sim |  |  |
+| Avatar de Hyninn | 19 | T20 - Deuses de Arton (pág. 167) | 1 | sim |  |  |
 | Avatar de Kallyadranoch | S | T20 - Ameaças de Arton (pág. 153) | 1 | sim |  |  |
 | Avatar de Kallyadranoch | 20 | T20 - Deuses de Arton (pág. 171) | 1 | sim |  |  |
-| Avatar de Khalmyr | S | T20 - Deuses de Arton (pág. 175) | 1 |  |  |  |
-| Avatar de Lena | 20 | T20 - Deuses de Arton (pág. 179) | 1 |  |  |  |
-| Avatar de Lin-Wu | 19 | T20 - Deuses de Arton (pág. 183) | 1 |  |  |  |
-| Avatar de Marah | 19 | T20 - Deuses de Arton (pág. 187) | 1 |  |  |  |
-| Avatar de Megalokk | 20 | T20 - Deuses de Arton (pág. 191) | 1 |  |  |  |
+| Avatar de Khalmyr | S | T20 - Deuses de Arton (pág. 175) | 1 | sim |  |  |
+| Avatar de Lena | 20 | T20 - Deuses de Arton (pág. 179) | 1 | sim |  |  |
+| Avatar de Lin-Wu | 19 | T20 - Deuses de Arton (pág. 183) | 1 | sim |  |  |
+| Avatar de Marah | 19 | T20 - Deuses de Arton (pág. 187) | 1 | sim |  |  |
+| Avatar de Megalokk | 20 | T20 - Deuses de Arton (pág. 191) | 1 | sim |  |  |
 | Avatar de Nimb | S+ | T20 - Deuses de Arton (pág. 195) | 1 | sim |  |  |
 | Avatar de Nimb | 20 | T20 - Guerra Artoniana (pág. 354) | 1 | sim |  |  |
-| Avatar de Sszzaas | 19 | T20 - Deuses de Arton (pág. 203) | 1 |  |  |  |
-| Avatar de Tanna-Toh | 20 | T20 - Deuses de Arton (pág. 207) | 1 |  |  |  |
-| Avatar de Tenebra | S | T20 - Deuses de Arton (pág. 211) | 1 |  |  |  |
+| Avatar de Sszzaas | 19 | T20 - Deuses de Arton (pág. 203) | 1 | sim |  |  |
+| Avatar de Tanna-Toh | 20 | T20 - Deuses de Arton (pág. 207) | 1 | sim |  |  |
+| Avatar de Tenebra | S | T20 - Deuses de Arton (pág. 211) | 1 | sim |  |  |
 | Avatar de Thwor | 18 | T20 - Deuses de Arton (pág. 215) | 1 | sim |  |  |
 | Avatar de Thyatis | 19 | T20 - Deuses de Arton (pág. 219) | 1 | sim |  |  |
 | Avatar de Valkaria | S+ | T20 - Deuses de Arton (pág. 223) | 1 | sim |  |  |
 | Avatar de Valkaria | S | T20 - A Libertação de Valkaria (pág. 175) | 1 | sim |  |  |
 | Avatar de Wynna | S | T20 - Deuses de Arton (pág. 227) | 1 | sim |  |  |
-| Avatar do Oceano | S | T20 - Deuses de Arton (pág. 199) | 1 |  |  |  |
+| Avatar do Oceano | S | T20 - Deuses de Arton (pág. 199) | 1 | sim |  |  |
 | Axel | 4 | Dragão Brasil #233 (pág. 57) | 2 |  |  |  |
 | Bailalua | 5 | Dragão Brasil #207 (pág. 38) | 2 |  |  |  |
 | Baleote | 3 | T20 - Ameaças de Arton (pág. 211) | 1 | sim |  |  |
@@ -451,7 +451,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Cultista do Devorador | 1/2 | Dragão Brasil #222 (pág. 74) | 2 |  |  |  |
 | Cultista Esqueleto | 1/4 | T20 - Só Aventuras (pág. 32) | 1 | sim |  |  |
 | Cultista Zumbi | 1/2 | T20 - Só Aventuras (pág. 32) | 1 | sim |  |  |
-| Dabbus | 15 | T20 - Deuses de Arton (pág. 304) | 1 |  |  |  |
+| Dabbus | 15 | T20 - Deuses de Arton (pág. 304) | 1 | sim |  |  |
 | Dacilda | 2 | Dragão Brasil #209 (pág. 91) | 2 |  |  |  |
 | Daemon Targaryen | 9 | Dragão Brasil #184 (pág. 14) | 2 |  |  |  |
 | Daeniel | 5 | Dragão Brasil #177 (pág. 43) | 4 |  |  |  |
@@ -534,16 +534,16 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Dragão-de-Aço | 17 | T20 - Bestiário de Arton (pág. 59) | 1 | sim | Dragão Brasil #200 (pág. 120) |  |
 | Dragão-Rei | 20 | T20 - Livro Básico (pág. 312) | 1 | sim |  |  |
 | Dragões Targaryen | 8 | Dragão Brasil #184 (pág. 14) | 2 |  |  |  |
-| Dragonete | 4 | T20 - Deuses de Arton (pág. 289) | 1 |  |  |  |
+| Dragonete | 4 | T20 - Deuses de Arton (pág. 289) | 1 | sim |  |  |
 | Dragonite | 11 | Dragão Brasil #201 (pág. 36) | 2 |  |  |  |
 | Dragotauro | 12 | T20 - Bestiário de Arton (pág. 60) | 1 | sim |  |  |
 | Dreamfyre | 14 | Dragão Brasil #207 (pág. 39) | 2 |  |  |  |
-| Dríade | 4 | T20 - Deuses de Arton (pág. 286) | 1 |  |  |  |
+| Dríade | 4 | T20 - Deuses de Arton (pág. 286) | 1 | sim |  |  |
 | Drigg Artesão | 1/4 | T20 - Bestiário de Arton (pág. 61) | 1 | sim |  |  |
 | Drigg Caçador | 1/2 | T20 - Bestiário de Arton (pág. 61) | 1 | sim |  |  |
 | Dromedário | 1 | T20 - Ameaças de Arton (pág. 215) | 1 | sim |  |  |
-| Duende Maior | 5 | T20 - Deuses de Arton (pág. 288) | 1 |  |  |  |
-| Duende Menor | 1 | T20 - Deuses de Arton (pág. 288) | 1 |  |  |  |
+| Duende Maior | 5 | T20 - Deuses de Arton (pág. 288) | 1 | sim |  |  |
+| Duende Menor | 1 | T20 - Deuses de Arton (pág. 288) | 1 | sim |  |  |
 | Duendes da Fortaleza do Baú | 1/2 | Dragão Brasil #164 (pág. 36) | 4 |  |  |  |
 | Duplo | 4 | T20 - Ameaças de Arton (pág. 50) | 1 | sim |  |  |
 | Duplo Cultista | 10 | Revista T20 #10 - Castelo Escarlate (pág. 22) | 1 | sim |  |  |
@@ -554,8 +554,8 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Edrinn Faraelin | 1 | Dragão Brasil #164 (pág. 36) | 4 |  |  |  |
 | Edrinn Rahel | 1/2 | Dragão Brasil #164 (pág. 36) | 4 |  |  |  |
 | Efígie Animada | 2 | T20 - Só Aventuras (pág. 155) | 1 | sim | Dragão Brasil #173 (pág. 37) |  |
-| Eiradaan Guardião | 7 | T20 - Deuses de Arton (pág. 296) | 1 |  |  |  |
-| Eiradaan Nobre | 13 | T20 - Deuses de Arton (pág. 296) | 1 |  |  |  |
+| Eiradaan Guardião | 7 | T20 - Deuses de Arton (pág. 296) | 1 | sim |  |  |
+| Eiradaan Nobre | 13 | T20 - Deuses de Arton (pág. 296) | 1 | sim |  |  |
 | Elefante | 7 | T20 - Ameaças de Arton (pág. 216) | 1 | sim |  |  |
 | Elefante-Rei | 15 | T20 - Bestiário de Arton (pág. 82) | 1 | sim |  |  |
 | Elemental Corrompido | 16 | T20 - Ameaças de Arton (pág. 101) | 1 | sim | T20 - Coração de Rubi (pág. 122); Dragão Brasil #189 (pág. 44); T20 - Coração de Rubi (1ª versão) (pág. 124), números diferentes |  |
@@ -640,7 +640,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Euríade | 11 | T20 - Bestiário de Arton (pág. 76) | 1 | sim |  |  |
 | Executor | 10 | T20 - Uma Visita a Vectora (pág. 40) | 1 | sim |  |  |
 | Ezequias Heldret | 20 | T20 - Coração de Rubi (pág. 124) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 127), números diferentes |  |
-| Fado | 8 | T20 - Deuses de Arton (pág. 279) | 1 |  |  |  |
+| Fado | 8 | T20 - Deuses de Arton (pág. 279) | 1 | sim |  |  |
 | Faelyrin | 2 | Dragão Brasil #180 (pág. 24) | 4 |  |  |  |
 | Falange | 8 | T20 - Livro Básico (pág. 298) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 283), números diferentes |  |
 | Falange de Kazymir | 12 | T20 - Guerra Artoniana (pág. 336) | 1 | sim |  |  |
@@ -683,7 +683,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Frisiano | 1 | Revista T20 #04 - Resposta Fria (pág. 15) | 1 | sim |  |  |
 | Fumaresia | 8 | Dragão Brasil #207 (pág. 40) | 2 |  |  |  |
 | Fúria de Tauron | 4 | T20 - Ameaças de Arton (pág. 170) | 1 | sim |  |  |
-| Fúria Extrema | 20 | T20 - Deuses de Arton (pág. 284) | 1 |  |  |  |
+| Fúria Extrema | 20 | T20 - Deuses de Arton (pág. 284) | 1 | sim |  |  |
 | G.l.e.c.o. | 17 | Dragão Brasil #184 (pág. 30) | 2 |  |  |  |
 | Gaardak | 8 | Dragão Brasil #230 (pág. 41) | 2 |  |  |  |
 | Gabora, Ninja-Pesadelo | 3 | Dragão Brasil #199 (pág. 39) | 2 |  |  |  |
@@ -692,8 +692,8 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Galhada Fêmea | 2 | T20 - Ameaças de Arton (pág. 246) | 1 | sim |  |  |
 | Galhada Macho | 2 | T20 - Ameaças de Arton (pág. 246) | 1 | sim |  |  |
 | Gali-Gali | 1/4 | T20 - Ameaças de Arton (pág. 247) | 1 | sim |  |  |
-| Galokk Capanga | 6 | T20 - Deuses de Arton (pág. 307) | 1 |  |  |  |
-| Galokk Guarda-Costas | 10 | T20 - Deuses de Arton (pág. 307) | 1 |  |  |  |
+| Galokk Capanga | 6 | T20 - Deuses de Arton (pág. 307) | 1 | sim |  |  |
+| Galokk Guarda-Costas | 10 | T20 - Deuses de Arton (pág. 307) | 1 | sim |  |  |
 | Galuk, Camareiro-Chefe da Mansão Zinfraud | 6 | T20 - Só Aventuras (pág. 108) | 1 | sim |  |  |
 | Gambá | 1/2 | T20 - Ameaças de Arton (pág. 192) | 1 | sim | Dragão Brasil #207 (pág. 72) |  |
 | Ganchador | 5 | T20 - Livro Básico (pág. 308) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 294), números diferentes |  |
@@ -721,14 +721,14 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Ghorskander | 12 | T20 - Fim dos Tempos Arco 2 (pág. 67) | 1 | sim |  |  |
 | Gigante Bicéfalo | 13 | T20 - Deuses de Arton (pág. 308) | 1 | sim |  |  |
 | Gigante Bicéfalo | 10 | T20 - Guerra Artoniana (pág. 103) | 1 | sim |  |  |
-| Gigante das Colinas | 7 | T20 - Deuses de Arton (pág. 309) | 1 |  |  |  |
-| Gigante das Rochas | 9 | T20 - Deuses de Arton (pág. 311) | 1 |  |  |  |
-| Gigante do Fogo | 11 | T20 - Deuses de Arton (pág. 310) | 1 |  |  |  |
-| Gigante do Gelo | 9 | T20 - Deuses de Arton (pág. 311) | 1 |  |  |  |
-| Gigante dos Mares | 9 | T20 - Deuses de Arton (pág. 312) | 1 |  |  |  |
+| Gigante das Colinas | 7 | T20 - Deuses de Arton (pág. 309) | 1 | sim |  |  |
+| Gigante das Rochas | 9 | T20 - Deuses de Arton (pág. 311) | 1 | sim |  |  |
+| Gigante do Fogo | 11 | T20 - Deuses de Arton (pág. 310) | 1 | sim |  |  |
+| Gigante do Gelo | 9 | T20 - Deuses de Arton (pág. 311) | 1 | sim |  |  |
+| Gigante dos Mares | 9 | T20 - Deuses de Arton (pág. 312) | 1 | sim |  |  |
 | Gigante Esqueleto | 5 | T20 - Ameaças de Arton (pág. 230) | 1 | sim |  |  |
-| Gigante Máximo | S+ | T20 - Deuses de Arton (pág. 314) | 1 |  |  |  |
-| Gigante Real | 19 | T20 - Deuses de Arton (pág. 313) | 1 |  |  |  |
+| Gigante Máximo | S+ | T20 - Deuses de Arton (pág. 314) | 1 | sim |  |  |
+| Gigante Real | 19 | T20 - Deuses de Arton (pág. 313) | 1 | sim |  |  |
 | Gigantuar | 10 | Dragão Brasil #188 (pág. 18) | 2 |  |  |  |
 | Ginete de Serpe | 9 | Revista T20 #11 - Bruma Ardente (pág. 21) | 1 | sim | T20 - Coração de Rubi (pág. 80) |  |
 | Ginete de Troll Purista | 2 | Dragão Brasil #232 (pág. 47) | 2 |  |  |  |
@@ -737,7 +737,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Ginete Onírico | 3 | Dragão Brasil #230 (pág. 23) | 2 |  |  |  |
 | Ginete Purista | 6 | T20 - Guerra Artoniana (pág. 184) | 1 | sim |  |  |
 | Giralon | 5 | T20 - Bestiário de Arton (pág. 86) | 1 | sim |  |  |
-| Gizzehi | 12 | T20 - Deuses de Arton (pág. 301) | 1 |  |  |  |
+| Gizzehi | 12 | T20 - Deuses de Arton (pág. 301) | 1 | sim |  |  |
 | Gizzehi de Bronze | 12 | T20 - A Libertação de Valkaria (pág. 138) | 1 | sim |  |  |
 | Gladiador Táurico | 10 | T20 - Ameaças de Arton (pág. 172) | 1 | sim |  |  |
 | Glooop | 2 | T20 - Ameaças de Arton (pág. 202) | 1 | sim | T20 - Só Aventuras (pág. 33); T20 - Guerra Artoniana (pág. 69) |  |
@@ -935,7 +935,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Jaguadarte | 12 | Dragão Brasil #201 (pág. 40) | 2 |  |  |  |
 | Jagualle | 2 | Dragão Brasil #206 (pág. 88) | 2 |  |  |  |
 | Jagunço | 2 | T20 - Ameaças de Arton (pág. 43) | 1 | sim | Revista T20 #09 - O Último Sorriso (pág. 24) |  |
-| Jairuan | 6 | T20 - Deuses de Arton (pág. 300) | 1 |  |  |  |
+| Jairuan | 6 | T20 - Deuses de Arton (pág. 300) | 1 | sim |  |  |
 | Janara | 8 | T20 - Fim dos Tempos Arco 2 (pág. 119) | 1 | sim |  |  |
 | Jaren | 5 | T20 - Coração de Rubi (pág. 43) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 43), números diferentes |  |
 | Javali | 1/2 | T20 - Bestiário de Arton (pág. 97) | 1 | sim | T20 - Guia de NPCs (1ª versão) (pág. 13), números diferentes |  |
@@ -983,7 +983,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Katrina | 2 | T20 - Guerra Artoniana (pág. 69) | 1 | sim |  |  |
 | Kazan Shaku, Samurai do Vulcão | 4 | Dragão Brasil #199 (pág. 39) | 2 |  |  |  |
 | Kelupaan | 3 | Dragão Brasil #188 (pág. 36) | 2 |  |  |  |
-| Kemooz | 9 | T20 - Deuses de Arton (pág. 304) | 1 |  |  |  |
+| Kemooz | 9 | T20 - Deuses de Arton (pág. 304) | 1 | sim |  |  |
 | Keylor | 9 | T20 - Ameaças de Arton (pág. 353) | 1 | sim |  |  |
 | Khaltass | 6 | Revista T20 #14 - Contos de Durtras (pág. 19) | 1 | sim |  |  |
 | Khand Bierhoff III, Arquimago da Ordem Magibélica | 13 | T20 - Guerra Artoniana (pág. 221) | 1 | sim |  |  |
@@ -1032,7 +1032,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Lagarto-Elétrico | 1 | T20 - Bestiário de Arton (pág. 100) | 1 | sim |  |  |
 | Lagash | 13 | T20 - Livro Básico (pág. 306) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 292), números diferentes |  |
 | Lakshrimi, Replicoide da Duquesa Alfraye | 10 | T20 - Fim dos Tempos Arco 2 (pág. 226) | 1 | sim |  |  |
-| Lamashtu | S | T20 - Deuses de Arton (pág. 263) | 1 |  | Dragão Brasil #162 (pág. 34), números diferentes |  |
+| Lamashtu | S | T20 - Deuses de Arton (pág. 263) | 1 | sim | Dragão Brasil #162 (pág. 34), números diferentes |  |
 | Lâmia | 6 | T20 - Bestiário de Arton (pág. 101) | 1 | sim |  |  |
 | Lâmia Mercadora de Futuros | 12 | T20 - Bestiário de Arton (pág. 102) | 1 | sim |  |  |
 | Lanceiro Onírico | 2 | Dragão Brasil #230 (pág. 23) | 2 |  |  |  |
@@ -1215,7 +1215,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Morrise | 3 | Dragão Brasil #231 (pág. 47) | 2 |  |  |  |
 | Mortalha | 11 | T20 - Ameaças de Arton (pág. 236) | 1 | sim |  |  |
 | Motor Elemental | 2 | Dragão Brasil #204 (pág. 75) | 2 |  |  |  |
-| Muhir | 15 | T20 - Deuses de Arton (pág. 282) | 1 |  |  |  |
+| Muhir | 15 | T20 - Deuses de Arton (pág. 282) | 1 | sim |  |  |
 | Mulher-Aranha Jovem | 2 | Dragão Brasil #214 (pág. 59) | 2 |  |  |  |
 | Múmia | 5 | T20 - Ameaças de Arton (pág. 236) | 1 | sim |  |  |
 | Mycotann Druida | 5 | T20 - Ameaças de Arton (pág. 341) | 1 | sim |  |  |
@@ -1233,7 +1233,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Nahobino | 8 | Dragão Brasil #205 (pág. 35) | 2 |  |  |  |
 | Nahtia, Escolhida das Chamas | 2 | T20 - Só Aventuras (pág. 159) | 1 | sim |  |  |
 | Nahtia, Filha do Vulcão | 2 | Dragão Brasil #174 (pág. 34) | 4 |  |  |  |
-| Náiade | 3 | T20 - Deuses de Arton (pág. 290) | 1 |  |  |  |
+| Náiade | 3 | T20 - Deuses de Arton (pág. 290) | 1 | sim |  |  |
 | Naja | 1 | T20 - Livro Básico (pág. 304) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 290), números diferentes |  |
 | Namasqall | 14 | T20 - Ameaças de Arton (pág. 91) | 1 | sim |  |  |
 | Namasqall Abandonado | 9 | Revista T20 #29 - Dor Profunda (pág. 21) | 1 | sim |  |  |
@@ -1257,7 +1257,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Ngarka | 1 | Dragão Brasil #190 (pág. 38) | 2 |  |  |  |
 | Nialandarena | 4 | T20 - Guia de NPCs (pág. 39) | 1 | sim |  |  |
 | Niele, a Arquimaga | ??? | Dragão Brasil #162 (pág. 52) | 4 |  |  |  |
-| Ninfa | 6 | T20 - Deuses de Arton (pág. 291) | 1 |  |  |  |
+| Ninfa | 6 | T20 - Deuses de Arton (pág. 291) | 1 | sim |  |  |
 | Ninhada de Dragões Filhotes | 5 | T20 - Ameaças de Arton (pág. 65) | 1 | sim |  |  |
 | Nócnam Mur, o Pesadelo Amalgamado | 18 | Dragão Brasil #230 (pág. 25) | 2 |  |  |  |
 | Nogg | 1 | T20 - Bestiário de Arton (pág. 127) | 1 | sim |  |  |
@@ -1303,7 +1303,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Orc Rei | 5 | T20 - Ameaças de Arton (pág. 33) | 1 | sim |  |  |
 | Orc Veterano | 1 | T20 - Ameaças de Arton (pág. 33) | 1 | sim |  |  |
 | Orc Xamã | 7 | T20 - Ameaças de Arton (pág. 35) | 1 | sim |  |  |
-| Orel | 16 | T20 - Deuses de Arton (pág. 283) | 1 |  |  |  |
+| Orel | 16 | T20 - Deuses de Arton (pág. 283) | 1 | sim |  |  |
 | Orion Drake | 20 | T20 - Guia de NPCs (pág. 40) | 1 | sim |  |  |
 | Orquídea-Carnívora | 10 | T20 - Bestiário de Arton (pág. 128) | 1 | sim |  |  |
 | Ossada | 1/2 | Dragão Brasil #202 (pág. 80) | 2 |  |  |  |
@@ -1317,12 +1317,12 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Pamgra | 7 | T20 - Ameaças de Arton (pág. 98) | 1 | sim |  |  |
 | Pantera | 2 | T20 - Ameaças de Arton (pág. 218) | 1 | sim |  |  |
 | Paollus | 14 | T20 - Guia de NPCs (pág. 42) | 1 | sim | T20 - Guerra Artoniana (pág. 88) |  |
-| Parcus | 14 | T20 - Deuses de Arton (pág. 279) | 1 |  |  |  |
+| Parcus | 14 | T20 - Deuses de Arton (pág. 279) | 1 | sim |  |  |
 | Patrulha Kobold | 4 | T20 - Ameaças de Arton (pág. 181) | 1 | sim | Revista T20 #07 - Sombra do Deus Dragão (pág. 25); Dragão Brasil #200 (pág. 96) |  |
 | Patrulha Purista | 3 | Dragão Brasil #217 (pág. 77) | 2 |  |  |  |
 | Patrulheiro de Valkaria | 2 | T20 - Guia de NPCs (pág. 71) | 1 | sim |  |  |
-| Pégaso | 3 | T20 - Deuses de Arton (pág. 280) | 1 |  |  |  |
-| Pégaso de Khalmyr | 15 | T20 - Deuses de Arton (pág. 280) | 1 |  |  |  |
+| Pégaso | 3 | T20 - Deuses de Arton (pág. 280) | 1 | sim |  |  |
+| Pégaso de Khalmyr | 15 | T20 - Deuses de Arton (pág. 280) | 1 | sim |  |  |
 | Peixe-Recife | 6 | T20 - Ameaças de Arton (pág. 321) | 1 | sim |  |  |
 | Pelotão de Gigantes do Gelo | 17 | Revista T20 #17 - O Rei, A Rainha e O Intruso (pág. 23) | 1 | sim |  |  |
 | Pequena Chama | 1/4 | T20 - Só Aventuras (pág. 159) | 1 | sim | Dragão Brasil #174 (pág. 33), números diferentes |  |
@@ -1331,7 +1331,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Pileus Assassino (Estágio Dois) | 20 | T20 - Bestiário de Arton (pág. 132) | 1 | sim |  |  |
 | Pileus Colosso (Estágio Um) | 20 | T20 - Bestiário de Arton (pág. 131) | 1 | sim |  |  |
 | Pileus Mago (Estágio Três) | 20 | T20 - Bestiário de Arton (pág. 132) | 1 | sim |  |  |
-| Pilly | 3 | T20 - Deuses de Arton (pág. 274) | 1 |  |  |  |
+| Pilly | 3 | T20 - Deuses de Arton (pág. 274) | 1 | sim |  |  |
 | Pirata | 1/2 | T20 - Ameaças de Arton (pág. 259) | 1 | sim | T20 - Guerra Artoniana (pág. 102); Dragão Brasil #221 (pág. 64); Dragão Brasil #218 (pág. 67); Dragão Brasil #186 (pág. 40), números diferentes; T20 - Guia de NPCs (1ª versão) (pág. 5), números diferentes |  |
 | Pirohidra | 12 | T20 - A Libertação de Valkaria (pág. 139) | 1 | sim |  |  |
 | Pistoleiro | 2 | T20 - Ameaças de Arton (pág. 260) | 1 | sim | T20 - Guerra Artoniana (pág. 141) |  |
@@ -1353,9 +1353,9 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Príncipe Conrad Kor Kovith | 16 | T20 - Coração de Rubi (pág. 103) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 102), números diferentes |  |
 | Prisioneiro Bandido | 1 | T20 - Fim dos Tempos Arco 2 (pág. 159) | 1 | sim |  |  |
 | Prislanya | 6 | T20 - A Libertação de Valkaria (pág. 88) | 1 | sim |  |  |
-| Probo | 11 | T20 - Deuses de Arton (pág. 279) | 1 |  |  |  |
+| Probo | 11 | T20 - Deuses de Arton (pág. 279) | 1 | sim |  |  |
 | Proles de Ceret’th | 4 | Revista T20 #25 - Campeões e Condenados (pág. 26) | 1 | sim |  |  |
-| Protetor | 7 | T20 - Deuses de Arton (pág. 276) | 1 |  |  |  |
+| Protetor | 7 | T20 - Deuses de Arton (pág. 276) | 1 | sim |  |  |
 | Protetor das Matas | 15 | T20 - Bestiário de Arton (pág. 136) | 1 | sim |  |  |
 | Protetor de Keenn | 1 | Revista T20 #21 - A Cripta de Keenn (pág. 26) | 1 | sim |  |  |
 | Protetor Fullgori | 2 | Revista T20 #21 - A Cripta de Keenn (pág. 27) | 1 | sim |  |  |
@@ -1476,7 +1476,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Sargento-mór Sazin Kozar | 11 | T20 - Guerra Artoniana (pág. 261) | 1 | sim |  |  |
 | Sarriel de Marah | 2 | Dragão Brasil #215 (pág. 74) | 2 |  |  |  |
 | Sathane, o Golem Inquisitivo | 12 | T20 - A Libertação de Valkaria (pág. 110) | 1 | sim |  |  |
-| Sátiro Arqueiro | 2 | T20 - Deuses de Arton (pág. 292) | 1 |  |  |  |
+| Sátiro Arqueiro | 2 | T20 - Deuses de Arton (pág. 292) | 1 | sim |  |  |
 | Sayekk, Caverna Viva | 8 | T20 - Só Aventuras (pág. 89) | 1 | sim |  |  |
 | Sayekk, Encouraçado | 7 | T20 - Só Aventuras (pág. 88) | 1 | sim |  |  |
 | Sayekk, Lefou | 6 | T20 - Só Aventuras (pág. 88) | 1 | sim |  |  |
@@ -1510,15 +1510,15 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Sharindhallehrannas, Guardiã de Glórienn | 3 | T20 - A Libertação de Valkaria (pág. 70) | 1 | sim |  |  |
 | Shatrur | 6 | T20 - Encartes (pág. 12) | 1 | sim |  |  |
 | Shinobi do “Clã da Lótus” | 1/2 | T20 - Guerra Artoniana (pág. 86) | 1 | sim |  |  |
-| Shiradi | 7 | T20 - Deuses de Arton (pág. 277) | 1 |  |  |  |
+| Shiradi | 7 | T20 - Deuses de Arton (pág. 277) | 1 | sim |  |  |
 | Shiro Nomatsu | 14 | T20 - Guia de NPCs (pág. 50) | 1 | sim |  |  |
 | Shirosaki Ichiro | 10 | Dragão Brasil #193 (pág. 55) | 2 |  |  |  |
 | Shivamp | 19 | T20 - Guerra Artoniana (pág. 337) | 1 | sim |  |  |
 | Shou Lao | 11 | Dragão Brasil #201 (pág. 43) | 2 |  |  |  |
 | Sihnion & Sillion | 5 | T20 - Coração de Rubi (pág. 61) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 59), números diferentes |  |
 | Sílfide Bardo | 4 | T20 - A Libertação de Valkaria (pág. 88) | 1 | sim |  |  |
-| Sílfide Encantadora | 8 | T20 - Deuses de Arton (pág. 294) | 1 |  |  |  |
-| Sílfide Travessa | 1 | T20 - Deuses de Arton (pág. 293) | 1 |  |  |  |
+| Sílfide Encantadora | 8 | T20 - Deuses de Arton (pág. 294) | 1 | sim |  |  |
+| Sílfide Travessa | 1 | T20 - Deuses de Arton (pág. 293) | 1 | sim |  |  |
 | Simulacro de Edauros | 17 | Revista T20 #17 - O Rei, A Rainha e O Intruso (pág. 22) | 1 | sim |  |  |
 | Siora | 6 | T20 - Coração de Rubi (pág. 61) | 1 |  | T20 - Coração de Rubi (1ª versão) (pág. 59), números diferentes |  |
 | Sir Aegoron | 13 | Revista T20 #06 - Promessas Sopradas na Brisa (pág. 19) | 1 | sim | Revista T20 #07 - Sombra do Deus Dragão (pág. 19) |  |
@@ -1617,8 +1617,8 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Tirano do Terceiro | 10 | T20 - Livro Básico (pág. 313) | 1 | sim | T20 - Livro Básico (1ª versão) (pág. 298), números diferentes |  |
 | Tirano Ocular | 13 | T20 - Bestiário de Arton (pág. 157) | 1 | sim | Dragão Brasil #212 (pág. 79) |  |
 | Tonberry | 11 | Dragão Brasil #180 (pág. 43) | 4 |  |  |  |
-| Torgo | 5 | T20 - Fim dos Tempos Arco 1 (pág. 57) | 1 |  |  |  |
-| Torgo | 10 | T20 - Fim dos Tempos Arco 2 (pág. 68) | 1 |  |  |  |
+| Torgo | 5 | T20 - Fim dos Tempos Arco 1 (pág. 57) | 1 | sim |  |  |
+| Torgo | 10 | T20 - Fim dos Tempos Arco 2 (pág. 68) | 1 | sim |  |  |
 | Tork, Troglodita Anão | 1 | Dragão Brasil #161 (pág. 56) | 4 |  |  |  |
 | Torzogh Meio-Machado | 7 | T20 - Fim dos Tempos Arco 2 (pág. 95) | 1 | sim |  |  |
 | Tosco | 1 | Dragão Brasil #161 (pág. 58) | 4 |  |  |  |
@@ -1700,7 +1700,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Varu Amaldiçoada | 7 | Dragão Brasil #180 (pág. 46) | 4 |  |  |  |
 | Vecna | 7 | Dragão Brasil #181 (pág. 44) | 4 |  |  |  |
 | Veleiro de Piratas Condenados | 15 | T20 - Bestiário de Arton (pág. 121) | 1 | sim |  |  |
-| Velha Bruxa | 9 | T20 - Deuses de Arton (pág. 294) | 1 |  |  |  |
+| Velha Bruxa | 9 | T20 - Deuses de Arton (pág. 294) | 1 | sim |  |  |
 | Velocis Caçador | 4 | T20 - Ameaças de Arton (pág. 268) | 1 | sim |  |  |
 | Vendedito | 12 | Dragão Brasil #192 (pág. 41) | 2 |  |  |  |
 | Verilêmur | 1/2 | T20 - Ameaças de Arton (pág. 197) | 1 | sim |  |  |
@@ -1745,7 +1745,7 @@ Gerado por `tools/fichas/extrair.mjs`. Não edite à mão.
 | Xellmaras | 6 | Revista T20 #26 - Forja da Vingança (pág. 20) | 1 | sim |  |  |
 | Xendarezzi | 11 | Revista T20 #13 - Ninho Cálido (pág. 23) | 1 | sim |  |  |
 | Yasuke, o Samurai | 12 | Dragão Brasil #213 (pág. 103) | 2 |  |  |  |
-| Yazzu | 10 | T20 - Deuses de Arton (pág. 299) | 1 |  |  |  |
+| Yazzu | 10 | T20 - Deuses de Arton (pág. 299) | 1 | sim |  |  |
 | Yidishan Bugbear | 2 | T20 - Ameaças de Arton (pág. 300) | 1 | sim |  |  |
 | Yoko Hiromine | 9 | Dragão Brasil #205 (pág. 36) | 2 |  |  |  |
 | Yon-Ude, o Dragão Guerreiro | 11 | T20 - A Libertação de Valkaria (pág. 118) | 1 | sim |  |  |

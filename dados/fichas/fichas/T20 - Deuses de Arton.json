@@ -150,8 +150,8 @@
     "tipo": "Espírito (Nimb) Médio",
     "pagina": 195,
     "iniciativa": 31,
-    "percepcao": 1,
-    "sentidos": "d20+21",
+    "percepcao": 21,
+    "sentidos": "(1d20+21; Sabedoria 1d20)",
     "defesa": 61,
     "fort": 27,
     "ref": 33,
@@ -165,46 +165,53 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Sorrelfliflo Galunflante",
-        "acao": null,
-        "texto": "O Avatar tem todos os deslocamentos que",
-        "html": "<p>O Avatar tem todos os deslocamentos que</p>"
-      },
-      {
         "nome": "Aura Caótica Derradeira",
         "acao": null,
-        "texto": "O Avatar de Nimb emana uma existem nos livros, que existiram em livros passados e que existirão aura de puro Caos capaz de distorcer a própria em livros futuros, ou não. existência de seus inimigos. No início do turno do",
-        "html": "<p>O Avatar de Nimb emana uma existem nos livros, que existiram em livros passados e que existirão aura de puro Caos capaz de distorcer a própria em livros futuros, ou não. existência de seus inimigos. No início do turno do</p>"
-      },
-      {
-        "nome": "Sorte e Azar",
-        "acao": null,
-        "texto": "No final de cada turno do Avatar, role 1d6. Em um valor Avatar, cada criatura em um raio de 90m perde ímpar, até o início do próximo turno do Avatar todos os sucessos 8d6 pontos de vida. Cada vez que rolar o valor em testes se tornam falhas e todas as falhas se tornam sucessos máximo em um dado de dano da aura, role um (para efeito de margens de ameaça e habilidades como Almejar o dado extra e some ao dano total desta habilidade. Impossível, considere que um resultado 1 no d20 equivale a um",
-        "html": "<p>No final de cada turno do Avatar, role 1d6. Em um valor Avatar, cada criatura em um raio de 90m perde ímpar, até o início do próximo turno do Avatar todos os sucessos 8d6 pontos de vida. Cada vez que rolar o valor em testes se tornam falhas e todas as falhas se tornam sucessos máximo em um dado de dano da aura, role um (para efeito de margens de ameaça e habilidades como Almejar o dado extra e some ao dano total desta habilidade. Impossível, considere que um resultado 1 no d20 equivale a um</p>"
+        "texto": "O Avatar de Nimb emana uma aura de puro Caos capaz de distorcer a própria existência de seus inimigos. No início do turno do Avatar, cada criatura em um raio de 90m perde 8d6 pontos de vida. Cada vez que rolar o valor máximo em um dado de dano da aura, role um dado extra e some ao dano total desta habilidade."
       },
       {
         "nome": "Centelha Divina",
         "acao": null,
-        "texto": "O Avatar pode lançar qualquer magia divina como um clérigo de 19,5º nível sem gastar PM (CD 55, limite de PM 21). Sempre que uma criatura obtém um resultado 1 no dado em um teste de",
-        "html": "<p>O Avatar pode lançar qualquer magia divina como um clérigo de 19,5º nível sem gastar PM (CD 55, limite de PM 21). Sempre que uma criatura obtém um resultado 1 no dado em um teste de</p>"
+        "texto": "O Avatar pode lançar qualquer magia divina como um clérigo de 19,5º nível sem gastar PM (CD 55, limite de PM 21). Sempre que uma criatura obtém um resultado 1 no dado em um teste de resistência contra uma magia do Avatar, ela fica confusa."
       },
       {
         "nome": "“Eu Movo as Peças!”",
         "acao": null,
-        "texto": "No começo da rodada, o Avatar rola 1d6 e move cada criatura a sua escolha em alcance médio um número de quadrados igual ao resultado, em uma direção a sua escolha.",
-        "html": "<p>No começo da rodada, o Avatar rola 1d6 e move cada criatura a sua escolha em alcance médio um número de quadrados igual ao resultado, em uma direção a sua escolha.</p>"
+        "texto": "No começo da rodada, o Avatar rola 1d6 e move cada criatura a sua escolha em alcance médio um número de quadrados igual ao resultado, em uma direção a sua escolha."
       },
       {
         "nome": "Mimsicais Dados Frumiosos",
         "acao": "Padrão",
-        "texto": "O Avatar faz alguma coisa que gera um efeito inesperado. Role 1d7 e use o efeito correspondente entre os descritos a seguir. 1) Role novamente, escolha outro efeito desta tabela e role novamente. 2) Um guincho metálico ressoa freneticamente. Inimigos em alcance médio sofrem 10d12 pontos de dano de impacto e ficam surdos (Fort CD 55 reduz à metade e evita a condição). 3) O Avatar pega a linha de pensamento de alguém e alcance médio escolher 10 em um teste ou executar a mesma ação que executou em sua rodada anterior, o Avatar causa a ela 10d20 pontos de dano psíquico e a criatura não pode mais executar essa ação ou escolher 10 com essa perícia específica até o fim da cena (Von CD 55 reduz à metade e evita a restrição de ações).",
-        "html": "<p>O Avatar faz alguma coisa que gera um efeito inesperado. Role 1d7 e use o efeito correspondente entre os descritos a seguir. 1) Role novamente, escolha outro efeito desta tabela e role novamente. 2) Um guincho metálico ressoa freneticamente. Inimigos em alcance médio sofrem 10d12 pontos de dano de impacto e ficam surdos (Fort CD 55 reduz à metade e evita a condição). 3) O Avatar pega a linha de pensamento de alguém e alcance médio escolher 10 em um teste ou executar a mesma ação que executou em sua rodada anterior, o Avatar causa a ela 10d20 pontos de dano psíquico e a criatura não pode mais executar essa ação ou escolher 10 com essa perícia específica até o fim da cena (Von CD 55 reduz à metade e evita a restrição de ações).</p>"
+        "texto": "O Avatar faz alguma coisa que gera um efeito inesperado. Role 1d7 e use o efeito correspondente entre os descritos a seguir. • 1) Role novamente, escolha outro efeito desta tabela e role novamente. • 2) Um guincho metálico ressoa freneticamente. Inimigos em alcance médio sofrem 10d12 pontos de dano de impacto e ficam surdos (Fort CD 55 reduz à metade e evita a condição). • 3) O Avatar pega a linha de pensamento de alguém e desfere um golpe com ela. Inimigos em uma linha de 15m sofrem 12d10+10d8 pontos de dano psíquico e ficam confusos (Von CD 55 reduz à metade e evita a condição). • 4) Um animal muito fofinho se materializa em pleno ar e abraça o Avatar. Ele (o Avatar, não o animal fofinho) recupera 20d10 PV e cura uma das condições que o esteja afetando. • 5) Um dragão de duas cabeças sai de uma das mangas do Avatar e sopra tibares em um cone de 18m (se o Avatar não tinha mangas, uma roupa com mangas se materializa em sua forma). Cada criatura na área sofre 10d12 pontos de dano de fogo e 10d12 pontos de dano de impacto e recebe uma quantidade de tibares igual ao dano causado (Ref CD 55 reduz o dano e a quantidade de tibares à metade). • 6) Todos os efeitos de 2 a 5 ocorrem ao mesmo tempo. • 7) Todos os efeitos acima e o Avatar de Nimb ainda ganha um queijo.",
+        "itens": [
+          "1) Role novamente, escolha outro efeito desta tabela e role novamente.",
+          "2) Um guincho metálico ressoa freneticamente. Inimigos em alcance médio sofrem 10d12 pontos de dano de impacto e ficam surdos (Fort CD 55 reduz à metade e evita a condição).",
+          "3) O Avatar pega a linha de pensamento de alguém e desfere um golpe com ela. Inimigos em uma linha de 15m sofrem 12d10+10d8 pontos de dano psíquico e ficam confusos (Von CD 55 reduz à metade e evita a condição).",
+          "4) Um animal muito fofinho se materializa em pleno ar e abraça o Avatar. Ele (o Avatar, não o animal fofinho) recupera 20d10 PV e cura uma das condições que o esteja afetando.",
+          "5) Um dragão de duas cabeças sai de uma das mangas do Avatar e sopra tibares em um cone de 18m (se o Avatar não tinha mangas, uma roupa com mangas se materializa em sua forma). Cada criatura na área sofre 10d12 pontos de dano de fogo e 10d12 pontos de dano de impacto e recebe uma quantidade de tibares igual ao dano causado (Ref CD 55 reduz o dano e a quantidade de tibares à metade).",
+          "6) Todos os efeitos de 2 a 5 ocorrem ao mesmo tempo.",
+          "7) Todos os efeitos acima e o Avatar de Nimb ainda ganha um queijo."
+        ]
+      },
+      {
+        "nome": "Ódio ao Previsível",
+        "acao": null,
+        "texto": "O Avatar odeia previsibilidade e pune quem não guarda nenhuma surpresa. Sempre que uma criatura em alcance médio escolher 10 em um teste ou executar a mesma ação que executou em sua rodada anterior, o Avatar causa a ela 10d20 pontos de dano psíquico e a criatura não pode mais executar essa ação ou escolher 10 com essa perícia específica até o fim da cena (Von CD 55 reduz à metade e evita a restrição de ações)."
       },
       {
         "nome": "Ou Não",
         "acao": "Reação",
-        "texto": "Uma vez por cena, o Avatar desfaz uma série de acontecimentos recentes. Quando ele usa esta habilidade, todos os eventos da rodada atual são desfeitos (como se nunca tivessem ocorrido) e o presente retorna para o início da rodada anterior do Avatar. Esta habilidade afeta apenas os eventos da cena atual. O resto do mundo segue sua vida feliz mas, para evitar paradoxos incompreensíveis, o restante de Arton fica aguardando pacientemente até que essa rodada seja resolvida e todos retornem ao mesmo momento no tempo (que gentil da parte deles). 20, um 2 equivale a um 19 e assim por diante).",
-        "html": "<p>Uma vez por cena, o Avatar desfaz uma série de acontecimentos recentes. Quando ele usa esta habilidade, todos os eventos da rodada atual são desfeitos (como se nunca tivessem ocorrido) e o presente retorna para o início da rodada anterior do Avatar. Esta habilidade afeta apenas os eventos da cena atual. O resto do mundo segue sua vida feliz mas, para evitar paradoxos incompreensíveis, o restante de Arton fica aguardando pacientemente até que essa rodada seja resolvida e todos retornem ao mesmo momento no tempo (que gentil da parte deles). 20, um 2 equivale a um 19 e assim por diante).</p>"
+        "texto": "Uma vez por cena, o Avatar desfaz uma série de acontecimentos recentes. Quando ele usa esta habilidade, todos os eventos da rodada atual são desfeitos (como se nunca tivessem ocorrido) e o presente retorna para o início da rodada anterior do Avatar. Esta habilidade afeta apenas os eventos da cena atual."
+      },
+      {
+        "nome": "Sorrelfliflo Galunflante",
+        "acao": null,
+        "texto": "O Avatar tem todos os deslocamentos que existem nos livros, que existiram em livros passados e que existirão em livros futuros, ou não."
+      },
+      {
+        "nome": "Sorte e Azar",
+        "acao": null,
+        "texto": "No final de cada turno do Avatar, role 1d6. Em um valor ímpar, até o início do próximo turno do Avatar todos os sucessos em testes se tornam falhas e todas as falhas se tornam sucessos (para efeito de margens de ameaça e habilidades como Almejar o Impossível, considere que um resultado 1 no d20 equivale a um 20, um 2 equivale a um 19 e assim por diante)."
       }
     ],
     "atributos": {
@@ -215,8 +222,8 @@
       "sab": 1,
       "car": 13
     },
-    "pericias": "Diplomacia +31, Jogatina +43, mais 1d12 perícias em +13 cada. resistência contra uma magia do Avatar, ela fica confusa",
-    "equipamento": "Olhe para três itens ao seu redor, que não sejam",
+    "pericias": "Diplomacia +31, Jogatina +43, mais 1d12 perícias em +13 cada",
+    "equipamento": "Olhe para três itens ao seu redor, que não sejam celulares, computadores ou coisas do tipo. O Avatar tem um de cada desses itens, cada um com três encantos à escolha dele ou com o efeito de um acessório mágico que talvez exista em algum lugar do livro, ou não. E ele tem um queijo",
     "tesouro": "Padrão",
     "avisos": [],
     "fonte": "T20 - Deuses de Arton",
@@ -919,8 +926,13 @@
       {
         "nome": "Dragão Divino",
         "acao": null,
-        "texto": "O Avatar tem todas as habilidades de dragões celestiais (p. 272).",
-        "html": "<p>O Avatar tem todas as habilidades de dragões celestiais (p. 272).</p>"
+        "texto": "O Avatar tem todas as habilidades de dragões celestiais (p. 272). São elas: • Magia Celestial. Pode lançar magias sem palavras mágicas, gestos, concentração ou componentes materiais. • Metamorfose Celestial (Completa). Pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Um dragão morto reverte a sua forma original. • Presença Celestial. Uma criatura que comece seu turno em alcance longo de um dragão celestial adulto ou mais velho fica apavorada (se tiver 4 níveis ou menos) ou abalada (se tiver 5 níveis ou mais) até o fim da cena. Criaturas com um código de conduta (como cavaleiros e paladinos) ou devotos de Khalmyr ou Lin-Wu em vez disso ficam fascinadas, independente de seu nível (Von evita em todos os casos). Passar no teste de resistência deixa imune a esta habilidade por um dia.",
+        "html": "<p>O Avatar tem todas as habilidades de dragões celestiais (p. 272).</p><p>São elas:</p><ul><li><em>Magia Celestial</em>. Pode lançar magias sem palavras mágicas, gestos, concentração ou componentes materiais.</li><li><em>Metamorfose Celestial (Completa)</em>. Pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Um dragão morto reverte a sua forma original.</li><li><em>Presença Celestial</em>. Uma criatura que comece seu turno em alcance longo de um dragão celestial adulto ou mais velho fica apavorada (se tiver 4 níveis ou menos) ou abalada (se tiver 5 níveis ou mais) até o fim da cena. Criaturas com um código de conduta (como cavaleiros e paladinos) ou devotos de Khalmyr ou Lin-Wu em vez disso ficam fascinadas, independente de seu nível (Von evita em todos os casos). Passar no teste de resistência deixa imune a esta habilidade por um dia.</li></ul>",
+        "itens": [
+          "Magia Celestial. Pode lançar magias sem palavras mágicas, gestos, concentração ou componentes materiais.",
+          "Metamorfose Celestial (Completa). Pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Um dragão morto reverte a sua forma original.",
+          "Presença Celestial. Uma criatura que comece seu turno em alcance longo de um dragão celestial adulto ou mais velho fica apavorada (se tiver 4 níveis ou menos) ou abalada (se tiver 5 níveis ou mais) até o fim da cena. Criaturas com um código de conduta (como cavaleiros e paladinos) ou devotos de Khalmyr ou Lin-Wu em vez disso ficam fascinadas, independente de seu nível (Von evita em todos os casos). Passar no teste de resistência deixa imune a esta habilidade por um dia."
+        ]
       },
       {
         "nome": "Explosão de Relâmpagos",
@@ -2613,8 +2625,13 @@
       {
         "nome": "Dragão Divino",
         "acao": null,
-        "texto": "O aspecto possui todas as habilidades de dragões celestiais (veja o quadro).",
-        "html": "<p>O aspecto possui todas as habilidades de dragões celestiais (veja o quadro).</p>"
+        "texto": "O aspecto possui todas as habilidades de dragões celestiais. São elas: • Magia Celestial. Pode lançar magias sem palavras mágicas, gestos, concentração ou componentes materiais. • Metamorfose Celestial (Completa). Pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Um dragão morto reverte a sua forma original. • Presença Celestial. Uma criatura que comece seu turno em alcance longo de um dragão celestial adulto ou mais velho fica apavorada (se tiver 4 níveis ou menos) ou abalada (se tiver 5 níveis ou mais) até o fim da cena. Criaturas com um código de conduta (como cavaleiros e paladinos) ou devotos de Khalmyr ou Lin-Wu em vez disso ficam fascinadas, independente de seu nível (Von evita em todos os casos). Passar no teste de resistência deixa imune a esta habilidade por um dia.",
+        "html": "<p>O aspecto possui todas as habilidades de dragões celestiais.</p><p>São elas:</p><ul><li><em>Magia Celestial</em>. Pode lançar magias sem palavras mágicas, gestos, concentração ou componentes materiais.</li><li><em>Metamorfose Celestial (Completa)</em>. Pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Um dragão morto reverte a sua forma original.</li><li><em>Presença Celestial</em>. Uma criatura que comece seu turno em alcance longo de um dragão celestial adulto ou mais velho fica apavorada (se tiver 4 níveis ou menos) ou abalada (se tiver 5 níveis ou mais) até o fim da cena. Criaturas com um código de conduta (como cavaleiros e paladinos) ou devotos de Khalmyr ou Lin-Wu em vez disso ficam fascinadas, independente de seu nível (Von evita em todos os casos). Passar no teste de resistência deixa imune a esta habilidade por um dia.</li></ul>",
+        "itens": [
+          "Magia Celestial. Pode lançar magias sem palavras mágicas, gestos, concentração ou componentes materiais.",
+          "Metamorfose Celestial (Completa). Pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Um dragão morto reverte a sua forma original.",
+          "Presença Celestial. Uma criatura que comece seu turno em alcance longo de um dragão celestial adulto ou mais velho fica apavorada (se tiver 4 níveis ou menos) ou abalada (se tiver 5 níveis ou mais) até o fim da cena. Criaturas com um código de conduta (como cavaleiros e paladinos) ou devotos de Khalmyr ou Lin-Wu em vez disso ficam fascinadas, independente de seu nível (Von evita em todos os casos). Passar no teste de resistência deixa imune a esta habilidade por um dia."
+        ]
       },
       {
         "nome": "Magias",
@@ -5042,8 +5059,16 @@
       {
         "nome": "Barril Gigante de…",
         "acao": "Completa",
-        "texto": "O gigante das rochas usa uma dose da bebida de seu barril gigante (CD 28).",
-        "html": "<p>O gigante das rochas usa uma dose da bebida de seu barril gigante (CD 28).</p>"
+        "texto": "O gigante das rochas usa uma dose da bebida de seu barril gigante (CD 28). O barril tem uma das bebidas a seguir. • Aguardente. Criaturas em um cone de 6m ficam enjoadas (Fort reduz a duração para 1 rodada). • Dilínio. O gigante recebe redução de dano 5/mágico até o fim da cena. • Hidromel. Criaturas em um raio de 3m em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena, mas ficam confusas por 1d2 rodadas (Fort evita a condição). • Rum. O gigante recebe imunidade a efeitos de fadiga e de metabolismo por 1d4+1 rodadas mas, após isso, fica fraco. • Sidra. Uma criatura em alcance curto é atingida por um jato de alta pressão; ela sofre 1d8+15 pontos de dano de impacto e fica atordoada por 1 rodada (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por este efeito uma vez por cena. • Vinho. Até o fim da cena, o gigante recebe Cura Acelerada 5, mas sofre –5 em Vontade.",
+        "html": "<p>O gigante das rochas usa uma dose da bebida de seu barril gigante (CD 28).</p><p>O barril tem uma das bebidas a seguir.</p><ul><li><em>Aguardente</em>. Criaturas em um cone de 6m ficam enjoadas (Fort reduz a duração para 1 rodada).</li><li><em>Dilínio</em>. O gigante recebe redução de dano 5/mágico até o fim da cena.</li><li><em>Hidromel</em>. Criaturas em um raio de 3m em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena, mas ficam confusas por 1d2 rodadas (Fort evita a condição).</li><li><em>Rum</em>. O gigante recebe imunidade a efeitos de fadiga e de metabolismo por 1d4+1 rodadas mas, após isso, fica fraco.</li><li><em>Sidra</em>. Uma criatura em alcance curto é atingida por um jato de alta pressão; ela sofre 1d8+15 pontos de dano de impacto e fica atordoada por 1 rodada (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por este efeito uma vez por cena.</li><li><em>Vinho</em>. Até o fim da cena, o gigante recebe Cura Acelerada 5, mas sofre –5 em Vontade.</li></ul>",
+        "itens": [
+          "Aguardente. Criaturas em um cone de 6m ficam enjoadas (Fort reduz a duração para 1 rodada).",
+          "Dilínio. O gigante recebe redução de dano 5/mágico até o fim da cena.",
+          "Hidromel. Criaturas em um raio de 3m em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena, mas ficam confusas por 1d2 rodadas (Fort evita a condição).",
+          "Rum. O gigante recebe imunidade a efeitos de fadiga e de metabolismo por 1d4+1 rodadas mas, após isso, fica fraco.",
+          "Sidra. Uma criatura em alcance curto é atingida por um jato de alta pressão; ela sofre 1d8+15 pontos de dano de impacto e fica atordoada por 1 rodada (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por este efeito uma vez por cena.",
+          "Vinho. Até o fim da cena, o gigante recebe Cura Acelerada 5, mas sofre –5 em Vontade."
+        ]
       },
       {
         "nome": "Arremessar Barris",
@@ -5110,8 +5135,16 @@
       {
         "nome": "Barril Gigante de…",
         "acao": "Completa",
-        "texto": "O gigante usa uma dose da bebida de seu barril gigante (CD 28).",
-        "html": "<p>O gigante usa uma dose da bebida de seu barril gigante (CD 28).</p>"
+        "texto": "O gigante usa uma dose da bebida de seu barril gigante (CD 28). O barril tem uma das bebidas a seguir. • Aguardente. Criaturas em um cone de 6m ficam enjoadas (Fort reduz a duração para 1 rodada). • Dilínio. O gigante recebe redução de dano 5/mágico até o fim da cena. • Hidromel. Criaturas em um raio de 3m em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena, mas ficam confusas por 1d2 rodadas (Fort evita a condição). • Rum. O gigante recebe imunidade a efeitos de fadiga e de metabolismo por 1d4+1 rodadas mas, após isso, fica fraco. • Sidra. Uma criatura em alcance curto é atingida por um jato de alta pressão; ela sofre 1d8+15 pontos de dano de impacto e fica atordoada por 1 rodada (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por este efeito uma vez por cena. • Vinho. Até o fim da cena, o gigante recebe Cura Acelerada 5, mas sofre –5 em Vontade.",
+        "html": "<p>O gigante usa uma dose da bebida de seu barril gigante (CD 28).</p><p>O barril tem uma das bebidas a seguir.</p><ul><li><em>Aguardente</em>. Criaturas em um cone de 6m ficam enjoadas (Fort reduz a duração para 1 rodada).</li><li><em>Dilínio</em>. O gigante recebe redução de dano 5/mágico até o fim da cena.</li><li><em>Hidromel</em>. Criaturas em um raio de 3m em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena, mas ficam confusas por 1d2 rodadas (Fort evita a condição).</li><li><em>Rum</em>. O gigante recebe imunidade a efeitos de fadiga e de metabolismo por 1d4+1 rodadas mas, após isso, fica fraco.</li><li><em>Sidra</em>. Uma criatura em alcance curto é atingida por um jato de alta pressão; ela sofre 1d8+15 pontos de dano de impacto e fica atordoada por 1 rodada (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por este efeito uma vez por cena.</li><li><em>Vinho</em>. Até o fim da cena, o gigante recebe Cura Acelerada 5, mas sofre –5 em Vontade.</li></ul>",
+        "itens": [
+          "Aguardente. Criaturas em um cone de 6m ficam enjoadas (Fort reduz a duração para 1 rodada).",
+          "Dilínio. O gigante recebe redução de dano 5/mágico até o fim da cena.",
+          "Hidromel. Criaturas em um raio de 3m em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena, mas ficam confusas por 1d2 rodadas (Fort evita a condição).",
+          "Rum. O gigante recebe imunidade a efeitos de fadiga e de metabolismo por 1d4+1 rodadas mas, após isso, fica fraco.",
+          "Sidra. Uma criatura em alcance curto é atingida por um jato de alta pressão; ela sofre 1d8+15 pontos de dano de impacto e fica atordoada por 1 rodada (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por este efeito uma vez por cena.",
+          "Vinho. Até o fim da cena, o gigante recebe Cura Acelerada 5, mas sofre –5 em Vontade."
+        ]
       },
       {
         "nome": "Fúria Gélida",
@@ -5167,8 +5200,16 @@
       {
         "nome": "Barril Gigante de…",
         "acao": "Completa",
-        "texto": "O gigante dos mares usa uma dose da bebida de seu barril gigante (CD 28).",
-        "html": "<p>O gigante dos mares usa uma dose da bebida de seu barril gigante (CD 28).</p>"
+        "texto": "O gigante dos mares usa uma dose da bebida de seu barril gigante (CD 28). O barril tem uma das bebidas a seguir. • Aguardente. Criaturas em um cone de 6m ficam enjoadas (Fort reduz a duração para 1 rodada). • Dilínio. O gigante recebe redução de dano 5/mágico até o fim da cena. • Hidromel. Criaturas em um raio de 3m em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena, mas ficam confusas por 1d2 rodadas (Fort evita a condição). • Rum. O gigante recebe imunidade a efeitos de fadiga e de metabolismo por 1d4+1 rodadas mas, após isso, fica fraco. • Sidra. Uma criatura em alcance curto é atingida por um jato de alta pressão; ela sofre 1d8+15 pontos de dano de impacto e fica atordoada por 1 rodada (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por este efeito uma vez por cena. • Vinho. Até o fim da cena, o gigante recebe Cura Acelerada 5, mas sofre –5 em Vontade.",
+        "html": "<p>O gigante dos mares usa uma dose da bebida de seu barril gigante (CD 28).</p><p>O barril tem uma das bebidas a seguir.</p><ul><li><em>Aguardente</em>. Criaturas em um cone de 6m ficam enjoadas (Fort reduz a duração para 1 rodada).</li><li><em>Dilínio</em>. O gigante recebe redução de dano 5/mágico até o fim da cena.</li><li><em>Hidromel</em>. Criaturas em um raio de 3m em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena, mas ficam confusas por 1d2 rodadas (Fort evita a condição).</li><li><em>Rum</em>. O gigante recebe imunidade a efeitos de fadiga e de metabolismo por 1d4+1 rodadas mas, após isso, fica fraco.</li><li><em>Sidra</em>. Uma criatura em alcance curto é atingida por um jato de alta pressão; ela sofre 1d8+15 pontos de dano de impacto e fica atordoada por 1 rodada (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por este efeito uma vez por cena.</li><li><em>Vinho</em>. Até o fim da cena, o gigante recebe Cura Acelerada 5, mas sofre –5 em Vontade.</li></ul>",
+        "itens": [
+          "Aguardente. Criaturas em um cone de 6m ficam enjoadas (Fort reduz a duração para 1 rodada).",
+          "Dilínio. O gigante recebe redução de dano 5/mágico até o fim da cena.",
+          "Hidromel. Criaturas em um raio de 3m em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena, mas ficam confusas por 1d2 rodadas (Fort evita a condição).",
+          "Rum. O gigante recebe imunidade a efeitos de fadiga e de metabolismo por 1d4+1 rodadas mas, após isso, fica fraco.",
+          "Sidra. Uma criatura em alcance curto é atingida por um jato de alta pressão; ela sofre 1d8+15 pontos de dano de impacto e fica atordoada por 1 rodada (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por este efeito uma vez por cena.",
+          "Vinho. Até o fim da cena, o gigante recebe Cura Acelerada 5, mas sofre –5 em Vontade."
+        ]
       },
       {
         "nome": "Coquetel Praiano",
@@ -5281,7 +5322,7 @@
     "ref": 25,
     "von": 33,
     "defesas": "imunidade a atordoamento, encantamento, dano mental (exceto cabeça), metamorfose e efeitos de movimento",
-    "pv": null,
+    "pv": 1000,
     "pvTexto": "Especial (veja Grande Demais)",
     "pm": 0,
     "deslocamento": "45m (30q), sem redução por terreno difícil",

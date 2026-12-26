@@ -120,6 +120,29 @@
  ],
  "T20 - Deuses de Arton": [
   {
+   "fichas": ["Gigante das Rochas", "Gigante do Gelo", "Gigante dos Mares"], "pagina": 312,
+   "habilidades": [
+    {"nome": "Barril Gigante de…", "acao": null, "texto": "O barril tem uma das bebidas a seguir.", "itens": [
+     "Aguardente. Criaturas em um cone de 6m ficam enjoadas (Fort reduz a duração para 1 rodada).",
+     "Dilínio. O gigante recebe redução de dano 5/mágico até o fim da cena.",
+     "Hidromel. Criaturas em um raio de 3m em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena, mas ficam confusas por 1d2 rodadas (Fort evita a condição).",
+     "Rum. O gigante recebe imunidade a efeitos de fadiga e de metabolismo por 1d4+1 rodadas mas, após isso, fica fraco.",
+     "Sidra. Uma criatura em alcance curto é atingida por um jato de alta pressão; ela sofre 1d8+15 pontos de dano de impacto e fica atordoada por 1 rodada (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por este efeito uma vez por cena.",
+     "Vinho. Até o fim da cena, o gigante recebe Cura Acelerada 5, mas sofre –5 em Vontade."
+    ]}
+   ]
+  },
+  {
+   "fichas": ["Avatar de Lin-Wu", "Aspecto de Lin-Wu"], "pagina": 270,
+   "habilidades": [
+    {"nome": "Dragão Divino", "acao": null, "texto": "São elas:", "itens": [
+     "Magia Celestial. Pode lançar magias sem palavras mágicas, gestos, concentração ou componentes materiais.",
+     "Metamorfose Celestial (Completa). Pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Um dragão morto reverte a sua forma original.",
+     "Presença Celestial. Uma criatura que comece seu turno em alcance longo de um dragão celestial adulto ou mais velho fica apavorada (se tiver 4 níveis ou menos) ou abalada (se tiver 5 níveis ou mais) até o fim da cena. Criaturas com um código de conduta (como cavaleiros e paladinos) ou devotos de Khalmyr ou Lin-Wu em vez disso ficam fascinadas, independente de seu nível (Von evita em todos os casos). Passar no teste de resistência deixa imune a esta habilidade por um dia."
+    ]}
+   ]
+  },
+  {
    "tipo": "(gênio)", "pagina": 299,
    "habilidades": [
     {"nome": "Dentro de uma Lampadazinha", "acao": null, "texto": "Para cada dia sem um pacto ativo, o total de PM do gênio é reduzido em 1; se for reduzido a 0 PM dessa forma, ele sofre um efeito debilitante, diferente para cada gênio; alguns diminuem de tamanho e se tornam Minúsculos; outros sofrem algo parecido com a magia Aprisionamento, ficando contidos em algum objeto mundano, como um anel ou lâmpada. O mestre determina esse efeito para cada gênio. O efeito debilitante e a perda de PM são revertidos quando o gênio firma um pacto com um amo."},

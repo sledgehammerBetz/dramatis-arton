@@ -57,7 +57,7 @@
    "nivel": 1,
    "defesa": 64,
    "pv": 2555,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Abelha-Grifo",
@@ -489,7 +489,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 490,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Alma Acorrentada",
@@ -1441,7 +1441,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aspecto de Azgher",
@@ -1474,7 +1474,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aspecto de Khalmyr",
@@ -1485,7 +1485,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aspecto de Lin-Wu",
@@ -1496,7 +1496,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 158,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aspecto de Marah",
@@ -1507,7 +1507,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 132,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Aspecto de Megalokk",
@@ -1562,7 +1562,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 180,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Assassino",
@@ -1736,7 +1736,7 @@
    "nivel": 1,
    "defesa": 61,
    "pv": 1200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Arsenal",
@@ -1747,7 +1747,7 @@
    "nivel": 1,
    "defesa": 60,
    "pv": 1080,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Azgher",
@@ -1758,7 +1758,7 @@
    "nivel": 1,
    "defesa": 58,
    "pv": 2752,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Hyninn",
@@ -1769,7 +1769,7 @@
    "nivel": 1,
    "defesa": 57,
    "pv": 798,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Kallyadranoch",
@@ -1804,7 +1804,7 @@
    "nivel": 1,
    "defesa": 66,
    "pv": 2500,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Lena",
@@ -1815,7 +1815,7 @@
    "nivel": 1,
    "defesa": 59,
    "pv": 900,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Lin-Wu",
@@ -1826,7 +1826,7 @@
    "nivel": 1,
    "defesa": 56,
    "pv": 1284,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Marah",
@@ -1837,7 +1837,7 @@
    "nivel": 1,
    "defesa": 48,
    "pv": 789,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Megalokk",
@@ -1848,7 +1848,7 @@
    "nivel": 1,
    "defesa": 57,
    "pv": 1800,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Nimb",
@@ -1883,7 +1883,7 @@
    "nivel": 1,
    "defesa": 59,
    "pv": 1007,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Tanna-Toh",
@@ -1894,7 +1894,7 @@
    "nivel": 1,
    "defesa": 57,
    "pv": 953,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Tenebra",
@@ -1905,7 +1905,7 @@
    "nivel": 1,
    "defesa": 63,
    "pv": 1750,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Avatar de Thwor",
@@ -1973,7 +1973,7 @@
    "nivel": 1,
    "defesa": 65,
    "pv": 2500,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Axel",
@@ -5652,7 +5652,7 @@
    "nivel": 1,
    "defesa": 48,
    "pv": 525,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Dacilda",
@@ -6723,7 +6723,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 100,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Dragonite",
@@ -6767,7 +6767,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 98,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Drigg Artesão",
@@ -6811,7 +6811,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 127,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Duende Menor",
@@ -6822,7 +6822,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 22,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Duendes da Fortaleza do Baú",
@@ -6952,7 +6952,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 215,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Eiradaan Nobre",
@@ -6963,7 +6963,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 470,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Elefante",
@@ -8036,7 +8036,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 330,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Faelyrin",
@@ -8593,7 +8593,7 @@
    "nivel": 1,
    "defesa": 61,
    "pv": 1200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "G.l.e.c.o.",
@@ -8692,7 +8692,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 50,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Galokk Guarda-Costas",
@@ -8703,7 +8703,7 @@
    "nivel": 1,
    "defesa": 35,
    "pv": 80,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Galuk, Camareiro-Chefe da Mansão Zinfraud",
@@ -9074,7 +9074,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gigante das Rochas",
@@ -9085,7 +9085,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 380,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gigante do Fogo",
@@ -9096,7 +9096,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 390,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gigante do Gelo",
@@ -9107,7 +9107,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 380,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gigante dos Mares",
@@ -9118,7 +9118,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 380,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gigante Esqueleto",
@@ -9139,8 +9139,8 @@
    "pagina": 314,
    "nivel": 1,
    "defesa": 70,
-   "pv": null,
-   "noModulo": false
+   "pv": 1000,
+   "noModulo": true
   },
   {
    "nome": "Gigante Real",
@@ -9151,7 +9151,7 @@
    "nivel": 1,
    "defesa": 59,
    "pv": 1140,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gigantuar",
@@ -9259,7 +9259,7 @@
    "nivel": 1,
    "defesa": 39,
    "pv": 412,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gizzehi de Bronze",
@@ -11902,7 +11902,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 158,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Janara",
@@ -12525,7 +12525,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Keylor",
@@ -13167,7 +13167,7 @@
    "nivel": 1,
    "defesa": 65,
    "pv": 2500,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #162",
@@ -15549,7 +15549,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 750,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mulher-Aranha Jovem",
@@ -15772,7 +15772,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 74,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Naja",
@@ -16072,7 +16072,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 144,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ninhada de Dragões Filhotes",
@@ -16657,7 +16657,7 @@
    "nivel": 1,
    "defesa": 51,
    "pv": 400,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Orion Drake",
@@ -16854,7 +16854,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 700,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Patrulha Kobold",
@@ -16914,7 +16914,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 105,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Pégaso de Khalmyr",
@@ -16925,7 +16925,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 750,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Peixe-Recife",
@@ -17051,7 +17051,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 22,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Pirata",
@@ -17348,7 +17348,7 @@
    "nivel": 1,
    "defesa": 40,
    "pv": 550,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Proles de Ceret’th",
@@ -17370,7 +17370,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Protetor das Matas",
@@ -18924,7 +18924,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 13,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sayekk, Caverna Viva",
@@ -19357,7 +19357,7 @@
    "nivel": 1,
    "defesa": 29,
    "pv": 299,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Shiro Nomatsu",
@@ -19443,7 +19443,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 211,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sílfide Travessa",
@@ -19454,7 +19454,7 @@
    "nivel": 1,
    "defesa": 10,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Simulacro de Edauros",
@@ -20847,7 +20847,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 170,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -20859,7 +20859,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 400,
-   "noModulo": false,
+   "noModulo": true,
    "mesmoNome": 2
   },
   {
@@ -21904,7 +21904,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 270,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Velocis Caçador",
@@ -22449,7 +22449,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 292,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Yidishan Bugbear",

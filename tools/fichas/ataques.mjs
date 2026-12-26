@@ -34,7 +34,9 @@ export function lerAtaques(texto) {
   const ataques = [];
   let forma = "";
   const re = /(?:•\s*(\p{L}+)\.\s*)?([^•()]*?)\s*\+\s*(\d+)\s*\(([^)]*)\)/gu;
-  for (const m of texto.replace(/\[Bando\]\s*/g, "").matchAll(re)) {
+  // "Espada-calibre +17 x2 (15, 19)": o número de ataques depois do bônus.
+  const ordem = texto.replace(/\[Bando\]\s*/g, "").replace(/(\s*\+\s*\d+) x\s*(\d+)(?= \()/g, " x$2$1");
+  for (const m of ordem.matchAll(re)) {
     if (m[1]) forma = m[1];
     let nome = m[2].replace(/^[\s.,;]*(?:e|ou)\s+/, "").replace(/^[\s.,;]+/, "").trim(), qtd = 1;
     const x = nome.match(/^(.*?)\s*x\s*(\d+)$/i);

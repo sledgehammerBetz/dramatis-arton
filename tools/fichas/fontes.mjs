@@ -151,7 +151,7 @@ export function porQuadros(ficha, quadros) {
       const html = `<p>${escapar(h.texto)}</p>${h.itens ? `<ul>${h.itens.map(itemHtml).join("")}</ul>` : ""}`;
       const tem = ficha.habilidades.find(x => chave(x.nome) === chave(h.nome));
       if (/^Veja (?:a )?página \d+\.?$/.test(tem?.texto ?? "")) Object.assign(tem, { texto: h.texto, html });
-      else if (tem) { tem.texto = `${tem.texto.replace(/ \(veja o quadro[^)]*\)/, "")} ${h.texto}`; tem.html = `${tem.html.replace(/ \(veja o quadro[^)]*\)/, "")}${html}`; }
+      else if (tem) { tem.texto = `${tem.texto.replace(/ \(veja o quadro[^)]*\)/, "")} ${h.texto}`; tem.html = `${tem.html.replace(/ \(veja o quadro[^)]*\)/, "")}${html}`; if (h.itens) { tem.itens = [...(tem.itens ?? []), ...h.itens]; tem.texto += h.itens.map(i => ` • ${i}`).join(""); } }
       else ficha.habilidades.push({ nome: h.nome, acao: h.acao, texto: [h.texto, ...(h.itens ?? []).map(i => `• ${i}`)].join(" "), html, ...(h.magica ? { magica: true } : {}), ...(h.itens ? { itens: h.itens } : {}) });
     }
     const magias = q.magias && ficha.habilidades.find(h => h.nome === "Magias");
