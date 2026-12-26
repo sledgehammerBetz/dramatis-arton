@@ -22,7 +22,8 @@
       {
         "nome": "Sopro de Dragão",
         "acao": "Padrão",
-        "texto": "Criaturas em um cone de 6m sofrem 2d10 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 13 reduz à metade e evita a condição). Recarga (outro cultista ser reduzido a 0 PV)."
+        "texto": "Criaturas em um cone de 6m sofrem 2d10 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 13 reduz à metade e evita a condição). Recarga (outro cultista ser reduzido a 0 PV).",
+        "html": "<p>Criaturas em um cone de 6m sofrem 2d10 pontos de dano de frio e ficam lentas por 1d4 rodadas (Ref CD 13 reduz à metade e evita a condição). <em>Recarga (outro cultista ser reduzido a 0 PV)</em>.</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
     "paginaPdf": 20,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Kallyagrai do Veneno Inferior",
@@ -64,22 +66,26 @@
       {
         "nome": "Aura Venenosa",
         "acao": null,
-        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai do veneno inferior perdem 1d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição)."
+        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai do veneno inferior perdem 1d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição).",
+        "html": "<p>Criaturas que comecem seus turnos a 1,5m do kallyagrai do veneno inferior perdem 1d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição).</p>"
       },
       {
         "nome": "Cuspe pegajoso",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance curto fica enredada por 1d4 rodadas (Ref CD 14 evita)."
+        "texto": "Uma criatura em alcance curto fica enredada por 1d4 rodadas (Ref CD 14 evita).",
+        "html": "<p>Uma criatura em alcance curto fica enredada por 1d4 rodadas (Ref CD 14 evita).</p>"
       },
       {
         "nome": "Explosão de Esporos",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em alcance curto do kallyagrai perdem 2d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição). Recarga (usar uma ação completa para devorar o coração de um humanoide)."
+        "texto": "Todas as criaturas em alcance curto do kallyagrai perdem 2d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição). Recarga (usar uma ação completa para devorar o coração de um humanoide).",
+        "html": "<p>Todas as criaturas em alcance curto do kallyagrai perdem 2d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição). <em>Recarga (usar uma ação completa para devorar o coração de um humanoide)</em>.</p>"
       },
       {
         "nome": "Fim Tóxico",
         "acao": null,
-        "texto": "Quando um kallyagrai é reduzido a 0 PV, seu corpo explode em uma nuvem venenosa. Criaturas em um raio de 9m perdem 2d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição)."
+        "texto": "Quando um kallyagrai é reduzido a 0 PV, seu corpo explode em uma nuvem venenosa. Criaturas em um raio de 9m perdem 2d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição).",
+        "html": "<p>Quando um kallyagrai é reduzido a 0 PV, seu corpo explode em uma nuvem venenosa. Criaturas em um raio de 9m perdem 2d12 pontos de vida por veneno e ficam fracas (Fort CD 14 reduz a perda de vida à metade e evita a condição).</p>"
       }
     ],
     "atributos": {
@@ -96,7 +102,8 @@
     "avisos": [],
     "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
     "paginaPdf": 24,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Uriel D’ohr Vousharr",
@@ -121,27 +128,46 @@
       {
         "nome": "Contramágica Superior",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando vê uma magia ser lançada, Uriel faz uma con Sombra do Deus Dragão tramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado."
+        "texto": "Uma vez por rodada, quando vê uma magia ser lançada, Uriel faz uma contramágica. Se usar Dissipar Magia para isso, ele rola dois dados e usa o melhor resultado.",
+        "html": "<p>Uma vez por rodada, quando vê uma magia ser lançada, Uriel faz uma contramágica. Se usar <em>Dissipar Magia</em> para isso, ele rola dois dados e usa o melhor resultado.</p>"
       },
       {
         "nome": "Dracomancia",
         "acao": null,
-        "texto": "Quando lança uma magia ou usa Raio Arcano, Uriel recebe redução de dano 5 e resistência a magia +5 até o início de seu próximo turno."
+        "texto": "Quando lança uma magia ou usa Raio Arcano, Uriel recebe redução de dano 5 e resistência a magia +5 até o início de seu próximo turno.",
+        "html": "<p>Quando lança uma magia ou usa <em>Raio Arcano</em>, Uriel recebe redução de dano 5 e resistência a magia +5 até o início de seu próximo turno.</p>"
       },
       {
         "nome": "Lanceiro Místico",
         "acao": null,
-        "texto": "Quando usa a ação agredir para atacar em corpo a corpo com a lança do guerreiro dragão, Uriel pode usar seu Raio Arcano, ou lançar uma magia com tempo de conjuração de uma ação padrão ou menor, como parte dessa ação . Além disso, ele soma seu Carisma nas rolagens de dano quando lança magias ou usa seu Raio Arcano (já contabilizado)."
+        "texto": "Quando usa a ação agredir para atacar em corpo a corpo com a lança do guerreiro dragão, Uriel pode usar seu Raio Arcano, ou lançar uma magia com tempo de conjuração de uma ação padrão ou menor, como parte dessa ação. Além disso, ele soma seu Carisma nas rolagens de dano quando lança magias ou usa seu Raio Arcano (já contabilizado).",
+        "html": "<p>Quando usa a ação agredir para atacar em corpo a corpo com a <em>lança do guerreiro dragão</em>, Uriel pode usar seu Raio Arcano, ou lançar uma magia com tempo de conjuração de uma ação padrão ou menor, como parte dessa ação. Além disso, ele soma seu Carisma nas rolagens de dano quando lança magias ou usa seu Raio Arcano (já contabilizado).</p>"
       },
       {
         "nome": "Presença Aterradora",
         "acao": "Padrão, 1 PM",
-        "texto": "Uriel faz um teste de Intimidação oposto à Vontade de criaturas em alcance curto. Aquelas que falharem no teste ficam abaladas até o fim da cena; se falharem por 10 ou mais também ficam apavoradas por 1 rodada."
+        "texto": "Uriel faz um teste de Intimidação oposto à Vontade de criaturas em alcance curto. Aquelas que falharem no teste ficam abaladas até o fim da cena; se falharem por 10 ou mais também ficam apavoradas por 1 rodada.",
+        "html": "<p>Uriel faz um teste de Intimidação oposto à Vontade de criaturas em alcance curto. Aquelas que falharem no teste ficam abaladas até o fim da cena; se falharem por 10 ou mais também ficam apavoradas por 1 rodada.</p>"
       },
       {
         "nome": "Raio Arcano",
         "acao": "Padrão, 1 PM",
-        "texto": "Uma criatura em alcance médio sofre 2d12+6 pontos de dano de trevas e não pode curar PV por uma rodada (Ref CD 24 reduz à metade e evita a restrição de cura). e Magias Como um feiticeiro de 6º nível (CD 25). • Armadura Arcana (Padrão, 3 PM) Uriel recebe +5 na Defesa por um dia. • Crânio Voador de Vladislav (Padrão, 3 PM) Um crânio de energia negativa causa 4d8+6 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Campo de Força (Reação, 4 PM) Quando sofre dano, Uriel recebe redução de dano 30 contra este dano. • Dissipar Magia (Padrão, 3 PM) Uriel escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Toque Vampírico (Padrão, 5 PM) Uriel faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 6d6+8 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado."
+        "texto": "Uma criatura em alcance médio sofre 2d12+6 pontos de dano de trevas e não pode curar PV por uma rodada (Ref CD 24 reduz à metade e evita a restrição de cura).",
+        "html": "<p>Uma criatura em alcance médio sofre 2d12+6 pontos de dano de trevas e não pode curar PV por uma rodada (Ref CD 24 reduz à metade e evita a restrição de cura).</p>",
+        "magica": true
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um feiticeiro de 6º nível (CD 25). • Armadura Arcana (Padrão, 3 PM) Uriel recebe +5 na Defesa por um dia. • Crânio Voador de Vladislav (Padrão, 3 PM) Um crânio de energia negativa causa 4d8+6 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Campo de Força (Reação, 4 PM) Quando sofre dano, Uriel recebe redução de dano 30 contra este dano. • Dissipar Magia (Padrão, 3 PM) Uriel escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Toque Vampírico (Padrão, 5 PM) Uriel faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 6d6+8 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado.",
+        "html": "<p>Como um feiticeiro de 6º nível (CD 25).</p><ul><li><em>Armadura Arcana (Padrão, 3 PM)</em> Uriel recebe +5 na Defesa por um dia.</li><li><em>Crânio Voador de Vladislav (Padrão, 3 PM)</em> Um crânio de energia negativa causa 4d8+6 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).</li><li><em>Campo de Força (Reação, 4 PM)</em> Quando sofre dano, Uriel recebe redução de dano 30 contra este dano.</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Uriel escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Toque Vampírico (Padrão, 5 PM)</em> Uriel faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 6d6+8 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado.</li></ul>",
+        "itens": [
+          "Armadura Arcana (Padrão, 3 PM) Uriel recebe +5 na Defesa por um dia.",
+          "Crânio Voador de Vladislav (Padrão, 3 PM) Um crânio de energia negativa causa 4d8+6 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).",
+          "Campo de Força (Reação, 4 PM) Quando sofre dano, Uriel recebe redução de dano 30 contra este dano.",
+          "Dissipar Magia (Padrão, 3 PM) Uriel escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Toque Vampírico (Padrão, 5 PM) Uriel faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 6d6+8 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais à metade do dano de trevas causado."
+        ]
       }
     ],
     "atributos": {
@@ -158,6 +184,7 @@
     "avisos": [],
     "fonte": "Revista T20 #07 - Sombra do Deus Dragão",
     "paginaPdf": 25,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

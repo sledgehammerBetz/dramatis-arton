@@ -22,7 +22,8 @@
       {
         "nome": "Escudo de Gelo",
         "acao": "Padrão",
-        "texto": "Uma vez por cena, o golem de Nor recebe 25 PV temporários. Se uma criatura acertar um ataque corpo a corpo contra o golem enquanto ele tiver estes PV temporários, ela fica enredada (Fort CD 14 evita)."
+        "texto": "Uma vez por cena, o golem de Nor recebe 25 PV temporários. Se uma criatura acertar um ataque corpo a corpo contra o golem enquanto ele tiver estes PV temporários, ela fica enredada (Fort CD 14 evita).",
+        "html": "<p>Uma vez por cena, o golem de Nor recebe 25 PV temporários. Se uma criatura acertar um ataque corpo a corpo contra o golem enquanto ele tiver estes PV temporários, ela fica enredada (Fort CD 14 evita).</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Revista T20 #02 - Uma Chama na Escarcha",
     "paginaPdf": 18,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Thalassa",
@@ -58,33 +60,50 @@
     "pvTexto": "200",
     "pm": 25,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "ou À Distância Tridente certeiro x2 +17 (1d8+5 mais 2d10 frio, 18)",
+    "corpoACorpo": "Tridente certeiro x2 +17 (1d8+5 mais 2d10 frio, 18)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Armas Árticas",
         "acao": "Movimento",
-        "texto": "Thalassa pode criar uma arma simples ou marcial de uma mão com uma melhoria, feita de gelo. A arma dura até o final da cena, conta como uma arma mágica e causa 2d10 pontos de dano adicionais de frio, além de seu dano normal. Ela costuma optar por um tridente certeiro. e Magia Gélida Thalassa soma seu Carisma no dano de magias que causem dano de frio (já contabilizado)."
+        "texto": "Thalassa pode criar uma arma simples ou marcial de uma mão com uma melhoria, feita de gelo. A arma dura até o final da cena, conta como uma arma mágica e causa 2d10 pontos de dano adicionais de frio, além de seu dano normal. Ela costuma optar por um tridente certeiro.",
+        "html": "<p>Thalassa pode criar uma arma simples ou marcial de uma mão com uma melhoria, feita de gelo. A arma dura até o final da cena, conta como uma arma mágica e causa 2d10 pontos de dano adicionais de frio, além de seu dano normal. Ela costuma optar por um <em>tridente certeiro</em>.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Magia Gélida",
+        "acao": null,
+        "texto": "Thalassa soma seu Carisma no dano de magias que causem dano de frio (já contabilizado).",
+        "html": "<p>Thalassa soma seu Carisma no dano de magias que causem dano de frio (já contabilizado).</p>"
       },
       {
         "nome": "Durona",
         "acao": "Reação",
-        "texto": "Sempre que sofre dano, Thalassa pode reduzir esse dano à metade. Recarga (fazer um acerto crítico com o tridente ou outra arma ártica)."
+        "texto": "Sempre que sofre dano, Thalassa pode reduzir esse dano à metade. Recarga (fazer um acerto crítico com o tridente ou outra arma ártica).",
+        "html": "<p>Sempre que sofre dano, Thalassa pode reduzir esse dano à metade. <em>Recarga (fazer um acerto crítico com o tridente ou outra arma ártica)</em>.</p>"
       },
       {
         "nome": "Especialista em Conchas",
         "acao": null,
-        "texto": "Thalassa sempre pode escolher 10 quando joga conchas e recebe +4 em seus testes de Jogatina quando faz isso."
+        "texto": "Thalassa sempre pode escolher 10 quando joga conchas e recebe +4 em seus testes de Jogatina quando faz isso.",
+        "html": "<p>Thalassa sempre pode escolher 10 quando joga conchas e recebe +4 em seus testes de Jogatina quando faz isso.</p>"
       },
       {
         "nome": "Mestra de Tridentes",
         "acao": null,
-        "texto": "Thalassa recebe um bônus de +2 em ataques e na margem de ameaça com tridentes (já contabilizado)."
+        "texto": "Thalassa recebe um bônus de +2 em ataques e na margem de ameaça com tridentes (já contabilizado).",
+        "html": "<p>Thalassa recebe um bônus de +2 em ataques e na margem de ameaça com tridentes (já contabilizado).</p>"
       },
       {
         "nome": "Magia Ártica",
         "acao": null,
-        "texto": "Como uma barda de 5º nível (CD 20). • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Dardo Gélido (Padrão, 5 PM) Uma criatura em alcance curto sofre 6d6+5 pontos de dano de frio e fica lenta por 1 rodada (Ref reduz à metade e evita a condição). • Sopro das Uivantes (Padrão, 4 PM) Criaturas em um cone de 9m sofrem 6d6+5 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão)."
+        "texto": "Como uma barda de 5º nível (CD 20). • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Dardo Gélido (Padrão, 5 PM) Uma criatura em alcance curto sofre 6d6+5 pontos de dano de frio e fica lenta por 1 rodada (Ref reduz à metade e evita a condição). • Sopro das Uivantes (Padrão, 4 PM) Criaturas em um cone de 9m sofrem 6d6+5 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão).",
+        "html": "<p>Como uma barda de 5º nível (CD 20).</p><ul><li><em>Curar Ferimentos (Padrão, 5 PM)</em> Uma criatura adjacente cura 6d8+6 PV.</li><li><em>Dardo Gélido (Padrão, 5 PM)</em> Uma criatura em alcance curto sofre 6d6+5 pontos de dano de frio e fica lenta por 1 rodada (Ref reduz à metade e evita a condição).</li><li><em>Sopro das Uivantes (Padrão, 4 PM)</em> Criaturas em um cone de 9m sofrem 6d6+5 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão).</li></ul>",
+        "itens": [
+          "Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV.",
+          "Dardo Gélido (Padrão, 5 PM) Uma criatura em alcance curto sofre 6d6+5 pontos de dano de frio e fica lenta por 1 rodada (Ref reduz à metade e evita a condição).",
+          "Sopro das Uivantes (Padrão, 4 PM) Criaturas em um cone de 9m sofrem 6d6+5 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão)."
+        ]
       }
     ],
     "atributos": {
@@ -101,7 +120,8 @@
     "avisos": [],
     "fonte": "Revista T20 #02 - Uma Chama na Escarcha",
     "paginaPdf": 19,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Lobo Branco",
@@ -126,12 +146,14 @@
       {
         "nome": "Derrubar",
         "acao": "Livre",
-        "texto": "Se o lobo acertar um ataque de mordida, pode fazer a manobra derrubar (teste +7)."
+        "texto": "Se o lobo acertar um ataque de mordida, pode fazer a manobra derrubar (teste +7).",
+        "html": "<p>Se o lobo acertar um ataque de mordida, pode fazer a manobra derrubar (teste +7).</p>"
       },
       {
         "nome": "Táticas de Alcateia",
         "acao": null,
-        "texto": "Quando flanqueia um inimigo, o lobo recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano)."
+        "texto": "Quando flanqueia um inimigo, o lobo recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano).",
+        "html": "<p>Quando flanqueia um inimigo, o lobo recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano).</p>"
       }
     ],
     "atributos": {
@@ -148,7 +170,8 @@
     "avisos": [],
     "fonte": "Revista T20 #02 - Uma Chama na Escarcha",
     "paginaPdf": 19,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Cultista de Kallyadranoch",
@@ -173,12 +196,8 @@
       {
         "nome": "Sopro de Dragão",
         "acao": "Padrão",
-        "texto": "Criaturas em um cone de 6m sofrem 2d10 pontos de dano de frio, e ficam lentas por 1d4"
-      },
-      {
-        "nome": "Cultistas: por que Uma Chama na Escarcha",
-        "acao": null,
-        "texto": "tão fanáticos? rodadas (Ref CD 13 reduz à metade e evita a condição). Recarga (um outro cultista ser reduzido a 0 PV)."
+        "texto": "Criaturas em um cone de 6m sofrem 2d10 pontos de dano de frio, e ficam lentas por 1d4 rodadas (Ref CD 13 reduz à metade e evita a condição). Recarga (um outro cultista ser reduzido a 0 PV).",
+        "html": "<p>Criaturas em um cone de 6m sofrem 2d10 pontos de dano de frio, e ficam lentas por 1d4 rodadas (Ref CD 13 reduz à metade e evita a condição). <em>Recarga (um outro cultista ser reduzido a 0 PV)</em>.</p>"
       }
     ],
     "atributos": {
@@ -195,6 +214,7 @@
     "avisos": [],
     "fonte": "Revista T20 #02 - Uma Chama na Escarcha",
     "paginaPdf": 19,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   }
 ]

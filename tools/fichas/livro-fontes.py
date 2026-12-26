@@ -1,4 +1,4 @@
-"""Lê as fichas de um livro pelo tipo de letra do PDF (diagramação do Bestiário de Arton).
+"""Lê as fichas de um livro pelo tipo de letra do PDF (Bestiário de Arton, Guerra Artoniana e Revista Tormenta20).
 
 O bloco de ficha usa Source Sans 9; rótulos e nomes de habilidade são vermelhos; caixas, legendas e texto
 corrido usam outras fontes ou cores. Assim nada de fora entra na ficha. Uso:
@@ -9,6 +9,7 @@ Saída: uma ficha por título, com papel de combate (ícone ao lado do tamanho) 
 [texto, estilo], em que o estilo é "n" (normal), "i" (itálico), "r" (rótulo vermelho) ou "m" (ícone de magia).
 """
 import json
+import re
 import sys
 
 import pymupdf
@@ -20,12 +21,34 @@ TIPOS = ("Animal", "Construto", "Espírito", "Humanoide", "Monstro", "Morto-vivo
 PAPEIS = {53: "lackey", 56: "solo", 31: "special"}
 
 
+MINUSCULAS = ("de", "da", "do", "das", "dos", "e", "a", "o", "à", "em", "com", "para", "no", "na")
+
+
+def sem_caixa_alta(texto):
+    """"CORPO A CORPO (PADRÃO, 2 PM)" vira "Corpo a Corpo (Padrão, 2 PM)". Há revistas com os rótulos em caixa alta."""
+    def palavra(m):
+        p = m.group().lower()
+        if m.group() in ("PM", "PV", "CD"):
+            return m.group()
+        return p if m.start() and p in MINUSCULAS else p[0].upper() + p[1:]
+    return re.sub(r"[^\W\d_]+", palavra, texto)
+
+
 def trechos(linha):
-    saida = []
+    saida, versalete = [], False
     for s in linha["spans"]:
+        # Versalete: a maiúscula em corpo 9 e o resto da palavra em corpo 6, em trechos separados.
+        if s["font"] == "SourceSansPro-Bold-SC700" and 5.8 <= s["size"] <= 10.2 and s["color"] not in FORA:
+            if versalete:
+                saida[-1][0] += s["text"].replace("\t", " ")
+            else:
+                saida.append([s["text"].replace("\t", " "), "r"])
+            versalete = True
+            continue
+        versalete = False
         if s["font"] == "SpiralsFont":
             saida.append(["", "m"])
-        elif s["font"].startswith("SourceSansPro") and 8.4 <= s["size"] <= 10.2 and s["color"] not in FORA:
+        elif s["font"].startswith("SourceSansPro") and 8.1 <= s["size"] <= 10.2 and s["color"] not in FORA:
             estilo = "r" if s["color"] and "Bold" in s["font"] else "i" if "It" in s["font"] else "n"
             saida.append([s["text"].replace("\t", " "), estilo])
         elif s["text"].strip():
@@ -76,6 +99,11 @@ def main(arquivo, destino):
                 perto = [n for r, n in icones if n in PAPEIS and abs(r.y0 - i[1]) < 5 and r.x0 > i[2] and r.x0 < i[2] + 230 and int(r.x0 >= meio) == i[0]]
                 atual["papel"] = PAPEIS[perto[0]] if perto else None
             atual["linhas"].append({"p": num, "c": i[0], "x": round(i[2]), "y": round(i[1]), "t": texto})
+    for f in fichas:
+        rotulos = [t for l in f["linhas"] for t in l["t"] if t[1] == "r"]
+        if any(t[0].startswith("INICIATIVA") for t in rotulos):
+            for t in rotulos:
+                t[0] = sem_caixa_alta(t[0])
     json.dump([f for f in fichas if f["linhas"]], open(destino, "w"), ensure_ascii=False)
 
 

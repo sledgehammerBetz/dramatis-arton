@@ -1,6 +1,6 @@
 [
   {
-    "nome": "Clériga de kallyadranoch",
+    "nome": "Clériga de Kallyadranoch",
     "nd": "8",
     "tipo": "Humanoide (humano) Médio",
     "pagina": 20,
@@ -22,17 +22,36 @@
       {
         "nome": "Aura de Medo",
         "acao": "Livre, 2 PM",
-        "texto": "A clériga de Kallyadranoch gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrarem na aura ficam abalados até o fim da cena (Von CD 28 evita e a criatura fica imune a esta habilidade por um dia). e"
+        "texto": "A clériga de Kallyadranoch gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrarem na aura ficam abalados até o fim da cena (Von CD 28 evita e a criatura fica imune a esta habilidade por um dia).",
+        "html": "<p>A clériga de Kallyadranoch gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrarem na aura ficam abalados até o fim da cena (Von CD 28 evita e a criatura fica imune a esta habilidade por um dia).</p>",
+        "magica": true
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, a clériga muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, a clériga muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, a clériga muda a execução dela para livre.</p>"
       },
       {
         "nome": "Servos do Dragão",
         "acao": "Completa, 2 PM",
-        "texto": "A clériga invoca 2d4+1 kobolds em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada da clériga, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6–1 pontos de dano de corte em uma criatura adjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena. e Magias Como um clérigo de Kallyadranoch de 9º nível (CD 28). • Coluna de Chamas (Padrão, 9 PM) Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 9d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área. • Comando (Padrão, 4 PM) No início do seu próximo turno, duas criaturas em alcance curto ficam caídas e não podem levantar-se até o início do seu turno seguinte (Von evita). • Controlar Fogo (Padrão, 3 PM) O clérigo chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas causam +1d6 pontos de dano de fogo. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno. • Oração (Padrão, 7 PM, sustentada) O clérigo e seus aliados em alcance curto recebem +3 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto sofrem –3 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias. • Proteção Divina (Reação, 3 PM) Por uma rodada, uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer."
+        "texto": "A clériga invoca 2d4+1 kobolds em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada da clériga, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6–1 pontos de dano de corte em uma criatura adjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena.",
+        "html": "<p>A clériga invoca 2d4+1 kobolds em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada da clériga, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6–1 pontos de dano de corte em uma criatura adjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Kallyadranoch de 9º nível (CD 28). • Coluna de Chamas (Padrão, 9 PM) Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 9d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área. • Comando (Padrão, 4 PM) No início do seu próximo turno, duas criaturas em alcance curto ficam caídas e não podem levantar-se até o início do seu turno seguinte (Von evita). • Controlar Fogo (Padrão, 3 PM) O clérigo chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas causam +1d6 pontos de dano de fogo. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno. • Oração (Padrão, 7 PM, sustentada) O clérigo e seus aliados em alcance curto recebem +3 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto sofrem –3 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias. • Proteção Divina (Reação, 3 PM) Por uma rodada, uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer.",
+        "html": "<p>Como um clérigo de Kallyadranoch de 9º nível (CD 28).</p><ul><li><em>Coluna de Chamas (Padrão, 9 PM)</em> Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 9d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área.</li><li><em>Comando (Padrão, 4 PM)</em> No início do seu próximo turno, duas criaturas em alcance curto ficam caídas e não podem levantar-se até o início do seu turno seguinte (Von evita).</li><li><em>Controlar Fogo (Padrão, 3 PM)</em> O clérigo chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas causam +1d6 pontos de dano de fogo.</li><li><em>Escudo da Fé (Reação, 1 PM)</em> Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno.</li><li><em>Oração (Padrão, 7 PM, sustentada)</em> O clérigo e seus aliados em alcance curto recebem +3 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto sofrem –3 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias.</li><li><em>Proteção Divina (Reação, 3 PM)</em> Por uma rodada, uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer.</li></ul>",
+        "itens": [
+          "Coluna de Chamas (Padrão, 9 PM) Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 9d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área.",
+          "Comando (Padrão, 4 PM) No início do seu próximo turno, duas criaturas em alcance curto ficam caídas e não podem levantar-se até o início do seu turno seguinte (Von evita).",
+          "Controlar Fogo (Padrão, 3 PM) O clérigo chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas causam +1d6 pontos de dano de fogo.",
+          "Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno.",
+          "Oração (Padrão, 7 PM, sustentada) O clérigo e seus aliados em alcance curto recebem +3 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto sofrem –3 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias.",
+          "Proteção Divina (Reação, 3 PM) Por uma rodada, uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer."
+        ]
       }
     ],
     "atributos": {
@@ -49,7 +68,8 @@
     "avisos": [],
     "fonte": "Revista T20 #10 - Castelo Escarlate",
     "paginaPdf": 20,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Duplo Cultista",
@@ -74,17 +94,22 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+6d6"
+        "texto": "+6d6",
+        "html": "<p>+6d6</p>"
       },
       {
         "nome": "Detectar Pensamentos",
         "acao": null,
-        "texto": "O duplo detecta constantemente os pensamentos superficiais de todas as criaturas inteligentes em alcance curto. Ele não pode ser surpreendido por criaturas cujos pensamentos esteja detectando dessa forma, e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 32). Se passar, esconde seus pensamentos até o fim da cena. e"
+        "texto": "O duplo detecta constantemente os pensamentos superficiais de todas as criaturas inteligentes em alcance curto. Ele não pode ser surpreendido por criaturas cujos pensamentos esteja detectando dessa forma, e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 32). Se passar, esconde seus pensamentos até o fim da cena.",
+        "html": "<p>O duplo detecta constantemente os pensamentos superficiais de todas as criaturas inteligentes em alcance curto. Ele não pode ser surpreendido por criaturas cujos pensamentos esteja detectando dessa forma, e recebe +2 na Defesa e em testes de perícia contra elas. Uma criatura ciente desta habilidade pode gastar uma ação de movimento e fazer um teste de Vontade (CD 32). Se passar, esconde seus pensamentos até o fim da cena.</p>",
+        "magica": true
       },
       {
         "nome": "Mudar Forma",
         "acao": "Padrão",
-        "texto": "O duplo assume a forma de qualquer humanoide de tamanho Pequeno a Grande, como no efeito da magia Metamorfose. Ele pode permanecer na forma escolhida por tempo indeterminado, mas, se morrer, reverte à forma natural. e"
+        "texto": "O duplo assume a forma de qualquer humanoide de tamanho Pequeno a Grande, como no efeito da magia Metamorfose. Ele pode permanecer na forma escolhida por tempo indeterminado, mas, se morrer, reverte à forma natural.",
+        "html": "<p>O duplo assume a forma de qualquer humanoide de tamanho Pequeno a Grande, como no efeito da magia Metamorfose. Ele pode permanecer na forma escolhida por tempo indeterminado, mas, se morrer, reverte à forma natural.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -101,7 +126,8 @@
     "avisos": [],
     "fonte": "Revista T20 #10 - Castelo Escarlate",
     "paginaPdf": 22,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Kallyagrai do Fogo Inferior",
@@ -126,17 +152,20 @@
       {
         "nome": "Aura Ardente",
         "acao": null,
-        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai do fogo inferior sofrem 2d6 pontos de dano de fogo (Ref CD 17 reduz o dano à metade)."
+        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai do fogo inferior sofrem 2d6 pontos de dano de fogo (Ref CD 17 reduz o dano à metade).",
+        "html": "<p>Criaturas que comecem seus turnos a 1,5m do kallyagrai do fogo inferior sofrem 2d6 pontos de dano de fogo (Ref CD 17 reduz o dano à metade).</p>"
       },
       {
         "nome": "Chicote de Chamas",
         "acao": null,
-        "texto": "O kallyagrai pode usar seu chicote para derrubar ou agarrar seus inimigos (bônus +16). Se o kallyagrai tiver um oponente agarrado pelo chicote, pode usar uma ação de movimento para arrastá-lo até 1,5m de si. Um oponente agarrado pelo chicote sofre 1d6 pontos O Último Sorriso de dano de fogo no começo de cada turno do kallyagrai. O kallyagrai só pode agarrar um oponente por vez e, enquanto tem um oponente agarrado, não pode atacar com seu chicote."
+        "texto": "O kallyagrai pode usar seu chicote para derrubar ou agarrar seus inimigos (bônus +16). Se o kallyagrai tiver um oponente agarrado pelo chicote, pode usar uma ação de movimento para arrastá-lo até 1,5m de si. Um oponente agarrado pelo chicote sofre 1d6 pontos de dano de fogo no começo de cada turno do kallyagrai. O kallyagrai só pode agarrar um oponente por vez e, enquanto tem um oponente agarrado, não pode atacar com seu chicote.",
+        "html": "<p>O kallyagrai pode usar seu chicote para derrubar ou agarrar seus inimigos (bônus +16). Se o kallyagrai tiver um oponente agarrado pelo chicote, pode usar uma ação de movimento para arrastá-lo até 1,5m de si. Um oponente agarrado pelo chicote sofre 1d6 pontos de dano de fogo no começo de cada turno do kallyagrai. O kallyagrai só pode agarrar um oponente por vez e, enquanto tem um oponente agarrado, não pode atacar com seu chicote.</p>"
       },
       {
         "nome": "Sopro de Chamas",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em cone de 9m a partir do kallyagrai sofrem 6d6 pontos de dano de fogo (Ref CD 17 reduz o dano à metade). Recarga (devorar o coração de um humanoide)."
+        "texto": "Todas as criaturas em cone de 9m a partir do kallyagrai sofrem 6d6 pontos de dano de fogo (Ref CD 17 reduz o dano à metade). Recarga (devorar o coração de um humanoide).",
+        "html": "<p>Todas as criaturas em cone de 9m a partir do kallyagrai sofrem 6d6 pontos de dano de fogo (Ref CD 17 reduz o dano à metade). <em>Recarga (devorar o coração de um humanoide)</em>.</p>"
       }
     ],
     "atributos": {
@@ -153,7 +182,8 @@
     "avisos": [],
     "fonte": "Revista T20 #10 - Castelo Escarlate",
     "paginaPdf": 22,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Kann’drazu",
@@ -178,17 +208,20 @@
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 30 evita."
+        "texto": "Vontade CD 30 evita.",
+        "html": "<p>Vontade CD 30 evita.</p>"
       },
       {
         "nome": "Olhar Fantasmagórico",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, depois de fazer uma ação agredir, Kann’drazu pode focar seu olhar em uma criatura em alcance curto que não tenha sido alvo de seus ataques. A criatura sofre 3d6 pontos de dano de fogo, 3d10 pontos de dano psíquico e fica abalada por 1d4 rodadas (Von CD 30 reduz à metade e evita a condição). Medo."
+        "texto": "Uma vez por rodada, depois de fazer uma ação agredir, Kann’drazu pode focar seu olhar em uma criatura em alcance curto que não tenha sido alvo de seus ataques. A criatura sofre 3d6 pontos de dano de fogo, 3d10 pontos de dano psíquico e fica abalada por 1d4 rodadas (Von CD 30 reduz à metade e evita a condição). Medo.",
+        "html": "<p>Uma vez por rodada, depois de fazer uma ação agredir, Kann’drazu pode focar seu olhar em uma criatura em alcance curto que não tenha sido alvo de seus ataques. A criatura sofre 3d6 pontos de dano de fogo, 3d10 pontos de dano psíquico e fica abalada por 1d4 rodadas (Von CD 30 reduz à metade e evita a condição). <em>Medo</em>.</p>"
       },
       {
         "nome": "Sopro Espectral",
         "acao": "Padrão",
-        "texto": "Criaturas em uma linha de 18m sofrem 6d6 pontos de dano de fogo, 3d12 pontos de dano de trevas e ficam abaladas por 1d4 rodadas (Ref CD 30 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Criaturas em uma linha de 18m sofrem 6d6 pontos de dano de fogo, 3d12 pontos de dano de trevas e ficam abaladas por 1d4 rodadas (Ref CD 30 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Criaturas em uma linha de 18m sofrem 6d6 pontos de dano de fogo, 3d12 pontos de dano de trevas e ficam abaladas por 1d4 rodadas (Ref CD 30 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       }
     ],
     "atributos": {
@@ -205,7 +238,8 @@
     "avisos": [],
     "fonte": "Revista T20 #10 - Castelo Escarlate",
     "paginaPdf": 24,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Sorriso",
@@ -228,19 +262,16 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Despedindo-se de dame Lia",
-        "acao": null,
-        "texto": "Você pode estar se perguntando: “Mari Labareda não troca uma fala com a dame Lia nessa aventura inteira?”. A verdade é que chegou o momento de se despedir da medusa favorita de Arton — a menos que o grupo consiga convencê-la a continuar acompanhando-o durante as aventuras. Mari vai seguir com os aventureiros até Sckharshantallas, e tanto mestres quanto jogadores poderão conhecê-la melhor pelo caminho. Dame Lia, por outro lado, esteve com o grupo desde Villent, vivendo as mais variadas aventuras. Você sabe quem ela é, mas existe a chance dela continuar como parceira mesmo depois que essa aventura terminar. Como os acontecimentos descritos nas próximas aventuras vão considerar que ela já não está mais acompanhando os personagens, o mestre pode usar as diretrizes do parágrafo abaixo como um guia para interpretá-la a partir daqui. Elas também podem ser usadas durante esta aventura, principalmente em conversas com NPCs importantes, como Mari, Gio ou o falso barão Zarlach Fariell. Lia é uma cavaleira cerúlea e sempre vai agir como tal. Não tolera injustiças, atos criminosos ou qualquer forma de tirar proveito de alguém. Ela segue o Código de Honra (Tormenta20, p. 53) dos cavaleiros, mas sabe flexibilizá-lo quando necessário, vendo os dois lados antes de tomar decisões precipitadas. A cavaleira prefere ajudar devotos de divindades benignas e costuma ranger os dentes ou se recusar a prestar ajuda a devotos de divindades malignas caso acredite que suas intenções são ruins. Veja sua ficha na p. 21 para saber mais."
-      },
-      {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+6d6"
+        "texto": "+6d6",
+        "html": "<p>+6d6</p>"
       },
       {
         "nome": "Sorte Salvadora",
         "acao": null,
-        "texto": "Quando faz um teste de resistência, Sorriso pode rolar este teste novamente. Recarga (fazer um acerto crítico)."
+        "texto": "Quando faz um teste de resistência, Sorriso pode rolar este teste novamente. Recarga (fazer um acerto crítico).",
+        "html": "<p>Quando faz um teste de resistência, Sorriso pode rolar este teste novamente. <em>Recarga (fazer um acerto crítico)</em>.</p>"
       }
     ],
     "atributos": {
@@ -257,6 +288,7 @@
     "avisos": [],
     "fonte": "Revista T20 #10 - Castelo Escarlate",
     "paginaPdf": 25,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   }
 ]

@@ -22,7 +22,8 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "livre",
-        "texto": "Mordida (teste +12)."
+        "texto": "Mordida (teste +12).",
+        "html": "<p>Mordida (teste +12).</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Revista T20 #21 - A Cripta de Keenn",
     "paginaPdf": 25,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Cicatriz de Keenn",
@@ -64,7 +66,8 @@
       {
         "nome": "Escarificação Ritualística",
         "acao": null,
-        "texto": "Quando causa ou sofre dano, o cicatriz de Keenn recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena. O bônus some se o cicatriz de Keenn passar 1 rodada sem causar ou sofrer dano."
+        "texto": "Quando causa ou sofre dano, o cicatriz de Keenn recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena. O bônus some se o cicatriz de Keenn passar 1 rodada sem causar ou sofrer dano.",
+        "html": "<p>Quando causa ou sofre dano, o cicatriz de Keenn recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena. O bônus some se o cicatriz de Keenn passar 1 rodada sem causar ou sofrer dano.</p>"
       }
     ],
     "atributos": {
@@ -81,7 +84,8 @@
     "avisos": [],
     "fonte": "Revista T20 #21 - A Cripta de Keenn",
     "paginaPdf": 26,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Guardião das Cinzas",
@@ -100,18 +104,26 @@
     "pvTexto": "20",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Arma da Ira +6.",
+    "corpoACorpo": "Maça +6 (1d8+5 impacto), lança montada +6 (1d8+6 perfuração, x3), machado de guerra +6 (1d12+5 corte, x3) ou montante +6 (2d6+4 corte, 19).",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Arma da Ira",
         "acao": null,
-        "texto": "Cada guardião das cinzas possui uma das armas abaixo. • Escudo pesado e maça (1d8+5 impacto). O guardião e seus aliados adjacentes recebem +2 na Defesa. • Lança montada (1d8+6 perfuração, x3). Quando acerta um ataque, o guardião faz uma manobra de combate como ação livre (teste +13). • Machado de guerra (1d12+5 corte, x3). O guardião pode gastar uma ação de movimento para aumentar seu dano para 2d12+5 por 1 rodada. • Montante (2d6+4 corte, 19). Uma vez por rodada, quando faz um ataque corpo a corpo e reduz os PV do alvo para 0 ou menos, o guardião pode realizar um ataque adicional contra outra criatura em seu alcance."
+        "texto": "Cada guardião das cinzas possui uma das armas abaixo. •Escudo pesado e maça (1d8+5 impacto). O guardião e seus aliados adjacentes recebem +2 na Defesa. •Lança montada (1d8+6 perfuração, x3). Quando acerta um ataque, o guardião faz uma manobra de combate como ação livre (teste +13). •Machado de guerra (1d12+5 corte, x3). O guardião pode gastar uma ação de movimento para aumentar seu dano para 2d12+5 por 1 rodada. •Montante (2d6+4 corte, 19). Uma vez por rodada, quando faz um ataque corpo a corpo e reduz os PV do alvo para 0 ou menos, o guardião pode realizar um ataque adicional contra outra criatura em seu alcance.",
+        "html": "<p>Cada guardião das cinzas possui uma das armas abaixo.</p><ul><li><em>Escudo pesado e maça (1d8+5 impacto)</em>. O guardião e seus aliados adjacentes recebem +2 na Defesa.</li><li><em>Lança montada (1d8+6 perfuração, x3)</em>. Quando acerta um ataque, o guardião faz uma manobra de combate como ação livre (teste +13).</li><li><em>Machado de guerra (1d12+5 corte, x3)</em>. O guardião pode gastar uma ação de movimento para aumentar seu dano para 2d12+5 por 1 rodada.</li><li><em>Montante (2d6+4 corte, 19)</em>. Uma vez por rodada, quando faz um ataque corpo a corpo e reduz os PV do alvo para 0 ou menos, o guardião pode realizar um ataque adicional contra outra criatura em seu alcance.</li></ul>",
+        "itens": [
+          "Escudo pesado e maça (1d8+5 impacto). O guardião e seus aliados adjacentes recebem +2 na Defesa.",
+          "Lança montada (1d8+6 perfuração, x3). Quando acerta um ataque, o guardião faz uma manobra de combate como ação livre (teste +13).",
+          "Machado de guerra (1d12+5 corte, x3). O guardião pode gastar uma ação de movimento para aumentar seu dano para 2d12+5 por 1 rodada.",
+          "Montante (2d6+4 corte, 19). Uma vez por rodada, quando faz um ataque corpo a corpo e reduz os PV do alvo para 0 ou menos, o guardião pode realizar um ataque adicional contra outra criatura em seu alcance."
+        ]
       },
       {
         "nome": "Fúria Sagrada",
         "acao": "Reação",
-        "texto": "Quando é reduzido a 10 PV ou menos, o guardião entra em um frenesi fanático. Até o fim da cena, ele passa a fazer um ataque adicional sempre que ataca com sua Arma da Ira e, em seu turno seguinte, ele faz um ataque adicional."
+        "texto": "Quando é reduzido a 10 PV ou menos, o guardião entra em um frenesi fanático. Até o fim da cena, ele passa a fazer um ataque adicional sempre que ataca com sua Arma da Ira e, em seu turno seguinte, ele faz um ataque adicional.",
+        "html": "<p>Quando é reduzido a 10 PV ou menos, o guardião entra em um frenesi fanático. Até o fim da cena, ele passa a fazer um ataque adicional sempre que ataca com sua Arma da Ira e, em seu turno seguinte, ele faz um ataque adicional.</p>"
       }
     ],
     "atributos": {
@@ -128,7 +140,8 @@
     "avisos": [],
     "fonte": "Revista T20 #21 - A Cripta de Keenn",
     "paginaPdf": 26,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Protetor de Keenn",
@@ -153,7 +166,15 @@
       {
         "nome": "Aura Protetora",
         "acao": "Movimento",
-        "texto": "O protetor projeta uma aura de 9m de raio que dura até o fim da cena. Seus aliados dentro da aura recebem +2 na Defesa e em testes de resistência. e Rasante Quando executa uma investida voando contra um inimigo no solo, o protetor causa +1d6 pontos de dano de luz com seu ataque."
+        "texto": "O protetor projeta uma aura de 9m de raio que dura até o fim da cena. Seus aliados dentro da aura recebem +2 na Defesa e em testes de resistência.",
+        "html": "<p>O protetor projeta uma aura de 9m de raio que dura até o fim da cena. Seus aliados dentro da aura recebem +2 na Defesa e em testes de resistência.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Rasante",
+        "acao": null,
+        "texto": "Quando executa uma investida voando contra um inimigo no solo, o protetor causa +1d6 pontos de dano de luz com seu ataque.",
+        "html": "<p>Quando executa uma investida voando contra um inimigo no solo, o protetor causa +1d6 pontos de dano de luz com seu ataque.</p>"
       }
     ],
     "atributos": {
@@ -170,7 +191,8 @@
     "avisos": [],
     "fonte": "Revista T20 #21 - A Cripta de Keenn",
     "paginaPdf": 26,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Protetor Fullgori",
@@ -184,7 +206,7 @@
     "fort": 13,
     "ref": 2,
     "von": 7,
-    "defesas": "redução de dano 10, resistência a magia +5",
+    "defesas": "redução de dano 10, resistência a magia +5, imunidade a acertos críticos, cansaço, metabolismo, metamorfose e paralisia",
     "pv": 80,
     "pvTexto": "80",
     "pm": 0,
@@ -195,12 +217,19 @@
       {
         "nome": "Aura Fullgori",
         "acao": null,
-        "texto": "O protetor fullgori emite uma aura de 9m de raio. Sempre que uma criatura tentar lançar uma magia divina ou usar um poder concedido com um custo em PM dentro dessa aura, deve fazer um teste de Vontade (CD 16). Se falhar, a magia ou poder não funciona, mas seus custos são pagos mesmo assim."
+        "texto": "O protetor fullgori emite uma aura de 9m de raio. Sempre que uma criatura tentar lançar uma magia divina ou usar um poder concedido com um custo em PM dentro dessa aura, deve fazer um teste de Vontade (CD 16). Se falhar, a magia ou poder não funciona, mas seus custos são pagos mesmo assim.",
+        "html": "<p>O protetor fullgori emite uma aura de 9m de raio. Sempre que uma criatura tentar lançar uma magia divina ou usar um poder concedido com um custo em PM dentro dessa aura, deve fazer um teste de Vontade (CD 16). Se falhar, a magia ou poder não funciona, mas seus custos são pagos mesmo assim.</p>"
       },
       {
         "nome": "Rasante",
         "acao": null,
-        "texto": "Quando executa uma investida voando contra um inimigo no solo, o protetor causa +1d8 pontos de dano de essência com seu ataque."
+        "texto": "Quando executa uma investida voando contra um inimigo no solo, o protetor causa +1d8 pontos de dano de essência com seu ataque.",
+        "html": "<p>Quando executa uma investida voando contra um inimigo no solo, o protetor causa +1d8 pontos de dano de essência com seu ataque.</p>"
+      },
+      {
+        "nome": "Teofagia",
+        "texto": "Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.",
+        "html": "<p>Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.</p>"
       }
     ],
     "atributos": {
@@ -217,6 +246,7 @@
     "avisos": [],
     "fonte": "Revista T20 #21 - A Cripta de Keenn",
     "paginaPdf": 27,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

@@ -22,37 +22,51 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, Açucena causa +8d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando."
+        "texto": "Uma vez por rodada, Açucena causa +8d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, Açucena causa +8d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando.</p>"
       },
       {
         "nome": "Finta Aprimorada",
         "acao": null,
-        "texto": "Açucena pode fintar como uma ação de movimento."
+        "texto": "Açucena pode fintar como uma ação de movimento.",
+        "html": "<p>Açucena pode fintar como uma ação de movimento.</p>"
       },
       {
         "nome": "Oportunista",
         "acao": null,
-        "texto": "Açucena recebe +10 em rolagens de dano contra inimigos que tenham sofrido dano nesta rodada."
+        "texto": "Açucena recebe +10 em rolagens de dano contra inimigos que tenham sofrido dano nesta rodada.",
+        "html": "<p>Açucena recebe +10 em rolagens de dano contra inimigos que tenham sofrido dano nesta rodada.</p>"
       },
       {
         "nome": "Passo do Pântano",
         "acao": null,
-        "texto": "Açucena ignora terreno difícil em pântanos."
+        "texto": "Açucena ignora terreno difícil em pântanos.",
+        "html": "<p>Açucena ignora terreno difícil em pântanos.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão, 4 PM",
-        "texto": "Criaturas em uma linha de 9m sofrem 12d12 pontos de dano de ácido e ficam desprevenidas por 1d4 rodadas (Ref CD 38 reduz à metade e evita a condição). Se acertar seus dois ataques de foice no mesmo turno, Açucena pode usar seu sopro como ação livre. Recarga (movimento)."
+        "texto": "Criaturas em uma linha de 9m sofrem 12d12 pontos de dano de ácido e ficam desprevenidas por 1d4 rodadas (Ref CD 38 reduz à metade e evita a condição). Se acertar seus dois ataques de foice no mesmo turno, Açucena pode usar seu sopro como ação livre. Recarga (movimento).",
+        "html": "<p>Criaturas em uma linha de 9m sofrem 12d12 pontos de dano de ácido e ficam desprevenidas por 1d4 rodadas (Ref CD 38 reduz à metade e evita a condição). Se acertar seus dois ataques de foice no mesmo turno, Açucena pode usar seu sopro como ação livre. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Velocidade Ladina",
         "acao": "2 PM",
-        "texto": "Uma vez por rodada, Açucena faz uma ação de movimento adicional."
+        "texto": "Uma vez por rodada, Açucena faz uma ação de movimento adicional.",
+        "html": "<p>Uma vez por rodada, Açucena faz uma ação de movimento adicional.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma maga de 14º nível (CD 38, limite de PM 23). • Armadura Arcana (Padrão, 15 PM) Açucena recebe +11 na Defesa por um dia. • Crânio Voador de Vladislav (Padrão, 14 PM) Um crânio de energia negativa causa 10d8+10 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Campo de Força (Reação, 7 PM) Quando sofre dano, Açucena recebe redução de dano 50 contra este dano. • Talho Invisível de Edauros (Padrão, 12 PM) Criaturas em um cone de 9m sofrem 12d8+10 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição). • Velocidade (Padrão, 10 PM, sustentada) Açucena pode executar uma ação padrão adicional por turno."
+        "texto": "Como uma maga de 14º nível (CD 38, limite de PM 23). • Armadura Arcana (Padrão, 15 PM) Açucena recebe +11 na Defesa por um dia. • Crânio Voador de Vladislav (Padrão, 14 PM) Um crânio de energia negativa causa 10d8+10 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Campo de Força (Reação, 7 PM) Quando sofre dano, Açucena recebe redução de dano 50 contra este dano. • Talho Invisível de Edauros (Padrão, 12 PM) Criaturas em um cone de 9m sofrem 12d8+10 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição). • Velocidade (Padrão, 10 PM, sustentada) Açucena pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como uma maga de 14º nível (CD 38, limite de PM 23).</p><ul><li><em>Armadura Arcana (Padrão, 15 PM)</em> Açucena recebe +11 na Defesa por um dia.</li><li><em>Crânio Voador de Vladislav (Padrão, 14 PM)</em> Um crânio de energia negativa causa 10d8+10 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).</li><li><em>Campo de Força (Reação, 7 PM)</em> Quando sofre dano, Açucena recebe redução de dano 50 contra este dano.</li><li><em>Talho Invisível de Edauros (Padrão, 12 PM)</em> Criaturas em um cone de 9m sofrem 12d8+10 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição).</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Açucena pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Armadura Arcana (Padrão, 15 PM) Açucena recebe +11 na Defesa por um dia.",
+          "Crânio Voador de Vladislav (Padrão, 14 PM) Um crânio de energia negativa causa 10d8+10 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).",
+          "Campo de Força (Reação, 7 PM) Quando sofre dano, Açucena recebe redução de dano 50 contra este dano.",
+          "Talho Invisível de Edauros (Padrão, 12 PM) Criaturas em um cone de 9m sofrem 12d8+10 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição).",
+          "Velocidade (Padrão, 10 PM, sustentada) Açucena pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -69,7 +83,8 @@
     "avisos": [],
     "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
     "paginaPdf": 18,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Akennaris",
@@ -94,22 +109,44 @@
       {
         "nome": "Aura de Medo",
         "acao": "Livre, 2 PM",
-        "texto": "Akennaris gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrem na aura ficam abalados até o fim da cena (Von CD 37 evita e a criatura fica imune a esta habilidade por um dia). e"
+        "texto": "Akennaris gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrem na aura ficam abalados até o fim da cena (Von CD 37 evita e a criatura fica imune a esta habilidade por um dia).",
+        "html": "<p>Akennaris gera uma aura de medo de 9m de raio que dura até o fim da cena. Todos os inimigos que entrem na aura ficam abalados até o fim da cena (Von CD 37 evita e a criatura fica imune a esta habilidade por um dia).</p>",
+        "magica": true
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Akennaris muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Akennaris muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Akennaris muda a execução dela para livre.</p>"
       },
       {
         "nome": "Poder Ilimitado!",
         "acao": "Livre, 3 PM",
-        "texto": "Quando lança uma magia sustentada, Akennaris muda a duração dela para cena."
+        "texto": "Quando lança uma magia sustentada, Akennaris muda a duração dela para cena.",
+        "html": "<p>Quando lança uma magia sustentada, Akennaris muda a duração dela para cena.</p>"
       },
       {
         "nome": "Servos do Dragão",
         "acao": "Completa, 2 PM",
-        "texto": "Akennaris invoca 2d6+2 kobolds em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada da alta clériga, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6-1 pontos de dano de corte em uma criatura adjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena. e Magias Como um clérigo de Kallyadranoch de 13º nível (CD 37). • Coluna de Chamas (Padrão, 13 PM) Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 13d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área (Ref reduz à metade). • Comando (Padrão, 8 PM) No início do seu próximo turno, quatro criaturas em alcance curto ficam caídas e não podem levantar até o início do seu turno seguinte (Von evita). • Controlar Fogo (Padrão, 3 PM) Akennaris chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas e ataques causam +1d6 pontos de dano de fogo. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno. • Manto do Cruzado (Padrão, 10 PM, sustentada) Criaturas escolhidas em alcance curto sofrem 4d8 pontos de dano de trevas no início de cada um de seus turnos. Akennaris cura metade de todo dano causado pela magia. • Oração (Padrão, 11 PM, sustentada) Akennaris e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias. • Potência Divina (Padrão, 6 PM, sustentada) O tamanho de Akennaris aumenta uma categoria e ela recebe Força +4 e RD 10. Ela não pode lançar magias enquanto estiver sob efeito de Potência Divina. • Proteção Divina (Reação, 3 PM) Uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer até o fim da cena."
+        "texto": "Akennaris invoca 2d6+2 kobolds em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada da alta clériga, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6-1 pontos de dano de corte em uma criatura adjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena.",
+        "html": "<p>Akennaris invoca 2d6+2 kobolds em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada da alta clériga, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6-1 pontos de dano de corte em uma criatura adjacente. Os kobolds têm For –1, Des 4, Defesa 12 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortos ou ao fim da cena.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Kallyadranoch de 13º nível (CD 37). • Coluna de Chamas (Padrão, 13 PM) Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 13d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área (Ref reduz à metade). • Comando (Padrão, 8 PM) No início do seu próximo turno, quatro criaturas em alcance curto ficam caídas e não podem levantar até o início do seu turno seguinte (Von evita). • Controlar Fogo (Padrão, 3 PM) Akennaris chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas e ataques causam +1d6 pontos de dano de fogo. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno. • Manto do Cruzado (Padrão, 10 PM, sustentada) Criaturas escolhidas em alcance curto sofrem 4d8 pontos de dano de trevas no início de cada um de seus turnos. Akennaris cura metade de todo dano causado pela magia. • Oração (Padrão, 11 PM, sustentada) Akennaris e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias. • Potência Divina (Padrão, 6 PM, sustentada) O tamanho de Akennaris aumenta uma categoria e ela recebe Força +4 e RD 10. Ela não pode lançar magias enquanto estiver sob efeito de Potência Divina. • Proteção Divina (Reação, 3 PM) Uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer até o fim da cena.",
+        "html": "<p>Como um clérigo de Kallyadranoch de 13º nível (CD 37).</p><ul><li><em>Coluna de Chamas (Padrão, 13 PM)</em> Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 13d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área (Ref reduz à metade).</li><li><em>Comando (Padrão, 8 PM)</em> No início do seu próximo turno, quatro criaturas em alcance curto ficam caídas e não podem levantar até o início do seu turno seguinte (Von evita).</li><li><em>Controlar Fogo (Padrão, 3 PM)</em> Akennaris chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas e ataques causam +1d6 pontos de dano de fogo.</li><li><em>Escudo da Fé (Reação, 1 PM)</em> Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno.</li><li><em>Manto do Cruzado (Padrão, 10 PM, sustentada)</em> Criaturas escolhidas em alcance curto sofrem 4d8 pontos de dano de trevas no início de cada um de seus turnos. Akennaris cura metade de todo dano causado pela magia.</li><li><em>Oração (Padrão, 11 PM, sustentada)</em> Akennaris e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias.</li><li><em>Potência Divina (Padrão, 6 PM, sustentada)</em> O tamanho de Akennaris aumenta uma categoria e ela recebe Força +4 e RD 10. Ela não pode lançar magias enquanto estiver sob efeito de Potência Divina.</li><li><em>Proteção Divina (Reação, 3 PM)</em> Uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer até o fim da cena.</li></ul>",
+        "itens": [
+          "Coluna de Chamas (Padrão, 13 PM) Um cilindro de fogo sagrado com 3m de raio e 30m de altura desce dos céus em alcance longo, causando 13d6 pontos de dano de fogo mais 6d6 pontos de dano de luz nas criaturas e objetos livres na área (Ref reduz à metade).",
+          "Comando (Padrão, 8 PM) No início do seu próximo turno, quatro criaturas em alcance curto ficam caídas e não podem levantar até o início do seu turno seguinte (Von evita).",
+          "Controlar Fogo (Padrão, 3 PM) Akennaris chameja qualquer número de armas e ataques desarmados escolhidos em alcance curto. Até o fim da cena, essas armas e ataques causam +1d6 pontos de dano de fogo.",
+          "Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa por 1 turno.",
+          "Manto do Cruzado (Padrão, 10 PM, sustentada) Criaturas escolhidas em alcance curto sofrem 4d8 pontos de dano de trevas no início de cada um de seus turnos. Akennaris cura metade de todo dano causado pela magia.",
+          "Oração (Padrão, 11 PM, sustentada) Akennaris e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos seus inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano. Esse efeito é cumulativo com outras magias.",
+          "Potência Divina (Padrão, 6 PM, sustentada) O tamanho de Akennaris aumenta uma categoria e ela recebe Força +4 e RD 10. Ela não pode lançar magias enquanto estiver sob efeito de Potência Divina.",
+          "Proteção Divina (Reação, 3 PM) Uma criatura em alcance curto recebe +5 no próximo teste de resistência que fizer até o fim da cena."
+        ]
       }
     ],
     "atributos": {
@@ -126,7 +163,8 @@
     "avisos": [],
     "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
     "paginaPdf": 19,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Alastor Vert",
@@ -151,32 +189,52 @@
       {
         "nome": "Arcano de Batalha",
         "acao": null,
-        "texto": "Alastor soma sua Inteligência nas rolagens de dano quando lança magias ou usa seu raio arcano (já contabilizado)."
+        "texto": "Alastor soma sua Inteligência nas rolagens de dano quando lança magias ou usa seu raio arcano (já contabilizado).",
+        "html": "<p>Alastor soma sua Inteligência nas rolagens de dano quando lança magias ou usa seu raio arcano (já contabilizado).</p>"
       },
       {
         "nome": "Dracomancia",
         "acao": null,
-        "texto": "Quando lança uma magia ou usa Raio Arcano, Alastor recebe redução de dano 5 e resistência a magia +5 até o início de seu próximo turno."
+        "texto": "Quando lança uma magia ou usa Raio Arcano, Alastor recebe redução de dano 5 e resistência a magia +5 até o início de seu próximo turno.",
+        "html": "<p>Quando lança uma magia ou usa Raio Arcano, Alastor recebe redução de dano 5 e resistência a magia +5 até o início de seu próximo turno.</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando usa seu Raio Arcano ou lança uma magia com execução de ação completa ou menor, Alastor muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando usa seu Raio Arcano ou lança uma magia com execução de ação completa ou menor, Alastor muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando usa seu Raio Arcano ou lança uma magia com execução de ação completa ou menor, Alastor muda a execução dela para livre.</p>"
       },
       {
-        "nome": "Fortaleza Sanguinária Presença Aterradora",
+        "nome": "Presença Aterradora",
         "acao": "Padrão, 1 PM",
-        "texto": "Alastor faz um teste de Intimidação oposto à Vontade de criaturas em alcance curto. Aquelas que falharem no teste ficam abaladas até o fim da cena; se que falharem por 10 ou mais também ficam apavoradas por 1 rodada."
+        "texto": "Alastor faz um teste de Intimidação oposto à Vontade de criaturas em alcance curto. Aquelas que falharem no teste ficam abaladas até o fim da cena; se que falharem por 10 ou mais também ficam apavoradas por 1 rodada.",
+        "html": "<p>Alastor faz um teste de Intimidação oposto à Vontade de criaturas em alcance curto. Aquelas que falharem no teste ficam abaladas até o fim da cena; se que falharem por 10 ou mais também ficam apavoradas por 1 rodada.</p>"
       },
       {
-        "nome": "“PRESENCIEM O VERDADEIRO PODER!”",
+        "nome": "“Presenciem o Verdadeiro Poder!”",
         "acao": "Reação, 23 PM",
         "texto": "Quando é reduzido a 300 PV ou menos, Alastor lança a magia Transformação em Dragão (veja abaixo)."
       },
       {
         "nome": "Raio Arcano",
         "acao": "Padrão, 1 PM",
-        "texto": "Uma criatura em alcance médio sofre 4d12+8 pontos de dano de trevas e fica enjoado por 1d4 rodadas (Ref CD 38 reduz à metade e evita a condição). e Magias Como um mago de 14º nível (CD 38, limite de PM 23). • Armadura Arcana (Padrão, 15 PM) Alastor recebe +11 na Defesa por um dia. • Crânio Voador de Vladislav (Padrão, 10 PM) Um crânio de energia negativa causa 8d8+8 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Campo de Força (Reação, 7 PM) Quando sofre dano, Alastor recebe redução de dano 50 contra este dano. • Talho Invisível de Edauros (Padrão, 10 PM) Criaturas em um cone de 9m sofrem 10d8+8 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição). • Transformação em Dragão (Completa, 23 PM) Alastor recebe +2 em Força, Constituição, Inteligência e Carisma, +5 na Defesa, redução de trevas 30, deslocamento de voo 18m e um ataque de mordida (ataque +30, dano 1d6+15, 19/ x3) que pode ser usado com sua adaga. Além disso, uma vez por rodada, ele pode gastar uma ação padrão para soprar escuridão, causando 10d6+10 pontos de dano de trevas em um cone de 9m (Ref reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) Alastor pode executar uma ação padrão adicional por turno."
+        "texto": "Uma criatura em alcance médio sofre 4d12+8 pontos de dano de trevas e fica enjoado por 1d4 rodadas (Ref CD 38 reduz à metade e evita a condição).",
+        "html": "<p>Uma criatura em alcance médio sofre 4d12+8 pontos de dano de trevas e fica enjoado por 1d4 rodadas (Ref CD 38 reduz à metade e evita a condição).</p>",
+        "magica": true
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um mago de 14º nível (CD 38, limite de PM 23). • Armadura Arcana (Padrão, 15 PM) Alastor recebe +11 na Defesa por um dia. • Crânio Voador de Vladislav (Padrão, 10 PM) Um crânio de energia negativa causa 8d8+8 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição). • Campo de Força (Reação, 7 PM) Quando sofre dano, Alastor recebe redução de dano 50 contra este dano. • Talho Invisível de Edauros (Padrão, 10 PM) Criaturas em um cone de 9m sofrem 10d8+8 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição). • Transformação em Dragão (Completa, 23 PM) Alastor recebe +2 em Força, Constituição, Inteligência e Carisma, +5 na Defesa, redução de trevas 30, deslocamento de voo 18m e um ataque de mordida (ataque +30, dano 1d6+15, 19/ x3) que pode ser usado com sua adaga. Além disso, uma vez por rodada, ele pode gastar uma ação padrão para soprar escuridão, causando 10d6+10 pontos de dano de trevas em um cone de 9m (Ref reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) Alastor pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como um mago de 14º nível (CD 38, limite de PM 23).</p><ul><li><em>Armadura Arcana (Padrão, 15 PM)</em> Alastor recebe +11 na Defesa por um dia.</li><li><em>Crânio Voador de Vladislav (Padrão, 10 PM)</em> Um crânio de energia negativa causa 8d8+8 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).</li><li><em>Campo de Força (Reação, 7 PM)</em> Quando sofre dano, Alastor recebe redução de dano 50 contra este dano.</li><li><em>Talho Invisível de Edauros (Padrão, 10 PM)</em> Criaturas em um cone de 9m sofrem 10d8+8 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição).</li><li><em>Transformação em Dragão (Completa, 23 PM)</em> Alastor recebe +2 em Força, Constituição, Inteligência e Carisma, +5 na Defesa, redução de trevas 30, deslocamento de voo 18m e um ataque de mordida (ataque +30, dano 1d6+15, 19/ x3) que pode ser usado com sua adaga. Além disso, uma vez por rodada, ele pode gastar uma ação padrão para soprar escuridão, causando 10d6+10 pontos de dano de trevas em um cone de 9m (Ref reduz à metade).</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Alastor pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Armadura Arcana (Padrão, 15 PM) Alastor recebe +11 na Defesa por um dia.",
+          "Crânio Voador de Vladislav (Padrão, 10 PM) Um crânio de energia negativa causa 8d8+8 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).",
+          "Campo de Força (Reação, 7 PM) Quando sofre dano, Alastor recebe redução de dano 50 contra este dano.",
+          "Talho Invisível de Edauros (Padrão, 10 PM) Criaturas em um cone de 9m sofrem 10d8+8 pontos de dano de corte e ficam sangrando (Fort reduz à metade e evita a condição).",
+          "Transformação em Dragão (Completa, 23 PM) Alastor recebe +2 em Força, Constituição, Inteligência e Carisma, +5 na Defesa, redução de trevas 30, deslocamento de voo 18m e um ataque de mordida (ataque +30, dano 1d6+15, 19/ x3) que pode ser usado com sua adaga. Além disso, uma vez por rodada, ele pode gastar uma ação padrão para soprar escuridão, causando 10d6+10 pontos de dano de trevas em um cone de 9m (Ref reduz à metade).",
+          "Velocidade (Padrão, 10 PM, sustentada) Alastor pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -193,7 +251,8 @@
     "avisos": [],
     "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
     "paginaPdf": 19,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Necrodraco Galvanizado",
@@ -218,17 +277,20 @@
       {
         "nome": "Dínamo Dracônico",
         "acao": null,
-        "texto": "O necrodraco galvanizado faz uma ação padrão adicional. Recarga (ser atingido por dano de eletricidade)."
+        "texto": "O necrodraco galvanizado faz uma ação padrão adicional. Recarga (ser atingido por dano de eletricidade).",
+        "html": "<p>O necrodraco galvanizado faz uma ação padrão adicional. <em>Recarga (ser atingido por dano de eletricidade)</em>.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Criaturas em uma linha de 15m sofrem 12d12 pontos de dano de eletricidade, não podem recuperar pontos de vida por 1 rodada e ficam ofuscadas por 1d4 rodadas (Ref CD 34 reduz à metade e evita a condição e a restrição de cura). Recarga (movimento)."
+        "texto": "Criaturas em uma linha de 15m sofrem 12d12 pontos de dano de eletricidade, não podem recuperar pontos de vida por 1 rodada e ficam ofuscadas por 1d4 rodadas (Ref CD 34 reduz à metade e evita a condição e a restrição de cura). Recarga (movimento).",
+        "html": "<p>Criaturas em uma linha de 15m sofrem 12d12 pontos de dano de eletricidade, não podem recuperar pontos de vida por 1 rodada e ficam ofuscadas por 1d4 rodadas (Ref CD 34 reduz à metade e evita a condição e a restrição de cura). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Varrer",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando o necrodraco galvanizado faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+        "texto": "Uma vez por rodada, quando o necrodraco galvanizado faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando o necrodraco galvanizado faz um ataque corpo a corpo e reduz os pontos de vida do alvo a 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       }
     ],
     "atributos": {
@@ -245,7 +307,8 @@
     "avisos": [],
     "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
     "paginaPdf": 20,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Ullgrivizztan",
@@ -270,32 +333,48 @@
       {
         "nome": "Aura Aterradora",
         "acao": null,
-        "texto": "Vontade CD 40 evita."
+        "texto": "Vontade CD 40 evita.",
+        "html": "<p>Vontade CD 40 evita.</p>"
       },
       {
         "nome": "Arco Voltaico",
         "acao": null,
-        "texto": "Quando usa seu sopro ou lança uma magia que causa dano de eletricidade, Ullgrivizztan pode gastar 1 PM para escolher uma criatura dentro do seu alcance curto e fora da área do sopro ou da magia. Essa criatura sofre o efeito do sopro ou da magia. e"
+        "texto": "Quando usa seu sopro ou lança uma magia que causa dano de eletricidade, Ullgrivizztan pode gastar 1 PM para escolher uma criatura dentro do seu alcance curto e fora da área do sopro ou da magia. Essa criatura sofre o efeito do sopro ou da magia.",
+        "html": "<p>Quando usa seu sopro ou lança uma magia que causa dano de eletricidade, Ullgrivizztan pode gastar 1 PM para escolher uma criatura dentro do seu alcance curto e fora da área do sopro ou da magia. Essa criatura sofre o efeito do sopro ou da magia.</p>",
+        "magica": true
       },
       {
         "nome": "Digo-te não",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, Ullgrivizztan faz uma contramágica lançando Dissipar Magia. Se a magia for um efeito de eletricidade, Ullgrivizztan recebe +10 no teste de Misticismo."
+        "texto": "Uma vez por rodada, Ullgrivizztan faz uma contramágica lançando Dissipar Magia. Se a magia for um efeito de eletricidade, Ullgrivizztan recebe +10 no teste de Misticismo.",
+        "html": "<p>Uma vez por rodada, Ullgrivizztan faz uma contramágica lançando <em>Dissipar Magia</em>. Se a magia for um efeito de eletricidade, Ullgrivizztan recebe +10 no teste de Misticismo.</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, o dragão muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, o dragão muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, o dragão muda a execução dela para livre.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em uma linha de 15m sofrem 16d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em uma linha de 15m sofrem 16d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em uma linha de 15m sofrem 16d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 40 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Magia",
         "acao": null,
-        "texto": "Ullgrivizztan lança magias como um conjurador arcano de 15º nível (CD 40). • Armadura Arcana (Reação, 10 PM) Quando sofre um ataque, Ullgrivizztan recebe +9 na Defesa contra esse ataque. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV. • Dissipar Magia (Padrão, 3 PM) Ullgrivizztan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Relâmpago (Padrão, 14 PM) Ullgrivizztan causa 14d8 pontos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade). • Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim. • Toque Chocante (Padrão, 3 PM) Uma criatura adjacente sofre 4d8+4 pontos de dano de eletricidade (Fort reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) Ullgrivizztan pode executar uma ação padrão adicional por turno."
+        "texto": "Ullgrivizztan lança magias como um conjurador arcano de 15º nível (CD 40). • Armadura Arcana (Reação, 10 PM) Quando sofre um ataque, Ullgrivizztan recebe +9 na Defesa contra esse ataque. • Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV. • Dissipar Magia (Padrão, 3 PM) Ullgrivizztan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Relâmpago (Padrão, 14 PM) Ullgrivizztan causa 14d8 pontos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade). • Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim. • Toque Chocante (Padrão, 3 PM) Uma criatura adjacente sofre 4d8+4 pontos de dano de eletricidade (Fort reduz à metade). • Velocidade (Padrão, 10 PM, sustentada) Ullgrivizztan pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Ullgrivizztan lança magias como um conjurador arcano de 15º nível (CD 40).</p><ul><li><em>Armadura Arcana (Reação, 10 PM)</em> Quando sofre um ataque, Ullgrivizztan recebe +9 na Defesa contra esse ataque.</li><li><em>Curar Ferimentos (Padrão, 15 PM)</em> Uma criatura adjacente cura 16d8+16 PV.</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Ullgrivizztan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Relâmpago (Padrão, 14 PM)</em> Ullgrivizztan causa 14d8 pontos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade).</li><li><em>Selo de Mana (Padrão, 6 PM)</em> Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim.</li><li><em>Toque Chocante (Padrão, 3 PM)</em> Uma criatura adjacente sofre 4d8+4 pontos de dano de eletricidade (Fort reduz à metade).</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Ullgrivizztan pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Armadura Arcana (Reação, 10 PM) Quando sofre um ataque, Ullgrivizztan recebe +9 na Defesa contra esse ataque.",
+          "Curar Ferimentos (Padrão, 15 PM) Uma criatura adjacente cura 16d8+16 PV.",
+          "Dissipar Magia (Padrão, 3 PM) Ullgrivizztan escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Relâmpago (Padrão, 14 PM) Ullgrivizztan causa 14d8 pontos de dano de eletricidade em criaturas a sua escolha em alcance médio (Ref reduz à metade).",
+          "Selo de Mana (Padrão, 6 PM) Um selo mágico se manifesta em uma criatura adjacente até o fim da cena. Sempre que ela fizer qualquer ação que gaste PM, deve fazer um teste de Vontade. Se passar, a ação funciona. Se falhar, a ação não tem efeito, mas os PM são gastos mesmo assim.",
+          "Toque Chocante (Padrão, 3 PM) Uma criatura adjacente sofre 4d8+4 pontos de dano de eletricidade (Fort reduz à metade).",
+          "Velocidade (Padrão, 10 PM, sustentada) Ullgrivizztan pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -312,7 +391,8 @@
     "avisos": [],
     "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
     "paginaPdf": 21,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Golem de Kallyagrai",
@@ -337,32 +417,32 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Quando o golem acerta um ataque de garras, pode usar a manobra agarrar (teste +45)."
+        "texto": "Quando o golem acerta um ataque de garras, pode usar a manobra agarrar (teste +45).",
+        "html": "<p>Quando o golem acerta um ataque de garras, pode usar a manobra agarrar (teste +45).</p>"
       },
       {
         "nome": "Coração de Dragão",
         "acao": null,
-        "texto": "Quatro corações de dragão implantados nas costas blindadas do golem concedem um fluxo cons-"
-      },
-      {
-        "nome": "Fortaleza Sanguinária Defesa",
-        "acao": null,
-        "texto": "50, 100 pontos de vida e as mesmas imunidades do tante de energia elemental. A blindagem metálica pode ser removida com uma manobra de desarme se o golem estiver agarrado, atordoado ou paralisado; também pode ser destruída (Defesa 50, RD 10, 200 PV). Cada coração tem golem (mas não sua redução de dano). Para cada coração destruído, a cura acelerada diminui em 25."
+        "texto": "Quatro corações de dragão implantados nas costas blindadas do golem concedem um fluxo constante de energia elemental. A blindagem metálica pode ser removida com uma manobra de desarme se o golem estiver agarrado, atordoado ou paralisado; também pode ser destruída (Defesa 50, RD 10, 200 PV). Cada coração tem Defesa 50, 100 pontos de vida e as mesmas imunidades do golem (mas não sua redução de dano). Para cada coração destruído, a cura acelerada diminui em 25.",
+        "html": "<p>Quatro corações de dragão implantados nas costas blindadas do golem concedem um fluxo constante de energia elemental. A blindagem metálica pode ser removida com uma manobra de desarme se o golem estiver agarrado, atordoado ou paralisado; também pode ser destruída (Defesa 50, RD 10, 200 PV). Cada coração tem Defesa 50, 100 pontos de vida e as mesmas imunidades do golem (mas não sua redução de dano). Para cada coração destruído, a cura acelerada diminui em 25.</p>"
       },
       {
         "nome": "Mordida Ventral",
         "acao": null,
-        "texto": "No início de cada um de seus turnos, o golem causa 4d10+23 pontos de dano de corte a cada criatura que esteja agarrando. Além disso, a vítima perde 3d8 pontos de vida pelo veneno (Fortitude CD 40 reduz à metade)."
+        "texto": "No início de cada um de seus turnos, o golem causa 4d10+23 pontos de dano de corte a cada criatura que esteja agarrando. Além disso, a vítima perde 3d8 pontos de vida pelo veneno (Fortitude CD 40 reduz à metade).",
+        "html": "<p>No início de cada um de seus turnos, o golem causa 4d10+23 pontos de dano de corte a cada criatura que esteja agarrando. Além disso, a vítima perde 3d8 pontos de vida pelo veneno (Fortitude CD 40 reduz à metade).</p>"
       },
       {
         "nome": "Frenesi Arcano",
         "acao": null,
-        "texto": "Quando o golem faz um acerto crítico, causa 10d6 pontos de dano adicionais e pode se mover seu deslocamento. Role 1d8 para determinar o tipo desse dano: 1 ácido, 2 eletricidade, 3 essência, 4 fogo, 5 frio, 6 luz, 7 psíquico e 8 trevas. Essa habilidade para de funcionar se o golem não tiver mais corações de dragão."
+        "texto": "Quando o golem faz um acerto crítico, causa 10d6 pontos de dano adicionais e pode se mover seu deslocamento. Role 1d8 para determinar o tipo desse dano: 1 ácido, 2 eletricidade, 3 essência, 4 fogo, 5 frio, 6 luz, 7 psíquico e 8 trevas. Essa habilidade para de funcionar se o golem não tiver mais corações de dragão.",
+        "html": "<p>Quando o golem faz um acerto crítico, causa 10d6 pontos de dano adicionais e pode se mover seu deslocamento. Role 1d8 para determinar o tipo desse dano: 1 ácido, 2 eletricidade, 3 essência, 4 fogo, 5 frio, 6 luz, 7 psíquico e 8 trevas. Essa habilidade para de funcionar se o golem não tiver mais corações de dragão.</p>"
       },
       {
         "nome": "Poder Eterno",
         "acao": "Reação",
-        "texto": "Quando é reduzido a 0 pontos de vida, um dos corações de dragão do golem é destruído e ele emite um pulso de energia mágica. Todas as criaturas no alcance curto sofrem 6d12+26 pontos de dano de essência (Reflexos CD 40 reduz à metade). O golem recupera uma quantidade de PV igual à soma do dano causado."
+        "texto": "Quando é reduzido a 0 pontos de vida, um dos corações de dragão do golem é destruído e ele emite um pulso de energia mágica. Todas as criaturas no alcance curto sofrem 6d12+26 pontos de dano de essência (Reflexos CD 40 reduz à metade). O golem recupera uma quantidade de PV igual à soma do dano causado.",
+        "html": "<p>Quando é reduzido a 0 pontos de vida, um dos corações de dragão do golem é destruído e ele emite um pulso de energia mágica. Todas as criaturas no alcance curto sofrem 6d12+26 pontos de dano de essência (Reflexos CD 40 reduz à metade). O golem recupera uma quantidade de PV igual à soma do dano causado.</p>"
       }
     ],
     "atributos": {
@@ -379,7 +459,8 @@
     "avisos": [],
     "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
     "paginaPdf": 21,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Kallyagrai da Eletricidade",
@@ -404,17 +485,22 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": null,
-        "texto": "Quando o kallyagrai acerta um ataque de mordida, pode usar a manobra agarrar (teste +27)."
+        "texto": "Quando o kallyagrai acerta um ataque de mordida, pode usar a manobra agarrar (teste +27).",
+        "html": "<p>Quando o kallyagrai acerta um ataque de mordida, pode usar a manobra agarrar (teste +27).</p>"
       },
       {
         "nome": "Fim Voltaico",
         "acao": null,
-        "texto": "Quando um kallyagrai da eletricidade morre, explode em uma onda de eletricidade. Todos as criaturas no alcance curto sofrem 8d6+12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Reflexos CD 22 reduz o dano à metade e evita a condição). e"
+        "texto": "Quando um kallyagrai da eletricidade morre, explode em uma onda de eletricidade. Todos as criaturas no alcance curto sofrem 8d6+12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Reflexos CD 22 reduz o dano à metade e evita a condição).",
+        "html": "<p>Quando um kallyagrai da eletricidade morre, explode em uma onda de eletricidade. Todos as criaturas no alcance curto sofrem 8d6+12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Reflexos CD 22 reduz o dano à metade e evita a condição).</p>",
+        "magica": true
       },
       {
         "nome": "Investida Relampejante",
         "acao": "Movimento",
-        "texto": "O kallyagrai se desloca para qualquer ponto em uma linha de 9m. Todas as criaturas na área percorrida sofrem 8d6+12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Reflexos CD 24 reduz à metade e evita a condição). Se atacar no mesmo turno, o kallyagrai recebe os benefícios de uma investida. Recarga (devorar o coração de um humanoide). e"
+        "texto": "O kallyagrai se desloca para qualquer ponto em uma linha de 9m. Todas as criaturas na área percorrida sofrem 8d6+12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Reflexos CD 24 reduz à metade e evita a condição). Se atacar no mesmo turno, o kallyagrai recebe os benefícios de uma investida. Recarga (devorar o coração de um humanoide).",
+        "html": "<p>O kallyagrai se desloca para qualquer ponto em uma linha de 9m. Todas as criaturas na área percorrida sofrem 8d6+12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Reflexos CD 24 reduz à metade e evita a condição). Se atacar no mesmo turno, o kallyagrai recebe os benefícios de uma investida. <em>Recarga (devorar o coração de um humanoide)</em>.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -431,6 +517,7 @@
     "avisos": [],
     "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
     "paginaPdf": 22,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   }
 ]

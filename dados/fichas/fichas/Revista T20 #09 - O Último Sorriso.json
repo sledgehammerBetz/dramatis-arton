@@ -22,27 +22,33 @@
       {
         "nome": "Amiga das Plantas",
         "acao": null,
-        "texto": "Uma vez por cena, Acácia pode lançar a magia Controlar Plantas (CD 20) e."
+        "texto": "Uma vez por cena, Acácia pode lançar a magia Controlar Plantas (CD 20).",
+        "html": "<p>Uma vez por cena, Acácia pode lançar a magia <em>Controlar Plantas</em> (CD 20).</p>",
+        "magica": true
       },
       {
         "nome": "Armadura de Allihanna",
         "acao": "Movimento",
-        "texto": "Acácia transforma sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena."
+        "texto": "Acácia transforma sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena.",
+        "html": "<p>Acácia transforma sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena.</p>"
       },
       {
-        "nome": "O Último Sorriso Até Acertar",
+        "nome": "Até Acertar",
         "acao": null,
-        "texto": "Se Acácia errar um ataque desarmado, recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano desarmado contra o mesmo oponente. Os bônus terminam quando ela acertar um ataque ou no fim da cena, o que vier primeiro."
+        "texto": "Se Acácia errar um ataque desarmado, recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano desarmado contra o mesmo oponente. Os bônus terminam quando ela acertar um ataque ou no fim da cena, o que vier primeiro.",
+        "html": "<p>Se Acácia errar um ataque desarmado, recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano desarmado contra o mesmo oponente. Os bônus terminam quando ela acertar um ataque ou no fim da cena, o que vier primeiro.</p>"
       },
       {
         "nome": "Punhos de Adamante",
         "acao": null,
-        "texto": "Os ataques desarmados de Acácia ignoram 10 pontos de redução de dano."
+        "texto": "Os ataques desarmados de Acácia ignoram 10 pontos de redução de dano.",
+        "html": "<p>Os ataques desarmados de Acácia ignoram 10 pontos de redução de dano.</p>"
       },
       {
         "nome": "Valentona",
         "acao": null,
-        "texto": "Acácia recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos."
+        "texto": "Acácia recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos.",
+        "html": "<p>Acácia recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos.</p>"
       }
     ],
     "atributos": {
@@ -59,7 +65,8 @@
     "avisos": [],
     "fonte": "Revista T20 #09 - O Último Sorriso",
     "paginaPdf": 21,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Alvolis",
@@ -84,22 +91,33 @@
       {
         "nome": "Inspiração",
         "acao": "Movimento, 3 PM",
-        "texto": "Alvolis inspira a si mesmo e a todos os seus aliados em alcance curto com a música de sua harpa, concedendo +2 em testes de perícia até o fim da cena."
+        "texto": "Alvolis inspira a si mesmo e a todos os seus aliados em alcance curto com a música de sua harpa, concedendo +2 em testes de perícia até o fim da cena.",
+        "html": "<p>Alvolis inspira a si mesmo e a todos os seus aliados em alcance curto com a música de sua harpa, concedendo +2 em testes de perícia até o fim da cena.</p>"
       },
       {
         "nome": "Luz Sagrada",
         "acao": null,
-        "texto": "Alvolis pode lançar Luz como uma magia divina (CD 22)."
+        "texto": "Alvolis pode lançar Luz como uma magia divina (CD 22).",
+        "html": "<p>Alvolis pode lançar <em>Luz</em> como uma magia divina (CD 22).</p>"
       },
       {
         "nome": "Pesquisa Abençoada",
         "acao": null,
-        "texto": "Se passar uma hora pesquisando livros e anotações, Alvolis pode rolar novamente um teste de perícia baseada em Inteligência ou Sabedoria que tenha feito desde a última cena. Se tiver acesso a mais livros, recebe um bônus no teste: +2 para uma coleção particular ou biblioteca pequena e +5 para a biblioteca de um templo ou universidade. O Tritão Sorridente tem uma biblioteca pequena."
+        "texto": "Se passar uma hora pesquisando livros e anotações, Alvolis pode rolar novamente um teste de perícia baseada em Inteligência ou Sabedoria que tenha feito desde a última cena. Se tiver acesso a mais livros, recebe um bônus no teste: +2 para uma coleção particular ou biblioteca pequena e +5 para a biblioteca de um templo ou universidade. O Tritão Sorridente tem uma biblioteca pequena.",
+        "html": "<p>Se passar uma hora pesquisando livros e anotações, Alvolis pode rolar novamente um teste de perícia baseada em Inteligência ou Sabedoria que tenha feito desde a última cena. Se tiver acesso a mais livros, recebe um bônus no teste: +2 para uma coleção particular ou biblioteca pequena e +5 para a biblioteca de um templo ou universidade. O Tritão Sorridente tem uma biblioteca pequena.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um bardo de 5º nível (CD 22). • Bola de Fogo (Padrão, 5 PM) Alvolis causa 8d6 pontos de dano de fogo em todas as criaturas em um raio de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 4 PM) Quando sofre dano, Alvolis recebe redução de dano 30 contra este dano. • Despedaçar (Padrão, 5 PM) Um alvo em alcance curto sofre 3d8+6 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena. • Explosão de Chamas (Padrão, 3 PM) Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Ref reduz dano à metade e evita a condição). • Sussurros Insanos (Padrão, 3 PM) Palavras desconexas proferidas por Alvolis deixam um humanoide em alcance curto confuso (Von evita a condição)."
+        "texto": "Como um bardo de 5º nível (CD 22). • Bola de Fogo (Padrão, 5 PM) Alvolis causa 8d6 pontos de dano de fogo em todas as criaturas em um raio de 6m em alcance médio (Ref reduz à metade). • Campo de Força (Reação, 4 PM) Quando sofre dano, Alvolis recebe redução de dano 30 contra este dano. • Despedaçar (Padrão, 5 PM) Um alvo em alcance curto sofre 3d8+6 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena. • Explosão de Chamas (Padrão, 3 PM) Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Ref reduz dano à metade e evita a condição). • Sussurros Insanos (Padrão, 3 PM) Palavras desconexas proferidas por Alvolis deixam um humanoide em alcance curto confuso (Von evita a condição).",
+        "html": "<p>Como um bardo de 5º nível (CD 22).</p><ul><li><em>Bola de Fogo (Padrão, 5 PM)</em> Alvolis causa 8d6 pontos de dano de fogo em todas as criaturas em um raio de 6m em alcance médio (Ref reduz à metade).</li><li><em>Campo de Força (Reação, 4 PM)</em> Quando sofre dano, Alvolis recebe redução de dano 30 contra este dano.</li><li><em>Despedaçar (Padrão, 5 PM)</em> Um alvo em alcance curto sofre 3d8+6 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena.</li><li><em>Explosão de Chamas (Padrão, 3 PM)</em> Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Ref reduz dano à metade e evita a condição).</li><li><em>Sussurros Insanos (Padrão, 3 PM)</em> Palavras desconexas proferidas por Alvolis deixam um humanoide em alcance curto confuso (Von evita a condição).</li></ul>",
+        "itens": [
+          "Bola de Fogo (Padrão, 5 PM) Alvolis causa 8d6 pontos de dano de fogo em todas as criaturas em um raio de 6m em alcance médio (Ref reduz à metade).",
+          "Campo de Força (Reação, 4 PM) Quando sofre dano, Alvolis recebe redução de dano 30 contra este dano.",
+          "Despedaçar (Padrão, 5 PM) Um alvo em alcance curto sofre 3d8+6 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena.",
+          "Explosão de Chamas (Padrão, 3 PM) Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Ref reduz dano à metade e evita a condição).",
+          "Sussurros Insanos (Padrão, 3 PM) Palavras desconexas proferidas por Alvolis deixam um humanoide em alcance curto confuso (Von evita a condição)."
+        ]
       }
     ],
     "atributos": {
@@ -116,10 +134,11 @@
     "avisos": [],
     "fonte": "Revista T20 #09 - O Último Sorriso",
     "paginaPdf": 22,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
-    "nome": "Ária /Aranzirius",
+    "nome": "Ária/Aranzirius",
     "nd": "8",
     "tipo": "Monstro (dragão) Médio",
     "pagina": 23,
@@ -141,27 +160,53 @@
       {
         "nome": "Fintar",
         "acao": "Movimento",
-        "texto": "Ária faz um teste de Enganação oposto ao teste de Reflexos de uma criatura em alcance curto. Se passar, a criatura fica desprevenida contra o próximo ataque de Ária, mas apenas até o fim de seu próximo turno."
+        "texto": "Ária faz um teste de Enganação oposto ao teste de Reflexos de uma criatura em alcance curto. Se passar, a criatura fica desprevenida contra o próximo ataque de Ária, mas apenas até o fim de seu próximo turno.",
+        "html": "<p>Ária faz um teste de Enganação oposto ao teste de Reflexos de uma criatura em alcance curto. Se passar, a criatura fica desprevenida contra o próximo ataque de Ária, mas apenas até o fim de seu próximo turno.</p>"
       },
       {
         "nome": "Forma Dracônica",
         "acao": null,
-        "texto": "Quando Ária é reduzida a 0 PV, se transforma em Aranzirius, a sua forma dracônica verdadeira, com PV e PM restaurados. Nesta forma, Ária se torna uma criatura Grande e perde seu ataque de florete, mas recebe as habilidades abaixo. • Deslocamento 12m (8q), natação 24m (16q) • Corpo a Corpo Mordida +24 (3d6+30, 19) e duas garras +24 (1d8+10, 19). • Sopro (Padrão) Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 28 reduz à metade e evida a condição). Cada vez que rolar o valor máximo em um dado de dano do sopro, rola um dado extra e some ao dano total dessa habilidade. Recarga (movimento)."
+        "texto": "Quando Ária é reduzida a 0 PV, se transforma em Aranzirius, a sua forma dracônica verdadeira, com PV e PM restaurados. Nesta forma, Ária se torna uma criatura Grande e perde seu ataque de florete, mas recebe as habilidades abaixo. • Deslocamento 12m (8q), natação 24m (16q) • Corpo a Corpo Mordida +24 (3d6+30, 19) e duas garras +24 (1d8+10, 19). • Sopro (Padrão) Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 28 reduz à metade e evida a condição). Cada vez que rolar o valor máximo em um dado de dano do sopro, rola um dado extra e some ao dano total dessa habilidade. Recarga (movimento).",
+        "html": "<p>Quando Ária é reduzida a 0 PV, se transforma em Aranzirius, a sua forma dracônica verdadeira, com PV e PM restaurados. Nesta forma, Ária se torna uma criatura Grande e perde seu ataque de florete, mas recebe as habilidades abaixo.</p><ul><li><em>Deslocamento</em> 12m (8q), natação 24m (16q)</li><li><em>Corpo a Corpo</em> Mordida +24 (3d6+30, 19) e duas garras +24 (1d8+10, 19).</li><li><em>Sopro (Padrão)</em> Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 28 reduz à metade e evida a condição). Cada vez que rolar o valor máximo em um dado de dano do sopro, rola um dado extra e some ao dano total dessa habilidade. <em>Recarga (movimento)</em>.</li></ul>",
+        "itens": [
+          "Deslocamento 12m (8q), natação 24m (16q)",
+          "Corpo a Corpo Mordida +24 (3d6+30, 19) e duas garras +24 (1d8+10, 19).",
+          "Sopro (Padrão) Todas as criaturas em uma linha de 12m sofrem 6d12 pontos de dano de eletricidade e ficam ofuscadas por 1d4 rodadas (Ref CD 28 reduz à metade e evida a condição). Cada vez que rolar o valor máximo em um dado de dano do sopro, rola um dado extra e some ao dano total dessa habilidade. Recarga (movimento)."
+        ]
       },
       {
         "nome": "Magia de Combate",
         "acao": null,
-        "texto": "Quando Ária lança uma magia, pode fazer dois ataques com seu florete."
+        "texto": "Quando Ária lança uma magia, pode fazer dois ataques com seu florete.",
+        "html": "<p>Quando Ária lança uma magia, pode fazer dois ataques com seu florete.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma feiticeira de 8º nível (CD 28). • Armadura Arcana (Reação, 8 PM) Ária recebe +8 na Defesa contra o próximo ataque que sofrer. • Campo de Força (Reação, 4 PM) Quando sofre dano, Ária recebe redução de dano 30 contra este dano. • Dissipar Magia (Padrão, 3 PM) Ária escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Relâmpago (Padrão, 5 PM) Ária causa 8d6 pontos de dano de eletricidade em todas as criaturas em uma linha de 30m (Ref reduz à metade). • Toque Chocante (Padrão, 8 PM) Ária faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 7d8+7 pontos de dano de eletricidade. • Velocidade (Padrão, 3 PM, sustentada) Ária pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+        "texto": "Como uma feiticeira de 8º nível (CD 28). • Armadura Arcana (Reação, 8 PM) Ária recebe +8 na Defesa contra o próximo ataque que sofrer. •Campo de Força (Reação, 4 PM) Quando sofre dano, Ária recebe redução de dano 30 contra este dano. •Dissipar Magia (Padrão, 3 PM) Ária escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. •Relâmpago (Padrão, 5 PM) Ária causa 8d6 pontos de dano de eletricidade em todas as criaturas em uma linha de 30m (Ref reduz à metade). •Toque Chocante (Padrão, 8 PM) Ária faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 7d8+7 pontos de dano de eletricidade. • Velocidade (Padrão, 3 PM, sustentada) Ária pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias.",
+        "html": "<p>Como uma feiticeira de 8º nível (CD 28).</p><ul><li><em>Armadura Arcana (Reação, 8 PM)</em> Ária recebe +8 na Defesa contra o próximo ataque que sofrer.</li><li><em>Campo de Força (Reação, 4 PM)</em> Quando sofre dano, Ária recebe redução de dano 30 contra este dano.</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Ária escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Relâmpago (Padrão, 5 PM)</em> Ária causa 8d6 pontos de dano de eletricidade em todas as criaturas em uma linha de 30m (Ref reduz à metade).</li><li><em>Toque Chocante (Padrão, 8 PM)</em> Ária faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 7d8+7 pontos de dano de eletricidade.</li><li><em>Velocidade (Padrão, 3 PM, sustentada)</em> Ária pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias.</li></ul>",
+        "itens": [
+          "Armadura Arcana (Reação, 8 PM) Ária recebe +8 na Defesa contra o próximo ataque que sofrer.",
+          "Campo de Força (Reação, 4 PM) Quando sofre dano, Ária recebe redução de dano 30 contra este dano.",
+          "Dissipar Magia (Padrão, 3 PM) Ária escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Relâmpago (Padrão, 5 PM) Ária causa 8d6 pontos de dano de eletricidade em todas as criaturas em uma linha de 30m (Ref reduz à metade).",
+          "Toque Chocante (Padrão, 8 PM) Ária faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 7d8+7 pontos de dano de eletricidade.",
+          "Velocidade (Padrão, 3 PM, sustentada) Ária pode executar uma ação padrão adicional por turno, que não pode ser usada para lançar magias."
+        ]
       },
       {
         "nome": "Metamorfose Dracônica",
         "acao": null,
-        "texto": "Ária pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Se morta, reverte à sua forma original. e O Último Sorriso Petreaoxina Quando usa a magia Relâmpago, Ária pode gastar 1 PM para, uma vez por cena, deixar um alvo inconsciente por 1d6 dias. e"
+        "texto": "Ária pode se transformar em outras criaturas, como a magia Metamorfose (mas sem limitação para tamanhos menores que o seu). Se morta, reverte à sua forma original.",
+        "html": "<p>Ária pode se transformar em outras criaturas, como a magia <em>Metamorfose</em> (mas sem limitação para tamanhos menores que o seu). Se morta, reverte à sua forma original.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Petreaoxina",
+        "acao": null,
+        "texto": "Quando usa a magia Relâmpago, Ária pode gastar 1 PM para, uma vez por cena, deixar um alvo inconsciente por 1d6 dias.",
+        "html": "<p>Quando usa a magia <em>Relâmpago</em>, Ária pode gastar 1 PM para, uma vez por cena, deixar um alvo inconsciente por 1d6 dias.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -178,7 +223,8 @@
     "avisos": [],
     "fonte": "Revista T20 #09 - O Último Sorriso",
     "paginaPdf": 23,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Amarthanaradan",
@@ -203,7 +249,8 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Amarthanaradan causa 3d6 pontos de dano extra."
+        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Amarthanaradan causa 3d6 pontos de dano extra.",
+        "html": "<p>Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Amarthanaradan causa 3d6 pontos de dano extra.</p>"
       }
     ],
     "atributos": {
@@ -220,7 +267,8 @@
     "avisos": [],
     "fonte": "Revista T20 #09 - O Último Sorriso",
     "paginaPdf": 23,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Moggo Navalha",
@@ -245,32 +293,38 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Moggo causa 10d6 pontos de dano extra."
+        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Moggo causa 10d6 pontos de dano extra.",
+        "html": "<p>Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Moggo causa 10d6 pontos de dano extra.</p>"
       },
       {
         "nome": "Dedos Rápidos e Precisos",
         "acao": null,
-        "texto": "Moggo não sofre a penalidade padrão de –5 em ataques à distância contra alvos envolvidos em combate corpo a corpo. Também pode sacar e guardar itens, além de recarregar suas armas de disparo, como uma ação livre."
+        "texto": "Moggo não sofre a penalidade padrão de –5 em ataques à distância contra alvos envolvidos em combate corpo a corpo. Também pode sacar e guardar itens, além de recarregar suas armas de disparo, como uma ação livre.",
+        "html": "<p>Moggo não sofre a penalidade padrão de –5 em ataques à distância contra alvos envolvidos em combate corpo a corpo. Também pode sacar e guardar itens, além de recarregar suas armas de disparo, como uma ação livre.</p>"
       },
       {
         "nome": "Golpe Baixo",
         "acao": null,
-        "texto": "Quando faz um acerto crítico com sua Navalha, Moggo pode fazer a manobra derrubar, desarmar ou empurrar como uma ação livre (teste +24)."
+        "texto": "Quando faz um acerto crítico com sua Navalha, Moggo pode fazer a manobra derrubar, desarmar ou empurrar como uma ação livre (teste +24).",
+        "html": "<p>Quando faz um acerto crítico com sua <em>Navalha</em>, Moggo pode fazer a manobra derrubar, desarmar ou empurrar como uma ação livre (teste +24).</p>"
       },
       {
         "nome": "Ordens",
         "acao": "movimento",
-        "texto": "Moggo dá ordens para seus aliados em alcance médio, que recebem +2 em testes de perícia até o fim da cena."
+        "texto": "Moggo dá ordens para seus aliados em alcance médio, que recebem +2 em testes de perícia até o fim da cena.",
+        "html": "<p>Moggo dá ordens para seus aliados em alcance médio, que recebem +2 em testes de perícia até o fim da cena.</p>"
       },
       {
         "nome": "Sorte Salvadora",
         "acao": "reação",
-        "texto": "Quando falha em um teste de resistência, Moggo pode, uma vez por rodada, fazer esse teste novamente."
+        "texto": "Quando falha em um teste de resistência, Moggo pode, uma vez por rodada, fazer esse teste novamente.",
+        "html": "<p>Quando falha em um teste de resistência, Moggo pode, uma vez por rodada, fazer esse teste novamente.</p>"
       },
       {
         "nome": "Tropas Dispensáveis",
         "acao": "reação",
-        "texto": "Uma vez por rodada, quando é afetado por um ataque ou efeito, Moggo faz com que um aliado adjacente seja o alvo em seu lugar."
+        "texto": "Uma vez por rodada, quando é afetado por um ataque ou efeito, Moggo faz com que um aliado adjacente seja o alvo em seu lugar.",
+        "html": "<p>Uma vez por rodada, quando é afetado por um ataque ou efeito, Moggo faz com que um aliado adjacente seja o alvo em seu lugar.</p>"
       }
     ],
     "atributos": {
@@ -287,7 +341,8 @@
     "avisos": [],
     "fonte": "Revista T20 #09 - O Último Sorriso",
     "paginaPdf": 27,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Trina",
@@ -312,17 +367,24 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Trina causa 10d6 pontos de dano extra."
+        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Trina causa 10d6 pontos de dano extra.",
+        "html": "<p>Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Trina causa 10d6 pontos de dano extra.</p>"
       },
       {
         "nome": "Ambição Obstinada",
         "acao": "3 PM",
-        "texto": "Trina rola novamente um teste recém realizado (apenas uma vez por teste)."
+        "texto": "Trina rola novamente um teste recém realizado (apenas uma vez por teste).",
+        "html": "<p>Trina rola novamente um teste recém realizado (apenas uma vez por teste).</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma barda de 7º nível (CD 26). • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Despedaçar (Padrão, 7 PM) Um alvo em alcance curto sofre 4d8+8 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena."
+        "texto": "Como uma barda de 7º nível (CD 26). • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Despedaçar (Padrão, 7 PM) Um alvo em alcance curto sofre 4d8+8 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena.",
+        "html": "<p>Como uma barda de 7º nível (CD 26).</p><ul><li><em>Amedrontar (Padrão, 3 PM)</em> Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas).</li><li><em>Despedaçar (Padrão, 7 PM)</em> Um alvo em alcance curto sofre 4d8+8 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena.</li></ul>",
+        "itens": [
+          "Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas).",
+          "Despedaçar (Padrão, 7 PM) Um alvo em alcance curto sofre 4d8+8 pontos de dano de impacto se for uma criatura, ou o dobro disso sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ficar atordoada por esta magia uma vez por cena."
+        ]
       }
     ],
     "atributos": {
@@ -339,7 +401,8 @@
     "avisos": [],
     "fonte": "Revista T20 #09 - O Último Sorriso",
     "paginaPdf": 28,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Zakkrad",
@@ -364,22 +427,26 @@
       {
         "nome": "Apertar o Gatilho",
         "acao": null,
-        "texto": "Quando ataca em corpo a corpo com sua pistola-punhal, Zakkrad pode disparar sua bala para causar +3d6 pontos de dano de perfuração. Esse dano é multiplicado em acertos críticos."
+        "texto": "Quando ataca em corpo a corpo com sua pistola-punhal, Zakkrad pode disparar sua bala para causar +3d6 pontos de dano de perfuração. Esse dano é multiplicado em acertos críticos.",
+        "html": "<p>Quando ataca em corpo a corpo com sua pistola-punhal, Zakkrad pode disparar sua bala para causar +3d6 pontos de dano de perfuração. Esse dano é multiplicado em acertos críticos.</p>"
       },
       {
         "nome": "Correntes da Guerra",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Zakkrad faz um teste de ataque oposto ao resultado desse ataque. Se vencer, ele bloqueia o golpe com as correntes do braço, evitando o dano, e usa a manobra derrubar (teste +24) contra o atacante."
+        "texto": "Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Zakkrad faz um teste de ataque oposto ao resultado desse ataque. Se vencer, ele bloqueia o golpe com as correntes do braço, evitando o dano, e usa a manobra derrubar (teste +24) contra o atacante.",
+        "html": "<p>Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Zakkrad faz um teste de ataque oposto ao resultado desse ataque. Se vencer, ele bloqueia o golpe com as correntes do braço, evitando o dano, e usa a manobra derrubar (teste +24) contra o atacante.</p>"
       },
       {
         "nome": "Encontrar Brecha",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando uma criatura a até 1,5m de Zakkrad fica desprevenida ou se move voluntariamente para fora desse alcance, ele faz um ataque corpo a corpo contra ela."
+        "texto": "Uma vez por rodada, quando uma criatura a até 1,5m de Zakkrad fica desprevenida ou se move voluntariamente para fora desse alcance, ele faz um ataque corpo a corpo contra ela.",
+        "html": "<p>Uma vez por rodada, quando uma criatura a até 1,5m de Zakkrad fica desprevenida ou se move voluntariamente para fora desse alcance, ele faz um ataque corpo a corpo contra ela.</p>"
       },
       {
         "nome": "Mãos Firmes",
         "acao": null,
-        "texto": "Zakkrad não sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo, e pode sacar ou guardar itens, além de recarregar suas armas de fogo, como uma ação livre."
+        "texto": "Zakkrad não sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo, e pode sacar ou guardar itens, além de recarregar suas armas de fogo, como uma ação livre.",
+        "html": "<p>Zakkrad não sofre a penalidade padrão de –5 em ataques por disparar contra oponentes envolvidos em combate corpo a corpo, e pode sacar ou guardar itens, além de recarregar suas armas de fogo, como uma ação livre.</p>"
       }
     ],
     "atributos": {
@@ -396,6 +463,7 @@
     "avisos": [],
     "fonte": "Revista T20 #09 - O Último Sorriso",
     "paginaPdf": 29,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

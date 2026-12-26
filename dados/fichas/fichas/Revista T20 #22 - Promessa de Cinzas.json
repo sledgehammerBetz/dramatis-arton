@@ -11,7 +11,7 @@
     "fort": 8,
     "ref": 1,
     "von": 4,
-    "defesas": "redução de ácido e luz 5",
+    "defesas": "redução de ácido e luz 5, imunidade a acertos críticos, cansaço, metabolismo, metamorfose e paralisia",
     "pv": 15,
     "pvTexto": "15",
     "pm": 0,
@@ -22,17 +22,25 @@
       {
         "nome": "Queda Livre",
         "acao": "Completa",
-        "texto": "O slark fullgori não precisa estar em terreno elevado para usar esta habilidade — o Fullgor retorce as leis naturais dos deuses, permite “cair” em qualquer direção. Ele ainda recebe +2 por “terreno elevado” para este ataque."
+        "texto": "O slark fullgori não precisa estar em terreno elevado para usar esta habilidade — o Fullgor retorce as leis naturais dos deuses, permite “cair” em qualquer direção. Ele ainda recebe +2 por “terreno elevado” para este ataque.",
+        "html": "<p>O slark fullgori não precisa estar em terreno elevado para usar esta habilidade — o Fullgor retorce as leis naturais dos deuses, permite “cair” em qualquer direção. Ele ainda recebe +2 por “terreno elevado” para este ataque.</p>"
       },
       {
         "nome": "Saliva Luminosa",
         "acao": "Padrão",
-        "texto": "O slark cospe em uma criatura em alcance curto. A criatura fica cega por 1 rodada, sofre 1d6 pontos de dano de luz e qualquer fonte de iluminação mundana que esteja empunhando se apaga (Ref CD 14 evita). O dano de luz persiste por 1 rodada adicional, exceto se o personagem usar uma ação padrão para “apagar” a luz."
+        "texto": "O slark cospe em uma criatura em alcance curto. A criatura fica cega por 1 rodada, sofre 1d6 pontos de dano de luz e qualquer fonte de iluminação mundana que esteja empunhando se apaga (Ref CD 14 evita). O dano de luz persiste por 1 rodada adicional, exceto se o personagem usar uma ação padrão para “apagar” a luz.",
+        "html": "<p>O slark cospe em uma criatura em alcance curto. A criatura fica cega por 1 rodada, sofre 1d6 pontos de dano de luz e qualquer fonte de iluminação mundana que esteja empunhando se apaga (Ref CD 14 evita). O dano de luz persiste por 1 rodada adicional, exceto se o personagem usar uma ação padrão para “apagar” a luz.</p>"
       },
       {
         "nome": "Detonação Fulgurante",
         "acao": "Reação",
-        "texto": "Quando o slark sofre um acerto crítico, o local do ferimento explode em luz líquida, e criaturas adjacentes sofrem 1d6 pontos de dano de luz e ficam cegas por 1 rodada (Ref CD 14 reduz à metade e evita a condição). O dano de luz persiste por 1 rodada adicional, exceto se o personagem usar uma ação padrão para “apagar” a luz."
+        "texto": "Quando o slark sofre um acerto crítico, o local do ferimento explode em luz líquida, e criaturas adjacentes sofrem 1d6 pontos de dano de luz e ficam cegas por 1 rodada (Ref CD 14 reduz à metade e evita a condição). O dano de luz persiste por 1 rodada adicional, exceto se o personagem usar uma ação padrão para “apagar” a luz.",
+        "html": "<p>Quando o slark sofre um acerto crítico, o local do ferimento explode em luz líquida, e criaturas adjacentes sofrem 1d6 pontos de dano de luz e ficam cegas por 1 rodada (Ref CD 14 reduz à metade e evita a condição). O dano de luz persiste por 1 rodada adicional, exceto se o personagem usar uma ação padrão para “apagar” a luz.</p>"
+      },
+      {
+        "nome": "Teofagia",
+        "texto": "Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.",
+        "html": "<p>Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.</p>"
       }
     ],
     "atributos": {
@@ -49,7 +57,8 @@
     "avisos": [],
     "fonte": "Revista T20 #22 - Promessa de Cinzas",
     "paginaPdf": 25,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Avatar da Promessa",
@@ -63,7 +72,7 @@
     "fort": 12,
     "ref": 9,
     "von": 6,
-    "defesas": "redução de dano 5, resistência a magia divina +5",
+    "defesas": "redução de dano 5, resistência a magia divina +5, imunidade a acertos críticos, cansaço, metabolismo, metamorfose e paralisia",
     "pv": 120,
     "pvTexto": "120",
     "pm": 0,
@@ -74,22 +83,31 @@
       {
         "nome": "Investida Fulgaz",
         "acao": "Completa",
-        "texto": "O Avatar da Promessa faz uma investida contra uma criatura. Se acertar esse ataque, ele causa +2d6 pontos de dano de luz e a vítima fica ofuscada."
+        "texto": "O Avatar da Promessa faz uma investida contra uma criatura. Se acertar esse ataque, ele causa +2d6 pontos de dano de luz e a vítima fica ofuscada.",
+        "html": "<p>O Avatar da Promessa faz uma investida contra uma criatura. Se acertar esse ataque, ele causa +2d6 pontos de dano de luz e a vítima fica ofuscada.</p>"
       },
       {
         "nome": "Julgamento Brutal",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, o Avatar faz um ataque corpo a corpo contra uma criatura que entre em seu alcance natural."
+        "texto": "Uma vez por rodada, o Avatar faz um ataque corpo a corpo contra uma criatura que entre em seu alcance natural.",
+        "html": "<p>Uma vez por rodada, o Avatar faz um ataque corpo a corpo contra uma criatura que entre em seu alcance natural.</p>"
       },
       {
         "nome": "Promessa das Cinzas",
         "acao": null,
-        "texto": "Enquanto o Avatar estiver empunhando essa alabarda mágica, seu alcance natural é de 3m, ele causa +5 pontos de dano e +1d6 pontos de dano de luz (já contabilizados)."
+        "texto": "Enquanto o Avatar estiver empunhando essa alabarda mágica, seu alcance natural é de 3m, ele causa +5 pontos de dano e +1d6 pontos de dano de luz (já contabilizados).",
+        "html": "<p>Enquanto o Avatar estiver empunhando essa alabarda mágica, seu alcance natural é de 3m, ele causa +5 pontos de dano e +1d6 pontos de dano de luz (já contabilizados).</p>"
       },
       {
         "nome": "Apego Fanático",
         "acao": null,
-        "texto": "Se sofrer a manobra desarmar, o Avatar fica abalado (mesmo sendo imune a medo) por 1 rodada, mas não solta a Promessa das Cinzas. Se sofrer uma segunda manobra desarmar enquanto estiver abalado, ele solta a arma. Enquanto estiver sem a Promessa das Cinzas, o Avatar fica debilitado, lento e tem vulnerabilidade a todo tipo de dano até empunhar novamente a arma."
+        "texto": "Se sofrer a manobra desarmar, o Avatar fica abalado (mesmo sendo imune a medo) por 1 rodada, mas não solta a Promessa das Cinzas. Se sofrer uma segunda manobra desarmar enquanto estiver abalado, ele solta a arma. Enquanto estiver sem a Promessa das Cinzas, o Avatar fica debilitado, lento e tem vulnerabilidade a todo tipo de dano até empunhar novamente a arma.",
+        "html": "<p>Se sofrer a manobra desarmar, o Avatar fica abalado (mesmo sendo imune a medo) por 1 rodada, mas não solta a <em>Promessa das Cinzas</em>. Se sofrer uma segunda manobra desarmar enquanto estiver abalado, ele solta a arma. Enquanto estiver sem a <em>Promessa das Cinzas</em>, o Avatar fica debilitado, lento e tem vulnerabilidade a todo tipo de dano até empunhar novamente a arma.</p>"
+      },
+      {
+        "nome": "Teofagia",
+        "texto": "Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.",
+        "html": "<p>Quando um fullgori causa dano a um devoto, o devoto perde 1 PM por patamar do fullgori. Se o devoto for reduzido a 0 PM dessa forma, perde acesso a todos os seus poderes concedidos e às magias fornecidas por sua divindade por 24 horas.</p>"
       }
     ],
     "atributos": {
@@ -106,6 +124,7 @@
     "avisos": [],
     "fonte": "Revista T20 #22 - Promessa de Cinzas",
     "paginaPdf": 25,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

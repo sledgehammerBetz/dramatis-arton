@@ -22,12 +22,14 @@
       {
         "nome": "Dá Uma Cabeçada Nele",
         "acao": null,
-        "texto": "Quando Borr faz um acerto crítico, seus compatriotas gritam para que ele dê uma cabeçada em seus inimigos. Ele faz um ataque desarmado como uma ação livre e, caso acerte, a vítima fica atordoada por 1 rodada (Fort CD 14 evita a condição)."
+        "texto": "Quando Borr faz um acerto crítico, seus compatriotas gritam para que ele dê uma cabeçada em seus inimigos. Ele faz um ataque desarmado como uma ação livre e, caso acerte, a vítima fica atordoada por 1 rodada (Fort CD 14 evita a condição).",
+        "html": "<p>Quando Borr faz um acerto crítico, seus compatriotas gritam para que ele dê uma cabeçada em seus inimigos. Ele faz um ataque desarmado como uma ação livre e, caso acerte, a vítima fica atordoada por 1 rodada (Fort CD 14 evita a condição).</p>"
       },
       {
         "nome": "Vaidoso",
         "acao": null,
-        "texto": "Se alguma criatura em alcance curto de Borr tiver ofendido sua aparência, principalmente falando de sua calvície, ele escolhe essa criatura como alvo de seus ataques e recebe +2 nos testes de ataque e nas rolagens de dano contra ela."
+        "texto": "Se alguma criatura em alcance curto de Borr tiver ofendido sua aparência, principalmente falando de sua calvície, ele escolhe essa criatura como alvo de seus ataques e recebe +2 nos testes de ataque e nas rolagens de dano contra ela.",
+        "html": "<p>Se alguma criatura em alcance curto de Borr tiver ofendido sua aparência, principalmente falando de sua calvície, ele escolhe essa criatura como alvo de seus ataques e recebe +2 nos testes de ataque e nas rolagens de dano contra ela.</p>"
       }
     ],
     "atributos": {
@@ -44,7 +46,8 @@
     "avisos": [],
     "fonte": "Revista T20 #04 - Resposta Fria",
     "paginaPdf": 14,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Minotauro da Manada Adulto",
@@ -69,12 +72,14 @@
       {
         "nome": "Capturar",
         "acao": null,
-        "texto": "O minotauro da Manada recebe +2 em testes de agarrar e pode se deslocar normalmente enquanto arrasta uma criatura. Uma criatura arrastada desta forma sofre 1d4 pontos de dano de impacto para cada 3m que foi arrastada."
+        "texto": "O minotauro da Manada recebe +2 em testes de agarrar e pode se deslocar normalmente enquanto arrasta uma criatura. Uma criatura arrastada desta forma sofre 1d4 pontos de dano de impacto para cada 3m que foi arrastada.",
+        "html": "<p>O minotauro da Manada recebe +2 em testes de agarrar e pode se deslocar normalmente enquanto arrasta uma criatura. Uma criatura arrastada desta forma sofre 1d4 pontos de dano de impacto para cada 3m que foi arrastada.</p>"
       },
       {
         "nome": "Ver Vermelho",
         "acao": null,
-        "texto": "Se não tiver sido alvo de um efeito hostil (ataque, habilidade, magia...) desde o fim de seu último turno, o minotauro sofre –2 em testes de perícia."
+        "texto": "Se não tiver sido alvo de um efeito hostil (ataque, habilidade, magia...) desde o fim de seu último turno, o minotauro sofre –2 em testes de perícia.",
+        "html": "<p>Se não tiver sido alvo de um efeito hostil (ataque, habilidade, magia...) desde o fim de seu último turno, o minotauro sofre –2 em testes de perícia.</p>"
       }
     ],
     "atributos": {
@@ -91,7 +96,8 @@
     "avisos": [],
     "fonte": "Revista T20 #04 - Resposta Fria",
     "paginaPdf": 15,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Minotauro da Manada Adolescente",
@@ -116,17 +122,20 @@
       {
         "nome": "Paus e Pedras",
         "acao": null,
-        "texto": "O minotauro adolescente pode empunhar clavas com as duas mãos, como se fosse uma arma versátil, aumentando seu dano em um passo (já incluso). Além disso, o minotauro adolescente pode arremessar pedras em alcance curto, usando as duas mãos. Um alvo atingido por uma pedra deve fazer um teste de Reflexos (CD 13) ou fica caído."
+        "texto": "O minotauro adolescente pode empunhar clavas com as duas mãos, como se fosse uma arma versátil, aumentando seu dano em um passo (já incluso). Além disso, o minotauro adolescente pode arremessar pedras em alcance curto, usando as duas mãos. Um alvo atingido por uma pedra deve fazer um teste de Reflexos (CD 13) ou fica caído.",
+        "html": "<p>O minotauro adolescente pode empunhar clavas com as duas mãos, como se fosse uma arma versátil, aumentando seu dano em um passo (já incluso). Além disso, o minotauro adolescente pode arremessar pedras em alcance curto, usando as duas mãos. Um alvo atingido por uma pedra deve fazer um teste de Reflexos (CD 13) ou fica caído.</p>"
       },
       {
         "nome": "Furor da Juventude",
         "acao": "Reação",
-        "texto": "Quando reduz um inimigo a zero pontos de vida ou faz um acerto crítico, um minotauro da manada adolescente pode se mover metade do seu deslocamento."
+        "texto": "Quando reduz um inimigo a zero pontos de vida ou faz um acerto crítico, um minotauro da manada adolescente pode se mover metade do seu deslocamento.",
+        "html": "<p>Quando reduz um inimigo a zero pontos de vida ou faz um acerto crítico, um minotauro da manada adolescente pode se mover metade do seu deslocamento.</p>"
       },
       {
         "nome": "Valentão",
         "acao": null,
-        "texto": "O minotauro recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos."
+        "texto": "O minotauro recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos.",
+        "html": "<p>O minotauro recebe +2 em testes de ataque e rolagens de dano contra oponentes caídos, desprevenidos, flanqueados ou indefesos.</p>"
       }
     ],
     "atributos": {
@@ -143,12 +152,13 @@
     "avisos": [],
     "fonte": "Revista T20 #04 - Resposta Fria",
     "paginaPdf": 15,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
     "nome": "Frisiano",
     "nd": "1",
-    "tipo": "Humanoide (minauro) Médio",
+    "tipo": "Humanoide (minotauro) Médio",
     "pagina": 15,
     "iniciativa": 6,
     "percepcao": 2,
@@ -168,22 +178,26 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+2d6."
+        "texto": "+2d6.",
+        "html": "<p>+2d6.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um bardo de 3º nível (CD 16). • Adaga Mental (Padrão, 3 PM) Uma criatura em alcance curto sofre 3d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena."
-      },
-      {
-        "nome": "Resposta Fria Frisiano: Todo dia, um",
-        "acao": null,
-        "texto": "Frisiano: Todo dia, um malandro e um otário malandro e um otário saem nas Uivantes saem nas Uivantes sivas que suas primas de climas mais temperados, e seu veneno gela o sangue nas veias. • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Invisibilidade (Padrão, 3 PM) Frisiano fica invisível por 1 rodada ou até realizar uma ação hostil. Ele recebe camuflagem total e +10 em testes de Furtividade contra ouvir, e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. • Leque Cromático (Padrão, 3 PM) Animais e humanoides em um cone de 4,5m ficam atordoados por 1 rodada (apenas uma vez por cena, Von evita), ofuscadas e vulneráveis."
+        "texto": "Como um bardo de 3º nível (CD 16). • Adaga Mental (Padrão, 3 PM) Uma criatura em alcance curto sofre 3d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Invisibilidade (Padrão, 3 PM) Frisiano fica invisível por 1 rodada ou até realizar uma ação hostil. Ele recebe camuflagem total e +10 em testes de Furtividade contra ouvir, e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. • Leque Cromático (Padrão, 3 PM) Animais e humanoides em um cone de 4,5m ficam atordoados por 1 rodada (apenas uma vez por cena, Von evita), ofuscadas e vulneráveis.",
+        "html": "<p>Como um bardo de 3º nível (CD 16).</p><ul><li><em>Adaga Mental (Padrão, 3 PM)</em> Uma criatura em alcance curto sofre 3d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.</li><li><em>Amedrontar (Padrão, 3 PM)</em> Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas).</li><li><em>Invisibilidade (Padrão, 3 PM)</em> Frisiano fica invisível por 1 rodada ou até realizar uma ação hostil. Ele recebe camuflagem total e +10 em testes de Furtividade contra ouvir, e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques.</li><li><em>Leque Cromático (Padrão, 3 PM)</em> Animais e humanoides em um cone de 4,5m ficam atordoados por 1 rodada (apenas uma vez por cena, Von evita), ofuscadas e vulneráveis.</li></ul>",
+        "itens": [
+          "Adaga Mental (Padrão, 3 PM) Uma criatura em alcance curto sofre 3d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.",
+          "Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas).",
+          "Invisibilidade (Padrão, 3 PM) Frisiano fica invisível por 1 rodada ou até realizar uma ação hostil. Ele recebe camuflagem total e +10 em testes de Furtividade contra ouvir, e criaturas que não possam vê-lo ficam desprevenidas contra seus ataques.",
+          "Leque Cromático (Padrão, 3 PM) Animais e humanoides em um cone de 4,5m ficam atordoados por 1 rodada (apenas uma vez por cena, Von evita), ofuscadas e vulneráveis."
+        ]
       },
       {
         "nome": "Velocidade Ladina",
         "acao": "2 PM",
-        "texto": "Uma vez por rodada, Frisiano executa uma ação de movimento adicional em seu turno."
+        "texto": "Uma vez por rodada, Frisiano executa uma ação de movimento adicional em seu turno.",
+        "html": "<p>Uma vez por rodada, Frisiano executa uma ação de movimento adicional em seu turno.</p>"
       }
     ],
     "atributos": {
@@ -200,7 +214,8 @@
     "avisos": [],
     "fonte": "Revista T20 #04 - Resposta Fria",
     "paginaPdf": 15,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Serpe Branca",
@@ -225,17 +240,20 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Se a serpe branca acertar um ataque de mordida, pode fazer a manobra agarrar (teste +16)."
+        "texto": "Se a serpe branca acertar um ataque de mordida, pode fazer a manobra agarrar (teste +16).",
+        "html": "<p>Se a serpe branca acertar um ataque de mordida, pode fazer a manobra agarrar (teste +16).</p>"
       },
       {
         "nome": "Aperto Gelado",
         "acao": null,
-        "texto": "Uma vítima agarrada pela serpe branca fica lenta por uma rodada (Fort CD 18 evita)."
+        "texto": "Uma vítima agarrada pela serpe branca fica lenta por uma rodada (Fort CD 18 evita).",
+        "html": "<p>Uma vítima agarrada pela serpe branca fica lenta por uma rodada (Fort CD 18 evita).</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 20 reduz a duração para uma rodada)."
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 20 reduz a duração para uma rodada).",
+        "html": "<p>Peçonha concentrada (perde 1d12 pontos de vida por rodada durante 3 rodadas, Fort CD 20 reduz a duração para uma rodada).</p>"
       }
     ],
     "atributos": {
@@ -252,6 +270,7 @@
     "avisos": [],
     "fonte": "Revista T20 #04 - Resposta Fria",
     "paginaPdf": 16,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

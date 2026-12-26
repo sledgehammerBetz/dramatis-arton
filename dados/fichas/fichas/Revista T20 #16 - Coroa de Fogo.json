@@ -22,22 +22,26 @@
       {
         "nome": "Durão",
         "acao": "Reação",
-        "texto": "Quando sofre dano, Vorgorr reduz o dano à metade. Recarga (fazer um acerto crítico)."
+        "texto": "Quando sofre dano, Vorgorr reduz o dano à metade. Recarga (fazer um acerto crítico).",
+        "html": "<p>Quando sofre dano, Vorgorr reduz o dano à metade. <em>Recarga (fazer um acerto crítico)</em>.</p>"
       },
       {
         "nome": "Ginete de Serpe",
         "acao": null,
-        "texto": "Vorgorr cavalga uma serpe do fogo. Enquanto está montado, seu deslocamento muda para 12m (voo 36m) e recebe também uma ação de movimento extra por turno (apenas para se deslocar). Além disso, quando sofre dano por um ataque corpo a corpo adjacente, o atacante sofre 10 pontos de dano de fogo."
+        "texto": "Vorgorr cavalga uma serpe do fogo. Enquanto está montado, seu deslocamento muda para 12m (voo 36m) e recebe também uma ação de movimento extra por turno (apenas para se deslocar). Além disso, quando sofre dano por um ataque corpo a corpo adjacente, o atacante sofre 10 pontos de dano de fogo.",
+        "html": "<p>Vorgorr cavalga uma serpe do fogo. Enquanto está montado, seu deslocamento muda para 12m (voo 36m) e recebe também uma ação de movimento extra por turno (apenas para se deslocar). Além disso, quando sofre dano por um ataque corpo a corpo adjacente, o atacante sofre 10 pontos de dano de fogo.</p>"
       },
       {
         "nome": "Investida Aérea",
         "acao": null,
-        "texto": "Quando faz uma investida montada, Vorgorr causa +12d8 pontos de dano e pode continuar se movendo após o ataque, até o limite de seu deslocamento."
+        "texto": "Quando faz uma investida montada, Vorgorr causa +12d8 pontos de dano e pode continuar se movendo após o ataque, até o limite de seu deslocamento.",
+        "html": "<p>Quando faz uma investida montada, Vorgorr causa +12d8 pontos de dano e pode continuar se movendo após o ataque, até o limite de seu deslocamento.</p>"
       },
       {
         "nome": "Mestre do Céu",
         "acao": null,
-        "texto": "Vorgorr não gasta o dobro do movimento para subir (Tormenta20, p. 238). Além disso, caso caia de qualquer altura enquanto pode realizar ações, pode invocar um efeito de Queda Suave como uma reação. Essa habilidade não é mágica, advindo de sua grande experiência com quedas… e cabeça extremamente dura."
+        "texto": "Vorgorr não gasta o dobro do movimento para subir (Tormenta20, p. 238). Além disso, caso caia de qualquer altura enquanto pode realizar ações, pode invocar um efeito de Queda Suave como uma reação. Essa habilidade não é mágica, advindo de sua grande experiência com quedas… e cabeça extremamente dura.",
+        "html": "<p>Vorgorr não gasta o dobro do movimento para subir (<em>Tormenta20</em>, p. 238). Além disso, caso caia de qualquer altura enquanto pode realizar ações, pode invocar um efeito de <em>Queda Suave</em> como uma reação. Essa habilidade não é mágica, advindo de sua grande experiência com quedas… e cabeça extremamente dura.</p>"
       }
     ],
     "atributos": {
@@ -54,10 +58,11 @@
     "avisos": [],
     "fonte": "Revista T20 #16 - Coroa de Fogo",
     "paginaPdf": 24,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
-    "nome": "Bando de mestres assassinos",
+    "nome": "Bando de Mestres Assassinos",
     "nd": "14",
     "tipo": "Humanoide (elfo) Grande",
     "pagina": 25,
@@ -79,27 +84,32 @@
       {
         "nome": "Assassinar",
         "acao": "Movimento",
-        "texto": "O bando de mestres assassinos analisa uma criatura em alcance curto. Até o fim de seu próximo turno, ele dobra os dados de dano extras por Ataque Furtivo em seu primeiro Ataque Furtivo que causar dano contra essa criatura."
+        "texto": "O bando de mestres assassinos analisa uma criatura em alcance curto. Até o fim de seu próximo turno, ele dobra os dados de dano extras por Ataque Furtivo em seu primeiro Ataque Furtivo que causar dano contra essa criatura.",
+        "html": "<p>O bando de mestres assassinos analisa uma criatura em alcance curto. Até o fim de seu próximo turno, ele dobra os dados de dano extras por Ataque Furtivo em seu primeiro Ataque Furtivo que causar dano contra essa criatura.</p>"
       },
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, o bando de mestres assassinos causa +9d8 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+        "texto": "Uma vez por rodada, o bando de mestres assassinos causa +9d8 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, o bando de mestres assassinos causa +9d8 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.</p>"
       },
       {
         "nome": "Dança da Morte",
         "acao": "Movimento",
-        "texto": "Uma vez por cena, o bando de mestres assassinos se dissipa e se movimenta com tanta velocidade que desaparece da visão antes de se reagrupar. Fica invisível por 1d4+1 rodadas."
+        "texto": "Uma vez por cena, o bando de mestres assassinos se dissipa e se movimenta com tanta velocidade que desaparece da visão antes de se reagrupar. Fica invisível por 1d4+1 rodadas.",
+        "html": "<p>Uma vez por cena, o bando de mestres assassinos se dissipa e se movimenta com tanta velocidade que desaparece da visão antes de se reagrupar. Fica invisível por 1d4+1 rodadas.</p>"
       },
       {
         "nome": "Mão na Boca",
         "acao": null,
-        "texto": "O bando de mestres assassinos recebe +2 em testes de agarrar (modificador total +39). Quando faz um ataque furtivo contra uma criatura desprevenida, ele pode fazer um teste de agarrar como uma ação livre. A criatura não poderá falar enquanto estiver agarrada desta forma."
+        "texto": "O bando de mestres assassinos recebe +2 em testes de agarrar (modificador total +39). Quando faz um ataque furtivo contra uma criatura desprevenida, ele pode fazer um teste de agarrar como uma ação livre. A criatura não poderá falar enquanto estiver agarrada desta forma.",
+        "html": "<p>O bando de mestres assassinos recebe +2 em testes de agarrar (modificador total +39). Quando faz um ataque furtivo contra uma criatura desprevenida, ele pode fazer um teste de agarrar como uma ação livre. A criatura não poderá falar enquanto estiver agarrada desta forma.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 40 reduz a duração para 1 rodada)."
+        "texto": "Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 40 reduz a duração para 1 rodada).",
+        "html": "<p>Peçonha potente (perde 2d12 pontos de vida durante 3 rodadas, Fort CD 40 reduz a duração para 1 rodada).</p>"
       }
     ],
     "atributos": {
@@ -116,7 +126,8 @@
     "avisos": [],
     "fonte": "Revista T20 #16 - Coroa de Fogo",
     "paginaPdf": 25,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Zannis",
@@ -141,27 +152,41 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, Zannis causa +10d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando."
+        "texto": "Uma vez por rodada, Zannis causa +10d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, Zannis causa +10d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ele esteja flanqueando.</p>"
       },
       {
         "nome": "Letargia Gelada",
         "acao": null,
-        "texto": "Se uma criatura lenta é atingida por dois golpes do florete de Zannis no mesmo turno, fica paralisada por 1 rodada (Fort CD 42 evita a condição)."
+        "texto": "Se uma criatura lenta é atingida por dois golpes do florete de Zannis no mesmo turno, fica paralisada por 1 rodada (Fort CD 42 evita a condição).",
+        "html": "<p>Se uma criatura lenta é atingida por dois golpes do florete de Zannis no mesmo turno, fica paralisada por 1 rodada (Fort CD 42 evita a condição).</p>"
       },
       {
         "nome": "Névoa da Violência",
         "acao": null,
-        "texto": "Quando reduz uma criatura a 0 pontos de vida, Zannis fica invisível. e"
+        "texto": "Quando reduz uma criatura a 0 pontos de vida, Zannis fica invisível.",
+        "html": "<p>Quando reduz uma criatura a 0 pontos de vida, Zannis fica invisível.</p>",
+        "magica": true
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 9m sofrem 10d6+20 pontos de dano de frio e ficam lentas (Ref CD 42 reduz à metade e evita a condição). Recarga (movimento). e"
+        "texto": "Todas as criaturas em um cone de 9m sofrem 10d6+20 pontos de dano de frio e ficam lentas (Ref CD 42 reduz à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 9m sofrem 10d6+20 pontos de dano de frio e ficam lentas (Ref CD 42 reduz à metade e evita a condição). <em>Recarga (movimento)</em>.</p>",
+        "magica": true
       },
       {
         "nome": "Valsa do Inverno",
         "acao": "Movimento",
-        "texto": "Uma vez por cena, Zannis escolhe um espaço dentro de alcance curto e se teleporta para lá. Criaturas à escolha dela a até 9m desse ponto sofrem dano por um ataque de florete e ficam lentas até o final da cena (Ref CD 42 reduz à metade e evita a condição). e Veneno Peçonha potente (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 42 reduz a duração para 1 rodada)."
+        "texto": "Uma vez por cena, Zannis escolhe um espaço dentro de alcance curto e se teleporta para lá. Criaturas à escolha dela a até 9m desse ponto sofrem dano por um ataque de florete e ficam lentas até o final da cena (Ref CD 42 reduz à metade e evita a condição).",
+        "html": "<p>Uma vez por cena, Zannis escolhe um espaço dentro de alcance curto e se teleporta para lá. Criaturas à escolha dela a até 9m desse ponto sofrem dano por um ataque de florete e ficam lentas até o final da cena (Ref CD 42 reduz à metade e evita a condição).</p>",
+        "magica": true
+      },
+      {
+        "nome": "Veneno",
+        "acao": null,
+        "texto": "Peçonha potente (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 42 reduz a duração para 1 rodada).",
+        "html": "<p>Peçonha potente (perde 2d12 PV por rodada durante 3 rodadas, Fort CD 42 reduz a duração para 1 rodada).</p>"
       }
     ],
     "atributos": {
@@ -178,6 +203,7 @@
     "avisos": [],
     "fonte": "Revista T20 #16 - Coroa de Fogo",
     "paginaPdf": 25,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   }
 ]

@@ -22,7 +22,8 @@
       {
         "nome": "Fúria Púrpura",
         "acao": "Movimento",
-        "texto": "O bárbaro púrpura recebe 10 PV temporários e +2 em testes de ataque e rolagens de dano até o final da cena. Se passar uma rodada sem fazer um ataque ou ser alvo de uma habilidade ofensiva, a fúria se encerra. Recarga (fazer um acerto crítico)."
+        "texto": "O bárbaro púrpura recebe 10 PV temporários e +2 em testes de ataque e rolagens de dano até o final da cena. Se passar uma rodada sem fazer um ataque ou ser alvo de uma habilidade ofensiva, a fúria se encerra. Recarga (fazer um acerto crítico).",
+        "html": "<p>O bárbaro púrpura recebe 10 PV temporários e +2 em testes de ataque e rolagens de dano até o final da cena. Se passar uma rodada sem fazer um ataque ou ser alvo de uma habilidade ofensiva, a fúria se encerra. <em>Recarga (fazer um acerto crítico)</em>.</p>"
       }
     ],
     "atributos": {
@@ -39,10 +40,11 @@
     "avisos": [],
     "fonte": "Revista T20 #08 - Águas Turvas",
     "paginaPdf": 24,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "lackey"
   },
   {
-    "nome": "Capitão tabalinn",
+    "nome": "Capitão Tabalinn",
     "nd": "8",
     "tipo": "Humanoide (anão) Médio",
     "pagina": 25,
@@ -64,17 +66,20 @@
       {
         "nome": "Coragem Ribeirinha",
         "acao": null,
-        "texto": "Quando Tabalinn faz um acerto crítico ou reduz um inimigo a 0 PV, ele recebe 20 PV temporários, além de +2 em seus testes de ataque e rolagens de dano até o fim da cena."
+        "texto": "Quando Tabalinn faz um acerto crítico ou reduz um inimigo a 0 PV, ele recebe 20 PV temporários, além de +2 em seus testes de ataque e rolagens de dano até o fim da cena.",
+        "html": "<p>Quando Tabalinn faz um acerto crítico ou reduz um inimigo a 0 PV, ele recebe 20 PV temporários, além de +2 em seus testes de ataque e rolagens de dano até o fim da cena.</p>"
       },
       {
         "nome": "Investida Acrobática",
         "acao": "Completa",
-        "texto": "Tabalinn faz uma investida. Ele não precisa se mover em linha reta e pode fazer seus dois ataques de machadinha contra o alvo. Como parte dessa investida, ele faz um teste oposto de Acrobacia contra Reflexos do alvo. Se passar, Tabalinn recebe +5 na rolagem de dano de cada ataque dessa investida."
+        "texto": "Tabalinn faz uma investida. Ele não precisa se mover em linha reta e pode fazer seus dois ataques de machadinha contra o alvo. Como parte dessa investida, ele faz um teste oposto de Acrobacia contra Reflexos do alvo. Se passar, Tabalinn recebe +5 na rolagem de dano de cada ataque dessa investida.",
+        "html": "<p>Tabalinn faz uma investida. Ele não precisa se mover em linha reta e pode fazer seus dois ataques de machadinha contra o alvo. Como parte dessa investida, ele faz um teste oposto de Acrobacia contra Reflexos do alvo. Se passar, Tabalinn recebe +5 na rolagem de dano de cada ataque dessa investida.</p>"
       },
       {
         "nome": "Mestre das Águas",
         "acao": null,
-        "texto": "Taballin pode escolher 10 em testes de Pilotagem independente da situação."
+        "texto": "Taballin pode escolher 10 em testes de Pilotagem independente da situação.",
+        "html": "<p>Taballin pode escolher 10 em testes de Pilotagem independente da situação.</p>"
       }
     ],
     "atributos": {
@@ -91,7 +96,8 @@
     "avisos": [],
     "fonte": "Revista T20 #08 - Águas Turvas",
     "paginaPdf": 25,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Veskaranda",
@@ -116,17 +122,20 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Veskaranda causa 3d6 pontos de dano extra."
+        "texto": "Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Veskaranda causa 3d6 pontos de dano extra.",
+        "html": "<p>Uma vez por rodada, quando atinge uma criatura desprevenida com um ataque corpo a corpo ou em alcance curto, ou uma criatura que esteja flanqueando, Veskaranda causa 3d6 pontos de dano extra.</p>"
       },
       {
         "nome": "Cutucar Vespeiro",
         "acao": "Padrão",
-        "texto": "Veskaranda grita ordens para seus aliados em alcance médio. Eles recebem +5 em testes de ataque e +1d10 de dano por 1 rodada."
+        "texto": "Veskaranda grita ordens para seus aliados em alcance médio. Eles recebem +5 em testes de ataque e +1d10 de dano por 1 rodada.",
+        "html": "<p>Veskaranda grita ordens para seus aliados em alcance médio. Eles recebem +5 em testes de ataque e +1d10 de dano por 1 rodada.</p>"
       },
       {
         "nome": "Ferrão da Vespa",
         "acao": "Reação",
-        "texto": "Quando Veskaranda acerta um ataque furtivo, o alvo fica enjoado por 1 rodada (Fort CD 22 evita). Recarga (usar Cutucar Vespeiro)."
+        "texto": "Quando Veskaranda acerta um ataque furtivo, o alvo fica enjoado por 1 rodada (Fort CD 22 evita). Recarga (usar Cutucar Vespeiro).",
+        "html": "<p>Quando Veskaranda acerta um ataque furtivo, o alvo fica enjoado por 1 rodada (Fort CD 22 evita). <em>Recarga (usar Cutucar Vespeiro)</em>.</p>"
       }
     ],
     "atributos": {
@@ -143,6 +152,7 @@
     "avisos": [],
     "fonte": "Revista T20 #08 - Águas Turvas",
     "paginaPdf": 28,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

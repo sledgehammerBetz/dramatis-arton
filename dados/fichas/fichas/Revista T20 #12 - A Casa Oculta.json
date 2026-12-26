@@ -1,6 +1,6 @@
 [
   {
-    "nome": "Kallyagrai do veneno superior",
+    "nome": "Kallyagrai do Veneno Superior",
     "nd": "6",
     "tipo": "Espírito Médio",
     "pagina": 18,
@@ -22,32 +22,38 @@
       {
         "nome": "Aura Venenosa",
         "acao": null,
-        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai perdem 4d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz à metade e evita a condição)."
+        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai perdem 4d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz à metade e evita a condição).",
+        "html": "<p>Criaturas que comecem seus turnos a 1,5m do kallyagrai perdem 4d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz à metade e evita a condição).</p>"
       },
       {
         "nome": "Cuspe Pegajoso",
         "acao": "Padrão",
-        "texto": "Uma criatura em alcance curto fica enredada por 1d4 rodadas (Ref CD 22 evita)."
+        "texto": "Uma criatura em alcance curto fica enredada por 1d4 rodadas (Ref CD 22 evita).",
+        "html": "<p>Uma criatura em alcance curto fica enredada por 1d4 rodadas (Ref CD 22 evita).</p>"
       },
       {
         "nome": "Explosão de Esporos",
         "acao": "Padrão",
-        "texto": "Todas as criaturas no alcance curto do kallyagrai perdem 6d12 pontos de vida por veneno e ficam fracas (Fort CD 22 reduz à metade e evita a condição). Recarga (devorar o coração de um humanoide)."
+        "texto": "Todas as criaturas no alcance curto do kallyagrai perdem 6d12 pontos de vida por veneno e ficam fracas (Fort CD 22 reduz à metade e evita a condição). Recarga (devorar o coração de um humanoide).",
+        "html": "<p>Todas as criaturas no alcance curto do kallyagrai perdem 6d12 pontos de vida por veneno e ficam fracas (Fort CD 22 reduz à metade e evita a condição). <em>Recarga (devorar o coração de um humanoide)</em>.</p>"
       },
       {
         "nome": "Derrubar",
         "acao": "Livre",
-        "texto": "Se o kallyagrai acerta um ataque de cauda, pode usar a manobra derrubar (teste +23)."
+        "texto": "Se o kallyagrai acerta um ataque de cauda, pode usar a manobra derrubar (teste +23).",
+        "html": "<p>Se o kallyagrai acerta um ataque de cauda, pode usar a manobra derrubar (teste +23).</p>"
       },
       {
         "nome": "Fim Tóxico",
         "acao": null,
-        "texto": "Quando um kallyagrai do veneno é reduzido a 0 pontos de vida, seu corpo explode em uma nuvem venenosa. Criaturas em um raio de 9m ao redor dele perdem 8d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz à metade e evita a condição)."
+        "texto": "Quando um kallyagrai do veneno é reduzido a 0 pontos de vida, seu corpo explode em uma nuvem venenosa. Criaturas em um raio de 9m ao redor dele perdem 8d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz à metade e evita a condição).",
+        "html": "<p>Quando um kallyagrai do veneno é reduzido a 0 pontos de vida, seu corpo explode em uma nuvem venenosa. Criaturas em um raio de 9m ao redor dele perdem 8d12 pontos de vida por veneno e ficam fracos (Fort CD 22 reduz à metade e evita a condição).</p>"
       },
       {
         "nome": "Traiçoeiro",
         "acao": null,
-        "texto": "O kallyagrai recebe +5 em testes de manobra com sua cauda contra criaturas envenenadas e não sofre redução em seu deslocamento por manter uma criatura agarrada com a cauda."
+        "texto": "O kallyagrai recebe +5 em testes de manobra com sua cauda contra criaturas envenenadas e não sofre redução em seu deslocamento por manter uma criatura agarrada com a cauda.",
+        "html": "<p>O kallyagrai recebe +5 em testes de manobra com sua cauda contra criaturas envenenadas e não sofre redução em seu deslocamento por manter uma criatura agarrada com a cauda.</p>"
       }
     ],
     "atributos": {
@@ -64,10 +70,11 @@
     "avisos": [],
     "fonte": "Revista T20 #12 - A Casa Oculta",
     "paginaPdf": 18,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
-    "nome": "Kallyagrai do fogo superior",
+    "nome": "Kallyagrai do Fogo Superior",
     "nd": "7",
     "tipo": "Espírito Grande",
     "pagina": 18,
@@ -89,22 +96,26 @@
       {
         "nome": "Aura Ardente",
         "acao": null,
-        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai do fogo superior sofrem 4d6 pontos de dano por fogo (Ref CD 24 reduz à metade)."
+        "texto": "Criaturas que comecem seus turnos a 1,5m do kallyagrai do fogo superior sofrem 4d6 pontos de dano por fogo (Ref CD 24 reduz à metade).",
+        "html": "<p>Criaturas que comecem seus turnos a 1,5m do kallyagrai do fogo superior sofrem 4d6 pontos de dano por fogo (Ref CD 24 reduz à metade).</p>"
       },
       {
         "nome": "Chicote de Chamas",
         "acao": null,
-        "texto": "O kallyagrai pode usar seu chicote para derrubar ou agarrar seus inimigos (bônus +27). Se o kallyagrai tiver um oponente agarrado pelo chicote, pode usar uma ação de movimento para arrastá-lo até 1,5m de si. Um oponente agarrado pelo chicote sofre 2d6 pontos de dano por fogo no começo de cada turno do kallyagrai. O kallyagrai só pode agarrar um oponente por vez e, enquanto tem um oponente agarrado, não pode atacar com seu chicote."
+        "texto": "O kallyagrai pode usar seu chicote para derrubar ou agarrar seus inimigos (bônus +27). Se o kallyagrai tiver um oponente agarrado pelo chicote, pode usar uma ação de movimento para arrastá-lo até 1,5m de si. Um oponente agarrado pelo chicote sofre 2d6 pontos de dano por fogo no começo de cada turno do kallyagrai. O kallyagrai só pode agarrar um oponente por vez e, enquanto tem um oponente agarrado, não pode atacar com seu chicote.",
+        "html": "<p>O kallyagrai pode usar seu chicote para derrubar ou agarrar seus inimigos (bônus +27). Se o kallyagrai tiver um oponente agarrado pelo chicote, pode usar uma ação de movimento para arrastá-lo até 1,5m de si. Um oponente agarrado pelo chicote sofre 2d6 pontos de dano por fogo no começo de cada turno do kallyagrai. O kallyagrai só pode agarrar um oponente por vez e, enquanto tem um oponente agarrado, não pode atacar com seu chicote.</p>"
       },
       {
         "nome": "Sopro de Chamas",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 9m a partir do kallyagrai sofrem 12d6 pontos de dano de fogo (Ref CD 24 reduz à metade). Recarga (devorar o coração de um humanoide)."
+        "texto": "Todas as criaturas em um cone de 9m a partir do kallyagrai sofrem 12d6 pontos de dano de fogo (Ref CD 24 reduz à metade). Recarga (devorar o coração de um humanoide).",
+        "html": "<p>Todas as criaturas em um cone de 9m a partir do kallyagrai sofrem 12d6 pontos de dano de fogo (Ref CD 24 reduz à metade). <em>Recarga (devorar o coração de um humanoide)</em>.</p>"
       },
       {
         "nome": "Urro de Comando",
         "acao": null,
-        "texto": "Todos os aliados do kallyagrai em alcance curto que possam ouvi-lo ganham uma ação de movimento. Recarga (fazer um acerto crítico)."
+        "texto": "Todos os aliados do kallyagrai em alcance curto que possam ouvi-lo ganham uma ação de movimento. Recarga (fazer um acerto crítico).",
+        "html": "<p>Todos os aliados do kallyagrai em alcance curto que possam ouvi-lo ganham uma ação de movimento. Recarga <em>(fazer um acerto crítico)</em>.</p>"
       }
     ],
     "atributos": {
@@ -121,7 +132,8 @@
     "avisos": [],
     "fonte": "Revista T20 #12 - A Casa Oculta",
     "paginaPdf": 18,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
     "nome": "Açucena de Allihanna",
@@ -146,27 +158,37 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, Açucena causa +3d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando."
+        "texto": "Uma vez por rodada, Açucena causa +3d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, Açucena causa +3d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando.</p>"
       },
       {
         "nome": "Finta Aprimorada",
         "acao": null,
-        "texto": "Açucena pode fintar como uma ação de movimento."
+        "texto": "Açucena pode fintar como uma ação de movimento.",
+        "html": "<p>Açucena pode fintar como uma ação de movimento.</p>"
       },
       {
         "nome": "Gestos Marciais",
         "acao": null,
-        "texto": "Açucena pode lançar magias mesmo com as mãos ocupadas, desde que esteja empunhando armas. Além disso, uma vez por rodada, quando faz um acerto crítico com um ataque corpo a corpo, ela pode lançar uma magia como uma ação livre."
+        "texto": "Açucena pode lançar magias mesmo com as mãos ocupadas, desde que esteja empunhando armas. Além disso, uma vez por rodada, quando faz um acerto crítico com um ataque corpo a corpo, ela pode lançar uma magia como uma ação livre.",
+        "html": "<p>Açucena pode lançar magias mesmo com as mãos ocupadas, desde que esteja empunhando armas. Além disso, uma vez por rodada, quando faz um acerto crítico com um ataque corpo a corpo, ela pode lançar uma magia como uma ação livre.</p>"
       },
       {
         "nome": "Velocidade Ladina",
         "acao": "2 PM",
-        "texto": "Uma vez por rodada, Açucena faz uma ação de movimento adicional."
+        "texto": "Uma vez por rodada, Açucena faz uma ação de movimento adicional.",
+        "html": "<p>Uma vez por rodada, Açucena faz uma ação de movimento adicional.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma druida de Allihanna de 5º nível (CD 22). • Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Raio Solar (Padrão, 5 PM) Criaturas em uma linha de 30m sofrem 5d8 pontos de dano de luz (ou 5d12, se forem mortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz à metade e evita a condição)."
+        "texto": "Como uma druida de Allihanna de 5º nível (CD 22). • Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo. • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Raio Solar (Padrão, 5 PM) Criaturas em uma linha de 30m sofrem 5d8 pontos de dano de luz (ou 5d12, se forem mortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz à metade e evita a condição).",
+        "html": "<p>Como uma druida de Allihanna de 5º nível (CD 22).</p><ul><li><em>Controlar Plantas (Padrão, 2 PM)</em> Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.</li><li><em>Curar Ferimentos (Padrão, 5 PM)</em> Uma criatura adjacente cura 6d8+6 PV.</li><li><em>Raio Solar (Padrão, 5 PM)</em> Criaturas em uma linha de 30m sofrem 5d8 pontos de dano de luz (ou 5d12, se forem mortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz à metade e evita a condição).</li></ul>",
+        "itens": [
+          "Controlar Plantas (Padrão, 2 PM) Um quadrado de 9m de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Ref evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.",
+          "Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV.",
+          "Raio Solar (Padrão, 5 PM) Criaturas em uma linha de 30m sofrem 5d8 pontos de dano de luz (ou 5d12, se forem mortos-vivos) e ficam ofuscadas por 1 rodada (Ref reduz à metade e evita a condição)."
+        ]
       }
     ],
     "atributos": {
@@ -183,10 +205,11 @@
     "avisos": [],
     "fonte": "Revista T20 #12 - A Casa Oculta",
     "paginaPdf": 16,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
-    "nome": "Açucena de kallyadranoch",
+    "nome": "Açucena de Kallyadranoch",
     "nd": "12",
     "tipo": "Monstro (kallyanach) Médio",
     "pagina": 17,
@@ -208,32 +231,38 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "Uma vez por rodada, Açucena causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando."
+        "texto": "Uma vez por rodada, Açucena causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando.",
+        "html": "<p>Uma vez por rodada, Açucena causa +6d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que ela esteja flanqueando.</p>"
       },
       {
         "nome": "Finta Aprimorada",
         "acao": null,
-        "texto": "Açucena pode fintar como uma ação de movimento."
+        "texto": "Açucena pode fintar como uma ação de movimento.",
+        "html": "<p>Açucena pode fintar como uma ação de movimento.</p>"
       },
       {
         "nome": "Oportunista",
         "acao": null,
-        "texto": "Açucena recebe +10 em rolagens de dano contra inimigos que tenham sofrido dano nesta rodada."
+        "texto": "Açucena recebe +10 em rolagens de dano contra inimigos que tenham sofrido dano nesta rodada.",
+        "html": "<p>Açucena recebe +10 em rolagens de dano contra inimigos que tenham sofrido dano nesta rodada.</p>"
       },
       {
         "nome": "Passo do Pântano",
         "acao": null,
-        "texto": "Açucena ignora terreno difícil em pântanos."
+        "texto": "Açucena ignora terreno difícil em pântanos.",
+        "html": "<p>Açucena ignora terreno difícil em pântanos.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão, 4 PM",
-        "texto": "Criaturas em uma linha de 9m sofrem 12d12 pontos de dano de ácido e ficam desprevenidas por 1d4 rodadas (Ref CD 33 reduz à metade e evita a condição). Se acertar seus dois ataques de foice no mesmo turno, Açucena pode usar seu sopro como ação livre. Recarga (movimento)."
+        "texto": "Criaturas em uma linha de 9m sofrem 12d12 pontos de dano de ácido e ficam desprevenidas por 1d4 rodadas (Ref CD 33 reduz à metade e evita a condição). Se acertar seus dois ataques de foice no mesmo turno, Açucena pode usar seu sopro como ação livre. Recarga (movimento).",
+        "html": "<p>Criaturas em uma linha de 9m sofrem 12d12 pontos de dano de ácido e ficam desprevenidas por 1d4 rodadas (Ref CD 33 reduz à metade e evita a condição). Se acertar seus dois ataques de foice no mesmo turno, Açucena pode usar seu sopro como ação livre. <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Velocidade Ladina",
         "acao": "2 PM",
-        "texto": "Uma vez por rodada, Açucena faz uma ação de movimento adicional."
+        "texto": "Uma vez por rodada, Açucena faz uma ação de movimento adicional.",
+        "html": "<p>Uma vez por rodada, Açucena faz uma ação de movimento adicional.</p>"
       }
     ],
     "atributos": {
@@ -250,10 +279,11 @@
     "avisos": [],
     "fonte": "Revista T20 #12 - A Casa Oculta",
     "paginaPdf": 17,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   },
   {
-    "nome": "Kallyagrai do ácido superior",
+    "nome": "Kallyagrai do Ácido Superior",
     "nd": "6",
     "tipo": "Espírito Pequeno",
     "pagina": 18,
@@ -275,17 +305,20 @@
       {
         "nome": "Adesivo Ácido",
         "acao": null,
-        "texto": "Quando testes de ataque feitos com armas empunhadas contra o kallyagrai tem resultado 1, a arma fica grudada no kallyagrai e perde 1d6 PV por rodada. Enquanto não soltar a arma, o portador é considerado agarrado. Remover itens presos no kallyagrai requer uma ação padrão e um teste de Luta (CD 24)."
+        "texto": "Quando testes de ataque feitos com armas empunhadas contra o kallyagrai tem resultado 1, a arma fica grudada no kallyagrai e perde 1d6 PV por rodada. Enquanto não soltar a arma, o portador é considerado agarrado. Remover itens presos no kallyagrai requer uma ação padrão e um teste de Luta (CD 24).",
+        "html": "<p>Quando testes de ataque feitos com armas empunhadas contra o kallyagrai tem resultado 1, a arma fica grudada no kallyagrai e perde 1d6 PV por rodada. Enquanto não soltar a arma, o portador é considerado agarrado. Remover itens presos no kallyagrai requer uma ação padrão e um teste de Luta (CD 24).</p>"
       },
       {
         "nome": "Mão Grande",
         "acao": "Livre",
-        "texto": "Se o kallyagrai acertar dois ataques de pancada em uma mesma criatura, pode usar a manobra desarmar (teste +21). Se vencer, a arma fica grudada no kallyagrai."
+        "texto": "Se o kallyagrai acertar dois ataques de pancada em uma mesma criatura, pode usar a manobra desarmar (teste +21). Se vencer, a arma fica grudada no kallyagrai.",
+        "html": "<p>Se o kallyagrai acertar dois ataques de pancada em uma mesma criatura, pode usar a manobra desarmar (teste +21). Se vencer, a arma fica grudada no kallyagrai.</p>"
       },
       {
         "nome": "Sopro Cáustico",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em uma linha de 9m a partir do kallyagrai sofrem 8d8 pontos de dano de ácido e, se estiverem usando armadura e/ou escudo, um dos itens também sofre dano (Ref CD 24 reduz à metade). Recarga (devorar o coração de um humanoide)."
+        "texto": "Todas as criaturas em uma linha de 9m a partir do kallyagrai sofrem 8d8 pontos de dano de ácido e, se estiverem usando armadura e/ou escudo, um dos itens também sofre dano (Ref CD 24 reduz à metade). Recarga (devorar o coração de um humanoide).",
+        "html": "<p>Todas as criaturas em uma linha de 9m a partir do kallyagrai sofrem 8d8 pontos de dano de ácido e, se estiverem usando armadura e/ou escudo, um dos itens também sofre dano (Ref CD 24 reduz à metade). <em>Recarga (devorar o coração de um humanoide)</em>.</p>"
       }
     ],
     "atributos": {
@@ -302,7 +335,8 @@
     "avisos": [],
     "fonte": "Revista T20 #12 - A Casa Oculta",
     "paginaPdf": 18,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Violeta",
@@ -327,22 +361,35 @@
       {
         "nome": "Arma Tradicional",
         "acao": "Livre",
-        "texto": "Quando ataca com uma foice, Violeta pode gastar +2 PM para lançar Dardo Gélido ou Sopro das Uivantes."
+        "texto": "Quando ataca com uma foice, Violeta pode gastar +2 PM para lançar Dardo Gélido ou Sopro das Uivantes.",
+        "html": "<p>Quando ataca com uma foice, Violeta pode gastar +2 PM para lançar <em>Dardo Gélido</em> ou <em>Sopro das Uivantes</em>.</p>"
       },
       {
         "nome": "Aspecto do Inverno",
         "acao": null,
-        "texto": "Violeta tem redução de frio 5 e suas magias que causam dano de frio causam +1 ponto de dano por dado (já contabilizado)."
+        "texto": "Violeta tem redução de frio 5 e suas magias que causam dano de frio causam +1 ponto de dano por dado (já contabilizado).",
+        "html": "<p>Violeta tem redução de frio 5 e suas magias que causam dano de frio causam +1 ponto de dano por dado (já contabilizado).</p>"
       },
       {
         "nome": "Conjuradora com Foice",
         "acao": null,
-        "texto": "Violeta pode lançar magias mesmo com as mãos ocupadas, desde que esteja empunhando as suas foices."
+        "texto": "Violeta pode lançar magias mesmo com as mãos ocupadas, desde que esteja empunhando as suas foices.",
+        "html": "<p>Violeta pode lançar magias mesmo com as mãos ocupadas, desde que esteja empunhando as suas foices.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um druida de Allihanna de 10º nível (CD 32). • Concentração de Combate (Padrão, 8 PM) Até o fim da cena, quando faz um ataque, Violeta rola dois dados e usa o melhor resultado, e quando um oponente a ataca, rola dois dados e usa o pior resultado. • Controlar Água (Padrão, 6 PM) Até o fim da cena, Violeta controla a água em uma esfera de 30m em alcance longo (veja Tormenta20, p. 186). • Curar Ferimentos (Padrão, 9 PM) Uma criatura em alcance curto cura 10d8+10 pontos de vida. • Dardo Gélido (Padrão, 3 PM) Uma criatura em alcance curto sofre 4d6+4 pontos de dano de frio e fica lento por 1 rodada. (Ref reduz à metade e evita a condição). Veja Ameaças de Arton, p. 404, para saber mais sobre a magia. • Oração (Padrão, 7 PM, sustentada) Violeta e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos os inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano. • Sopro das Uivantes (Padrão, 8 PM) Criaturas em um cone de 9m sofrem 10d6+10 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Vidência (Completa, 6 PM, sustentada) Violeta pode ver e ouvir uma criatura a sua escolha e seus arredores em alcance ilimitado (Von evita). O teste de resistência é modificado de acordo com a familiaridade do druida com o alvo da magia (veja Tormenta20, p. 211)."
+        "texto": "Como um druida de Allihanna de 10º nível (CD 32). • Concentração de Combate (Padrão, 8 PM) Até o fim da cena, quando faz um ataque, Violeta rola dois dados e usa o melhor resultado, e quando um oponente a ataca, rola dois dados e usa o pior resultado. • Controlar Água (Padrão, 6 PM) Até o fim da cena, Violeta controla a água em uma esfera de 30m em alcance longo (veja Tormenta20, p. 186). • Curar Ferimentos (Padrão, 9 PM) Uma criatura em alcance curto cura 10d8+10 pontos de vida. • Dardo Gélido (Padrão, 3 PM) Uma criatura em alcance curto sofre 4d6+4 pontos de dano de frio e fica lento por 1 rodada. (Ref reduz à metade e evita a condição). Veja Ameaças de Arton, p. 404, para saber mais sobre a magia. • Oração (Padrão, 7 PM, sustentada) Violeta e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos os inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano. • Sopro das Uivantes (Padrão, 8 PM) Criaturas em um cone de 9m sofrem 10d6+10 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão). • Vidência (Completa, 6 PM, sustentada) Violeta pode ver e ouvir uma criatura a sua escolha e seus arredores em alcance ilimitado (Von evita). O teste de resistência é modificado de acordo com a familiaridade do druida com o alvo da magia (veja Tormenta20, p. 211).",
+        "html": "<p>Como um druida de Allihanna de 10º nível (CD 32).</p><ul><li><em>Concentração de Combate (Padrão, 8 PM)</em> Até o fim da cena, quando faz um ataque, Violeta rola dois dados e usa o melhor resultado, e quando um oponente a ataca, rola dois dados e usa o pior resultado.</li><li><em>Controlar Água (Padrão, 6 PM)</em> Até o fim da cena, Violeta controla a água em uma esfera de 30m em alcance longo (veja Tormenta20, p. 186).</li><li><em>Curar Ferimentos (Padrão, 9 PM)</em> Uma criatura em alcance curto cura 10d8+10 pontos de vida.</li><li><em>Dardo Gélido (Padrão, 3 PM)</em> Uma criatura em alcance curto sofre 4d6+4 pontos de dano de frio e fica lento por 1 rodada. (Ref reduz à metade e evita a condição). Veja <em>Ameaças de Arton</em>, p. 404, para saber mais sobre a magia.</li><li><em>Oração (Padrão, 7 PM, sustentada)</em> Violeta e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos os inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano.</li><li><em>Sopro das Uivantes (Padrão, 8 PM)</em> Criaturas em um cone de 9m sofrem 10d6+10 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão).</li><li><em>Vidência (Completa, 6 PM, sustentada)</em> Violeta pode ver e ouvir uma criatura a sua escolha e seus arredores em alcance ilimitado (Von evita). O teste de resistência é modificado de acordo com a familiaridade do druida com o alvo da magia (veja <em>Tormenta20</em>, p. 211).</li></ul>",
+        "itens": [
+          "Concentração de Combate (Padrão, 8 PM) Até o fim da cena, quando faz um ataque, Violeta rola dois dados e usa o melhor resultado, e quando um oponente a ataca, rola dois dados e usa o pior resultado.",
+          "Controlar Água (Padrão, 6 PM) Até o fim da cena, Violeta controla a água em uma esfera de 30m em alcance longo (veja Tormenta20, p. 186).",
+          "Curar Ferimentos (Padrão, 9 PM) Uma criatura em alcance curto cura 10d8+10 pontos de vida.",
+          "Dardo Gélido (Padrão, 3 PM) Uma criatura em alcance curto sofre 4d6+4 pontos de dano de frio e fica lento por 1 rodada. (Ref reduz à metade e evita a condição). Veja Ameaças de Arton, p. 404, para saber mais sobre a magia.",
+          "Oração (Padrão, 7 PM, sustentada) Violeta e seus aliados em alcance curto recebem +4 em testes de perícia e rolagens de dano, e todos os inimigos em alcance curto recebem –4 em testes de perícia e rolagens de dano.",
+          "Sopro das Uivantes (Padrão, 8 PM) Criaturas em um cone de 9m sofrem 10d6+10 pontos de dano de frio e, se forem Médias ou menores, ficam caídas e são empurradas 6m na direção oposta. Se houver uma parede ou outro objeto sólido (mas não uma criatura) no caminho, a criatura para de se mover, mas sofre +2d6 pontos de dano de impacto (Fort reduz à metade e evita a condição e o empurrão).",
+          "Vidência (Completa, 6 PM, sustentada) Violeta pode ver e ouvir uma criatura a sua escolha e seus arredores em alcance ilimitado (Von evita). O teste de resistência é modificado de acordo com a familiaridade do druida com o alvo da magia (veja Tormenta20, p. 211)."
+        ]
       }
     ],
     "atributos": {
@@ -359,7 +406,8 @@
     "avisos": [],
     "fonte": "Revista T20 #12 - A Casa Oculta",
     "paginaPdf": 20,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "special"
   },
   {
     "nome": "Opala",
@@ -384,22 +432,26 @@
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Quando Opala acerta um ataque de língua, pode usar a manobra agarrar (teste +21)."
+        "texto": "Quando Opala acerta um ataque de língua, pode usar a manobra agarrar (teste +21).",
+        "html": "<p>Quando Opala acerta um ataque de língua, pode usar a manobra agarrar (teste +21).</p>"
       },
       {
         "nome": "Boca de Sapo",
         "acao": "Livre",
-        "texto": "No início de cada um de seus turnos, o sapo atroz causa 3d6+8 pontos de dano de impacto, mais veneno, em cada criatura que estiver agarrando."
+        "texto": "No início de cada um de seus turnos, o sapo atroz causa 3d6+8 pontos de dano de impacto, mais veneno, em cada criatura que estiver agarrando.",
+        "html": "<p>No início de cada um de seus turnos, o sapo atroz causa 3d6+8 pontos de dano de impacto, mais veneno, em cada criatura que estiver agarrando.</p>"
       },
       {
         "nome": "Salto Esmagador",
         "acao": "Padrão",
-        "texto": "O sapo pula e cai sobre um oponente menor que ele em alcance curto. O alvo sofre 3d6+12 pontos de dano de impacto e fica caído (Ref CD 22 reduz à metade e evita a condição)."
+        "texto": "O sapo pula e cai sobre um oponente menor que ele em alcance curto. O alvo sofre 3d6+12 pontos de dano de impacto e fica caído (Ref CD 22 reduz à metade e evita a condição).",
+        "html": "<p>O sapo pula e cai sobre um oponente menor que ele em alcance curto. O alvo sofre 3d6+12 pontos de dano de impacto e fica caído (Ref CD 22 reduz à metade e evita a condição).</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Perde 1d12 PV e fica paralisado por 1 rodada (Fort CD 18 evita a paralisia e reduz a perda de vida para 1d6)."
+        "texto": "Perde 1d12 PV e fica paralisado por 1 rodada (Fort CD 18 evita a paralisia e reduz a perda de vida para 1d6).",
+        "html": "<p>Perde 1d12 PV e fica paralisado por 1 rodada (Fort CD 18 evita a paralisia e reduz a perda de vida para 1d6).</p>"
       }
     ],
     "atributos": {
@@ -412,10 +464,11 @@
     },
     "pericias": "Atletismo +11 (+21 para saltar), Furtividade +8",
     "equipamento": "",
-    "tesouro": "1d4 doses de veneno batráquio (CD 18 para extrair)",
+    "tesouro": "1d4 doses de veneno batráquio (CD 18 para extrair) e pedaço de língua (CD 18 para extrair)",
     "avisos": [],
     "fonte": "Revista T20 #12 - A Casa Oculta",
     "paginaPdf": 20,
-    "nivel": 1
+    "nivel": 1,
+    "papel": "solo"
   }
 ]

@@ -45,7 +45,7 @@ export function fonteDe(rel) {
 
 const chave = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 const FRACOES = { "½": "1/2", "¼": "1/4", "⅓": "1/3", "⅛": "1/8" };
-const MINUSCULAS = new Set(["de", "da", "do", "das", "dos", "e", "a", "o", "à", "em", "com", "para", "no", "na"]);
+const MINUSCULAS = new Set(["de", "da", "do", "das", "dos", "e", "a", "o", "à", "em", "com", "para", "no", "na", "por"]);
 
 /** Tira sujeira de título e passa nomes em caixa alta (ou toda minúscula) para o padrão dos livros. */
 export function arrumarNome(nome) {
@@ -56,7 +56,8 @@ export function arrumarNome(nome) {
   const letras = s.replace(/[^A-Za-zÀ-ÿ]/g, "");
   if (letras && (letras === letras.toUpperCase() || letras === letras.toLowerCase()))
     s = s.toLowerCase().split(" ").map((w, i) => (i && MINUSCULAS.has(w) ? w : w.replace(/[a-zà-ÿ]/, c => c.toUpperCase()))).join(" ");
-  return s.replace(/^[a-zà-ÿ]/, c => c.toUpperCase());
+  // "Kallyagrai do fogo superior": alguns livros só põem a primeira maiúscula.
+  return s.split(" ").map((w, i) => (i && MINUSCULAS.has(w) ? w : w.replace(/^[(“"]?[a-zà-ÿ]/, c => c.toUpperCase()))).join(" ");
 }
 
 const peso = fichas => fichas.reduce((s, f) => s + f.avisos.reduce((n, a) => n + (a === "nome pela posição" ? 0.5 : 1), 0), 0);
@@ -90,7 +91,7 @@ function deslocamentoDePagina(texto) {
 
 const listar = d => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => (e.isDirectory() ? listar(path.join(d, e.name)) : e.name.endsWith(".md") && !e.name.startsWith("_") ? [path.join(d, e.name)] : []));
 
-const todas = [], excluidas = [], usadas = new Set();
+const todas = [], excluidas = [], heranca = [], usadas = new Set();
 /**
  * Acerta habilidades que o PDF misturou com caixas e legendas da página.
  * `acertos`: { "nome lido (ou o começo dele)": null | acerto | [acertos] }. null tira a habilidade.
@@ -116,6 +117,7 @@ function acertarHabilidades(lidas, acertos, id) {
       texto = texto.replace(/\s+/g, " ").trim();
       const alvo = a.juntar && saida.find(s => s.nome === a.juntar);
       if (alvo) alvo.texto = `${alvo.texto} ${texto}`.trim();
+      else if (texto === h.texto) saida.push({ ...h, nome: a.nome ?? h.nome, acao: "acao" in a ? a.acao : h.acao });
       else saida.push({ nome: a.nome ?? h.nome, acao: "acao" in a ? a.acao : h.acao, texto });
     }
   }
@@ -145,7 +147,8 @@ for (const arq of listar(pastaTexto).sort()) {
     if (c) usadas.add(id);
     const motivo = excluirFonte ?? c?.excluir;
     // nomeDoTexto: a linha de cima do título era de outra seção, não parte do nome.
-    const { excluir, aceitar, nomeDoTexto, habilidades, ...mudancas } = c ?? {};
+    // depois: acertos feitos por cima da leitura por fontes ({ campos da ficha, habilidades, soAte, camposDe, magiasDe }).
+    const { excluir, aceitar, nomeDoTexto, habilidades, depois, ...mudancas } = c ?? {};
     const { nomeNoTexto, ...lida } = f;
     const ficha = { ...lida, nome: arrumarNome(nomeDoTexto ? nomeNoTexto : f.nome), ...mudancas };
     if (habilidades) ficha.habilidades = acertarHabilidades(f.habilidades, habilidades, id);
@@ -154,10 +157,27 @@ for (const arq of listar(pastaTexto).sort()) {
     const pagina = f.pagina - desloc;
     Object.assign(ficha, { id, fonte: fonte.nome, paginaPdf: f.pagina, pagina, nivel: fonte.nivel, ordem: fonte.ordem });
     if (montadas && !motivo && !mesclar(ficha, montadas)) console.warn(`Sem par na leitura por fontes: ${ficha.nome}`);
+    if (depois) {
+      const { habilidades: acertos, magiasDe, soAte, camposDe, ...campos } = depois;
+      Object.assign(ficha, campos);
+      if (acertos) ficha.habilidades = acertarHabilidades(ficha.habilidades, acertos, id);
+      // soAte: o que vem depois dessa habilidade já é outra seção do livro.
+      if (soAte) ficha.habilidades.length = ficha.habilidades.findIndex(h => h.nome === soAte) + 1;
+      if (camposDe) { const [nome, quais] = camposDe, de = todas.findLast(f => f.fonte === fonte.nome && f.nome === nome); for (const k of quais) ficha[k] = de[k]; }
+      if (magiasDe) heranca.push([ficha, magiasDe]);
+    }
     if (!motivo) porQuadros(ficha, QUADROS[fonte.nome] ?? []);
     if (motivo) excluidas.push({ nome: ficha.nome, fonte: `${fonte.nome} (pág. ${pagina})`, motivo });
     else todas.push(ficha);
   }
+}
+// "Magias: como Fulana" repete a lista de outra ficha do mesmo livro.
+for (const [ficha, nome] of heranca) {
+  const de = todas.find(f => f.fonte === ficha.fonte && f.nome === nome)?.habilidades.find(h => h.nome === "Magias"), para = ficha.habilidades.find(h => h.nome === "Magias");
+  if (!de || !para) { console.warn(`Magias de ${nome} não achadas para ${ficha.nome}`); continue; }
+  para.itens = [...de.itens];
+  para.texto += de.itens.map(i => ` • ${i}`).join("");
+  para.html += de.html.match(/<ul>[\s\S]*$/)[0];
 }
 for (const id of Object.keys(CORRECOES.fichas)) if (!usadas.has(id)) console.warn(`Correção sem ficha correspondente: ${id}`);
 

@@ -11,6 +11,10 @@ on:
 permissions:
   contents: write
 
+# Publicar pelo site dispara os dois eventos (tag e Release): um espera o outro, para não enviarem os arquivos ao mesmo tempo.
+concurrency:
+  group: release-${{ github.ref_name }}
+
 jobs:
   release:
     runs-on: ubuntu-latest
