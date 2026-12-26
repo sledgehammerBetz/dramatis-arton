@@ -22,22 +22,26 @@
       {
         "nome": "Poderes Psíquicos",
         "acao": null,
-        "texto": "Vecna lança magias como um conjurador arcano de 9º nível (CD 26). Ele não precisa de gestos ou palavras para lançar suas magias, como se estivesse sob efeito do poder Magia Sutil, mas sem afetar o custo em PM."
+        "texto": "Vecna lança magias como um conjurador arcano de 9º nível (CD 26). Ele não precisa de gestos ou palavras para lançar suas magias, como se estivesse sob efeito do poder Magia Sutil, mas sem afetar o custo em PM.",
+        "html": "<p>Vecna lança magias como um conjurador arcano de 9º nível (CD 26). Ele não precisa de gestos ou palavras para lançar suas magias, como se estivesse sob efeito do poder Magia Sutil, mas sem afetar o custo em PM.</p>"
       },
       {
         "nome": "Adaga Mental",
         "acao": "Padrão, 9 PM",
-        "texto": "Uma criatura em alcance curto sofre 6d6 pontos de dano mental e fica pasma por uma rodada (Vontade reduz à metade, evita a condição pasmo e impede que a criatura fique pasma novamente por esta magia até o final da cena)."
+        "texto": "Uma criatura em alcance curto sofre 6d6 pontos de dano mental e fica pasma por uma rodada (Vontade reduz à metade, evita a condição pasmo e impede que a criatura fique pasma novamente por esta magia até o final da cena).",
+        "html": "<p>Uma criatura em alcance curto sofre 6d6 pontos de dano mental e fica pasma por uma rodada (Vontade reduz à metade, evita a condição pasmo e impede que a criatura fique pasma novamente por esta magia até o final da cena).</p>"
       },
       {
         "nome": "Outras Magias",
         "acao": null,
-        "texto": "1º — Hipnotismo, Sono; 2º — Camuflagem Ilusória, Desespero Esmagador, Ligação Telepática; 3º — Imobilizar, Miragem, Telecinesia."
+        "texto": "1º — Hipnotismo, Sono; 2º — Camuflagem Ilusória, Desespero Esmagador, Ligação Telepática; 3º — Imobilizar, Miragem, Telecinesia.",
+        "html": "<p>1º — <em>Hipnotismo, Sono</em>; 2º — <em>Camuflagem Ilusória, Desespero Esmagador, Ligação Telepática</em>; 3º — <em>Imobilizar, Miragem, Telecinesia</em>.</p>"
       },
       {
         "nome": "Poder da Música",
         "acao": null,
-        "texto": "Se uma criatura que estiver sob efeito de uma magia de Vecna ouvir uma música que aprecie, poderá repetir o teste de resistência da magia no início de cada um dos seus turnos, enquanto estiver ouvindo a música. Um bardo que saiba disso pode gastar uma ação padrão para tocar a música favorita da vítima; esse é um teste de Atuação (CD 26). Se passar, encerra o efeito da magia sobre a vítima, como se ela tivesse passado no teste de resistência."
+        "texto": "Se uma criatura que estiver sob efeito de uma magia de Vecna ouvir uma música que aprecie, poderá repetir o teste de resistência da magia no início de cada um dos seus turnos, enquanto estiver ouvindo a música. Um bardo que saiba disso pode gastar uma ação padrão para tocar a música favorita da vítima; esse é um teste de Atuação (CD 26). Se passar, encerra o efeito da magia sobre a vítima, como se ela tivesse passado no teste de resistência.",
+        "html": "<p>Se uma criatura que estiver sob efeito de uma magia de Vecna ouvir uma música que aprecie, poderá repetir o teste de resistência da magia no início de cada um dos seus turnos, enquanto estiver ouvindo a música. Um bardo que saiba disso pode gastar uma ação padrão para tocar a música favorita da vítima; esse é um teste de Atuação (CD 26). Se passar, encerra o efeito da magia sobre a vítima, como se ela tivesse passado no teste de resistência.</p>"
       }
     ],
     "atributos": {
@@ -54,7 +58,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #181",
     "paginaPdf": 44,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Acharion",
@@ -79,17 +84,29 @@
       {
         "nome": "Ergam-se!",
         "acao": "Completa, 3 PM",
-        "texto": "Acharion ergue dois servos mortos-vivos que funcionam como aliados iniciantes, cada um de um tipo diferente à escolha dele, entre fortão, guardião ou montaria (cavalo). A combinação mais comum é um guardião (+2 em Defesa) e um fortão (+1d8 em rolagens de dano corpo a corpo). Os servos permanecem até o fim da cena ou até serem sacrificados."
+        "texto": "Acharion ergue dois servos mortos-vivos que funcionam como aliados iniciantes, cada um de um tipo diferente à escolha dele, entre fortão, guardião ou montaria (cavalo). A combinação mais comum é um guardião (+2 em Defesa) e um fortão (+1d8 em rolagens de dano corpo a corpo). Os servos permanecem até o fim da cena ou até serem sacrificados.",
+        "html": "<p>Acharion ergue dois servos mortos-vivos que funcionam como aliados iniciantes, cada um de um tipo diferente à escolha dele, entre fortão, guardião ou montaria (cavalo). A combinação mais comum é um guardião (+2 em Defesa) e um fortão (+1d8 em rolagens de dano corpo a corpo). Os servos permanecem até o fim da cena ou até serem sacrificados.</p>"
       },
       {
         "nome": "Sacrificar Servo",
         "acao": "Reação",
-        "texto": "Quando sofre dano, Acharion sacrifica um de seus servos erguidos pela habilidade Ergam-se para reduzir esse dano a 0."
+        "texto": "Quando sofre dano, Acharion sacrifica um de seus servos erguidos pela habilidade Ergam-se para reduzir esse dano a 0.",
+        "html": "<p>Quando sofre dano, Acharion sacrifica um de seus servos erguidos pela habilidade Ergam-se para reduzir esse dano a 0.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Acharion lança magias como um conjurador arcano de 6º nível (CD 18). Armadura Arcana (Padrão, 5 PM) Acharion recebe +5 na Defesa por um dia. Ele geralmente lança esta magia no início de cada dia. Armadura Arcana (Reação, 2 PM) Acharion recebe +6 na Defesa contra o próximo ataque que sofrer até o fim do turno atual. Crânio Voador de Vladislav (Padrão, 6 PM) Uma criatura em alcance médio sofre 7d8+7 pontos de dano de trevas (Fortitude reduz à metade). Outras Magias 1º — Escuridão, Raio do Enfraquecimento, Teia; 2º — Dissipar Magia."
+        "texto": "Acharion lança magias como um conjurador arcano de 6º nível (CD 18). • Armadura Arcana (Padrão, 5 PM) Acharion recebe +5 na Defesa por um dia. Ele geralmente lança esta magia no início de cada dia. • Armadura Arcana (Reação, 2 PM) Acharion recebe +6 na Defesa contra o próximo ataque que sofrer até o fim do turno atual. • Crânio Voador de Vladislav (Padrão, 6 PM) Uma criatura em alcance médio sofre 7d8+7 pontos de dano de trevas (Fortitude reduz à metade).",
+        "itens": [
+          "Armadura Arcana (Padrão, 5 PM) Acharion recebe +5 na Defesa por um dia. Ele geralmente lança esta magia no início de cada dia.",
+          "Armadura Arcana (Reação, 2 PM) Acharion recebe +6 na Defesa contra o próximo ataque que sofrer até o fim do turno atual.",
+          "Crânio Voador de Vladislav (Padrão, 6 PM) Uma criatura em alcance médio sofre 7d8+7 pontos de dano de trevas (Fortitude reduz à metade)."
+        ]
+      },
+      {
+        "nome": "Outras Magias",
+        "acao": null,
+        "texto": "1º — Escuridão, Raio do Enfraquecimento, Teia; 2º — Dissipar Magia."
       }
     ],
     "atributos": {
@@ -106,7 +123,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #181",
     "paginaPdf": 48,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Destruidor Vulcânico",
@@ -131,12 +149,14 @@
       {
         "nome": "Pistões",
         "acao": null,
-        "texto": "Sempre que ataca com um de seus pistões, o destruidor vulcânico acumula uma carga de vapor."
+        "texto": "Sempre que ataca com um de seus pistões, o destruidor vulcânico acumula uma carga de vapor.",
+        "html": "<p>Sempre que ataca com um de seus pistões, o destruidor vulcânico acumula uma carga de vapor.</p>"
       },
       {
         "nome": "Erupção de Vapor",
         "acao": "Reação",
-        "texto": "Quando acumula quatro cargas de vapor, o destruidor vulcânico causa uma erupção. Todas as criaturas em alcance curto sofrem 4d10 pontos de dano de fogo (Reflexos CD 18 evita)."
+        "texto": "Quando acumula quatro cargas de vapor, o destruidor vulcânico causa uma erupção. Todas as criaturas em alcance curto sofrem 4d10 pontos de dano de fogo (Reflexos CD 18 evita).",
+        "html": "<p>Quando acumula quatro cargas de vapor, o destruidor vulcânico causa uma erupção. Todas as criaturas em alcance curto sofrem 4d10 pontos de dano de fogo (Reflexos CD 18 evita).</p>"
       }
     ],
     "atributos": {
@@ -153,7 +173,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #181",
     "paginaPdf": 48,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Cayden Amaldiçoado",
@@ -172,23 +193,26 @@
     "pvTexto": "280",
     "pm": 0,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Chute +20 (1d8+13 impacto) ou espada óssea +20 (2d8+13 corte, 19).",
-    "aDistancia": "Duas flechas ósseas +20 (2d8+8 perfuração, 19/x3).",
+    "corpoACorpo": "Chute +20 (1d8+13 impacto) ou espada óssea +20 (2d8+13 corte, 19)",
+    "aDistancia": "Duas flechas ósseas +20 (2d8+8 perfuração, 19/x3)",
     "habilidades": [
       {
         "nome": "Coice Evasivo",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando um personagem termina seu turno adjacente a Cayden, ele pode fazer um ataque de chute. Caso acerte, se apoia no alvo, salta e cai em qualquer espaço vago em alcance curto."
+        "texto": "Uma vez por rodada, quando um personagem termina seu turno adjacente a Cayden, ele pode fazer um ataque de chute. Caso acerte, se apoia no alvo, salta e cai em qualquer espaço vago em alcance curto.",
+        "html": "<p>Uma vez por rodada, quando um personagem termina seu turno adjacente a Cayden, ele pode fazer um ataque de chute. Caso acerte, se apoia no alvo, salta e cai em qualquer espaço vago em alcance curto.</p>"
       },
       {
         "nome": "Aproveitar Brechas",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando um oponente adjacente a Cayden se move voluntariamente para fora do seu alcance, Cayden pode fazer um ataque de espada óssea contra esse oponente."
+        "texto": "Uma vez por rodada, quando um oponente adjacente a Cayden se move voluntariamente para fora do seu alcance, Cayden pode fazer um ataque de espada óssea contra esse oponente.",
+        "html": "<p>Uma vez por rodada, quando um oponente adjacente a Cayden se move voluntariamente para fora do seu alcance, Cayden pode fazer um ataque de espada óssea contra esse oponente.</p>"
       },
       {
         "nome": "Corrente Necromântica",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando acerta um ataque com flecha óssea em um alvo em alcance curto, Cayden causa 1d12 pontos de dano de trevas adicionais. Além disso, o alvo é puxado até ficar adjacente a Cayden (Reflexos CD 24 evita ser puxado)."
+        "texto": "Uma vez por rodada, quando acerta um ataque com flecha óssea em um alvo em alcance curto, Cayden causa 1d12 pontos de dano de trevas adicionais. Além disso, o alvo é puxado até ficar adjacente a Cayden (Reflexos CD 24 evita ser puxado).",
+        "html": "<p>Uma vez por rodada, quando acerta um ataque com flecha óssea em um alvo em alcance curto, Cayden causa 1d12 pontos de dano de trevas adicionais. Além disso, o alvo é puxado até ficar adjacente a Cayden (Reflexos CD 24 evita ser puxado).</p>"
       }
     ],
     "atributos": {
@@ -205,7 +229,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #181",
     "paginaPdf": 49,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Bandido de Estrada",
@@ -230,17 +255,20 @@
       {
         "nome": "Golpe Desleal",
         "acao": null,
-        "texto": "Quando ataca um alvo que esteja sendo flanqueado, o bandido de estrada causa +1d10 pontos de dano."
+        "texto": "Quando ataca um alvo que esteja sendo flanqueado, o bandido de estrada causa +1d10 pontos de dano.",
+        "html": "<p>Quando ataca um alvo que esteja sendo flanqueado, o bandido de estrada causa +1d10 pontos de dano.</p>"
       },
       {
         "nome": "Morte Que Vem de Cima",
         "acao": null,
-        "texto": "Ao saltar de uma posição elevada para atacar um inimigo em alcance curto, o bandido de estrada não sofre dano por queda e causa +1d10 pontos de dano."
+        "texto": "Ao saltar de uma posição elevada para atacar um inimigo em alcance curto, o bandido de estrada não sofre dano por queda e causa +1d10 pontos de dano.",
+        "html": "<p>Ao saltar de uma posição elevada para atacar um inimigo em alcance curto, o bandido de estrada não sofre dano por queda e causa +1d10 pontos de dano.</p>"
       },
       {
         "nome": "Sede de Sangue",
         "acao": null,
-        "texto": "Sempre que atinge um alvo ferido, o bandido de estrada causa +1d10 pontos de dano."
+        "texto": "Sempre que atinge um alvo ferido, o bandido de estrada causa +1d10 pontos de dano.",
+        "html": "<p>Sempre que atinge um alvo ferido, o bandido de estrada causa +1d10 pontos de dano.</p>"
       }
     ],
     "atributos": {
@@ -257,6 +285,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #181",
     "paginaPdf": 50,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

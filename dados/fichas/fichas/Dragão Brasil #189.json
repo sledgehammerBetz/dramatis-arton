@@ -2,7 +2,7 @@
   {
     "nome": "Bando de Guardas",
     "nd": "4",
-    "tipo": "Humanoide (humano) Grande (lacaio)",
+    "tipo": "Humanoide (humano) Grande",
     "pagina": 38,
     "iniciativa": 6,
     "percepcao": 5,
@@ -16,18 +16,20 @@
     "pvTexto": "40",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Maça +17 (2d8+10).",
+    "corpoACorpo": "Maça +17 (2d8+10)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Ataque em Bando",
         "acao": null,
-        "texto": "Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano."
+        "texto": "Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano.",
+        "html": "<p>Se um ataque do bando exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque do bando errar, ele ainda assim causa metade do dano.</p>"
       },
       {
         "nome": "Forma Coletiva",
         "acao": null,
-        "texto": "O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia raio do enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma bola de fogo. Um personagem com o poder Trespassar que acerte um bando pode fazer um ataque adicional."
+        "texto": "O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia raio do enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma bola de fogo. Um personagem com o poder Trespassar que acerte um bando pode fazer um ataque adicional.",
+        "html": "<p>O bando é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia raio do enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma bola de fogo. Um personagem com o poder Trespassar que acerte um bando pode fazer um ataque adicional.</p>"
       }
     ],
     "atributos": {
@@ -44,7 +46,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #189",
     "paginaPdf": 38,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Carniceiro Rubro",
@@ -63,23 +66,26 @@
     "pvTexto": "400",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Foice aberrante x2 +29 (3d12, x4, mais 3d6 trevas).",
+    "corpoACorpo": "Foice aberrante x2 +29 (3d12, x4, mais 3d6 trevas)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Montaria Macabra",
         "acao": null,
-        "texto": "O carniceiro cavalga um corcel morto-vivo, um parceiro montaria Grande. Enquanto o carniceiro estiver montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra (apenas para se deslocar) e seus ataques corpo a corpo causam +3d6 pontos de dano de trevas (já contabilizado)."
+        "texto": "O carniceiro cavalga um corcel morto-vivo, um parceiro montaria Grande. Enquanto o carniceiro estiver montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra (apenas para se deslocar) e seus ataques corpo a corpo causam +3d6 pontos de dano de trevas (já contabilizado).",
+        "html": "<p>O carniceiro cavalga um corcel morto-vivo, um parceiro montaria Grande. Enquanto o carniceiro estiver montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra (apenas para se deslocar) e seus ataques corpo a corpo causam +3d6 pontos de dano de trevas (já contabilizado).</p>"
       },
       {
         "nome": "Roubar Rosto",
         "acao": null,
-        "texto": "A montaria do carniceiro pode roubar o rosto de qualquer humanoide morto pelo carniceiro. O rosto substitui o rosto atual da montaria e ela passa a usar a voz daquela criatura. Desde que não seja visto, o carniceiro recebe +10 em testes de Enganação para se passar pelo humanoide. Além disso, qualquer criatura que veja o rosto na montaria pela primeira vez fica abalada por 1 rodada."
+        "texto": "A montaria do carniceiro pode roubar o rosto de qualquer humanoide morto pelo carniceiro. O rosto substitui o rosto atual da montaria e ela passa a usar a voz daquela criatura. Desde que não seja visto, o carniceiro recebe +10 em testes de Enganação para se passar pelo humanoide. Além disso, qualquer criatura que veja o rosto na montaria pela primeira vez fica abalada por 1 rodada.",
+        "html": "<p>A montaria do carniceiro pode roubar o rosto de qualquer humanoide morto pelo carniceiro. O rosto substitui o rosto atual da montaria e ela passa a usar a voz daquela criatura. Desde que não seja visto, o carniceiro recebe +10 em testes de Enganação para se passar pelo humanoide. Além disso, qualquer criatura que veja o rosto na montaria pela primeira vez fica abalada por 1 rodada.</p>"
       },
       {
         "nome": "Simbiose Rubra",
         "acao": null,
-        "texto": "A montaria do carniceiro existe em uma simbiose completa com ele. O carniceiro não é capaz de falar, mas pode projetar seus pensamentos para a montaria, que fala por ele. Quando o carniceiro é reduzido a 0 PV, fica fraco, mas pode continuar executando ações. Sempre que ele sofrer dano enquanto estiver com 0 PV ou menos, role 1d12. Em um resultado 1, o carniceiro e sua montaria morrem. A critério do mestre, se a montaria for eliminada, o carniceiro perde esta habilidade."
+        "texto": "A montaria do carniceiro existe em uma simbiose completa com ele. O carniceiro não é capaz de falar, mas pode projetar seus pensamentos para a montaria, que fala por ele. Quando o carniceiro é reduzido a 0 PV, fica fraco, mas pode continuar executando ações. Sempre que ele sofrer dano enquanto estiver com 0 PV ou menos, role 1d12. Em um resultado 1, o carniceiro e sua montaria morrem. A critério do mestre, se a montaria for eliminada, o carniceiro perde esta habilidade.",
+        "html": "<p>A montaria do carniceiro existe em uma simbiose completa com ele. O carniceiro não é capaz de falar, mas pode projetar seus pensamentos para a montaria, que fala por ele. Quando o carniceiro é reduzido a 0 PV, fica fraco, mas pode continuar executando ações. Sempre que ele sofrer dano enquanto estiver com 0 PV ou menos, role 1d12. Em um resultado 1, o carniceiro e sua montaria morrem. A critério do mestre, se a montaria for eliminada, o carniceiro perde esta habilidade.</p>"
       }
     ],
     "atributos": {
@@ -96,6 +102,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #189",
     "paginaPdf": 39,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

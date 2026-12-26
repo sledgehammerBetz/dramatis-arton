@@ -125,6 +125,65 @@ function acertarHabilidades(lidas, acertos, id) {
   return saida;
 }
 
+/** A Dragão Brasil e o blog não seguem um padrão só de escrita: nomes em maiúsculas, ação dentro do nome e magias soltas viram o formato dos livros. */
+function arrumarRevista(ficha) {
+  // Letras juntadas pela fonte ("ﬁca"), o quadradinho de fim de seção e a letra do ícone grudada na palavra ("fredução").
+  const limpar = s => s.replace(/ﬁ/g, "fi").replace(/ﬂ/g, "fl").replace(/\s*■/g, "").replace(/(^|[\s,])[fi](?=(?:redução|fortificação)\b)/g, "$1");
+  for (const [k, v] of Object.entries(ficha)) if (typeof v === "string") ficha[k] = limpar(v);
+  for (const k of ["corpoACorpo", "aDistancia", "defesas", "sentidos", "pericias"]) if (ficha[k]) ficha[k] = ficha[k].replace(/^[\s.;,]+|[\s.;,]+$/g, "");
+  for (const k of ["corpoACorpo", "aDistancia"]) if (ficha[k]) ficha[k] = ficha[k].replace(/[[(]bando[\])]\s*/gi, "").replace(/\*(?= x?\d| \+)/g, "").replace(/\)\. Veja .*$/, ")");
+  ficha.nome = ficha.nome.replace(/\s*[-–:]$/, "");
+  ficha.equipamento = ficha.equipamento?.replace(/\.\s*Tesouro (?:Padrão|Metade|Dobro|Nenhum)\b[\s\S]*$/, "");
+  // Papel escrito em vez do ícone: "Médio (lacaio)", "média, solo.".
+  const PAPEIS = { lacaio: "lackey", especialista: "special", especial: "special", solo: "solo" };
+  ficha.tipo = ficha.tipo.replace(/^Humanóide/, "Humanoide").replace(/^(humano|humana) (?=m[ée]di)/i, m => ficha.nivel < 3 ? `Humanoide (${m.trim().toLowerCase()}) ` : m).replace(/[\s,]*[([]?\b(lacaio|especialista|especial|solo)\b[)\].]*$/i, (_, p) => { ficha.papel = PAPEIS[p.toLowerCase()]; return ""; }).replace(/(?<!\([^)]*)\)$/, "").replace(/( (?:Minúscul|Pequen|Médi|Grande|Enorme|Colossal)[oa]?) [A-Z](?: \S)+$/, "$1");
+  const saida = [];
+  for (const lida of ficha.habilidades) {
+    const h = { ...lida }, mudar = texto => { h.texto = texto; delete h.html; h.itens = texto.includes("• ") ? texto.split(/\s*• /).slice(1) : undefined; };
+    h.nome = limpar(h.nome);
+    if (h.texto !== limpar(h.texto)) mudar(limpar(h.texto));
+    // Repetição da linha de ataque, e linhas de números com o título quebrado ("Deslocament o").
+    if (/^(ataque corpo a corpo|deslocament|ponto de vida)$/i.test(h.nome)) continue;
+    if (h.nome === "Ataque" && !ficha.corpoACorpo) { ficha.corpoACorpo = h.texto.replace(/\.$/, ""); continue; }
+    // Opções de uma habilidade, lidas como habilidades sem nome.
+    if (h.nome === "•" && saida.length) {
+      const dona = saida.at(-1);
+      dona.itens = [...(dona.itens ?? []), h.texto];
+      dona.texto += ` • ${h.texto}`;
+      delete dona.html;
+      continue;
+    }
+    h.nome = h.nome.replace(/^•\s*/, "").replace(/\s*[-–:]$/, "");
+    const [, nome, acao] = h.nome.match(/^(.+?) \(([^()]*(?:PM\+?|livre|padrão|movimento|completa|reação)[^()]*)\)\*?$/i) ?? [];
+    if (nome) [h.nome, h.acao] = [nome, acao];
+    if (h.nome === h.nome.toUpperCase() && h.nome.length > 3) h.nome = arrumarNome(h.nome);
+    if (h.acao && h.acao === h.acao.toUpperCase() && /[A-Z]{4}/.test(h.acao)) h.acao = h.acao.toLowerCase().replace(/\bpm\b/g, "PM");
+    if (/^[:.–—]\s/.test(h.texto)) mudar(h.texto.replace(/^[:.–—]\s+/, "").replace(/^\p{Ll}/u, c => c.toUpperCase()));
+    if (h.itens === undefined && h.texto.includes("• ")) mudar(h.texto);
+    // Magia impressa como habilidade logo depois de "Magias".
+    const anterior = saida.at(-1);
+    if (nome && anterior?.nome === "Magias" && /PM/.test(acao)) {
+      anterior.itens = [...(anterior.itens ?? []), `${h.nome} (${acao}) ${h.texto}`];
+      anterior.texto += ` • ${anterior.itens.at(-1)}`;
+      delete anterior.html;
+      continue;
+    }
+    saida.push(h);
+    const outras = h.nome !== "Outras Magias" ? h.texto.search(/\bOutras Magias:?\s+\d/) : -1;
+    if (outras >= 0) {
+      const resto = h.texto.slice(outras).replace(/^Outras Magias:?\s+/, "");
+      mudar(h.texto.slice(0, outras).trim());
+      saida.push({ nome: "Outras Magias", acao: null, texto: resto });
+    }
+  }
+  ficha.habilidades = saida;
+  // "1 – enfeitiçar, sono; 2- imobilizar" no formato "1º — Enfeitiçar, Sono; 2º — Imobilizar".
+  for (const h of saida) if (/^(Magias?|Outras Magias|Magia Inerente|Magias Conhecidas)$/.test(h.nome) && /^\d\s*[ºª°]?\s*[-–—]/.test(h.texto)) {
+    const texto = h.texto.replace(/(^|[;,]\s*)(\d)\s*[ºª°]?\s*[-–—]\s*/g, (_, antes, n) => `${antes && "; "}${n}º — `).replace(/(— |, )(\p{Ll})/gu, (_, a, c) => a + c.toUpperCase());
+    if (texto !== h.texto) { h.texto = texto; delete h.html; }
+  }
+}
+
 for (const arq of listar(pastaTexto).sort()) {
   const rel = path.relative(pastaTexto, arq).split(path.sep).join("/");
   const fonte = fonteDe(rel);
@@ -166,6 +225,7 @@ for (const arq of listar(pastaTexto).sort()) {
       if (camposDe) { const [nome, quais] = camposDe, de = todas.findLast(f => f.fonte === fonte.nome && f.nome === nome); for (const k of quais) ficha[k] = de[k]; }
       if (magiasDe) heranca.push([ficha, magiasDe]);
     }
+    if (/^(Dragão Brasil|Blog)/.test(fonte.nome)) arrumarRevista(ficha);
     if (!motivo) porQuadros(ficha, QUADROS[fonte.nome] ?? []);
     if (motivo) excluidas.push({ nome: ficha.nome, fonte: `${fonte.nome} (pág. ${pagina})`, motivo });
     else todas.push(ficha);

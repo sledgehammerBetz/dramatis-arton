@@ -22,17 +22,20 @@
       {
         "nome": "Beber Sangue",
         "acao": null,
-        "texto": "Para cada ponto de vida que o enxame causar a uma criatura, ele ganha 1 PV temporário."
+        "texto": "Para cada ponto de vida que o enxame causar a uma criatura, ele ganha 1 PV temporário.",
+        "html": "<p>Para cada ponto de vida que o enxame causar a uma criatura, ele ganha 1 PV temporário.</p>"
       },
       {
         "nome": "Doença",
         "acao": null,
-        "texto": "Uma criatura que sofre dano do enxame é exposta à doença moléstia demoníaca (Tormenta20, p. 318). Um personagem que passe no teste de Fortitude não pode mais ser infectado naquele mesmo dia."
+        "texto": "Uma criatura que sofre dano do enxame é exposta à doença moléstia demoníaca (Tormenta20, p. 318). Um personagem que passe no teste de Fortitude não pode mais ser infectado naquele mesmo dia.",
+        "html": "<p>Uma criatura que sofre dano do enxame é exposta à doença moléstia demoníaca (<em>Tormenta20</em>, p. 318). Um personagem que passe no teste de Fortitude não pode mais ser infectado naquele mesmo dia.</p>"
       },
       {
         "nome": "Enxame",
         "acao": null,
-        "texto": "Os morcegos sombrios são um aglomerado que age em conjunto. Eles podem entrar no espaço ocupado por um personagem e, no fim de seu turno, causa 6d8 pontos de dano de perfuração e doença (veja abaixo) a qualquer personagem em seu espaço, automaticamente. O enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área. Além disso, sofre apenas metade do dano de ataques com armas. Estar dentro do enxame conta como condição ruim para lançar magias."
+        "texto": "Os morcegos sombrios são um aglomerado que age em conjunto. Eles podem entrar no espaço ocupado por um personagem e, no fim de seu turno, causa 6d8 pontos de dano de perfuração e doença (veja abaixo) a qualquer personagem em seu espaço, automaticamente. O enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área. Além disso, sofre apenas metade do dano de ataques com armas. Estar dentro do enxame conta como condição ruim para lançar magias.",
+        "html": "<p>Os morcegos sombrios são um aglomerado que age em conjunto. Eles podem entrar no espaço ocupado por um personagem e, no fim de seu turno, causa 6d8 pontos de dano de perfuração e doença (veja abaixo) a qualquer personagem em seu espaço, automaticamente. O enxame é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área. Além disso, sofre apenas metade do dano de ataques com armas. Estar dentro do enxame conta como condição ruim para lançar magias.</p>"
       }
     ],
     "atributos": {
@@ -49,7 +52,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #223",
     "paginaPdf": 89,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Rhayrivel Enfraquecido",
@@ -68,18 +72,20 @@
     "pvTexto": "200",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Pancada x2 +17 (2d8+6).",
+    "corpoACorpo": "Pancada x2 +17 (2d8+6)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Correntes Farpadas",
         "acao": "Padrão",
-        "texto": "O rhayrivel projeta suas correntes contra uma criatura em alcance curto. A vítima sofre 4d8+13 pontos de dano de corte, fica sangrando e é acometida por uma dor profunda, que causa uma penalidade de –5 em testes de perícia até o fim da cena (Fort CD 20 reduz à metade, evita o sangramento e a penalidade). Um efeito capaz de remover uma condição de fadiga remove a dor e a penalidade."
+        "texto": "O rhayrivel projeta suas correntes contra uma criatura em alcance curto. A vítima sofre 4d8+13 pontos de dano de corte, fica sangrando e é acometida por uma dor profunda, que causa uma penalidade de –5 em testes de perícia até o fim da cena (Fort CD 20 reduz à metade, evita o sangramento e a penalidade). Um efeito capaz de remover uma condição de fadiga remove a dor e a penalidade.",
+        "html": "<p>O rhayrivel projeta suas correntes contra uma criatura em alcance curto. A vítima sofre 4d8+13 pontos de dano de corte, fica sangrando e é acometida por uma dor profunda, que causa uma penalidade de –5 em testes de perícia até o fim da cena (Fort CD 20 reduz à metade, evita o sangramento e a penalidade). Um efeito capaz de remover uma condição de fadiga remove a dor e a penalidade.</p>"
       },
       {
         "nome": "Sadismo",
         "acao": null,
-        "texto": "O rhayrivel recebe +5 em testes de ataque e rolagens de dano contra criaturas que estejam sangrando."
+        "texto": "O rhayrivel recebe +5 em testes de ataque e rolagens de dano contra criaturas que estejam sangrando.",
+        "html": "<p>O rhayrivel recebe +5 em testes de ataque e rolagens de dano contra criaturas que estejam sangrando.</p>"
       }
     ],
     "atributos": {
@@ -96,21 +102,22 @@
     "avisos": [],
     "fonte": "Dragão Brasil #223",
     "paginaPdf": 89,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Frieren",
     "nd": "S",
-    "tipo": "Humanoide (elfa) média, solo.",
+    "tipo": "Humanoide (elfa) média",
     "pagina": 104,
     "iniciativa": 19,
     "percepcao": 27,
-    "sentidos": ".",
+    "sentidos": "",
     "defesa": 70,
     "fort": 22,
     "ref": 30,
     "von": 36,
-    "defesas": "resistência à magia +5.",
+    "defesas": "resistência à magia +5",
     "pv": 1950,
     "pvTexto": "1950",
     "pm": 160,
@@ -121,47 +128,68 @@
       {
         "nome": "Inimiga dos Demônios",
         "acao": null,
-        "texto": "Quando conjura uma magia contra criaturas do tipo espírito, a CD de resistência aumenta em +5."
+        "texto": "Quando conjura uma magia contra criaturas do tipo espírito, a CD de resistência aumenta em +5.",
+        "html": "<p>Quando conjura uma magia contra criaturas do tipo espírito, a CD de resistência aumenta em +5.</p>"
       },
       {
         "nome": "Liberar Mana",
         "acao": "Livre",
-        "texto": "Uma vez por encontro, Frieren desativa o poder Ocultar Mana e recupera todos os PM."
+        "texto": "Uma vez por encontro, Frieren desativa o poder Ocultar Mana e recupera todos os PM.",
+        "html": "<p>Uma vez por encontro, Frieren desativa o poder Ocultar Mana e recupera todos os PM.</p>"
       },
       {
         "nome": "Maestria Arcana",
         "acao": null,
-        "texto": "Todas as magias de Frieren são consideradas de 5º círculo, e não podem ser evitadas por globo de invulnerabilidade e poderes semelhantes."
+        "texto": "Todas as magias de Frieren são consideradas de 5º círculo, e não podem ser evitadas por globo de invulnerabilidade e poderes semelhantes.",
+        "html": "<p>Todas as magias de Frieren são consideradas de 5º círculo, e não podem ser evitadas por globo de invulnerabilidade e poderes semelhantes.</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, 4 PM",
-        "texto": "Uma vez por rodada, Frieren lança uma magia com execução de ação completa ou menor como ação livre."
+        "texto": "Uma vez por rodada, Frieren lança uma magia com execução de ação completa ou menor como ação livre.",
+        "html": "<p>Uma vez por rodada, Frieren lança uma magia com execução de ação completa ou menor como ação livre.</p>"
       },
       {
         "nome": "Magia Discreta",
         "acao": "2 PM",
-        "texto": "Frieren pode conjurar magias mesmo amordaçada ou amarrada. Perceber que ela usou uma magia assim requer um teste de Misticismo (CD 20)."
+        "texto": "Frieren pode conjurar magias mesmo amordaçada ou amarrada. Perceber que ela usou uma magia assim requer um teste de Misticismo (CD 20).",
+        "html": "<p>Frieren pode conjurar magias mesmo amordaçada ou amarrada. Perceber que ela usou uma magia assim requer um teste de Misticismo (CD 20).</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Frieren conjura magias como uma maga de 20º nível (CD 51). • Armadura arcana (Reação, 1 PM) Quando Frieren recebe um ataque, ela recebe Defesa +10 contra esse ataque. • Campo de força (Padrão, 4 PM) Frieren recebe 350 PV temporários. • Campo de força (Reação, 4 PM) Frieren recebe RD 90 contra o próximo dano que sofrer. • Dissipar magia (Padrão, 2 PM) Dissipa uma magia com CD máxima igual a uma rolagem de Misticismo de Frieren. Uma vez por rodada, pode ser feito como reação. • Explosão de Chamas (Padrão, 12 PM) 24d8+11 pontos de dano de fogo em um cone 15m que deixa os alvos em chamas. Ref reduz à metade e evita a condição. • Relâmpago (Padrão, 10 PM) 24d8+11 pontos de dano elétrico em uma linha de alcance médio. Ref reduz à metade. • Relâmpago em área (Padrão, 13 PM) 24d8+11 pontos de dano elétrico em alvos escolhidos em alcance médio de Frieren. Ref reduz à metade. • Velocidade (Padrão, 4 PM, sustentada) Frieren pode realizar uma ação padrão extra por rodada, que pode ser usada para lançar magias. • Voo (Padrão, 2 PM) Frieren recebe deslocamento de voo 15m até o fim da cena. • Seta Infalível de Talude (Padrão, 5 PM) Cria dez dardos místicos que podem ser direcionados a um ou mais alvos e acertam automaticamente. Cada dardo causa 1d12+12 pontos de dano."
+        "texto": "Frieren conjura magias como uma maga de 20º nível (CD 51). • Armadura arcana (Reação, 1 PM) Quando Frieren recebe um ataque, ela recebe Defesa +10 contra esse ataque. • Campo de força (Padrão, 4 PM) Frieren recebe 350 PV temporários. • Campo de força (Reação, 4 PM) Frieren recebe RD 90 contra o próximo dano que sofrer. • Dissipar magia (Padrão, 2 PM) Dissipa uma magia com CD máxima igual a uma rolagem de Misticismo de Frieren. Uma vez por rodada, pode ser feito como reação. • Explosão de Chamas (Padrão, 12 PM) 24d8+11 pontos de dano de fogo em um cone 15m que deixa os alvos em chamas. Ref reduz à metade e evita a condição. • Relâmpago (Padrão, 10 PM) 24d8+11 pontos de dano elétrico em uma linha de alcance médio. Ref reduz à metade. • Relâmpago em área (Padrão, 13 PM) 24d8+11 pontos de dano elétrico em alvos escolhidos em alcance médio de Frieren. Ref reduz à metade. • Velocidade (Padrão, 4 PM, sustentada) Frieren pode realizar uma ação padrão extra por rodada, que pode ser usada para lançar magias. • Voo (Padrão, 2 PM) Frieren recebe deslocamento de voo 15m até o fim da cena. • Seta Infalível de Talude (Padrão, 5 PM) Cria dez dardos místicos que podem ser direcionados a um ou mais alvos e acertam automaticamente. Cada dardo causa 1d12+12 pontos de dano.",
+        "html": "<p>Frieren conjura magias como uma maga de 20º nível (CD 51).</p><ul><li><em>Armadura arcana (Reação, 1 PM)</em> Quando Frieren recebe um ataque, ela recebe Defesa +10 contra esse ataque.</li><li><em>Campo de força (Padrão, 4 PM)</em> Frieren recebe 350 PV temporários.</li><li><em>Campo de força (Reação, 4 PM)</em> Frieren recebe RD 90 contra o próximo dano que sofrer.</li><li><em>Dissipar magia (Padrão, 2 PM)</em> Dissipa uma magia com CD máxima igual a uma rolagem de Misticismo de Frieren. Uma vez por rodada, pode ser feito como reação.</li><li><em>Explosão de Chamas (Padrão, 12 PM)</em> 24d8+11 pontos de dano de fogo em um cone 15m que deixa os alvos em chamas. Ref reduz à metade e evita a condição.</li><li><em>Relâmpago (Padrão, 10 PM)</em> 24d8+11 pontos de dano elétrico em uma linha de alcance médio. Ref reduz à metade.</li><li><em>Relâmpago em área (Padrão, 13 PM)</em> 24d8+11 pontos de dano elétrico em alvos escolhidos em alcance médio de Frieren. Ref reduz à metade.</li><li><em>Velocidade (Padrão, 4 PM, sustentada)</em> Frieren pode realizar uma ação padrão extra por rodada, que pode ser usada para lançar magias.</li><li><em>Voo (Padrão, 2 PM)</em> Frieren recebe deslocamento de voo 15m até o fim da cena.</li><li><em>Seta Infalível de Talude (Padrão, 5 PM)</em> Cria dez dardos místicos que podem ser direcionados a um ou mais alvos e acertam automaticamente. Cada dardo causa 1d12+12 pontos de dano.</li></ul>",
+        "itens": [
+          "Armadura arcana (Reação, 1 PM) Quando Frieren recebe um ataque, ela recebe Defesa +10 contra esse ataque.",
+          "Campo de força (Padrão, 4 PM) Frieren recebe 350 PV temporários.",
+          "Campo de força (Reação, 4 PM) Frieren recebe RD 90 contra o próximo dano que sofrer.",
+          "Dissipar magia (Padrão, 2 PM) Dissipa uma magia com CD máxima igual a uma rolagem de Misticismo de Frieren. Uma vez por rodada, pode ser feito como reação.",
+          "Explosão de Chamas (Padrão, 12 PM) 24d8+11 pontos de dano de fogo em um cone 15m que deixa os alvos em chamas. Ref reduz à metade e evita a condição.",
+          "Relâmpago (Padrão, 10 PM) 24d8+11 pontos de dano elétrico em uma linha de alcance médio. Ref reduz à metade.",
+          "Relâmpago em área (Padrão, 13 PM) 24d8+11 pontos de dano elétrico em alvos escolhidos em alcance médio de Frieren. Ref reduz à metade.",
+          "Velocidade (Padrão, 4 PM, sustentada) Frieren pode realizar uma ação padrão extra por rodada, que pode ser usada para lançar magias.",
+          "Voo (Padrão, 2 PM) Frieren recebe deslocamento de voo 15m até o fim da cena.",
+          "Seta Infalível de Talude (Padrão, 5 PM) Cria dez dardos místicos que podem ser direcionados a um ou mais alvos e acertam automaticamente. Cada dardo causa 1d12+12 pontos de dano."
+        ]
       },
       {
         "nome": "Outras magias",
         "acao": null,
-        "texto": "O repertório de magias conhecidas de Frieren é vasto, e se estende muito além das descritas acima. O mestre pode fazê-la conjurar qualquer magia arcana que considerar conveniente à situação em que se encontra."
+        "texto": "O repertório de magias conhecidas de Frieren é vasto, e se estende muito além das descritas acima. O mestre pode fazê-la conjurar qualquer magia arcana que considerar conveniente à situação em que se encontra.",
+        "html": "<p>O repertório de magias conhecidas de Frieren é vasto, e se estende muito além das descritas acima. O mestre pode fazê-la conjurar qualquer magia arcana que considerar conveniente à situação em que se encontra.</p>"
       },
       {
         "nome": "Ocultar Mana",
         "acao": null,
-        "texto": "Todas as tentativas de detectar a aura e efeitos mágicos em Frieren tem CD +20, ou requerem um teste oposto de Misticismo se feito através de magia ou poderes."
+        "texto": "Todas as tentativas de detectar a aura e efeitos mágicos em Frieren tem CD +20, ou requerem um teste oposto de Misticismo se feito através de magia ou poderes.",
+        "html": "<p>Todas as tentativas de detectar a aura e efeitos mágicos em Frieren tem CD +20, ou requerem um teste oposto de Misticismo se feito através de magia ou poderes.</p>"
       },
       {
         "nome": "Raio Arcano",
         "acao": "Padrão",
-        "texto": "12d12+30 pontos de dano de essência em um alvo em alcance médio. Ref CD 51 reduz à metade."
+        "texto": "12d12+30 pontos de dano de essência em um alvo em alcance médio. Ref CD 51 reduz à metade.",
+        "html": "<p>12d12+30 pontos de dano de essência em um alvo em alcance médio. Ref CD 51 reduz à metade.</p>"
       }
     ],
     "atributos": {
@@ -178,6 +206,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #223",
     "paginaPdf": 104,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

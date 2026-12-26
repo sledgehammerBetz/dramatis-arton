@@ -16,7 +16,7 @@
     "pvTexto": "23",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Machado de batalha +6 (1d8+4) e chifres +6 (1d6+4).",
+    "corpoACorpo": "Machado de batalha +6 (1d8+4) e chifres +6 (1d6+4)",
     "aDistancia": "",
     "habilidades": [],
     "atributos": {
@@ -33,7 +33,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #211",
     "paginaPdf": 64,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Dortharamm",
@@ -52,13 +53,18 @@
     "pvTexto": "20",
     "pm": 9,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Maça +4 (1d8+2).",
+    "corpoACorpo": "Maça +4 (1d8+2)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "MAGIAS",
+        "nome": "Magias",
         "acao": null,
-        "texto": "Como um clérigo de Khalmyr de 1º nível (CD 14). • Benção (Padrão, 1PM) Seus aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano. • Curar Ferimentos (Padrão, 1 PM) Uma criatura adjacente recupera 2d8+2 PV."
+        "texto": "Como um clérigo de Khalmyr de 1º nível (CD 14). • Benção (Padrão, 1PM) Seus aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano. • Curar Ferimentos (Padrão, 1 PM) Uma criatura adjacente recupera 2d8+2 PV.",
+        "html": "<p>Como um clérigo de Khalmyr de 1º nível (CD 14).</p><ul><li><em>Benção (Padrão, 1PM)</em> Seus aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano.</li><li><em>Curar Ferimentos (Padrão, 1 PM)</em> Uma criatura adjacente recupera 2d8+2 PV.</li></ul>",
+        "itens": [
+          "Benção (Padrão, 1PM) Seus aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano.",
+          "Curar Ferimentos (Padrão, 1 PM) Uma criatura adjacente recupera 2d8+2 PV."
+        ]
       }
     ],
     "atributos": {
@@ -75,7 +81,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #211",
     "paginaPdf": 64,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Jirp",
@@ -95,12 +102,13 @@
     "pm": 0,
     "deslocamento": "9m (6q), escalada 9m (6q)",
     "corpoACorpo": "",
-    "aDistancia": "Besta leve +4 (1d8, 19).",
+    "aDistancia": "Besta leve +4 (1d8, 19)",
     "habilidades": [
       {
-        "nome": "SAQUE RÁPIDO",
+        "nome": "Saque Rápido",
         "acao": null,
-        "texto": "Jirp pode sacar ou guardar itens ou recarregar sua besta leve como uma ação livre."
+        "texto": "Jirp pode sacar ou guardar itens ou recarregar sua besta leve como uma ação livre.",
+        "html": "<p>Jirp pode sacar ou guardar itens ou recarregar sua besta leve como uma ação livre.</p>"
       }
     ],
     "atributos": {
@@ -117,7 +125,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #211",
     "paginaPdf": 64,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Symelle",
@@ -137,12 +146,17 @@
     "pm": 12,
     "deslocamento": "12m (8q)",
     "corpoACorpo": "",
-    "aDistancia": "Arco longo +6 (1d8+4, x3).",
+    "aDistancia": "Arco longo +6 (1d8+4, x3)",
     "habilidades": [
       {
-        "nome": "MAGIAS",
+        "nome": "Magias",
         "acao": null,
-        "texto": "Como uma maga de 1º nível (CD 15). • Área escorregadia (Padrão, 1 PM) Até o fim da cena, criaturas em um quadrado de 3m de lado em alcance curto ficam caídas (Ref evita). Criaturas que se movimentem na área ficam caídas (Acrobacia CD 10 evita). • Seta Infalível de Talude (Padrão, 1 PM) Projeta duas setas de energia distribuídas em até duas criaturas em alcance médio. Cada seta causa 1d4+1 pontos de dano de essência."
+        "texto": "Como uma maga de 1º nível (CD 15). • Área escorregadia (Padrão, 1 PM) Até o fim da cena, criaturas em um quadrado de 3m de lado em alcance curto ficam caídas (Ref evita). Criaturas que se movimentem na área ficam caídas (Acrobacia CD 10 evita). • Seta Infalível de Talude (Padrão, 1 PM) Projeta duas setas de energia distribuídas em até duas criaturas em alcance médio. Cada seta causa 1d4+1 pontos de dano de essência.",
+        "html": "<p>Como uma maga de 1º nível (CD 15).</p><ul><li><em>Área escorregadia (Padrão, 1 PM)</em> Até o fim da cena, criaturas em um quadrado de 3m de lado em alcance curto ficam caídas (Ref evita). Criaturas que se movimentem na área ficam caídas (Acrobacia CD 10 evita).</li><li><em>Seta Infalível de Talude (Padrão, 1 PM)</em> Projeta duas setas de energia distribuídas em até duas criaturas em alcance médio. Cada seta causa 1d4+1 pontos de dano de essência.</li></ul>",
+        "itens": [
+          "Área escorregadia (Padrão, 1 PM) Até o fim da cena, criaturas em um quadrado de 3m de lado em alcance curto ficam caídas (Ref evita). Criaturas que se movimentem na área ficam caídas (Acrobacia CD 10 evita).",
+          "Seta Infalível de Talude (Padrão, 1 PM) Projeta duas setas de energia distribuídas em até duas criaturas em alcance médio. Cada seta causa 1d4+1 pontos de dano de essência."
+        ]
       }
     ],
     "atributos": {
@@ -159,7 +173,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #211",
     "paginaPdf": 65,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Felken",
@@ -178,18 +193,20 @@
     "pvTexto": "20",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Espada bastarda +8 (1d8+5, 19).",
+    "corpoACorpo": "Espada bastarda +8 (1d8+5, 19)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "GRITAR ORDENS",
-        "acao": "PADRÃO",
-        "texto": "Felken grita ordens para seus aliados em alcance curto. Eles recebem +1 em testes de perícia até o fim da cena."
+        "nome": "Gritar Ordens",
+        "acao": "Padrão",
+        "texto": "Felken grita ordens para seus aliados em alcance curto. Eles recebem +1 em testes de perícia até o fim da cena.",
+        "html": "<p>Felken grita ordens para seus aliados em alcance curto. Eles recebem +1 em testes de perícia até o fim da cena.</p>"
       },
       {
-        "nome": "ÓDIO PURO",
+        "nome": "Ódio Puro",
         "acao": null,
-        "texto": "Como um purista, Felken recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos."
+        "texto": "Como um purista, Felken recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos.",
+        "html": "<p>Como um purista, Felken recebe +5 em testes de Vontade quando está seguindo ordens de um superior (qualquer purista com ND maior) e +2 em rolagens de dano contra humanoides não humanos.</p>"
       }
     ],
     "atributos": {
@@ -206,7 +223,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #211",
     "paginaPdf": 65,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Reinner",
@@ -225,13 +243,18 @@
     "pvTexto": "15",
     "pm": 8,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Martelo de guerra +5 (1d8+5, x3).",
+    "corpoACorpo": "Martelo de guerra +5 (1d8+5, x3)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "MAGIAS",
+        "nome": "Magias",
         "acao": null,
-        "texto": "Como um clérigo de Arsenal de 1º nível (CD 13). • Arma Mágica (Padrão, 1 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +1 nos testes de ataque e rolagens de dano. • Benção (Padrão, 1PM) Aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano até o fim da cena."
+        "texto": "Como um clérigo de Arsenal de 1º nível (CD 13). • Arma Mágica (Padrão, 1 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +1 nos testes de ataque e rolagens de dano. • Benção (Padrão, 1PM) Aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano até o fim da cena.",
+        "html": "<p>Como um clérigo de Arsenal de 1º nível (CD 13).</p><ul><li><em>Arma Mágica (Padrão, 1 PM)</em> Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +1 nos testes de ataque e rolagens de dano.</li><li><em>Benção (Padrão, 1PM)</em> Aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano até o fim da cena.</li></ul>",
+        "itens": [
+          "Arma Mágica (Padrão, 1 PM) Até o fim da cena, uma arma adjacente se torna mágica, fornecendo +1 nos testes de ataque e rolagens de dano.",
+          "Benção (Padrão, 1PM) Aliados em alcance curto recebem +1 em testes de ataque e rolagens de dano até o fim da cena."
+        ]
       }
     ],
     "atributos": {
@@ -248,7 +271,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #211",
     "paginaPdf": 66,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Trorokya",
@@ -262,7 +286,7 @@
     "fort": 0,
     "ref": 3,
     "von": 6,
-    "defesas": "cura acelerada 5/ácido ou fogo, resistência a magia +2.",
+    "defesas": "cura acelerada 5/ácido ou fogo, resistência a magia +2",
     "pv": 11,
     "pvTexto": "11",
     "pm": 11,
@@ -271,19 +295,26 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "NATUREZA VEGETAL",
+        "nome": "Natureza Vegetal",
         "acao": null,
-        "texto": "Trorokya é imune a atordoamento e metamorfose, mas é afetada por efeitos que afetem plantas monstruosas. No caso de magias sem teste de resistência, ela tem direito a um teste de Fortitude (CD da magia) para evitar o efeito."
+        "texto": "Trorokya é imune a atordoamento e metamorfose, mas é afetada por efeitos que afetem plantas monstruosas. No caso de magias sem teste de resistência, ela tem direito a um teste de Fortitude (CD da magia) para evitar o efeito.",
+        "html": "<p>Trorokya é imune a atordoamento e metamorfose, mas é afetada por efeitos que afetem plantas monstruosas. No caso de magias sem teste de resistência, ela tem direito a um teste de Fortitude (CD da magia) para evitar o efeito.</p>"
       },
       {
-        "nome": "MAGIAS",
+        "nome": "Magias",
         "acao": null,
-        "texto": "Como uma bruxa de 1º nível (CD 15). Seu foco arcano é uma varinha. • Adaga Mental (Padrão, 1 PM) Uma criatura em alcance curto sofre 2d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Raio do Enfraquecimento (Padrão, 1 PM) Uma criatura escolhida em alcance curto fica fatigado (Fort muda para vulnerável)."
+        "texto": "Como uma bruxa de 1º nível (CD 15). Seu foco arcano é uma varinha. • Adaga Mental (Padrão, 1 PM) Uma criatura em alcance curto sofre 2d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Raio do Enfraquecimento (Padrão, 1 PM) Uma criatura escolhida em alcance curto fica fatigado (Fort muda para vulnerável).",
+        "html": "<p>Como uma bruxa de 1º nível (CD 15). Seu foco arcano é uma varinha.</p><ul><li><em>Adaga Mental (Padrão, 1 PM)</em> Uma criatura em alcance curto sofre 2d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.</li><li><em>Raio do Enfraquecimento (Padrão, 1 PM)</em> Uma criatura escolhida em alcance curto fica fatigado (Fort muda para vulnerável).</li></ul>",
+        "itens": [
+          "Adaga Mental (Padrão, 1 PM) Uma criatura em alcance curto sofre 2d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.",
+          "Raio do Enfraquecimento (Padrão, 1 PM) Uma criatura escolhida em alcance curto fica fatigado (Fort muda para vulnerável)."
+        ]
       },
       {
-        "nome": "SENSIBILIDADE A LUZ",
+        "nome": "Sensibilidade a Luz",
         "acao": null,
-        "texto": "Quando Trorokya exposta à luz do sol ou similar, ela fica ofuscada."
+        "texto": "Quando Trorokya exposta à luz do sol ou similar, ela fica ofuscada.",
+        "html": "<p>Quando Trorokya exposta à luz do sol ou similar, ela fica ofuscada.</p>"
       }
     ],
     "atributos": {
@@ -300,7 +331,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #211",
     "paginaPdf": 66,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Frenesi Rubro",
@@ -319,13 +351,14 @@
     "pvTexto": "20",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Mordida +13 (1d6+11, x3).",
+    "corpoACorpo": "Mordida +13 (1d6+11, x3)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "FRENESI INSANO",
+        "nome": "Frenesi Insano",
         "acao": null,
-        "texto": "Quando causa ou sofre dano, Frenesi Rubro recebe um bônus cumulativo de +1 em testes de ataque e rolagens de dano até o fim da cena."
+        "texto": "Quando causa ou sofre dano, Frenesi Rubro recebe um bônus cumulativo de +1 em testes de ataque e rolagens de dano até o fim da cena.",
+        "html": "<p>Quando causa ou sofre dano, Frenesi Rubro recebe um bônus cumulativo de +1 em testes de ataque e rolagens de dano até o fim da cena.</p>"
       }
     ],
     "atributos": {
@@ -342,7 +375,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #211",
     "paginaPdf": 66,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Nosferatu",
@@ -361,43 +395,51 @@
     "pvTexto": "750",
     "pm": 0,
     "deslocamento": "18m (12q), escalar 18m (12q)",
-    "corpoACorpo": "Garras x4 +43 (2d8+18, mais 2d10 trevas).",
+    "corpoACorpo": "Garras x4 +43 (2d8+18, mais 2d10 trevas)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "DOMINAÇÃO VAMPÍRICA",
-        "acao": "PADRÃO",
-        "texto": "Nosferatu sussurra palavras de controle para um humanoide ou morto-vivo em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha do vampiro (Von CD 40 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena. e"
+        "nome": "Dominação Vampírica",
+        "acao": "Padrão",
+        "texto": "Nosferatu sussurra palavras de controle para um humanoide ou morto-vivo em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha do vampiro (Von CD 40 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena.",
+        "html": "<p>Nosferatu sussurra palavras de controle para um humanoide ou morto-vivo em alcance curto. A vítima fica confusa, enfeitiçada ou fascinada até o final da cena ou perde suas memórias da última hora, a escolha do vampiro (Von CD 40 evita). Uma criatura só pode ser alvo desta habilidade uma vez por cena.</p>",
+        "magica": true
       },
       {
-        "nome": "DRENAR PESTILENTO",
-        "acao": "PADRÃO",
-        "texto": "Nosferatu drena sangue de uma criatura viva que esteja agarrando; ele causa 10d6 pontos de dano de perfuração, recupera a mesma quantidade de PV e a criatura que sofreu o dano é exposta a doença infecção do esgoto (Tormenta20, p. 318). Uma criatura morta por Nosferatu desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Nosferatu ou ficará sob o controle dele até que ele a liberte ou seja destruído."
+        "nome": "Drenar Pestilento",
+        "acao": "Padrão",
+        "texto": "Nosferatu drena sangue de uma criatura viva que esteja agarrando; ele causa 10d6 pontos de dano de perfuração, recupera a mesma quantidade de PV e a criatura que sofreu o dano é exposta a doença infecção do esgoto (Tormenta20, p. 318). Uma criatura morta por Nosferatu desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Nosferatu ou ficará sob o controle dele até que ele a liberte ou seja destruído.",
+        "html": "<p>Nosferatu drena sangue de uma criatura viva que esteja agarrando; ele causa 10d6 pontos de dano de perfuração, recupera a mesma quantidade de PV e a criatura que sofreu o dano é exposta a doença infecção do esgoto (<em>Tormenta20</em>, p. 318). Uma criatura morta por Nosferatu desta forma se erguerá como um vampiro na próxima noite e deverá vencer um teste de Vontade oposto contra Nosferatu ou ficará sob o controle dele até que ele a liberte ou seja destruído.</p>"
       },
       {
-        "nome": "ESPECTRO DA NOITE",
-        "acao": "PADRÃO",
-        "texto": "À noite, Nosferatu fica invisível até o fim da cena ou até realizar uma ação hostil. Ele recebe camuflagem total e +10 em testes de Furtividade contra ouvir. Criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Recarga (movimento)."
+        "nome": "Espectro da Noite",
+        "acao": "Padrão",
+        "texto": "À noite, Nosferatu fica invisível até o fim da cena ou até realizar uma ação hostil. Ele recebe camuflagem total e +10 em testes de Furtividade contra ouvir. Criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. Recarga (movimento).",
+        "html": "<p>À noite, Nosferatu fica invisível até o fim da cena ou até realizar uma ação hostil. Ele recebe camuflagem total e +10 em testes de Furtividade contra ouvir. Criaturas que não possam vê-lo ficam desprevenidas contra seus ataques. <em>Recarga (movimento)</em>.</p>"
       },
       {
-        "nome": "PRESENÇA DESESPERADORA",
+        "nome": "Presença Desesperadora",
         "acao": null,
-        "texto": "Uma criatura que comece seu turno em alcance curto e vendo Nosferatu fica apavorada (Von CD 40 evita e deixa imune a esta habilidade até o fim da cena)."
+        "texto": "Uma criatura que comece seu turno em alcance curto e vendo Nosferatu fica apavorada (Von CD 40 evita e deixa imune a esta habilidade até o fim da cena).",
+        "html": "<p>Uma criatura que comece seu turno em alcance curto e vendo Nosferatu fica apavorada (Von CD 40 evita e deixa imune a esta habilidade até o fim da cena).</p>"
       },
       {
-        "nome": "REI DOS RATOS",
+        "nome": "Rei dos Ratos",
         "acao": null,
-        "texto": "Nosferatu controla mentalmente todos os ratos em alcance longo, e pode ouvir e ver tudo que essas criaturas percebem."
+        "texto": "Nosferatu controla mentalmente todos os ratos em alcance longo, e pode ouvir e ver tudo que essas criaturas percebem.",
+        "html": "<p>Nosferatu controla mentalmente todos os ratos em alcance longo, e pode ouvir e ver tudo que essas criaturas percebem.</p>"
       },
       {
-        "nome": "SENSIBILIDADE AO SOL",
+        "nome": "Sensibilidade Ao Sol",
         "acao": null,
-        "texto": "Quando exposto à luz solar direta, Nosferatu fica ofuscado e perde 10d6 PV por rodada."
+        "texto": "Quando exposto à luz solar direta, Nosferatu fica ofuscado e perde 10d6 PV por rodada.",
+        "html": "<p>Quando exposto à luz solar direta, Nosferatu fica ofuscado e perde 10d6 PV por rodada.</p>"
       },
       {
-        "nome": "SOLO ANCESTRAL",
+        "nome": "Solo Ancestral",
         "acao": null,
-        "texto": "Nosferatu precisa passar oito horas descansando sob a terra de sua propriedade para recuperar seus PV. Caso contrário, fica fraco na primeira noite e então debilitado. Ele se recupera da condição após um dia descansando sob a terra."
+        "texto": "Nosferatu precisa passar oito horas descansando sob a terra de sua propriedade para recuperar seus PV. Caso contrário, fica fraco na primeira noite e então debilitado. Ele se recupera da condição após um dia descansando sob a terra.",
+        "html": "<p>Nosferatu precisa passar oito horas descansando sob a terra de sua propriedade para recuperar seus PV. Caso contrário, fica fraco na primeira noite e então debilitado. Ele se recupera da condição após um dia descansando sob a terra.</p>"
       }
     ],
     "atributos": {
@@ -410,10 +452,11 @@
     },
     "pericias": "Conhecimento +22, Diplomacia +16, Furtividade +27, Guerra +22, Intuição +21, Misticismo +22",
     "equipamento": "Nenhum",
-    "tesouro": "Dobro. ■",
+    "tesouro": "Dobro.",
     "avisos": [],
     "fonte": "Dragão Brasil #211",
     "paginaPdf": 82,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

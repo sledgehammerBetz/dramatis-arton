@@ -16,23 +16,26 @@
     "pvTexto": "320",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Duas pancadas +26 (4d8+19, x3).",
+    "corpoACorpo": "Duas pancadas +26 (4d8+19, x3)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "IMOBILIDADE",
+        "nome": "Imobilidade",
         "acao": null,
-        "texto": "Um defensor rochoso pode permanecer completamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ele é uma criatura e não uma estátua."
+        "texto": "Um defensor rochoso pode permanecer completamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ele é uma criatura e não uma estátua.",
+        "html": "<p>Um defensor rochoso pode permanecer completamente imóvel. Se ele estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ele é uma criatura e não uma estátua.</p>"
       },
       {
-        "nome": "NATUREZA ABASCANTA",
+        "nome": "Natureza Abascanta",
         "acao": null,
-        "texto": "O defensor tem 50% de chance de ignorar um efeito mágico (como se fosse imune a ele), com exceção da magia Despedaçar."
+        "texto": "O defensor tem 50% de chance de ignorar um efeito mágico (como se fosse imune a ele), com exceção da magia Despedaçar.",
+        "html": "<p>O defensor tem 50% de chance de ignorar um efeito mágico (como se fosse imune a ele), com exceção da magia Despedaçar.</p>"
       },
       {
-        "nome": "PANCADA ATORDOANTE",
+        "nome": "Pancada Atordoante",
         "acao": null,
-        "texto": "Uma criatura que sofra dano da pancada do defensor rochoso desperto fica atordoada (Fort CD 26 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+        "texto": "Uma criatura que sofra dano da pancada do defensor rochoso desperto fica atordoada (Fort CD 26 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.",
+        "html": "<p>Uma criatura que sofra dano da pancada do defensor rochoso desperto fica atordoada (Fort CD 26 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.</p>"
       }
     ],
     "atributos": {
@@ -49,7 +52,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #229",
     "paginaPdf": 42,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Presa do Grande Basilisco",
@@ -68,23 +72,26 @@
     "pvTexto": "21",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Machado de batalha +10 (1d8+5 mais veneno).",
+    "corpoACorpo": "Machado de batalha +10 (1d8+5 mais veneno)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "ÓDIO SÓRDIDO",
+        "nome": "Ódio Sórdido",
         "acao": null,
-        "texto": "O presa do Grande Basilisco recebe +2 em testes de ataque e +1d6 em rolagens de dano contra criaturas flanqueadas ou sob efeito de alguma condição."
+        "texto": "O presa do Grande Basilisco recebe +2 em testes de ataque e +1d6 em rolagens de dano contra criaturas flanqueadas ou sob efeito de alguma condição.",
+        "html": "<p>O presa do Grande Basilisco recebe +2 em testes de ataque e +1d6 em rolagens de dano contra criaturas flanqueadas ou sob efeito de alguma condição.</p>"
       },
       {
-        "nome": "VITALIDADE PEÇONHENTA",
+        "nome": "Vitalidade Peçonhenta",
         "acao": null,
-        "texto": "Quando sofre perda de pontos de vida por causa de um efeito de veneno, em vez disso o presa recupera 1d12 PV."
+        "texto": "Quando sofre perda de pontos de vida por causa de um efeito de veneno, em vez disso o presa recupera 1d12 PV.",
+        "html": "<p>Quando sofre perda de pontos de vida por causa de um efeito de veneno, em vez disso o presa recupera 1d12 PV.</p>"
       },
       {
-        "nome": "VENENO",
+        "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha concentrada (perde 1d12 pontos de vida durante 3 rodadas, Fort CD 19 reduz a duração para 1 rodada)."
+        "texto": "Peçonha concentrada (perde 1d12 pontos de vida durante 3 rodadas, Fort CD 19 reduz a duração para 1 rodada).",
+        "html": "<p>Peçonha concentrada (perde 1d12 pontos de vida durante 3 rodadas, Fort CD 19 reduz a duração para 1 rodada).</p>"
       }
     ],
     "atributos": {
@@ -101,7 +108,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #229",
     "paginaPdf": 43,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Basilisco Ancestral",
@@ -120,23 +128,26 @@
     "pvTexto": "370",
     "pm": 0,
     "deslocamento": "9m (6q), natação 9m (6q)",
-    "corpoACorpo": "Mordida +27 (4d8+25 mais veneno).",
+    "corpoACorpo": "Mordida +27 (4d8+25 mais veneno)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "OLHAR PETRIFICANTE",
+        "nome": "Olhar Petrificante",
         "acao": null,
-        "texto": "No início de seu turno, cada personagem em alcance curto do basilisco deve fazer um teste de Reflexos (CD 28). Se passar, desvia o olhar. Se falhar, fica lento. Se já estiver lento, fica petrificado permanentemente. Um personagem pode fechar os olhos como uma reação para ficar imune a esta habilidade, mas sofrerá os efeitos de estar cego por uma rodada. Efeitos que removem paralisia revertem a petrificação. Metamorfose."
+        "texto": "No início de seu turno, cada personagem em alcance curto do basilisco deve fazer um teste de Reflexos (CD 28). Se passar, desvia o olhar. Se falhar, fica lento. Se já estiver lento, fica petrificado permanentemente. Um personagem pode fechar os olhos como uma reação para ficar imune a esta habilidade, mas sofrerá os efeitos de estar cego por uma rodada. Efeitos que removem paralisia revertem a petrificação. Metamorfose.",
+        "html": "<p>No início de seu turno, cada personagem em alcance curto do basilisco deve fazer um teste de Reflexos (CD 28). Se passar, desvia o olhar. Se falhar, fica lento. Se já estiver lento, fica petrificado permanentemente. Um personagem pode fechar os olhos como uma reação para ficar imune a esta habilidade, mas sofrerá os efeitos de estar cego por uma rodada. Efeitos que removem paralisia revertem a petrificação. Metamorfose.</p>"
       },
       {
-        "nome": "SOPRO",
+        "nome": "Sopro",
         "acao": null,
-        "texto": "Todas as criaturas em um cone de 9m perdem 3d12 pontos de vida e ficam envenenadas, perdendo 3d12 PV, por 3 rodadas (Fort CD 28 reduz a perda de vida à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 9m perdem 3d12 pontos de vida e ficam envenenadas, perdendo 3d12 PV, por 3 rodadas (Fort CD 28 reduz a perda de vida à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 9m perdem 3d12 pontos de vida e ficam envenenadas, perdendo 3d12 PV, por 3 rodadas (Fort CD 28 reduz a perda de vida à metade e evita a condição). Recarga (movimento).</p>"
       },
       {
-        "nome": "VENENO",
+        "nome": "Veneno",
         "acao": null,
-        "texto": "Peçonha potente (perde 2d12 pontos de vida por rodada durante 3 rodadas, Fort CD 28 reduz a duração para uma rodada)."
+        "texto": "Peçonha potente (perde 2d12 pontos de vida por rodada durante 3 rodadas, Fort CD 28 reduz a duração para uma rodada).",
+        "html": "<p>Peçonha potente (perde 2d12 pontos de vida por rodada durante 3 rodadas, Fort CD 28 reduz a duração para uma rodada).</p>"
       }
     ],
     "atributos": {
@@ -153,6 +164,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #229",
     "paginaPdf": 43,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

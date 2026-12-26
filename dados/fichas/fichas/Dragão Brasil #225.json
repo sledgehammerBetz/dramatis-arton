@@ -16,23 +16,31 @@
     "pvTexto": "25",
     "pm": 7,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Gadanho +7 (2d4+5, x4, mais 1d6 trevas).",
+    "corpoACorpo": "Gadanho +7 (2d4+5, x4, mais 1d6 trevas)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Dividir a Dor",
         "acao": "Reação, 1 PM",
-        "texto": "Uma vez por rodada, quando sofre dano, o iniciado sacrifica um de seus empalhados corvos em alcance curto para reduzir esse dano a 0."
+        "texto": "Uma vez por rodada, quando sofre dano, o iniciado sacrifica um de seus empalhados corvos em alcance curto para reduzir esse dano a 0.",
+        "html": "<p>Uma vez por rodada, quando sofre dano, o iniciado sacrifica um de seus empalhados corvos em alcance curto para reduzir esse dano a 0.</p>"
       },
       {
         "nome": "Prazer Sombrio",
         "acao": null,
-        "texto": "Quando causa ou sofre dano, o iniciado ceifeiro recebe redução de dano 1 e recupera 1 ponto de mana. A redução de dano é cumulativa, até um máximo de RD 5, mas volta a zero se o iniciado passar 1 rodada sem causar ou sofrer dano."
+        "texto": "Quando causa ou sofre dano, o iniciado ceifeiro recebe redução de dano 1 e recupera 1 ponto de mana. A redução de dano é cumulativa, até um máximo de RD 5, mas volta a zero se o iniciado passar 1 rodada sem causar ou sofrer dano.",
+        "html": "<p>Quando causa ou sofre dano, o iniciado ceifeiro recebe redução de dano 1 e recupera 1 ponto de mana. A redução de dano é cumulativa, até um máximo de RD 5, mas volta a zero se o iniciado passar 1 rodada sem causar ou sofrer dano.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um clérigo de 1º nível (CD 16). • Arma Espiritual (Padrão, 1 PM) Uma vez por rodada, quando sofre um ataque corpo a corpo, o iniciado pode usar uma reação para causar 2d6 pontos de dano de corte no atacante. • Infligir Ferimentos (Padrão, 1 PM) Uma criatura adjacente sofre 2d8+2 pontos de dano de trevas (Fortitude reduz à metade). • Perdição (Padrão, 1 PM) Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena."
+        "texto": "Como um clérigo de 1º nível (CD 16). • Arma Espiritual (Padrão, 1 PM) Uma vez por rodada, quando sofre um ataque corpo a corpo, o iniciado pode usar uma reação para causar 2d6 pontos de dano de corte no atacante. • Infligir Ferimentos (Padrão, 1 PM) Uma criatura adjacente sofre 2d8+2 pontos de dano de trevas (Fortitude reduz à metade). • Perdição (Padrão, 1 PM) Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena.",
+        "html": "<p>Como um clérigo de 1º nível (CD 16).</p><ul><li><em>Arma Espiritual (Padrão, 1 PM)</em> Uma vez por rodada, quando sofre um ataque corpo a corpo, o iniciado pode usar uma reação para causar 2d6 pontos de dano de corte no atacante.</li><li><em>Infligir Ferimentos (Padrão, 1 PM)</em> Uma criatura adjacente sofre 2d8+2 pontos de dano de trevas (Fortitude reduz à metade).</li><li><em>Perdição (Padrão, 1 PM)</em> Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena.</li></ul>",
+        "itens": [
+          "Arma Espiritual (Padrão, 1 PM) Uma vez por rodada, quando sofre um ataque corpo a corpo, o iniciado pode usar uma reação para causar 2d6 pontos de dano de corte no atacante.",
+          "Infligir Ferimentos (Padrão, 1 PM) Uma criatura adjacente sofre 2d8+2 pontos de dano de trevas (Fortitude reduz à metade).",
+          "Perdição (Padrão, 1 PM) Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena."
+        ]
       }
     ],
     "atributos": {
@@ -49,7 +57,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #225",
     "paginaPdf": 72,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Primus, Centurião de Outrora",
@@ -68,23 +77,26 @@
     "pvTexto": "40",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Lança +9 (1d6+4) e Chifres +9 (1d6+4).",
-    "aDistancia": "Azagaia +2 (1d6).",
+    "corpoACorpo": "Lança +9 (1d6+4) e Chifres +9 (1d6+4)",
+    "aDistancia": "Azagaia +2 (1d6)",
     "habilidades": [
       {
         "nome": "Derrubar",
         "acao": "Livre",
-        "texto": "Chifres (teste +14)."
+        "texto": "Chifres (teste +14).",
+        "html": "<p>Chifres (teste +14).</p>"
       },
       {
         "nome": "Distraído",
         "acao": null,
-        "texto": "Primus sofre –2 para resistir a testes de fintar."
+        "texto": "Primus sofre –2 para resistir a testes de fintar.",
+        "html": "<p>Primus sofre –2 para resistir a testes de fintar.</p>"
       },
       {
         "nome": "Medo de Altura",
         "acao": null,
-        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), Primus fica abalado."
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), Primus fica abalado.",
+        "html": "<p>Se estiver adjacente a uma queda de 3m ou mais de altura (como um buraco ou penhasco), Primus fica abalado.</p>"
       }
     ],
     "atributos": {
@@ -101,7 +113,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #225",
     "paginaPdf": 72,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Demônio-Bomba",
@@ -126,27 +139,32 @@
       {
         "nome": "Aceleração Bombástica",
         "acao": null,
-        "texto": "A demônio -bomba pode fazer uma ação de movimento extra por rodada, apenas para se deslocar. Quando utiliza uma ação de movimento para saltar, ela não precisa pegar impulso e recebe +30 no teste de Atletismo."
+        "texto": "A demônio-bomba pode fazer uma ação de movimento extra por rodada, apenas para se deslocar. Quando utiliza uma ação de movimento para saltar, ela não precisa pegar impulso e recebe +30 no teste de Atletismo.",
+        "html": "<p>A demônio-bomba pode fazer uma ação de movimento extra por rodada, apenas para se deslocar. Quando utiliza uma ação de movimento para saltar, ela não precisa pegar impulso e recebe +30 no teste de Atletismo.</p>"
       },
       {
         "nome": "Arremessar Bombas",
         "acao": "Padrão",
-        "texto": "1d4+1 bombas são arremessadas em alcance médio. Criaturas até 3m do ponto em que a bomba foi arremessada sofrem 6d6 pontos de dano de impacto (Ref CD 28 reduz à metade). Recarga (movimento)."
+        "texto": "1d4+1 bombas são arremessadas em alcance médio. Criaturas até 3m do ponto em que a bomba foi arremessada sofrem 6d6 pontos de dano de impacto (Ref CD 28 reduz à metade). Recarga (movimento).",
+        "html": "<p>1d4+1 bombas são arremessadas em alcance médio. Criaturas até 3m do ponto em que a bomba foi arremessada sofrem 6d6 pontos de dano de impacto (Ref CD 28 reduz à metade). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Coração do Demônio",
         "acao": null,
-        "texto": "A demônia-bomba não morre mesmo se chegar à –160 PV. Ela só pode ser verdadeiramente morta se reduzida a –320 PV ou se receber um golpe de misericórdia."
+        "texto": "A demônia-bomba não morre mesmo se chegar à –160 PV. Ela só pode ser verdadeiramente morta se reduzida a –320 PV ou se receber um golpe de misericórdia.",
+        "html": "<p>A demônia-bomba não morre mesmo se chegar à –160 PV. Ela só pode ser verdadeiramente morta se reduzida a –320 PV ou se receber um golpe de misericórdia.</p>"
       },
       {
         "nome": "Puxar o Pino",
         "acao": "Completa",
-        "texto": "A demônio puxa o pino no seu pescoço e explode, causando 12d6 pontos de dano de impacto a todas as criaturas em alcance curto da demônio-bomba (Ref CD 28 reduz à metade). Recarga (sofer 100 pontos de dano)."
+        "texto": "A demônio puxa o pino no seu pescoço e explode, causando 12d6 pontos de dano de impacto a todas as criaturas em alcance curto da demônio-bomba (Ref CD 28 reduz à metade). Recarga (sofer 100 pontos de dano).",
+        "html": "<p>A demônio puxa o pino no seu pescoço e explode, causando 12d6 pontos de dano de impacto a todas as criaturas em alcance curto da demônio-bomba (Ref CD 28 reduz à metade). <em>Recarga (sofer 100 pontos de dano)</em>.</p>"
       },
       {
         "nome": "Finta Explosiva",
         "acao": "Movimento",
-        "texto": "A demônio-bomba faz um teste de fintar contra uma criatura em alcance curto. Se ela vencer, além de receber os benefícios de fintar, causa 3d6 pontos de dano de impacto a criatura."
+        "texto": "A demônio-bomba faz um teste de fintar contra uma criatura em alcance curto. Se ela vencer, além de receber os benefícios de fintar, causa 3d6 pontos de dano de impacto a criatura.",
+        "html": "<p>A demônio-bomba faz um teste de fintar contra uma criatura em alcance curto. Se ela vencer, além de receber os benefícios de fintar, causa 3d6 pontos de dano de impacto a criatura.</p>"
       }
     ],
     "atributos": {
@@ -163,6 +181,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #225",
     "paginaPdf": 94,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

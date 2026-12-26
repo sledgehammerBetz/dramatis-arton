@@ -16,23 +16,45 @@
     "pvTexto": "69",
     "pm": 15,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Lança +12 (1d8+3) e mordida +12 (1d4+3).",
-    "aDistancia": "Funda +12 (1d6+3).",
+    "corpoACorpo": "Lança +12 (1d8+3) e mordida +12 (1d4+3)",
+    "aDistancia": "Funda +12 (1d6+3)",
     "habilidades": [
       {
-        "nome": "AURA DE MEDO",
-        "acao": "LIVRE, 2 PM",
-        "texto": "Groko gera uma aura de medo de 9m de raio e duração cena. Todos os inimigos que entram na aura ficam abalados até o fim da cena (Von CD 19 evita) e a criatura não pode mais ser abalada por esta habilidade por um dia. e PESTE OPORTUNISTA Os ataques de Groko causam +1d4 pontos de dano contra inimigos que já sofreram dano na rodada."
+        "nome": "Aura de Medo",
+        "acao": "Livre, 2 PM",
+        "texto": "Groko gera uma aura de medo de 9m de raio e duração cena. Todos os inimigos que entram na aura ficam abalados até o fim da cena (Von CD 19 evita) e a criatura não pode mais ser abalada por esta habilidade por um dia.",
+        "html": "<p>Groko gera uma aura de medo de 9m de raio e duração cena. Todos os inimigos que entram na aura ficam abalados até o fim da cena (Von CD 19 evita) e a criatura não pode mais ser abalada por esta habilidade por um dia.</p>",
+        "magica": true
       },
       {
-        "nome": "SÍMBOLO SAGRADO ENERGIZADO",
-        "acao": "MOVIMENTO, 1 PM",
-        "texto": "Groko energiza seu símbolo sagrado. Até o fim da cena, ele emite uma luz avermelhada que ilumina como uma tocha e, enquanto estiver sendo empunhado pelo Groko, reduz o custo de magias divinas em –1 PM. e MAGIAS Como um clérigo de Kallyadranoch de 3º nível (CD 19). • Curar Ferimentos (Padrão, 3 PM) Uma criatura adjacente cura 4d8+4 PV. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa até seu próximo turno. • Perdição (Padrão, 1 PM) Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena."
-      },
-      {
-        "nome": "SENSIBILIDADE A LUZ",
+        "nome": "Peste Oportunista",
         "acao": null,
-        "texto": "Quando exposto à luz do sol ou similar, Groko fica ofuscado."
+        "texto": "Os ataques de Groko causam +1d4 pontos de dano contra inimigos que já sofreram dano na rodada.",
+        "html": "<p>Os ataques de Groko causam +1d4 pontos de dano contra inimigos que já sofreram dano na rodada.</p>"
+      },
+      {
+        "nome": "Símbolo Sagrado Energizado",
+        "acao": "Movimento, 1 PM",
+        "texto": "Groko energiza seu símbolo sagrado. Até o fim da cena, ele emite uma luz avermelhada que ilumina como uma tocha e, enquanto estiver sendo empunhado pelo Groko, reduz o custo de magias divinas em –1 PM.",
+        "html": "<p>Groko energiza seu símbolo sagrado. Até o fim da cena, ele emite uma luz avermelhada que ilumina como uma tocha e, enquanto estiver sendo empunhado pelo Groko, reduz o custo de magias divinas em –1 PM.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como um clérigo de Kallyadranoch de 3º nível (CD 19). • Curar Ferimentos (Padrão, 3 PM) Uma criatura adjacente cura 4d8+4 PV. • Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa até seu próximo turno. • Perdição (Padrão, 1 PM) Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena.",
+        "html": "<p>Como um clérigo de Kallyadranoch de 3º nível (CD 19).</p><ul><li><em>Curar Ferimentos (Padrão, 3 PM)</em> Uma criatura adjacente cura 4d8+4 PV.</li><li><em>Escudo da Fé (Reação, 1 PM)</em> Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa até seu próximo turno.</li><li><em>Perdição (Padrão, 1 PM)</em> Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena.</li></ul>",
+        "itens": [
+          "Curar Ferimentos (Padrão, 3 PM) Uma criatura adjacente cura 4d8+4 PV.",
+          "Escudo da Fé (Reação, 1 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +2 na Defesa até seu próximo turno.",
+          "Perdição (Padrão, 1 PM) Criaturas escolhidas em alcance curto sofrem –1 em testes de ataque e rolagens de dano até o fim da cena."
+        ]
+      },
+      {
+        "nome": "Sensibilidade a Luz",
+        "acao": null,
+        "texto": "Quando exposto à luz do sol ou similar, Groko fica ofuscado.",
+        "html": "<p>Quando exposto à luz do sol ou similar, Groko fica ofuscado.</p>"
       }
     ],
     "atributos": {
@@ -49,6 +71,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #216",
     "paginaPdf": 81,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   }
 ]

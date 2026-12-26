@@ -2,6 +2,16 @@
 
 Da versão mais nova para a mais antiga.
 
+## 1.4.0
+
+- Compêndio Bestiário de Arton: 373 atores novos, as fichas da *Dragão Brasil* e do Blog Jambô que não repetem as dos livros. Pastas novas: `Dragão Brasil` (253, edições #184 a #233, regra do Jogo do Ano), `Dragão Brasil (regra antiga)` (116, edições #157 a #183) e `Blog Jambô` (4).
+- Fichas da regra antiga (até a #183 e as do blog): os atributos impressos como valor (18) viram modificador (4), que é o que o sistema usa. Defesa, PV, testes e danos continuam os da revista, feitos para a regra da época. G.L.E.C.O. (#184) também tinha valores no lugar dos modificadores.
+- Magias citadas só pelo nome viram itens com os números básicos do sistema e um link para o texto no compêndio Magias. Explosão Flamejante, da regra antiga, aponta para Explosão de Chamas.
+- O que a revista não imprimiu: Hit e Brys (#206) não têm PV e ficaram com 1, para preencher na mesa; Mestre da Caça Haggar (#183) não tem atributos; Esfera Alquímica (#185) e Escamas Vivas Inexperiente (#212) não têm Iniciativa nem Percepção; Greng (#190) tem Reflexos "+X"; Ellyn (#198), Sandro Galtran e as centopeias (#160, #162) não têm ND. Lester (#190) e Lobo Solitário (#205) não têm deslocamento e usam 9m e 15m.
+- Acertos sobre a revista: Centopeia-zumbi tem 169 PV, como diz o texto da matéria (a ficha traz 16); Zumbi Infinito usa os 15 PV mínimos da habilidade que o cria; Lua de Sangue, de Shirosaki Ichiro, usa o mesmo +27 das garras, porque o bônus não foi impresso; Olho de Sszzaas, de Niele, usa o maior dos dois bônus ("+3 ou +7").
+- Dragão de Gorad (#166) foi lido só do texto extraído, porque o PDF dessa edição não estava na pasta.
+- `tools/fichas`: leitor próprio para a *Dragão Brasil* (`dragao-fontes.py`). As 369 fichas da revista foram revisadas edição por edição.
+
 ## 1.3.0
 
 - Compêndio Bestiário de Arton: 440 atores novos, as fichas dos livros oficiais que ainda faltavam. Pastas novas: `Guia de NPCs` (93), `Fim dos Tempos` (79, arcos 1 e 2), `Só Aventuras` (73), `A Libertação de Valkaria` (66), `Deuses de Arton` (62), `Coração de Rubi` (51), `Uma Visita a Vectora` (6), `Encartes` (4) e `Torre dos Pesadelos` (2). As 4 de Ameaças de Arton foram para as pastas que já existiam: Dragão Bicéfalo, Bispo do Forte Sagrado, Dejeto Vivo e Cardume de Aquin'ne.

@@ -16,13 +16,14 @@
     "pvTexto": "13",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "[Bando] Galho +11 (1d3+2 impacto).",
-    "aDistancia": "Cuspe venenoso +14 (1d4+7 ácido mais veneno, alcance curto).",
+    "corpoACorpo": "Galho +11 (1d3+2 impacto)",
+    "aDistancia": "Cuspe venenoso +14 (1d4+7 ácido mais veneno, alcance curto)",
     "habilidades": [
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Veneno urticante (cego e vulnerável por 1 rodada, Fort CD 16 evita)."
+        "texto": "Veneno urticante (cego e vulnerável por 1 rodada, Fort CD 16 evita).",
+        "html": "<p>Veneno urticante (cego e vulnerável por 1 rodada, Fort CD 16 evita).</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #203",
     "paginaPdf": 80,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Mineiro Meio-Orc",
@@ -58,7 +60,7 @@
     "pvTexto": "5",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Arma +7 (1d6+3, x4).",
+    "corpoACorpo": "Arma +7 (1d6+3, x4)",
     "aDistancia": "",
     "habilidades": [],
     "atributos": {
@@ -75,7 +77,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #203",
     "paginaPdf": 80,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Carruagem de Comando Danificada",
@@ -94,23 +97,33 @@
     "pvTexto": "99",
     "pm": 0,
     "deslocamento": "15m (10q), sem redução por terreno difícil",
-    "corpoACorpo": "Pancada +10 (2d8+10).",
+    "corpoACorpo": "Pancada +10 (2d8+10)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Cúpula de Proteção",
         "acao": null,
-        "texto": "O piloto da carruagem de comando está protegido por uma cúpula protetora (como o efeito básico da magia Campo de Força). Se o campo for destruído, a carruagem usa sua próxima ação de movimento para refazê-lo."
+        "texto": "O piloto da carruagem de comando está protegido por uma cúpula protetora (como o efeito básico da magia Campo de Força). Se o campo for destruído, a carruagem usa sua próxima ação de movimento para refazê-lo.",
+        "html": "<p>O piloto da carruagem de comando está protegido por uma cúpula protetora (como o efeito básico da magia <em>Campo de Força</em>). Se o campo for destruído, a carruagem usa sua próxima ação de movimento para refazê-lo.</p>"
       },
       {
         "nome": "Evacuação de Emergência",
         "acao": "Completa",
-        "texto": "Se a carruagem inicia seu turno com 20 PV ou menos, o piloto é alvo da magia Teletransporte com o aprimoramento de santuário, sem custo em PM. Em seguida, a carruagem começa a emitir um alarme agudo e fica imóvel por 2 turnos – no fim do segundo turno, ela explode, causando 3d6 pontos de dano de fogo e 3d6 pontos de dano de perfuração em todas as criaturas em alcance curto (Ref CD 20 reduz à metade). Uma palavra de comando pode impedir a explosão. e Pernas Mecânicas A carruagem recebe +5 em testes para resistir às manobras derrubar e empurrar."
+        "texto": "Se a carruagem inicia seu turno com 20 PV ou menos, o piloto é alvo da magia Teletransporte com o aprimoramento de santuário, sem custo em PM. Em seguida, a carruagem começa a emitir um alarme agudo e fica imóvel por 2 turnos – no fim do segundo turno, ela explode, causando 3d6 pontos de dano de fogo e 3d6 pontos de dano de perfuração em todas as criaturas em alcance curto (Ref CD 20 reduz à metade). Uma palavra de comando pode impedir a explosão.",
+        "html": "<p>Se a carruagem inicia seu turno com 20 PV ou menos, o piloto é alvo da magia <em>Teletransporte</em> com o aprimoramento de santuário, sem custo em PM. Em seguida, a carruagem começa a emitir um alarme agudo e fica imóvel por 2 turnos – no fim do segundo turno, ela explode, causando 3d6 pontos de dano de fogo e 3d6 pontos de dano de perfuração em todas as criaturas em alcance curto (Ref CD 20 reduz à metade). Uma palavra de comando pode impedir a explosão.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Pernas Mecânicas",
+        "acao": null,
+        "texto": "A carruagem recebe +5 em testes para resistir às manobras derrubar e empurrar.",
+        "html": "<p>A carruagem recebe +5 em testes para resistir às manobras derrubar e empurrar.</p>"
       },
       {
         "nome": "Piloto",
         "acao": null,
-        "texto": "Uma carruagem é mais eficiente quando controlada por um piloto. Pilotar exige uma ação de movimento do piloto a cada rodada e permite que a carruagem use os valores de Iniciativa, Reflexos e ataque do piloto ou os seus, os que forem maiores. O piloto é considerado uma ameaça adicional para efeitos de ND."
+        "texto": "Uma carruagem é mais eficiente quando controlada por um piloto. Pilotar exige uma ação de movimento do piloto a cada rodada e permite que a carruagem use os valores de Iniciativa, Reflexos e ataque do piloto ou os seus, os que forem maiores. O piloto é considerado uma ameaça adicional para efeitos de ND.",
+        "html": "<p>Uma carruagem é mais eficiente quando controlada por um piloto. Pilotar exige uma ação de movimento do piloto a cada rodada e permite que a carruagem use os valores de Iniciativa, Reflexos e ataque do piloto ou os seus, os que forem maiores. O piloto é considerado uma ameaça adicional para efeitos de ND.</p>"
       }
     ],
     "atributos": {
@@ -127,7 +140,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #203",
     "paginaPdf": 80,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Corvo",
@@ -146,23 +160,26 @@
     "pvTexto": "300",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Ataque desarmado x3 +26 (2d8+10).",
+    "corpoACorpo": "Ataque desarmado x3 +26 (2d8+10)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Salvação",
         "acao": null,
-        "texto": "Quando é reduzido a 0 PV ou menos, o corvo fica inconsciente, mas não morre, e sua cura acelerada continua funcionando normalmente."
+        "texto": "Quando é reduzido a 0 PV ou menos, o corvo fica inconsciente, mas não morre, e sua cura acelerada continua funcionando normalmente.",
+        "html": "<p>Quando é reduzido a 0 PV ou menos, o corvo fica inconsciente, mas não morre, e sua cura acelerada continua funcionando normalmente.</p>"
       },
       {
         "nome": "Transmitir Dor",
         "acao": "Padrão",
-        "texto": "Uma vez por cena para cada criatura, o corvo pode tocar uma criatura adjacente que tenha sido responsável por sua morte e sofrimento. A criatura sofre 12d8 pontos de dano psíquico e fica apavorada (Von CD 26 reduz à metade e reduz a duração da condição para uma rodada)."
+        "texto": "Uma vez por cena para cada criatura, o corvo pode tocar uma criatura adjacente que tenha sido responsável por sua morte e sofrimento. A criatura sofre 12d8 pontos de dano psíquico e fica apavorada (Von CD 26 reduz à metade e reduz a duração da condição para uma rodada).",
+        "html": "<p>Uma vez por cena para cada criatura, o corvo pode tocar uma criatura adjacente que tenha sido responsável por sua morte e sofrimento. A criatura sofre 12d8 pontos de dano psíquico e fica apavorada (Von CD 26 reduz à metade e reduz a duração da condição para uma rodada).</p>"
       },
       {
         "nome": "Vingança Maldita",
         "acao": null,
-        "texto": "O corvo recebe +1 no multiplicador de crítico e +2d8 em rolagens de dano contra criaturas que tenham sido responsáveis por sua morte e sofrimento."
+        "texto": "O corvo recebe +1 no multiplicador de crítico e +2d8 em rolagens de dano contra criaturas que tenham sido responsáveis por sua morte e sofrimento.",
+        "html": "<p>O corvo recebe +1 no multiplicador de crítico e +2d8 em rolagens de dano contra criaturas que tenham sido responsáveis por sua morte e sofrimento.</p>"
       }
     ],
     "atributos": {
@@ -179,6 +196,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #203",
     "paginaPdf": 114,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   }
 ]

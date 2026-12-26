@@ -11,28 +11,31 @@
     "fort": 4,
     "ref": 14,
     "von": 9,
-    "defesas": "fredução de fogo 5",
+    "defesas": "redução de fogo 5",
     "pv": 24,
     "pvTexto": "24",
     "pm": 0,
     "deslocamento": "9m (6q), escavação 9m (6q)",
-    "corpoACorpo": "Mordida +16 (4d4+12, 19).",
+    "corpoACorpo": "Mordida +16 (4d4+12, 19)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "ARMADILHA DE FERRÃO",
+        "nome": "Armadilha de Ferrão",
         "acao": null,
-        "texto": "Se estiver imóvel sob a areia, a arraia-seca funciona como uma armadilha que ocupa um quadrado de 1,5m. Uma criatura que entre no espaço ocupado pela arraia-seca sofre 4d8+6 pontos de dano de perfuração e fica sangrando (Ref CD 17 reduz à metade e evita a condição). Uma arraia-seca não pode ser “desarmada” como uma armadilha normal, mas pode ser encontrada (veja Espreitadora das Areias)."
+        "texto": "Se estiver imóvel sob a areia, a arraia-seca funciona como uma armadilha que ocupa um quadrado de 1,5m. Uma criatura que entre no espaço ocupado pela arraia-seca sofre 4d8+6 pontos de dano de perfuração e fica sangrando (Ref CD 17 reduz à metade e evita a condição). Uma arraia-seca não pode ser “desarmada” como uma armadilha normal, mas pode ser encontrada (veja Espreitadora das Areias).",
+        "html": "<p>Se estiver imóvel sob a areia, a arraia-seca funciona como uma armadilha que ocupa um quadrado de 1,5m. Uma criatura que entre no espaço ocupado pela arraia-seca sofre 4d8+6 pontos de dano de perfuração e fica sangrando (Ref CD 17 reduz à metade e evita a condição). Uma arraia-seca não pode ser “desarmada” como uma armadilha normal, mas pode ser encontrada (veja Espreitadora das Areias).</p>"
       },
       {
-        "nome": "DESLIZAMENTO CAMUFLADO",
+        "nome": "Deslizamento Camuflado",
         "acao": null,
-        "texto": "A arraia-seca tem camuflagem leve enquanto está em terreno arenoso."
+        "texto": "A arraia-seca tem camuflagem leve enquanto está em terreno arenoso.",
+        "html": "<p>A arraia-seca tem camuflagem leve enquanto está em terreno arenoso.</p>"
       },
       {
-        "nome": "ESPREITADORA DAS AREIAS",
+        "nome": "Espreitadora das Areias",
         "acao": null,
-        "texto": "Enquanto a arraia-seca estiver parada sob a areia, é muito difícil percebê-la. Em vez do normal, a CD de Investigação ou Percepção para perceber a arraia-seca é 30, ou +10 em seu teste de Furtividade, o que for maior."
+        "texto": "Enquanto a arraia-seca estiver parada sob a areia, é muito difícil percebê-la. Em vez do normal, a CD de Investigação ou Percepção para perceber a arraia-seca é 30, ou +10 em seu teste de Furtividade, o que for maior.",
+        "html": "<p>Enquanto a arraia-seca estiver parada sob a areia, é muito difícil percebê-la. Em vez do normal, a CD de Investigação ou Percepção para perceber a arraia-seca é 30, ou +10 em seu teste de Furtividade, o que for maior.</p>"
       }
     ],
     "atributos": {
@@ -49,7 +52,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #231",
     "paginaPdf": 28,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Anshira",
@@ -72,14 +76,36 @@
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "SIMBIOSE ROCHOSA",
+        "nome": "Refúgio Rochoso",
         "acao": null,
-        "texto": "O espírito de uma anshira abrange, na verdade, a caverna onde ela vive. Quando sua forma humanoide é destruída, outra surge em 2d4 dias no ponto mais profundo da caverna. A forma humanoide de uma anshira não pode se afastar mais de 2km da entrada de sua caverna, ou perde 8d6 pontos de vida por hora. Essa perda de vida só pode ser curada após a anshira retornar para sua caverna. A única forma de matar uma anshira é causar um desmoronamento enquanto ela está fora da caverna."
+        "texto": "A caverna da anshira fornece uma condição de descanso confortável para a anshira e quaisquer criaturas que ela acolher.",
+        "html": "<p>A caverna da anshira fornece uma condição de descanso confortável para a anshira e quaisquer criaturas que ela acolher.</p>",
+        "magica": true
       },
       {
-        "nome": "RAÇA VARIANTE: SAHIRI MAGIAS",
+        "nome": "Sentidos da Caverna",
         "acao": null,
-        "texto": "Como uma conjuradora de 9º Sahiri é uma variante da raça dahllan. Para criar um personagem desta raça, use as habilidades de dahllan, mas substitua Amiga das Plantas e Armadura de Allihanna pelas seguintes. ANIMAR ROCHAS. Você pode usar magia para transformar rochas em criaturas sob seu controle. Isso funciona como a magia Conjurar Monstro, exceto que você precisa ter acesso a uma porção de terra ou rocha equivalente a uma criatura Pequena. Caso aprenda essa magia, seu custo diminui em –1 PM. e PROTEÇÃO DA TERRA. Quando sofre dano enquanto está em contato com terra ou pedra, você pode gastar 1 PM para reduzir esse dano em 5. nível (CD 32). • Comando (Padrão, 4 PM) No início do seu próximo turno, duas criaturas em alcance curto ficam pasmas por 1 rodada (Von evita; cada criatura só pode ficar pasma por esta magia uma vez por cena). • Controlar Terra (Padrão, 9 PM) A anshira transforma 9 cubos de terra com 1,5m de lado em alcance longo em uma parede (RD 8 e 50 PV) que fornece cobertura total. Ela pode aplicar outros efeitos aos cubos (Tormenta20, p. 188). • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita). Ações hostis contra o alvo ou seus aliados dissipam a magia. • Pele de Pedra (Padrão, 6 PM) A anshira recebe redução de dano 5 até o fim da cena. • Tranquilidade (Padrão, 2 PM) Até o fim da cena, uma criatura em alcance curto tem sua atitude mudada para indiferente e não pode atacar ou realizar qualquer ação hostil (Von reduz para penalidade de –2 em testes de ataque). Ações hostis contra o alvo ou seus aliados dissipam a magia."
+        "texto": "Dentro de sua caverna, a anshira tem percepção às cegas, com alcance em toda a área da caverna.",
+        "html": "<p>Dentro de sua caverna, a anshira tem percepção às cegas, com alcance em toda a área da caverna.</p>"
+      },
+      {
+        "nome": "Simbiose Rochosa",
+        "acao": null,
+        "texto": "O espírito de uma anshira abrange, na verdade, a caverna onde ela vive. Quando sua forma humanoide é destruída, outra surge em 2d4 dias no ponto mais profundo da caverna. A forma humanoide de uma anshira não pode se afastar mais de 2km da entrada de sua caverna, ou perde 8d6 pontos de vida por hora. Essa perda de vida só pode ser curada após a anshira retornar para sua caverna. A única forma de matar uma anshira é causar um desmoronamento enquanto ela está fora da caverna.",
+        "html": "<p>O espírito de uma anshira abrange, na verdade, a caverna onde ela vive. Quando sua forma humanoide é destruída, outra surge em 2d4 dias no ponto mais profundo da caverna. A forma humanoide de uma anshira não pode se afastar mais de 2km da entrada de sua caverna, ou perde 8d6 pontos de vida por hora. Essa perda de vida só pode ser curada após a anshira retornar para sua caverna. A única forma de matar uma anshira é causar um desmoronamento enquanto ela está fora da caverna.</p>"
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Como uma conjuradora de 9º nível (CD 32). • Comando (Padrão, 4 PM) No início do seu próximo turno, duas criaturas em alcance curto ficam pasmas por 1 rodada (Von evita; cada criatura só pode ficar pasma por esta magia uma vez por cena). • Controlar Terra (Padrão, 9 PM) A anshira transforma 9 cubos de terra com 1,5m de lado em alcance longo em uma parede (RD 8 e 50 PV) que fornece cobertura total. Ela pode aplicar outros efeitos aos cubos (Tormenta20, p. 188). • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita). Ações hostis contra o alvo ou seus aliados dissipam a magia. • Pele de Pedra (Padrão, 6 PM) A anshira recebe redução de dano 5 até o fim da cena. • Tranquilidade (Padrão, 2 PM) Até o fim da cena, uma criatura em alcance curto tem sua atitude mudada para indiferente e não pode atacar ou realizar qualquer ação hostil (Von reduz para penalidade de –2 em testes de ataque). Ações hostis contra o alvo ou seus aliados dissipam a magia.",
+        "html": "<p>Como uma conjuradora de 9º nível (CD 32).</p><ul><li><em>Comando (Padrão, 4 PM)</em> No início do seu próximo turno, duas criaturas em alcance curto ficam pasmas por 1 rodada (Von evita; cada criatura só pode ficar pasma por esta magia uma vez por cena).</li><li><em>Controlar Terra (Padrão, 9 PM)</em> A anshira transforma 9 cubos de terra com 1,5m de lado em alcance longo em uma parede (RD 8 e 50 PV) que fornece cobertura total. Ela pode aplicar outros efeitos aos cubos (Tormenta20, p. 188).</li><li><em>Enfeitiçar (Padrão, 1 PM)</em> Um humanoide em alcance curto fica enfeitiçado (Von evita). Ações hostis contra o alvo ou seus aliados dissipam a magia.</li><li><em>Pele de Pedra (Padrão, 6 PM)</em> A anshira recebe redução de dano 5 até o fim da cena.</li><li><em>Tranquilidade (Padrão, 2 PM)</em> Até o fim da cena, uma criatura em alcance curto tem sua atitude mudada para indiferente e não pode atacar ou realizar qualquer ação hostil (Von reduz para penalidade de –2 em testes de ataque). Ações hostis contra o alvo ou seus aliados dissipam a magia.</li></ul>",
+        "itens": [
+          "Comando (Padrão, 4 PM) No início do seu próximo turno, duas criaturas em alcance curto ficam pasmas por 1 rodada (Von evita; cada criatura só pode ficar pasma por esta magia uma vez por cena).",
+          "Controlar Terra (Padrão, 9 PM) A anshira transforma 9 cubos de terra com 1,5m de lado em alcance longo em uma parede (RD 8 e 50 PV) que fornece cobertura total. Ela pode aplicar outros efeitos aos cubos (Tormenta20, p. 188).",
+          "Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita). Ações hostis contra o alvo ou seus aliados dissipam a magia.",
+          "Pele de Pedra (Padrão, 6 PM) A anshira recebe redução de dano 5 até o fim da cena.",
+          "Tranquilidade (Padrão, 2 PM) Até o fim da cena, uma criatura em alcance curto tem sua atitude mudada para indiferente e não pode atacar ou realizar qualquer ação hostil (Von reduz para penalidade de –2 em testes de ataque). Ações hostis contra o alvo ou seus aliados dissipam a magia."
+        ]
       }
     ],
     "atributos": {
@@ -96,7 +122,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #231",
     "paginaPdf": 29,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Caçador de Condenados",
@@ -115,23 +142,33 @@
     "pvTexto": "530",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Cimitarra +34 (4d6+10, 18), foice +34 (4d4+10, x3), maça +34 (3d8+10), machadinha +34 (4d6+10, x3) e cauda +34 (2d12+10 corte).",
+    "corpoACorpo": "Cimitarra +34 (4d6+10, 18), foice +34 (4d4+10, x3), maça +34 (3d8+10), machadinha +34 (4d6+10, x3) e cauda +34 (2d12+10 corte)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "CAUDA ÓSSEA",
+        "nome": "Cauda Óssea",
         "acao": null,
-        "texto": "Se um ataque de cauda do caçador de condenados acertar uma criatura por 5 ou mais, essa criatura fica sangrando."
+        "texto": "Se um ataque de cauda do caçador de condenados acertar uma criatura por 5 ou mais, essa criatura fica sangrando.",
+        "html": "<p>Se um ataque de cauda do caçador de condenados acertar uma criatura por 5 ou mais, essa criatura fica sangrando.</p>"
       },
       {
-        "nome": "CONDENAÇÃO CORRUPTA",
-        "acao": "MOVIMENTO",
-        "texto": "O caçador de condenados condena uma criatura em alcance curto. A criatura condenada fica abalada e alquebrada (Von CD 31 evita e a criatura não pode mais ser afetada por esta habilidade por 24 horas). Recarga (movimento). Mental. e SEQUÊNCIA MORTAL Sempre que acerta um ataque em uma criatura, o caçador dos condenados recebe um bônus cumulativo de +1d6 em rolagens de dano contra aquela criatura até o final do turno. Por cada ataque que acertou nesse turno em uma criatura, o caçador causa +1d6 pontos de dano com seus ataques naquela criatura até o fim do turno."
+        "nome": "Condenação Corrupta",
+        "acao": "Movimento",
+        "texto": "O caçador de condenados condena uma criatura em alcance curto. A criatura condenada fica abalada e alquebrada (Von CD 31 evita e a criatura não pode mais ser afetada por esta habilidade por 24 horas). Recarga (movimento). Mental.",
+        "html": "<p>O caçador de condenados condena uma criatura em alcance curto. A criatura condenada fica abalada e alquebrada (Von CD 31 evita e a criatura não pode mais ser afetada por esta habilidade por 24 horas). <em>Recarga (movimento). Mental</em>.</p>",
+        "magica": true
       },
       {
-        "nome": "OBEDIÊNCIA ETERNA",
+        "nome": "Sequência Mortal",
         "acao": null,
-        "texto": "O caçador sofre –5 em testes contra devotos de Sszzaas."
+        "texto": "Sempre que acerta um ataque em uma criatura, o caçador dos condenados recebe um bônus cumulativo de +1d6 em rolagens de dano contra aquela criatura até o final do turno. Por cada ataque que acertou nesse turno em uma criatura, o caçador causa +1d6 pontos de dano com seus ataques naquela criatura até o fim do turno.",
+        "html": "<p>Sempre que acerta um ataque em uma criatura, o caçador dos condenados recebe um bônus cumulativo de +1d6 em rolagens de dano contra aquela criatura até o final do turno. Por cada ataque que acertou nesse turno em uma criatura, o caçador causa +1d6 pontos de dano com seus ataques naquela criatura até o fim do turno.</p>"
+      },
+      {
+        "nome": "Obediência Eterna",
+        "acao": null,
+        "texto": "O caçador sofre –5 em testes contra devotos de Sszzaas.",
+        "html": "<p>O caçador sofre –5 em testes contra devotos de Sszzaas.</p>"
       }
     ],
     "atributos": {
@@ -148,7 +185,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #231",
     "paginaPdf": 30,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Constritora Arenosa",
@@ -167,33 +205,38 @@
     "pvTexto": "325",
     "pm": 0,
     "deslocamento": "9m (6q), escalar 6m (4q)",
-    "corpoACorpo": "Mordida +26 (6d12+23).",
+    "corpoACorpo": "Mordida +26 (6d12+23)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "AGARRAR APRIMORADO",
-        "acao": "LIVRE",
-        "texto": "Se a constritora arenosa acerta um ataque de mordida, pode fazer a manobra agarrar (teste +28)."
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Se a constritora arenosa acerta um ataque de mordida, pode fazer a manobra agarrar (teste +28).",
+        "html": "<p>Se a constritora arenosa acerta um ataque de mordida, pode fazer a manobra agarrar (teste +28).</p>"
       },
       {
-        "nome": "CONSTRIÇÃO",
-        "acao": "LIVRE",
-        "texto": "No início de cada um de seus turnos, a constritora causa 12d12+23 pontos de dano de impacto na criatura que estiver agarrando."
+        "nome": "Constrição",
+        "acao": "Livre",
+        "texto": "No início de cada um de seus turnos, a constritora causa 12d12+23 pontos de dano de impacto na criatura que estiver agarrando.",
+        "html": "<p>No início de cada um de seus turnos, a constritora causa 12d12+23 pontos de dano de impacto na criatura que estiver agarrando.</p>"
       },
       {
-        "nome": "ESCORRER",
+        "nome": "Escorrer",
         "acao": null,
-        "texto": "A constritora pode passar por qualquer espaço apertado (veja Tormenta20, p. 115) por onde um grão de areia poderia passar."
+        "texto": "A constritora pode passar por qualquer espaço apertado (veja Tormenta20, p. 115) por onde um grão de areia poderia passar.",
+        "html": "<p>A constritora pode passar por qualquer espaço apertado (veja Tormenta20, p. 115) por onde um grão de areia poderia passar.</p>"
       },
       {
-        "nome": "FORMA DE AREIA",
+        "nome": "Forma de Areia",
         "acao": null,
-        "texto": "A constritora pode se transformar em uma pilha de areia imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura. Se a constritora estiver em terreno arenoso, a CD do teste de Percepção aumenta para 40."
+        "texto": "A constritora pode se transformar em uma pilha de areia imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura. Se a constritora estiver em terreno arenoso, a CD do teste de Percepção aumenta para 40.",
+        "html": "<p>A constritora pode se transformar em uma pilha de areia imóvel. Se ela estiver assim, um personagem deve passar num teste de Percepção (CD 35) para perceber que ela é uma criatura. Se a constritora estiver em terreno arenoso, a CD do teste de Percepção aumenta para 40.</p>"
       },
       {
-        "nome": "VULNERABILIDADE HÍDRICA",
+        "nome": "Vulnerabilidade Hídrica",
         "acao": null,
-        "texto": "Se passar pelo menos 1 rodada imersa em algum líquido, a constritora começa a se transformar em lama. Se isso acontecer, ela fica debilitada e lenta até passar pelo menos 1 hora fora do líquido."
+        "texto": "Se passar pelo menos 1 rodada imersa em algum líquido, a constritora começa a se transformar em lama. Se isso acontecer, ela fica debilitada e lenta até passar pelo menos 1 hora fora do líquido.",
+        "html": "<p>Se passar pelo menos 1 rodada imersa em algum líquido, a constritora começa a se transformar em lama. Se isso acontecer, ela fica debilitada e lenta até passar pelo menos 1 hora fora do líquido.</p>"
       }
     ],
     "atributos": {
@@ -206,11 +249,12 @@
     },
     "pericias": "Furtividade +8 (+13 em deserto)",
     "equipamento": "",
-    "tesouro": "Duas gemas negras (T$ 1.000 cada)",
+    "tesouro": "Duas gemas negras (T$ 1.000 cada) e duas presas de ônix (cada uma vale T$ 300 para fabricar uma arma de corte, leve ou de uma mão, superior)",
     "avisos": [],
     "fonte": "Dragão Brasil #231",
     "paginaPdf": 31,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Ressecado Saqueador",
@@ -229,23 +273,27 @@
     "pvTexto": "30",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Cimitarra +16 (2d6+12, 18, mais 2d8 trevas).",
-    "aDistancia": "Arco curto +16 (2d6+12, x3, mais 2d8 trevas).",
+    "corpoACorpo": "Cimitarra +16 (2d6+12, 18, mais 2d8 trevas)",
+    "aDistancia": "Arco curto +16 (2d6+12, x3, mais 2d8 trevas)",
     "habilidades": [
       {
-        "nome": "CELERIDADE ODIOSA",
+        "nome": "Celeridade Odiosa",
         "acao": null,
-        "texto": "O ressecado saqueador pode executar uma ação padrão adicional em seu primeiro turno de combate."
+        "texto": "O ressecado saqueador pode executar uma ação padrão adicional em seu primeiro turno de combate.",
+        "html": "<p>O ressecado saqueador pode executar uma ação padrão adicional em seu primeiro turno de combate.</p>"
       },
       {
-        "nome": "ÓDIO AOS VIVOS",
+        "nome": "Ódio Aos Vivos",
         "acao": null,
-        "texto": "Contra criaturas vivas, o ressecado recebe +2 em testes de perícia e causa +2d4 pontos de dano."
+        "texto": "Contra criaturas vivas, o ressecado recebe +2 em testes de perícia e causa +2d4 pontos de dano.",
+        "html": "<p>Contra criaturas vivas, o ressecado recebe +2 em testes de perícia e causa +2d4 pontos de dano.</p>"
       },
       {
-        "nome": "VISÃO TUMULAR",
+        "nome": "Visão Tumular",
         "acao": null,
-        "texto": "O ressecado está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis. e"
+        "texto": "O ressecado está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis.",
+        "html": "<p>O ressecado está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -262,7 +310,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #231",
     "paginaPdf": 32,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Ressecado Líder",
@@ -281,28 +330,33 @@
     "pvTexto": "280",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Cimitarra x2 +24 (2d6+12, 18, mais 2d8 trevas).",
-    "aDistancia": "Arco curto x2 +24 (2d6+12, x3, mais 2d8 trevas).",
+    "corpoACorpo": "Cimitarra x2 +24 (2d6+12, 18, mais 2d8 trevas)",
+    "aDistancia": "Arco curto x2 +24 (2d6+12, x3, mais 2d8 trevas)",
     "habilidades": [
       {
-        "nome": "CELERIDADE ODIOSA",
+        "nome": "Celeridade Odiosa",
         "acao": null,
-        "texto": "O ressecado líder pode executar uma ação padrão adicional em seu primeiro turno de combate."
+        "texto": "O ressecado líder pode executar uma ação padrão adicional em seu primeiro turno de combate.",
+        "html": "<p>O ressecado líder pode executar uma ação padrão adicional em seu primeiro turno de combate.</p>"
       },
       {
-        "nome": "ÓDIO AOS VIVOS",
+        "nome": "Ódio Aos Vivos",
         "acao": null,
-        "texto": "Contra criaturas vivas, o ressecado recebe +2 em testes de perícia e causa +2d4 pontos de dano."
+        "texto": "Contra criaturas vivas, o ressecado recebe +2 em testes de perícia e causa +2d4 pontos de dano.",
+        "html": "<p>Contra criaturas vivas, o ressecado recebe +2 em testes de perícia e causa +2d4 pontos de dano.</p>"
       },
       {
-        "nome": "ORDENS LETAIS",
-        "acao": "MOVIMENTO",
-        "texto": "O ressecado comanda seus aliados ressecados em alcance médio. Eles recebem +1d4 em rolagens de dano até o fim da cena. Contra criaturas vivas, este bônus se torna +2d4."
+        "nome": "Ordens Letais",
+        "acao": "Movimento",
+        "texto": "O ressecado comanda seus aliados ressecados em alcance médio. Eles recebem +1d4 em rolagens de dano até o fim da cena. Contra criaturas vivas, este bônus se torna +2d4.",
+        "html": "<p>O ressecado comanda seus aliados ressecados em alcance médio. Eles recebem +1d4 em rolagens de dano até o fim da cena. Contra criaturas vivas, este bônus se torna +2d4.</p>"
       },
       {
-        "nome": "VISÃO TUMULAR",
+        "nome": "Visão Tumular",
         "acao": null,
-        "texto": "O ressecado está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis. e"
+        "texto": "O ressecado está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis.",
+        "html": "<p>O ressecado está permanentemente sob efeito da magia Visão Mística com o aprimoramento que permite enxergar criaturas e objetos invisíveis.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -319,7 +373,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #231",
     "paginaPdf": 32,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Bianco",
@@ -338,23 +393,32 @@
     "pvTexto": "45",
     "pm": 8,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Pancada +8 (1d6+4).",
+    "corpoACorpo": "Pancada +8 (1d6+4)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "ATAQUE FURTIVO",
+        "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+2d6."
+        "texto": "+2d6.",
+        "html": "<p>+2d6.</p>"
       },
       {
-        "nome": "SOMBRA BRANCA",
+        "nome": "Sombra Branca",
         "acao": null,
-        "texto": "Bianco não sofre penalidade em testes de Furtividade por se mover com seu deslocamento normal e reduz a penalidade por atacar e fazer outras ações chamativas para –10."
+        "texto": "Bianco não sofre penalidade em testes de Furtividade por se mover com seu deslocamento normal e reduz a penalidade por atacar e fazer outras ações chamativas para –10.",
+        "html": "<p>Bianco não sofre penalidade em testes de Furtividade por se mover com seu deslocamento normal e reduz a penalidade por atacar e fazer outras ações chamativas para –10.</p>"
       },
       {
-        "nome": "TRUQUE CIRCENSE",
+        "nome": "Truque Circense",
         "acao": null,
-        "texto": "Bianco pode lançar as seguintes magias simuladas como um conjurador arcano de 2º nível (CD 18). • Área Escorregadia (Padrão, 2 PM) Criaturas numa área de 4,5m de lado em alcance curto ficam caídas (Ref evita). Nas rodadas seguintes, criaturas que tentem se movimentar pela área devem fazer um teste de Acrobacia para equilíbrio (CD 15). • Hipnotismo (Padrão, 1 PM) Um humanoide em alcance curto fica fascinado por 1d4 rodadas (Von evita e deixa imune por 1 dia). • Imagem Espelhada (Padrão, 1 PM) Três cópias ilusórias de Bianco surgem ao seu redor, concedendo +6 na Defesa. Cada vez que um ataque erra Bianco, uma das cópias desaparece e o bônus na Defesa diminui em 2. • Primor Atlético (Padrão,2 PM) Até o fim da cena, Bianco recebe deslocamento +9m, +10 em Atletismo e pode escalar paredes sem teste e sem ficar desprevenido."
+        "texto": "Bianco pode lançar as seguintes magias simuladas como um conjurador arcano de 2º nível (CD 18). • Área Escorregadia (Padrão, 2 PM) Criaturas numa área de 4,5m de lado em alcance curto ficam caídas (Ref evita). Nas rodadas seguintes, criaturas que tentem se movimentar pela área devem fazer um teste de Acrobacia para equilíbrio (CD 15). • Hipnotismo (Padrão, 1 PM) Um humanoide em alcance curto fica fascinado por 1d4 rodadas (Von evita e deixa imune por 1 dia). • Imagem Espelhada (Padrão, 1 PM) Três cópias ilusórias de Bianco surgem ao seu redor, concedendo +6 na Defesa. Cada vez que um ataque erra Bianco, uma das cópias desaparece e o bônus na Defesa diminui em 2. • Primor Atlético (Padrão,2 PM) Até o fim da cena, Bianco recebe deslocamento +9m, +10 em Atletismo e pode escalar paredes sem teste e sem ficar desprevenido.",
+        "html": "<p>Bianco pode lançar as seguintes magias simuladas como um conjurador arcano de 2º nível (CD 18).</p><ul><li><em>Área Escorregadia (Padrão, 2 PM)</em> Criaturas numa área de 4,5m de lado em alcance curto ficam caídas (Ref evita). Nas rodadas seguintes, criaturas que tentem se movimentar pela área devem fazer um teste de Acrobacia para equilíbrio (CD 15).</li><li><em>Hipnotismo (Padrão, 1 PM)</em> Um humanoide em alcance curto fica fascinado por 1d4 rodadas (Von evita e deixa imune por 1 dia).</li><li><em>Imagem Espelhada (Padrão, 1 PM)</em> Três cópias ilusórias de Bianco surgem ao seu redor, concedendo +6 na Defesa. Cada vez que um ataque erra Bianco, uma das cópias desaparece e o bônus na Defesa diminui em 2.</li><li><em>Primor Atlético (Padrão,2 PM)</em> Até o fim da cena, Bianco recebe deslocamento +9m, +10 em Atletismo e pode escalar paredes sem teste e sem ficar desprevenido.</li></ul>",
+        "itens": [
+          "Área Escorregadia (Padrão, 2 PM) Criaturas numa área de 4,5m de lado em alcance curto ficam caídas (Ref evita). Nas rodadas seguintes, criaturas que tentem se movimentar pela área devem fazer um teste de Acrobacia para equilíbrio (CD 15).",
+          "Hipnotismo (Padrão, 1 PM) Um humanoide em alcance curto fica fascinado por 1d4 rodadas (Von evita e deixa imune por 1 dia).",
+          "Imagem Espelhada (Padrão, 1 PM) Três cópias ilusórias de Bianco surgem ao seu redor, concedendo +6 na Defesa. Cada vez que um ataque erra Bianco, uma das cópias desaparece e o bônus na Defesa diminui em 2.",
+          "Primor Atlético (Padrão,2 PM) Até o fim da cena, Bianco recebe deslocamento +9m, +10 em Atletismo e pode escalar paredes sem teste e sem ficar desprevenido."
+        ]
       }
     ],
     "atributos": {
@@ -371,7 +435,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #231",
     "paginaPdf": 46,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Rojo",
@@ -390,18 +455,20 @@
     "pvTexto": "80",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Duas Pancadas +10 (1d8+5).",
+    "corpoACorpo": "Duas Pancadas +10 (1d8+5)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "CASCUDO",
+        "nome": "Cascudo",
         "acao": null,
-        "texto": "Rojo reduz todo dano de corte, impacto e perfuração que sofre à metade."
+        "texto": "Rojo reduz todo dano de corte, impacto e perfuração que sofre à metade.",
+        "html": "<p>Rojo reduz todo dano de corte, impacto e perfuração que sofre à metade.</p>"
       },
       {
-        "nome": "VIOLÊNCIA CÔMICA",
+        "nome": "Violência Cômica",
         "acao": null,
-        "texto": "Sempre que sofre dano, Rojo recebe um bônus de +1 em testes de ataque e rolagens de dano até o fim da cena (até um máximo de +5). Se esse bônus chegar a +5, o tamanho de Rojo muda para Grande (–2 em Furtividade, +2 em manobras, dano aumenta em +1 passo) e seus ataques de pancada causam +1d6 pontos de dano de trevas. Se Rojo passar 1 rodada sem sofrer dano, perde o bônus e seu tamanho volta ao normal."
+        "texto": "Sempre que sofre dano, Rojo recebe um bônus de +1 em testes de ataque e rolagens de dano até o fim da cena (até um máximo de +5). Se esse bônus chegar a +5, o tamanho de Rojo muda para Grande (–2 em Furtividade, +2 em manobras, dano aumenta em +1 passo) e seus ataques de pancada causam +1d6 pontos de dano de trevas. Se Rojo passar 1 rodada sem sofrer dano, perde o bônus e seu tamanho volta ao normal.",
+        "html": "<p>Sempre que sofre dano, Rojo recebe um bônus de +1 em testes de ataque e rolagens de dano até o fim da cena (até um máximo de +5). Se esse bônus chegar a +5, o tamanho de Rojo muda para Grande (–2 em Furtividade, +2 em manobras, dano aumenta em +1 passo) e seus ataques de pancada causam +1d6 pontos de dano de trevas. Se Rojo passar 1 rodada sem sofrer dano, perde o bônus e seu tamanho volta ao normal.</p>"
       }
     ],
     "atributos": {
@@ -418,7 +485,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #231",
     "paginaPdf": 46,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Morrise",
@@ -437,28 +505,39 @@
     "pvTexto": "70",
     "pm": 23,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Chicote +12 (1d4+8, mais 2d6 trevas).",
+    "corpoACorpo": "Chicote +12 (1d4+8, mais 2d6 trevas)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "ESTALO DO CHICOTE",
-        "acao": "PADRÃO, 2 PM",
-        "texto": "Morrise e todos os seus aliados em alcance curto recebem +2 em testes de perícia até o fim da cena."
+        "nome": "Estalo do Chicote",
+        "acao": "Padrão, 2 PM",
+        "texto": "Morrise e todos os seus aliados em alcance curto recebem +2 em testes de perícia até o fim da cena.",
+        "html": "<p>Morrise e todos os seus aliados em alcance curto recebem +2 em testes de perícia até o fim da cena.</p>"
       },
       {
-        "nome": "PASSO SOMBRIO",
-        "acao": "LIVRE, 2 PM",
-        "texto": "Morrise se teletransporta para um espaço desocupado em alcance curto."
+        "nome": "Passo Sombrio",
+        "acao": "Livre, 2 PM",
+        "texto": "Morrise se teletransporta para um espaço desocupado em alcance curto.",
+        "html": "<p>Morrise se teletransporta para um espaço desocupado em alcance curto.</p>"
       },
       {
-        "nome": "TRANSFERIR SOFRIMENTO",
-        "acao": "REAÇÃO",
-        "texto": "Uma vez por rodada, quando Morrise sofre uma condição ou dano, ele transfere para a mantícora zumbi."
+        "nome": "Transferir Sofrimento",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando Morrise sofre uma condição ou dano, ele transfere para a mantícora zumbi.",
+        "html": "<p>Uma vez por rodada, quando Morrise sofre uma condição ou dano, ele transfere para a mantícora zumbi.</p>"
       },
       {
-        "nome": "MAGIAS",
+        "nome": "Magias",
         "acao": null,
-        "texto": "Como um feiticeiro de 3º nível (CD 20). • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Escuridão (Padrão, 3 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 6m, bloqueando a visão na área e através dela. • Infligir Ferimentos (Padrão, 3 PM) Uma criatura adjacente sofre 3d8+3 pontos de dano de trevas (Fort reduz à metade). • Raio do Enfraquecimento (Padrão, 3 PM) Uma criatura em alcance curto fica exausta (Fort reduz para fatigada). • Vitalidade Fantasma (Padrão, 3 PM) Morrise recebe 3d10 PV temporários."
+        "texto": "Como um feiticeiro de 3º nível (CD 20). • Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas). • Escuridão (Padrão, 3 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 6m, bloqueando a visão na área e através dela. • Infligir Ferimentos (Padrão, 3 PM) Uma criatura adjacente sofre 3d8+3 pontos de dano de trevas (Fort reduz à metade). • Raio do Enfraquecimento (Padrão, 3 PM) Uma criatura em alcance curto fica exausta (Fort reduz para fatigada). • Vitalidade Fantasma (Padrão, 3 PM) Morrise recebe 3d10 PV temporários.",
+        "html": "<p>Como um feiticeiro de 3º nível (CD 20).</p><ul><li><em>Amedrontar (Padrão, 3 PM)</em> Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas).</li><li><em>Escuridão (Padrão, 3 PM)</em> Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 6m, bloqueando a visão na área e através dela.</li><li><em>Infligir Ferimentos (Padrão, 3 PM)</em> Uma criatura adjacente sofre 3d8+3 pontos de dano de trevas (Fort reduz à metade).</li><li><em>Raio do Enfraquecimento (Padrão, 3 PM)</em> Uma criatura em alcance curto fica exausta (Fort reduz para fatigada).</li><li><em>Vitalidade Fantasma (Padrão, 3 PM)</em> Morrise recebe 3d10 PV temporários.</li></ul>",
+        "itens": [
+          "Amedrontar (Padrão, 3 PM) Um animal ou humanoide em alcance curto fica apavorado por 1d4+1 rodadas e depois abalado (Von reduz para abalado por 1d4 rodadas).",
+          "Escuridão (Padrão, 3 PM) Até o fim da cena, um objeto em alcance curto emana escuridão total em um raio de 6m, bloqueando a visão na área e através dela.",
+          "Infligir Ferimentos (Padrão, 3 PM) Uma criatura adjacente sofre 3d8+3 pontos de dano de trevas (Fort reduz à metade).",
+          "Raio do Enfraquecimento (Padrão, 3 PM) Uma criatura em alcance curto fica exausta (Fort reduz para fatigada).",
+          "Vitalidade Fantasma (Padrão, 3 PM) Morrise recebe 3d10 PV temporários."
+        ]
       }
     ],
     "atributos": {
@@ -475,6 +554,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #231",
     "paginaPdf": 47,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   }
 ]

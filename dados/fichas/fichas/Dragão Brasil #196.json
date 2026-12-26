@@ -16,13 +16,14 @@
     "pvTexto": "35",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "[Bando] Lança x2 +17 (1d6+5).",
-    "aDistancia": "[Bando] Azagaia +17 (1d6+5).",
+    "corpoACorpo": "Lança x2 +17 (1d6+5)",
+    "aDistancia": "Azagaia +17 (1d6+5)",
     "habilidades": [
       {
         "nome": "Arremesso de Emboscada",
         "acao": "Livre",
-        "texto": "A turba de assaltantes saca azagaias e faz um ataque à distância com ela. Essa habilidade só pode ser usada uma vez no primeiro turno do combate."
+        "texto": "A turba de assaltantes saca azagaias e faz um ataque à distância com ela. Essa habilidade só pode ser usada uma vez no primeiro turno do combate.",
+        "html": "<p>A turba de assaltantes saca azagaias e faz um ataque à distância com ela. Essa habilidade só pode ser usada uma vez no primeiro turno do combate.</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #196",
     "paginaPdf": 34,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Carter Timont",
@@ -58,23 +60,26 @@
     "pvTexto": "70",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Chicote +12 (1d3+7) e cimitarra +12 (1d6+7, 18).",
+    "corpoACorpo": "Chicote +12 (1d3+7) e cimitarra +12 (1d6+7, 18)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Chicotada Astuta",
         "acao": "Livre",
-        "texto": "Se Carter acerta um ataque de chicote, pode fazer a manobra desarmar ou derrubar (teste +21)."
+        "texto": "Se Carter acerta um ataque de chicote, pode fazer a manobra desarmar ou derrubar (teste +21).",
+        "html": "<p>Se Carter acerta um ataque de chicote, pode fazer a manobra desarmar ou derrubar (teste +21).</p>"
       },
       {
         "nome": "Mestre de Manobras",
         "acao": null,
-        "texto": "Carter recebe +5 em testes de manobras (já contabilizado)."
+        "texto": "Carter recebe +5 em testes de manobras (já contabilizado).",
+        "html": "<p>Carter recebe +5 em testes de manobras (já contabilizado).</p>"
       },
       {
         "nome": "Ódio pelos Mortos",
         "acao": null,
-        "texto": "Sempre que faz um teste contra ou relacionado a mortos-vivos (incluindo testes de ataque), Carter rola dois dados e usa o melhor resultado."
+        "texto": "Sempre que faz um teste contra ou relacionado a mortos-vivos (incluindo testes de ataque), Carter rola dois dados e usa o melhor resultado.",
+        "html": "<p>Sempre que faz um teste contra ou relacionado a mortos-vivos (incluindo testes de ataque), Carter rola dois dados e usa o melhor resultado.</p>"
       }
     ],
     "atributos": {
@@ -91,7 +96,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #196",
     "paginaPdf": 34,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Leillian Timont",
@@ -110,13 +116,20 @@
     "pvTexto": "40",
     "pm": 28,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "bordão +7 (1d6).",
+    "corpoACorpo": "bordão +7 (1d6)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Leillian lança magias como uma feiticeira de 4º nível (CD 21). • Explosão de Chamas (Padrão, 3 PM) Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Reflexos reduz à metade e evita a condição). • Imagem Espelhada (Padrão, 1 PM) Três cópias ilusórias de Leillian surgem, concedendo a ela +6 na Defesa até o fim da cena. Cada vez que um ataque errar a elfa, uma das cópias desaparece e o bônus na Defesa diminui em 2. • Luz (Padrão, 1 PM) Uma criatura em alcance curto fica ofuscada. • Toque Chocante (Padrão, 3 PM) Uma criatura adjacente sofre 4d8+4 pontos de dano de eletricidade (Fortitude reduz à metade)."
+        "texto": "Leillian lança magias como uma feiticeira de 4º nível (CD 21). • Explosão de Chamas (Padrão, 3 PM) Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Reflexos reduz à metade e evita a condição). • Imagem Espelhada (Padrão, 1 PM) Três cópias ilusórias de Leillian surgem, concedendo a ela +6 na Defesa até o fim da cena. Cada vez que um ataque errar a elfa, uma das cópias desaparece e o bônus na Defesa diminui em 2. • Luz (Padrão, 1 PM) Uma criatura em alcance curto fica ofuscada. • Toque Chocante (Padrão, 3 PM) Uma criatura adjacente sofre 4d8+4 pontos de dano de eletricidade (Fortitude reduz à metade).",
+        "html": "<p>Leillian lança magias como uma feiticeira de 4º nível (CD 21).</p><ul><li><em>Explosão de Chamas (Padrão, 3 PM)</em> Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Reflexos reduz à metade e evita a condição).</li><li><em>Imagem Espelhada (Padrão, 1 PM)</em> Três cópias ilusórias de Leillian surgem, concedendo a ela +6 na Defesa até o fim da cena. Cada vez que um ataque errar a elfa, uma das cópias desaparece e o bônus na Defesa diminui em 2.</li><li><em>Luz (Padrão, 1 PM)</em> Uma criatura em alcance curto fica ofuscada.</li><li><em>Toque Chocante (Padrão, 3 PM)</em> Uma criatura adjacente sofre 4d8+4 pontos de dano de eletricidade (Fortitude reduz à metade).</li></ul>",
+        "itens": [
+          "Explosão de Chamas (Padrão, 3 PM) Criaturas em um cone de 6m sofrem 3d6 pontos de dano de fogo e ficam em chamas (Reflexos reduz à metade e evita a condição).",
+          "Imagem Espelhada (Padrão, 1 PM) Três cópias ilusórias de Leillian surgem, concedendo a ela +6 na Defesa até o fim da cena. Cada vez que um ataque errar a elfa, uma das cópias desaparece e o bônus na Defesa diminui em 2.",
+          "Luz (Padrão, 1 PM) Uma criatura em alcance curto fica ofuscada.",
+          "Toque Chocante (Padrão, 3 PM) Uma criatura adjacente sofre 4d8+4 pontos de dano de eletricidade (Fortitude reduz à metade)."
+        ]
       }
     ],
     "atributos": {
@@ -133,7 +146,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #196",
     "paginaPdf": 34,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Grakko Timont",
@@ -158,7 +172,8 @@
       {
         "nome": "Granadas à Granel",
         "acao": "Padrão",
-        "texto": "Grakko arremessa uma granada em alcance médio. Grakko pensa pouco antes de arremessar uma de suas granadas, exceto quando ordenado por Carter. Se não tiver recebido uma ordem, quando acertar uma granada em um alvo, role 1d4 e use um dos efeitos abaixo. A CD para resistir as granadas de Grakko é 18. 1) Granada de Chamas O alvo e criaturas adjacentes sofrem 3d6+8 pontos de dano de fogo e ficam em chamas (Ref reduz o dano à metade e evita a condição). 2) Bomba Grudenta Cria um cubo de terreno difícil de 6m de lado em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD 18).. 3) Granada Corrosiva O alvo e criaturas adjacentes sofrem 2d4+10 pontos de dano de ácido, mais 2d4 na rodada seguinte (Ref reduz o dano à metade e evita o dano secundário). 4) Bomba de Cura O alvo cura 4d8+4 pontos de vida."
+        "texto": "Grakko arremessa uma granada em alcance médio. Grakko pensa pouco antes de arremessar uma de suas granadas, exceto quando ordenado por Carter. Se não tiver recebido uma ordem, quando acertar uma granada em um alvo, role 1d4 e use um dos efeitos abaixo. A CD para resistir as granadas de Grakko é 18. 1) Granada de Chamas O alvo e criaturas adjacentes sofrem 3d6+8 pontos de dano de fogo e ficam em chamas (Ref reduz o dano à metade e evita a condição). 2) Bomba Grudenta Cria um cubo de terreno difícil de 6m de lado em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD 18).. 3) Granada Corrosiva O alvo e criaturas adjacentes sofrem 2d4+10 pontos de dano de ácido, mais 2d4 na rodada seguinte (Ref reduz o dano à metade e evita o dano secundário). 4) Bomba de Cura O alvo cura 4d8+4 pontos de vida.",
+        "html": "<p>Grakko arremessa uma granada em alcance médio. Grakko pensa pouco antes de arremessar uma de suas granadas, exceto quando ordenado por Carter. Se não tiver recebido uma ordem, quando acertar uma granada em um alvo, role 1d4 e use um dos efeitos abaixo. A CD para resistir as granadas de Grakko é 18. <em>1) Granada de Chamas</em> O alvo e criaturas adjacentes sofrem 3d6+8 pontos de dano de fogo e ficam em chamas (Ref reduz o dano à metade e evita a condição). <em>2) Bomba Grudenta</em> Cria um cubo de terreno difícil de 6m de lado em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Ref evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD 18).. <em>3) Granada Corrosiva</em> O alvo e criaturas adjacentes sofrem 2d4+10 pontos de dano de ácido, mais 2d4 na rodada seguinte (Ref reduz o dano à metade e evita o dano secundário). <em>4) Bomba de Cura</em> O alvo cura 4d8+4 pontos de vida.</p>"
       }
     ],
     "atributos": {
@@ -175,7 +190,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #196",
     "paginaPdf": 34,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Subhi de Azgher",
@@ -194,18 +210,20 @@
     "pvTexto": "200",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Alfange +17 (1d10+13, 18, mais 1d6 fogo contra mortos-vivos).",
-    "aDistancia": "Azagaia +16 (1d6+8, mais 1d6 fogo contra mortos-vivos).",
+    "corpoACorpo": "Alfange +17 (1d10+13, 18, mais 1d6 fogo contra mortos-vivos)",
+    "aDistancia": "Azagaia +16 (1d6+8, mais 1d6 fogo contra mortos-vivos)",
     "habilidades": [
       {
         "nome": "Aura de Calor",
         "acao": "Movimento",
-        "texto": "Subhi emana uma aura flamejante até o fim da cena. Criaturas que comecem seu turno em alcance curto de Subhi sofrem 4d8 pontos de dano de fogo."
+        "texto": "Subhi emana uma aura flamejante até o fim da cena. Criaturas que comecem seu turno em alcance curto de Subhi sofrem 4d8 pontos de dano de fogo.",
+        "html": "<p>Subhi emana uma aura flamejante até o fim da cena. Criaturas que comecem seu turno em alcance curto de Subhi sofrem 4d8 pontos de dano de fogo.</p>"
       },
       {
         "nome": "Fulgor Solar",
         "acao": "Reação",
-        "texto": "Quando é alvo de um ataque corpo a corpo, Subhi produz um clarão que deixa o atacante ofuscado por uma rodada."
+        "texto": "Quando é alvo de um ataque corpo a corpo, Subhi produz um clarão que deixa o atacante ofuscado por uma rodada.",
+        "html": "<p>Quando é alvo de um ataque corpo a corpo, Subhi produz um clarão que deixa o atacante ofuscado por uma rodada.</p>"
       }
     ],
     "atributos": {
@@ -222,7 +240,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #196",
     "paginaPdf": 34,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Danim Ancião",
@@ -241,13 +260,14 @@
     "pvTexto": "30",
     "pm": 0,
     "deslocamento": "9m (6q), escalada 6m",
-    "corpoACorpo": "Espada curta x2 +9 (1d6, 19, mais 1d6 trevas).",
-    "aDistancia": "Arco curto x2 +9 (1d6, x3, mais 1d6 trevas).",
+    "corpoACorpo": "Espada curta x2 +9 (1d6, 19, mais 1d6 trevas)",
+    "aDistancia": "Arco curto x2 +9 (1d6, x3, mais 1d6 trevas)",
     "habilidades": [
       {
         "nome": "Visão Tripla",
         "acao": null,
-        "texto": "O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia Visão Mística com todos os aprimoramentos."
+        "texto": "O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia Visão Mística com todos os aprimoramentos.",
+        "html": "<p>O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia <em>Visão Mística</em> com todos os aprimoramentos.</p>"
       }
     ],
     "atributos": {
@@ -264,7 +284,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #196",
     "paginaPdf": 36,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Danim Venerável",
@@ -283,18 +304,27 @@
     "pvTexto": "200",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Pancada x2 +17 (1d8+5 mais 1d10 trevas).",
+    "corpoACorpo": "Pancada x2 +17 (1d8+5 mais 1d10 trevas)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Pólen Sereno",
         "acao": null,
-        "texto": "O danim venerável emite constantemente uma aura de pólen com alcance curto. Qualquer criatura que termine seu turno dentro dessa aura tem sentimentos de serenidade, sofrendo –2 nos testes de ataque até o fim da cena (Fort CD 20 evita). Se passar, a criatura se torna imune ao pólen até o fim da cena. Veneno."
+        "texto": "O danim venerável emite constantemente uma aura de pólen com alcance curto. Qualquer criatura que termine seu turno dentro dessa aura tem sentimentos de serenidade, sofrendo –2 nos testes de ataque até o fim da cena (Fort CD 20 evita). Se passar, a criatura se torna imune ao pólen até o fim da cena. Veneno.",
+        "html": "<p>O danim venerável emite constantemente uma aura de pólen com alcance curto. Qualquer criatura que termine seu turno dentro dessa aura tem sentimentos de serenidade, sofrendo –2 nos testes de ataque até o fim da cena (Fort CD 20 evita). Se passar, a criatura se torna imune ao pólen até o fim da cena. <em>Veneno</em>.</p>"
       },
       {
         "nome": "Pragas da Civilização",
         "acao": "Completa",
-        "texto": "O danim invoca 2d4+1 pragas urbanas (como corvos, insetos e morcegos) em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada do danim, têm deslocamento de voo 9m e podem gastar uma ação padrão para causar 2d10 pontos de dano de trevas em uma criatura adjacente. As pragas têm For 0, Des 2, Defesa 20 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas ou ao fim da cena. e Visão Tripla O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia Visão Mística com todos os aprimoramentos."
+        "texto": "O danim invoca 2d4+1 pragas urbanas (como corvos, insetos e morcegos) em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada do danim, têm deslocamento de voo 9m e podem gastar uma ação padrão para causar 2d10 pontos de dano de trevas em uma criatura adjacente. As pragas têm For 0, Des 2, Defesa 20 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas ou ao fim da cena.",
+        "html": "<p>O danim invoca 2d4+1 pragas urbanas (como corvos, insetos e morcegos) em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada do danim, têm deslocamento de voo 9m e podem gastar uma ação padrão para causar 2d10 pontos de dano de trevas em uma criatura adjacente. As pragas têm For 0, Des 2, Defesa 20 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas ou ao fim da cena.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Visão Tripla",
+        "acao": null,
+        "texto": "O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia Visão Mística com todos os aprimoramentos.",
+        "html": "<p>O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia <em>Visão Mística</em> com todos os aprimoramentos.</p>"
       }
     ],
     "atributos": {
@@ -311,12 +341,13 @@
     "avisos": [],
     "fonte": "Dragão Brasil #196",
     "paginaPdf": 36,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Danim Adulto",
     "nd": "11",
-    "tipo": "Humanoide (danim) Grande)",
+    "tipo": "Humanoide (danim) Grande",
     "pagina": 36,
     "iniciativa": 6,
     "percepcao": 30,
@@ -330,18 +361,27 @@
     "pvTexto": "550",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Pancada x2 +34 (2d8+8 mais 3d10 trevas) e vinhas x2 +34 (2d8+8 impacto, alcance 3m).",
+    "corpoACorpo": "Pancada x2 +34 (2d8+8 mais 3d10 trevas) e vinhas x2 +34 (2d8+8 impacto, alcance 3m)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Pólen Sereno",
         "acao": null,
-        "texto": "O danim adulto emite constantemente uma aura de pólen com alcance curto. Qualquer criatura que termine seu turno dentro dessa aura tem sentimentos de serenidade, sofrendo –5 nos testes de ataque até o fim da cena (Fort CD 31 evita). Se passar, a criatura se torna imune ao pólen até o fim da cena. Veneno."
+        "texto": "O danim adulto emite constantemente uma aura de pólen com alcance curto. Qualquer criatura que termine seu turno dentro dessa aura tem sentimentos de serenidade, sofrendo –5 nos testes de ataque até o fim da cena (Fort CD 31 evita). Se passar, a criatura se torna imune ao pólen até o fim da cena. Veneno.",
+        "html": "<p>O danim adulto emite constantemente uma aura de pólen com alcance curto. Qualquer criatura que termine seu turno dentro dessa aura tem sentimentos de serenidade, sofrendo –5 nos testes de ataque até o fim da cena (Fort CD 31 evita). Se passar, a criatura se torna imune ao pólen até o fim da cena. <em>Veneno</em>.</p>"
       },
       {
         "nome": "Pragas da Civilização",
         "acao": "Completa",
-        "texto": "O danim invoca 2d6+1 pragas urbanas (como corvos, insetos e morcegos) em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada do danim, têm deslocamento de voo 9m e podem gastar uma ação padrão para causar 3d10 pontos de dano de trevas em uma criatura adjacente. As pragas têm For 0, Des 2, Defesa 33 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas ou ao fim da cena.e Visão Tripla O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia Visão Mística com todos os aprimoramentos."
+        "texto": "O danim invoca 2d6+1 pragas urbanas (como corvos, insetos e morcegos) em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada do danim, têm deslocamento de voo 9m e podem gastar uma ação padrão para causar 3d10 pontos de dano de trevas em uma criatura adjacente. As pragas têm For 0, Des 2, Defesa 33 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas ou ao fim da cena.",
+        "html": "<p>O danim invoca 2d6+1 pragas urbanas (como corvos, insetos e morcegos) em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada do danim, têm deslocamento de voo 9m e podem gastar uma ação padrão para causar 3d10 pontos de dano de trevas em uma criatura adjacente. As pragas têm For 0, Des 2, Defesa 33 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas ou ao fim da cena.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Visão Tripla",
+        "acao": null,
+        "texto": "O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia Visão Mística com todos os aprimoramentos.",
+        "html": "<p>O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia <em>Visão Mística</em> com todos os aprimoramentos.</p>"
       }
     ],
     "atributos": {
@@ -358,7 +398,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #196",
     "paginaPdf": 36,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Danim Jovem",
@@ -377,18 +418,27 @@
     "pvTexto": "1.030",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Pancada x2 +48 (5d10+12 mais 5d12 trevas) e vinhas x2 +38 (5d10+12 impacto, alcance curto).",
+    "corpoACorpo": "Pancada x2 +48 (5d10+12 mais 5d12 trevas) e vinhas x2 +38 (5d10+12 impacto, alcance curto)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Pólen Sereno",
         "acao": null,
-        "texto": "O danim jovem emite constantemente uma aura de pólen com alcance curto. Qualquer criatura que termine seu turno dentro dessa aura tem sentimentos intensos de serenidade, sofrendo –5 em testes de ataque e rolagens de dano até o fim da cena (Fort CD 44 evita). Se passar, a criatura se torna imune ao pólen até o fim da cena. Veneno."
+        "texto": "O danim jovem emite constantemente uma aura de pólen com alcance curto. Qualquer criatura que termine seu turno dentro dessa aura tem sentimentos intensos de serenidade, sofrendo –5 em testes de ataque e rolagens de dano até o fim da cena (Fort CD 44 evita). Se passar, a criatura se torna imune ao pólen até o fim da cena. Veneno.",
+        "html": "<p>O danim jovem emite constantemente uma aura de pólen com alcance curto. Qualquer criatura que termine seu turno dentro dessa aura tem sentimentos intensos de serenidade, sofrendo –5 em testes de ataque e rolagens de dano até o fim da cena (Fort CD 44 evita). Se passar, a criatura se torna imune ao pólen até o fim da cena. <em>Veneno</em>.</p>"
       },
       {
         "nome": "Pragas da Civilização",
         "acao": "Completa",
-        "texto": "O danim invoca 2d6+3 pragas urbanas (como corvos, insetos e morcegos) em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada do danim, têm deslocamento de voo 9m e podem gastar uma ação padrão para causar 4d12 pontos de dano de trevas em uma criatura adjacente. As pragas têm For 0, Des 2, Defesa 49 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas ou ao fim da cena. e Visão Tripla O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia Visão Mística com todos os aprimoramentos."
+        "texto": "O danim invoca 2d6+3 pragas urbanas (como corvos, insetos e morcegos) em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada do danim, têm deslocamento de voo 9m e podem gastar uma ação padrão para causar 4d12 pontos de dano de trevas em uma criatura adjacente. As pragas têm For 0, Des 2, Defesa 49 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas ou ao fim da cena.",
+        "html": "<p>O danim invoca 2d6+3 pragas urbanas (como corvos, insetos e morcegos) em espaços desocupados em alcance curto. Elas agem a partir da próxima rodada do danim, têm deslocamento de voo 9m e podem gastar uma ação padrão para causar 4d12 pontos de dano de trevas em uma criatura adjacente. As pragas têm For 0, Des 2, Defesa 49 e 1 PV, falham automaticamente em qualquer teste oposto ou de resistência e desaparecem quando mortas ou ao fim da cena.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Visão Tripla",
+        "acao": null,
+        "texto": "O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia Visão Mística com todos os aprimoramentos.",
+        "html": "<p>O danim tem visão no escuro com alcance longo e pode enxergar auras mágicas e criaturas invisíveis, como se estivesse sob efeito permanente da magia <em>Visão Mística</em> com todos os aprimoramentos.</p>"
       }
     ],
     "atributos": {
@@ -405,6 +455,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #196",
     "paginaPdf": 36,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

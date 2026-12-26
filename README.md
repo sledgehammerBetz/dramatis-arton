@@ -8,7 +8,7 @@ Projeto pessoal e sem fins lucrativos. Continua o [Bestiário de Arton](https://
 
 | Compêndio | Pack | Tipo | Documentos |
 |---|---|---|---|
-| Bestiário de Arton | `bestiario-de-arton` | Fichas | 1.294 |
+| Bestiário de Arton | `bestiario-de-arton` | Fichas | 1.667 |
 | Ameaças (Livro Básico) | `ameacas-livro-basico` | Fichas | 83 |
 | Habilidades do Bestiário | `habilidades-do-bestiario` | Itens | 83 |
 
@@ -16,6 +16,8 @@ As 181 criaturas do livro *Bestiário de Arton* ficam na pasta `Bestiário de Ar
 
 | Pasta | Fichas |
 |---|---|
+| Dragão Brasil (#184 a #233) | 253 |
+| Dragão Brasil (regra antiga, #157 a #183) | 116 |
 | Duelo de Dragões | 113 |
 | Guia de NPCs | 93 |
 | Guerra Artoniana | 79 |
@@ -27,7 +29,10 @@ As 181 criaturas do livro *Bestiário de Arton* ficam na pasta `Bestiário de Ar
 | Fulgor dos Deuses | 39 |
 | Uma Visita a Vectora | 6 |
 | Encartes | 4 |
+| Blog Jambô | 4 |
 | Torre dos Pesadelos | 2 |
+
+As fichas da *Dragão Brasil* até a #183 e do Blog Jambô usam a regra anterior ao Jogo do Ano. Nelas o valor do atributo (18) foi convertido para o modificador que o sistema usa (4); Defesa, PV, testes e danos são os impressos.
 
 Uma ficha que já existia continua na pasta onde estava, então a pasta de um livro pode não ter todas as criaturas dele. As outras fichas vieram do módulo original; 247 foram [corrigidas pelos livros](dados/fichas/CORRECOES-DO-MODULO.md).
 
@@ -84,7 +89,8 @@ Para refazer a extração (precisa de Python com PyMuPDF):
 
 1. `python tools/fichas/pdf-negrito.py "<pasta dos PDFs>" "<pasta temporária>"`
 2. Para os livros oficiais do Jogo do Ano e as Revistas Tormenta20, um PDF por vez: `python tools/fichas/livro-fontes.py "<PDF do livro>" "<pasta temporária>/<mesmo caminho do passo 1>.fontes.json"`. Lê a ficha pelas fontes da página, para não perder habilidades entre caixas e ilustrações.
-3. `npm run fichas -- "<pasta _TEXTO>" "<pasta temporária>"`
+3. Para a *Dragão Brasil*, uma edição por vez: `python tools/fichas/dragao-fontes.py "<PDF da edição>" "<pasta temporária>/<mesmo caminho do passo 1>.fontes.json"`. A revista muda de diagramação a cada seção, por isso tem um leitor próprio.
+4. `npm run fichas -- "<pasta _TEXTO>" "<pasta temporária>"`
 
 Acertos feitos à mão ficam em `tools/fichas/correcoes.json`, não nos arquivos gerados. Habilidades que o livro põe em quadros para várias criaturas ficam em `tools/fichas/quadros.json`.
 

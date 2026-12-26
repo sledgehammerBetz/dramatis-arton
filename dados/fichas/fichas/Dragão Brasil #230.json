@@ -16,13 +16,14 @@
     "pvTexto": "16",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Lança +14 (2d6+4) e cauda-lâmina +14 (2d6+4 corte, 18/x3).",
+    "corpoACorpo": "Lança +14 (2d6+4) e cauda-lâmina +14 (2d6+4 corte, 18/x3)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "ASSALTO ASSUSTADOR",
+        "nome": "Assalto Assustador",
         "acao": null,
-        "texto": "Em seu primeiro turno de combate, o lanceiro onírico recebe +2 em testes de ataque e rolagens de dano contra criaturas que não sejam imunes a medo. Medo."
+        "texto": "Em seu primeiro turno de combate, o lanceiro onírico recebe +2 em testes de ataque e rolagens de dano contra criaturas que não sejam imunes a medo. Medo.",
+        "html": "<p>Em seu primeiro turno de combate, o lanceiro onírico recebe +2 em testes de ataque e rolagens de dano contra criaturas que não sejam imunes a medo. Medo.</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #230",
     "paginaPdf": 23,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Ginete Onírico",
@@ -58,23 +60,26 @@
     "pvTexto": "24",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Lança +16 (2d8+4, x3, alcance 3m) e cauda-lâmina +16 (2d6+4 corte, 18/x3).",
+    "corpoACorpo": "Lança +16 (2d8+4, x3, alcance 3m) e cauda-lâmina +16 (2d6+4 corte, 18/x3)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "GINETE DO PESADELO",
+        "nome": "Ginete do Pesadelo",
         "acao": null,
-        "texto": "O ginete onírico passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento."
+        "texto": "O ginete onírico passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.",
+        "html": "<p>O ginete onírico passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano, e não sofre penalidades para atacar à distância enquanto montado. Além disso, quando faz uma investida montada, ele pode continuar se movendo depois do ataque. Ele deve se mover em linha reta e seu movimento máximo ainda é o dobro do seu deslocamento.</p>"
       },
       {
-        "nome": "INVESTIDA APAVORANTE",
+        "nome": "Investida Apavorante",
         "acao": null,
-        "texto": "Contra criaturas que não sejam imunes a medo, o ginete causa +2d8 pontos de dano com seus ataques em investida. Medo."
+        "texto": "Contra criaturas que não sejam imunes a medo, o ginete causa +2d8 pontos de dano com seus ataques em investida. Medo.",
+        "html": "<p>Contra criaturas que não sejam imunes a medo, o ginete causa +2d8 pontos de dano com seus ataques em investida. <em>Medo</em>.</p>"
       },
       {
-        "nome": "MONTARIA DO PESADELO",
+        "nome": "Montaria do Pesadelo",
         "acao": null,
-        "texto": "O ginete cavalga um cavalo onírico, uma montaria especial Grande. Enquanto ele está montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e seus ataques corpo a corpo causam +1d6 pontos de dano."
+        "texto": "O ginete cavalga um cavalo onírico, uma montaria especial Grande. Enquanto ele está montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e seus ataques corpo a corpo causam +1d6 pontos de dano.",
+        "html": "<p>O ginete cavalga um cavalo onírico, uma montaria especial Grande. Enquanto ele está montado, seu deslocamento se torna 12m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e seus ataques corpo a corpo causam +1d6 pontos de dano.</p>"
       }
     ],
     "atributos": {
@@ -91,7 +96,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #230",
     "paginaPdf": 23,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Sargento Onírico",
@@ -110,18 +116,28 @@
     "pvTexto": "140",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Espada bastarda +16 (2d6+5, 19/x3) e cauda-lâmina +16 (2d6+5 corte, 18/x3).",
+    "corpoACorpo": "Espada bastarda +16 (2d6+5, 19/x3) e cauda-lâmina +16 (2d6+5 corte, 18/x3)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "FOME DE SONHOS",
+        "nome": "Fome de Sonhos",
         "acao": null,
-        "texto": "Quando ataca uma criatura, o sargento onírico recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do sargento. e GOLPE AMEDRONTADOR Uma criatura que não seja imune a medo e que sofra dano do sargento onírico fica vulnerável. Medo."
+        "texto": "Quando ataca uma criatura, o sargento onírico recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do sargento.",
+        "html": "<p>Quando ataca uma criatura, o sargento onírico recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do sargento.</p>",
+        "magica": true
       },
       {
-        "nome": "NEGAÇÃO DA MORTE",
-        "acao": "REAÇÃO",
-        "texto": "Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso aquela criatura é reduzida a 1 PV. O sargento pode usar esta habilidade uma vez por cena por mercenário. e"
+        "nome": "Golpe Amedrontador",
+        "acao": null,
+        "texto": "Uma criatura que não seja imune a medo e que sofra dano do sargento onírico fica vulnerável. Medo.",
+        "html": "<p>Uma criatura que não seja imune a medo e que sofra dano do sargento onírico fica vulnerável. <em>Medo</em>.</p>"
+      },
+      {
+        "nome": "Negação da Morte",
+        "acao": "Reação",
+        "texto": "Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso aquela criatura é reduzida a 1 PV. O sargento pode usar esta habilidade uma vez por cena por mercenário.",
+        "html": "<p>Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso aquela criatura é reduzida a 1 PV. O sargento pode usar esta habilidade uma vez por cena por mercenário.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -138,7 +154,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #230",
     "paginaPdf": 24,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Tenente Onírico",
@@ -157,23 +174,35 @@
     "pvTexto": "220",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Espada bastarda +20 (2d10+10, 19/x3, mais 2d6 trevas) e cauda-lâmina +20 (2d10+10 corte, 18/x3, mais 2d6 trevas).",
+    "corpoACorpo": "Espada bastarda +20 (2d10+10, 19/x3, mais 2d6 trevas) e cauda-lâmina +20 (2d10+10 corte, 18/x3, mais 2d6 trevas)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "ESTRATÉGIA DO MEDO",
+        "nome": "Estratégia do Medo",
         "acao": null,
-        "texto": "Quando o tenente onírico ou outro mercenário onírico em alcance médio faz um ataque contra uma criatura que não seja imune a medo, este atacante rola dois dados e usa o melhor resultado. Medo."
+        "texto": "Quando o tenente onírico ou outro mercenário onírico em alcance médio faz um ataque contra uma criatura que não seja imune a medo, este atacante rola dois dados e usa o melhor resultado. Medo.",
+        "html": "<p>Quando o tenente onírico ou outro mercenário onírico em alcance médio faz um ataque contra uma criatura que não seja imune a medo, este atacante rola dois dados e usa o melhor resultado. <em>Medo</em>.</p>"
       },
       {
-        "nome": "FOME DE SONHOS",
+        "nome": "Fome de Sonhos",
         "acao": null,
-        "texto": "Quando ataca uma criatura, o sargento onírico recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do tenente. e PARTILHAR FOME O tenente emana uma aura com 30 m de raio. Outros mercenários oníricos dentro desta área podem usar a habilidade Fome de Sonhos do tenente. e"
+        "texto": "Quando ataca uma criatura, o sargento onírico recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do tenente.",
+        "html": "<p>Quando ataca uma criatura, o sargento onírico recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do tenente.</p>",
+        "magica": true
       },
       {
-        "nome": "NEGAÇÃO DA MORTE",
-        "acao": "REAÇÃO",
-        "texto": "Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso o mercenário é reduzido a 1 PV. O tenente pode usar esta habilidade uma vez por cena por mercenário. e"
+        "nome": "Partilhar Fome",
+        "acao": null,
+        "texto": "O tenente emana uma aura com 30 m de raio. Outros mercenários oníricos dentro desta área podem usar a habilidade Fome de Sonhos do tenente.",
+        "html": "<p>O tenente emana uma aura com 30 m de raio. Outros mercenários oníricos dentro desta área podem usar a habilidade Fome de Sonhos do tenente.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Negação da Morte",
+        "acao": "Reação",
+        "texto": "Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso o mercenário é reduzido a 1 PV. O tenente pode usar esta habilidade uma vez por cena por mercenário.",
+        "html": "<p>Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso o mercenário é reduzido a 1 PV. O tenente pode usar esta habilidade uma vez por cena por mercenário.</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -190,7 +219,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #230",
     "paginaPdf": 24,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Nócnam Mur, o Pesadelo Amalgamado",
@@ -209,33 +239,60 @@
     "pvTexto": "1.080",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Espada bastarda +49 (3d12+20, 19/x3, mais 6d6 trevas) e quatro tentáculos-cauda +49 (3d8+15 corte, 18/x3, mais 6d6 trevas, alcance 6m).",
+    "corpoACorpo": "Espada bastarda +49 (3d12+20, 19/x3, mais 6d6 trevas) e quatro tentáculos-cauda +49 (3d8+15 corte, 18/x3, mais 6d6 trevas, alcance 6m)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "DESPERTAR TEMOR",
-        "acao": "LIVRE",
-        "texto": "Se Nócnam Mur acertar dois ataques de tentáculo-cauda em uma mesma criatura na mesma rodada, ele implanta um pesadelo na mente dela. Quando sofre este efeito, e no início de cada um dos seus turnos até o fim da cena, a vítima deve fazer um teste de Vontade (CD 47). Se falhar, perde 1d4 PM e, pelo restante da rodada, sempre que fizer um teste, rola dois dados e usa o pior resultado (isso não afeta o teste de Vontade para resistir a esta habilidade). Se passar no teste de Vontade, evita os efeitos nesta rodada e, se passar em dois testes em sequência, o efeito termina. Nócnam Mur pode usar esta habilidade uma vez por turno. e ESTRATÉGIA DO MEDO Quando Nócnam Mur ou outro mercenário onírico em alcance médio faz um ataque contra uma criatura que não seja imune a medo, este atacante rola dois dados e usa o melhor resultado. Medo."
+        "nome": "Despertar Temor",
+        "acao": "Livre",
+        "texto": "Se Nócnam Mur acertar dois ataques de tentáculo-cauda em uma mesma criatura na mesma rodada, ele implanta um pesadelo na mente dela. Quando sofre este efeito, e no início de cada um dos seus turnos até o fim da cena, a vítima deve fazer um teste de Vontade (CD 47). Se falhar, perde 1d4 PM e, pelo restante da rodada, sempre que fizer um teste, rola dois dados e usa o pior resultado (isso não afeta o teste de Vontade para resistir a esta habilidade). Se passar no teste de Vontade, evita os efeitos nesta rodada e, se passar em dois testes em sequência, o efeito termina. Nócnam Mur pode usar esta habilidade uma vez por turno.",
+        "html": "<p>Se Nócnam Mur acertar dois ataques de tentáculo-cauda em uma mesma criatura na mesma rodada, ele implanta um pesadelo na mente dela. Quando sofre este efeito, e no início de cada um dos seus turnos até o fim da cena, a vítima deve fazer um teste de Vontade (CD 47). Se falhar, perde 1d4 PM e, pelo restante da rodada, sempre que fizer um teste, rola dois dados e usa o pior resultado (isso não afeta o teste de Vontade para resistir a esta habilidade). Se passar no teste de Vontade, evita os efeitos nesta rodada e, se passar em dois testes em sequência, o efeito termina. Nócnam Mur pode usar esta habilidade uma vez por turno.</p>",
+        "magica": true
       },
       {
-        "nome": "FOME DE SONHOS",
+        "nome": "Estratégia do Medo",
         "acao": null,
-        "texto": "Quando ataca uma criatura, Nócnam Mur recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do Nócnam Mur. e FORÇA DOS TITÃS Sempre que Nócnam Mur rolar o resultado máximo em um dado de dano de sua espada bastarda, ele rola um dado extra e soma o resultado ao dano causado."
+        "texto": "Quando Nócnam Mur ou outro mercenário onírico em alcance médio faz um ataque contra uma criatura que não seja imune a medo, este atacante rola dois dados e usa o melhor resultado. Medo.",
+        "html": "<p>Quando Nócnam Mur ou outro mercenário onírico em alcance médio faz um ataque contra uma criatura que não seja imune a medo, este atacante rola dois dados e usa o melhor resultado. <em>Medo</em>.</p>"
       },
       {
-        "nome": "PARTILHAR FOME",
+        "nome": "Fome de Sonhos",
         "acao": null,
-        "texto": "Nócnam Mur emana uma aura com 30 m de raio. Outros mercenários oníricos dentro dessa área podem usar a habilidade Fome de Sonhos do tenente. e PESADELO AMALGAMADO Nócnam Mur possui todas as habilidades de Natureza do Pesadelo (veja o quadro) de soldados do pesadelo (CD 47)."
+        "texto": "Quando ataca uma criatura, Nócnam Mur recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do Nócnam Mur.",
+        "html": "<p>Quando ataca uma criatura, Nócnam Mur recebe um bônus no teste de ataque e na rolagem de dano igual ao total de PM que aquela criatura gastou desde o turno anterior do Nócnam Mur.</p>",
+        "magica": true
       },
       {
-        "nome": "NEGAÇÃO DA MORTE",
-        "acao": "REAÇÃO",
-        "texto": "Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso o mercenário é reduzido a 1 PV. Nócnam Mur pode usar esta habilidade uma vez por cena por mercenário. e"
+        "nome": "Força dos Titãs",
+        "acao": null,
+        "texto": "Sempre que Nócnam Mur rolar o resultado máximo em um dado de dano de sua espada bastarda, ele rola um dado extra e soma o resultado ao dano causado.",
+        "html": "<p>Sempre que Nócnam Mur rolar o resultado máximo em um dado de dano de sua espada bastarda, ele rola um dado extra e soma o resultado ao dano causado.</p>"
       },
       {
-        "nome": "VARRER",
-        "acao": "LIVRE",
-        "texto": "Uma vez por rodada, quando Nócnam Mur faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+        "nome": "Partilhar Fome",
+        "acao": null,
+        "texto": "Nócnam Mur emana uma aura com 30 m de raio. Outros mercenários oníricos dentro dessa área podem usar a habilidade Fome de Sonhos do tenente.",
+        "html": "<p>Nócnam Mur emana uma aura com 30 m de raio. Outros mercenários oníricos dentro dessa área podem usar a habilidade Fome de Sonhos do tenente.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Pesadelo Amalgamado",
+        "acao": null,
+        "texto": "Nócnam Mur possui todas as habilidades de Natureza do Pesadelo (veja o quadro) de soldados do pesadelo (CD 47).",
+        "html": "<p>Nócnam Mur possui todas as habilidades de Natureza do Pesadelo (veja o quadro) de soldados do pesadelo (CD 47).</p>"
+      },
+      {
+        "nome": "Negação da Morte",
+        "acao": "Reação",
+        "texto": "Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso o mercenário é reduzido a 1 PV. Nócnam Mur pode usar esta habilidade uma vez por cena por mercenário.",
+        "html": "<p>Se outro mercenário onírico em alcance médio for reduzido a 0 PV ou menos, em vez disso o mercenário é reduzido a 1 PV. Nócnam Mur pode usar esta habilidade uma vez por cena por mercenário.</p>",
+        "magica": true
+      },
+      {
+        "nome": "Varrer",
+        "acao": "Livre",
+        "texto": "Uma vez por rodada, quando Nócnam Mur faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando Nócnam Mur faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       }
     ],
     "atributos": {
@@ -252,7 +309,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #230",
     "paginaPdf": 25,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Sacerdote Caído",
@@ -271,23 +329,30 @@
     "pvTexto": "45",
     "pm": 22,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Foice negra x2 +20 (2d8+13, x3, mais 1d12 trevas).",
+    "corpoACorpo": "Foice negra x2 +20 (2d8+13, x3, mais 1d12 trevas)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "ÊXTASE NO MEDO",
+        "nome": "Êxtase no Medo",
         "acao": null,
-        "texto": "O sacerdote caído sofre metade do dano de criaturas sob algum efeito de medo."
+        "texto": "O sacerdote caído sofre metade do dano de criaturas sob algum efeito de medo.",
+        "html": "<p>O sacerdote caído sofre metade do dano de criaturas sob algum efeito de medo.</p>"
       },
       {
-        "nome": "REFESTELAR-SE EM SANGUE",
-        "acao": "REAÇÃO",
-        "texto": "Quando faz um acerto crítico ou reduz uma criatura a 0 PV ou menos, o sacerdote recupera 5 PM."
+        "nome": "Refestelar-Se em Sangue",
+        "acao": "Reação",
+        "texto": "Quando faz um acerto crítico ou reduz uma criatura a 0 PV ou menos, o sacerdote recupera 5 PM.",
+        "html": "<p>Quando faz um acerto crítico ou reduz uma criatura a 0 PV ou menos, o sacerdote recupera 5 PM.</p>"
       },
       {
-        "nome": "FOICE NEGRA",
+        "nome": "Foice Negra",
         "acao": null,
-        "texto": "Enquanto estiver empunhando esta arma, o sacerdote caído pode lançar as magias abaixo como um clérigo de 6º nível (CD 20). Nas mãos de qualquer outra criatura, ela é uma foice comum. • Toque Vampírico (Padrão, 5 PM) O sacerdote caído faz um ataque corpo a corpo. Se acertar, além do seu dano normal, causa 6d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais a metade do dano de trevas causado. • Vitalidade Fantasma (Padrão, 6 PM) Criaturas vivas em uma esfera com 6m de raio centrada no sacerdote sofrem 1d10 pontos de dano de trevas (Fort reduz à metade). O sacerdote recebe PV temporários iguais ao dano total causado."
+        "texto": "Enquanto estiver empunhando esta arma, o sacerdote caído pode lançar as magias abaixo como um clérigo de 6º nível (CD 20). Nas mãos de qualquer outra criatura, ela é uma foice comum. • Toque Vampírico (Padrão, 5 PM) O sacerdote caído faz um ataque corpo a corpo. Se acertar, além do seu dano normal, causa 6d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais a metade do dano de trevas causado. • Vitalidade Fantasma (Padrão, 6 PM) Criaturas vivas em uma esfera com 6m de raio centrada no sacerdote sofrem 1d10 pontos de dano de trevas (Fort reduz à metade). O sacerdote recebe PV temporários iguais ao dano total causado.",
+        "html": "<p>Enquanto estiver empunhando esta arma, o sacerdote caído pode lançar as magias abaixo como um clérigo de 6º nível (CD 20). Nas mãos de qualquer outra criatura, ela é uma foice comum.</p><ul><li><em>Toque Vampírico (Padrão, 5 PM)</em> O sacerdote caído faz um ataque corpo a corpo. Se acertar, além do seu dano normal, causa 6d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais a metade do dano de trevas causado.</li><li><em>Vitalidade Fantasma (Padrão, 6 PM)</em> Criaturas vivas em uma esfera com 6m de raio centrada no sacerdote sofrem 1d10 pontos de dano de trevas (Fort reduz à metade). O sacerdote recebe PV temporários iguais ao dano total causado.</li></ul>",
+        "itens": [
+          "Toque Vampírico (Padrão, 5 PM) O sacerdote caído faz um ataque corpo a corpo. Se acertar, além do seu dano normal, causa 6d6 pontos de dano de trevas (Fort reduz à metade) e recupera pontos de vida iguais a metade do dano de trevas causado.",
+          "Vitalidade Fantasma (Padrão, 6 PM) Criaturas vivas em uma esfera com 6m de raio centrada no sacerdote sofrem 1d10 pontos de dano de trevas (Fort reduz à metade). O sacerdote recebe PV temporários iguais ao dano total causado."
+        ]
       }
     ],
     "atributos": {
@@ -304,7 +369,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #230",
     "paginaPdf": 40,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Três Goblins em Um Gorlogg",
@@ -323,28 +389,32 @@
     "pvTexto": "300",
     "pm": 0,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Mordida x2 +24 (3d8+16, x4).",
-    "aDistancia": "Funda x3 +20 (2d4+10).",
+    "corpoACorpo": "Mordida x2 +24 (3d8+16, x4)",
+    "aDistancia": "Funda x3 +20 (2d4+10)",
     "habilidades": [
       {
-        "nome": "AGARRAR APRIMORADO",
-        "acao": "LIVRE",
-        "texto": "Mordida (Teste +26)."
+        "nome": "Agarrar Aprimorado",
+        "acao": "Livre",
+        "texto": "Mordida (Teste +26).",
+        "html": "<p>Mordida (Teste +26).</p>"
       },
       {
-        "nome": "LANÇAMENTO DE BOMBAS",
-        "acao": "COMPLETA",
-        "texto": "Os goblins lançam bombas em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 12d6 pontos de dano de impacto (Ref CD 22 reduz à metade). Recarga (padrão)."
+        "nome": "Lançamento de Bombas",
+        "acao": "Completa",
+        "texto": "Os goblins lançam bombas em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 12d6 pontos de dano de impacto (Ref CD 22 reduz à metade). Recarga (padrão).",
+        "html": "<p>Os goblins lançam bombas em um ponto em alcance curto. Criaturas a até 3m desse ponto sofrem 12d6 pontos de dano de impacto (Ref CD 22 reduz à metade). <em>Recarga (padrão)</em>.</p>"
       },
       {
-        "nome": "VAI, VAI, VAI!",
+        "nome": "Vai, Vai, Vai!",
         "acao": null,
-        "texto": "Os três goblins em um gorlogg podem fazer uma ação de movimento adicional por turno, apenas para se deslocar, se não tiverem usado o ataque de mordida."
+        "texto": "Os três goblins em um gorlogg podem fazer uma ação de movimento adicional por turno, apenas para se deslocar, se não tiverem usado o ataque de mordida.",
+        "html": "<p>Os três goblins em um gorlogg podem fazer uma ação de movimento adicional por turno, apenas para se deslocar, se não tiverem usado o ataque de mordida.</p>"
       },
       {
-        "nome": "OS TRÊS GOBLINS",
+        "nome": "Os Três Goblins",
         "acao": null,
-        "texto": "Os goblins sabem evitar serem acertados na garupa do gorlogg, sendo imunes a dano até que o gorlogg seja derrotado, mas ainda podem ser afetados por efeitos mentais. Eles possuem Vontade +5 e, se forem afetados por qualquer condição mental, a criatura inteira (gorlogg mais goblins) fica confusa e imóvel por 1d4 rodadas."
+        "texto": "Os goblins sabem evitar serem acertados na garupa do gorlogg, sendo imunes a dano até que o gorlogg seja derrotado, mas ainda podem ser afetados por efeitos mentais. Eles possuem Vontade +5 e, se forem afetados por qualquer condição mental, a criatura inteira (gorlogg mais goblins) fica confusa e imóvel por 1d4 rodadas.",
+        "html": "<p>Os goblins sabem evitar serem acertados na garupa do gorlogg, sendo imunes a dano até que o gorlogg seja derrotado, mas ainda podem ser afetados por efeitos mentais. Eles possuem Vontade +5 e, se forem afetados por qualquer condição mental, a criatura inteira (gorlogg mais goblins) fica confusa e imóvel por 1d4 rodadas.</p>"
       }
     ],
     "atributos": {
@@ -361,7 +431,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #230",
     "paginaPdf": 40,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Arzak",
@@ -380,33 +451,38 @@
     "pvTexto": "250",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Kum’shrak* x3 +24 (1d8+10 corte, x3, mais sangrando).",
-    "aDistancia": "Adaga x2 +22 (1d4+8).",
+    "corpoACorpo": "Kum’shrak x3 +24 (1d8+10 corte, x3, mais sangrando)",
+    "aDistancia": "Adaga x2 +22 (1d4+8)",
     "habilidades": [
       {
-        "nome": "ASSASSINAR",
-        "acao": "MOVIMENTO",
-        "texto": "Arzak analisa uma criatura em alcance curto. Em seu primeiro Ataque Furtivo que causar dano a ela até o fim do seu próximo turno, ele dobra os dados de dano do Ataque Furtivo."
+        "nome": "Assassinar",
+        "acao": "Movimento",
+        "texto": "Arzak analisa uma criatura em alcance curto. Em seu primeiro Ataque Furtivo que causar dano a ela até o fim do seu próximo turno, ele dobra os dados de dano do Ataque Furtivo.",
+        "html": "<p>Arzak analisa uma criatura em alcance curto. Em seu primeiro Ataque Furtivo que causar dano a ela até o fim do seu próximo turno, ele dobra os dados de dano do Ataque Furtivo.</p>"
       },
       {
-        "nome": "ATAQUE FURTIVO",
+        "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+6d6."
+        "texto": "+6d6.",
+        "html": "<p>+6d6.</p>"
       },
       {
-        "nome": "MANOBRAS EVASIVAS",
-        "acao": "REAÇÃO",
-        "texto": "Uma vez por rodada, quando faz um teste de resistência, Arzak substitui este teste por um teste de Cavalgar."
+        "nome": "Manobras Evasivas",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando faz um teste de resistência, Arzak substitui este teste por um teste de Cavalgar.",
+        "html": "<p>Uma vez por rodada, quando faz um teste de resistência, Arzak substitui este teste por um teste de Cavalgar.</p>"
       },
       {
-        "nome": "SANGRENTO",
+        "nome": "Sangrento",
         "acao": null,
-        "texto": "Enquanto estiver montado, o deslocamento de Arzak se torna 12m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2d6 em seu ataque furtivo (já contabilizado)."
+        "texto": "Enquanto estiver montado, o deslocamento de Arzak se torna 12m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2d6 em seu ataque furtivo (já contabilizado).",
+        "html": "<p>Enquanto estiver montado, o deslocamento de Arzak se torna 12m, ele recebe uma ação de movimento extra por turno (apenas para se deslocar) e +2d6 em seu ataque furtivo (já contabilizado).</p>"
       },
       {
-        "nome": "UM COM AS SOMBRAS",
+        "nome": "Um com As Sombras",
         "acao": null,
-        "texto": "Arzak nunca fica surpreendido ou flanqueado e não sofre penalidades por se mover com seu deslocamento normal enquanto usa Furtividade."
+        "texto": "Arzak nunca fica surpreendido ou flanqueado e não sofre penalidades por se mover com seu deslocamento normal enquanto usa Furtividade.",
+        "html": "<p>Arzak nunca fica surpreendido ou flanqueado e não sofre penalidades por se mover com seu deslocamento normal enquanto usa Furtividade.</p>"
       }
     ],
     "atributos": {
@@ -417,13 +493,14 @@
       "sab": 2,
       "car": 0
     },
-    "pericias": "",
-    "equipamento": "",
-    "tesouro": "",
+    "pericias": "Acrobacia +13, Atletismo +13, Cavalgar +13, Furtividade +15, Intimidação +10, Ladinagem +13",
+    "equipamento": "Adaga x6, couro batido ajustado, kum’shrak* eviscerador",
+    "tesouro": "Padrão",
     "avisos": [],
     "fonte": "Dragão Brasil #230",
     "paginaPdf": 41,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Gaardak",
@@ -442,48 +519,38 @@
     "pvTexto": "320",
     "pm": 0,
     "deslocamento": "12m (8q), escavação 6m (4q), natação 6m (4q)",
-    "corpoACorpo": "Ataque desarmado x3 +24 (2d8+8).",
-    "aDistancia": "Duas azagaias +26 (3d6+10).",
+    "corpoACorpo": "Ataque desarmado x3 +24 (2d8+8)",
+    "aDistancia": "Duas azagaias +26 (3d6+10)",
     "habilidades": [
       {
-        "nome": "ARREMESSO DEVASTADOR",
-        "acao": "LIVRE",
-        "texto": "Se acertar uma criatura com o ataque de azagaia, Gaardak pode fazer uma manobra derrubar ou empurrar (teste +28) contra a criatura atingida."
+        "nome": "Arremesso Devastador",
+        "acao": "Livre",
+        "texto": "Se acertar uma criatura com o ataque de azagaia, Gaardak pode fazer uma manobra derrubar ou empurrar (teste +28) contra a criatura atingida.",
+        "html": "<p>Se acertar uma criatura com o ataque de azagaia, Gaardak pode fazer uma manobra derrubar ou empurrar (teste +28) contra a criatura atingida.</p>"
       },
       {
-        "nome": "ÊXTASE NO MEDO",
+        "nome": "Êxtase no Medo",
         "acao": null,
-        "texto": "Gaardak sofre metade do dano de criaturas sob algum efeito de medo."
+        "texto": "Gaardak sofre metade do dano de criaturas sob algum efeito de medo.",
+        "html": "<p>Gaardak sofre metade do dano de criaturas sob algum efeito de medo.</p>"
       },
       {
-        "nome": "FLUXO DE MOVIMENTO",
+        "nome": "Fluxo de Movimento",
         "acao": null,
-        "texto": "Gaardak pode intercalar sua ação de movimento com uma ação padrão, podendo mover-se parte de seu deslocamento antes da ação, e o restante após."
+        "texto": "Gaardak pode intercalar sua ação de movimento com uma ação padrão, podendo mover-se parte de seu deslocamento antes da ação, e o restante após.",
+        "html": "<p>Gaardak pode intercalar sua ação de movimento com uma ação padrão, podendo mover-se parte de seu deslocamento antes da ação, e o restante após.</p>"
       },
       {
-        "nome": "LENTO DEMAIS!",
-        "acao": "REAÇÃO",
-        "texto": "Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Gaardak pode fazer um teste de ataque oposto ao resultado deste ataque. Se vencer, ele evita o dano e pode fazer um ataque corpo a corpo contra o atacante."
+        "nome": "Lento Demais!",
+        "acao": "Reação",
+        "texto": "Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Gaardak pode fazer um teste de ataque oposto ao resultado deste ataque. Se vencer, ele evita o dano e pode fazer um ataque corpo a corpo contra o atacante.",
+        "html": "<p>Uma vez por rodada, quando é alvo de um ataque corpo a corpo, Gaardak pode fazer um teste de ataque oposto ao resultado deste ataque. Se vencer, ele evita o dano e pode fazer um ataque corpo a corpo contra o atacante.</p>"
       },
       {
-        "nome": "PODERIO MUSCULAR",
-        "acao": "PADRÃO",
-        "texto": "Gaardak pode modificar seus limites físicos, recebendo deslocamento +9m e +10 em testes de Atletismo. Após o fim da cena, o bugbear fica fraco até o dia seguinte."
-      },
-      {
-        "nome": "PERÍCIAS",
-        "acao": null,
-        "texto": "Acrobacia +13, Atletismo +13, Cavalgar +13, Furtividade +15, Intimidação +10, Ladinagem +13."
-      },
-      {
-        "nome": "EQUIPAMENTO",
-        "acao": null,
-        "texto": "Adaga x6, couro batido ajustado, kum’shrak* eviscerador."
-      },
-      {
-        "nome": "TESOURO",
-        "acao": null,
-        "texto": "Padrão."
+        "nome": "Poderio Muscular",
+        "acao": "Padrão",
+        "texto": "Gaardak pode modificar seus limites físicos, recebendo deslocamento +9m e +10 em testes de Atletismo. Após o fim da cena, o bugbear fica fraco até o dia seguinte.",
+        "html": "<p>Gaardak pode modificar seus limites físicos, recebendo deslocamento +9m e +10 em testes de Atletismo. Após o fim da cena, o bugbear fica fraco até o dia seguinte.</p>"
       }
     ],
     "atributos": {
@@ -500,6 +567,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #230",
     "paginaPdf": 41,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

@@ -22,7 +22,8 @@
       {
         "nome": "Dilacerar",
         "acao": null,
-        "texto": "Se o anão infectado acerta dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+4 pontos de dano."
+        "texto": "Se o anão infectado acerta dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+4 pontos de dano.",
+        "html": "<p>Se o anão infectado acerta dois ataques de garra em uma mesma criatura na mesma rodada, causa mais 2d6+4 pontos de dano.</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #191",
     "paginaPdf": 41,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Blinkabum",
@@ -58,28 +60,32 @@
     "pvTexto": "350",
     "pm": 0,
     "deslocamento": "voo 15m (10q)",
-    "corpoACorpo": "Pancada +26 (5d10+8 mais 3d6 fogo).",
+    "corpoACorpo": "Pancada +26 (5d10+8 mais 3d6 fogo)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Blim",
         "acao": "passivo",
-        "texto": "No início de cada turno do blinkabum, qualquer criatura em alcance curto capaz de ouvir o som de seus sinos fica enjoada por um turno (Vontade CD 26 evita). Tapar os ouvidos com algodão ou algo semelhante fornece +5 nesse teste de Vontade."
+        "texto": "No início de cada turno do blinkabum, qualquer criatura em alcance curto capaz de ouvir o som de seus sinos fica enjoada por um turno (Vontade CD 26 evita). Tapar os ouvidos com algodão ou algo semelhante fornece +5 nesse teste de Vontade.",
+        "html": "<p>No início de cada turno do blinkabum, qualquer criatura em alcance curto capaz de ouvir o som de seus sinos fica enjoada por um turno (Vontade CD 26 evita). Tapar os ouvidos com algodão ou algo semelhante fornece +5 nesse teste de Vontade.</p>"
       },
       {
         "nome": "Cabum",
         "acao": "reação",
-        "texto": "Quando o blinkabum é atingido por um ataque corpo a corpo, uma pequena explosão atinge o atacante e qualquer criatura a até 1,5m dele. As vítimas sofrem 6d6 de dano de fogo (Reflexos nega, CD 26 evita)."
+        "texto": "Quando o blinkabum é atingido por um ataque corpo a corpo, uma pequena explosão atinge o atacante e qualquer criatura a até 1,5m dele. As vítimas sofrem 6d6 de dano de fogo (Reflexos nega, CD 26 evita).",
+        "html": "<p>Quando o blinkabum é atingido por um ataque corpo a corpo, uma pequena explosão atinge o atacante e qualquer criatura a até 1,5m dele. As vítimas sofrem 6d6 de dano de fogo (Reflexos nega, CD 26 evita).</p>"
       },
       {
         "nome": "Fogo Fátuo",
         "acao": "movimento",
-        "texto": "Um dos sinos do blinkabum cresce e se transforma em um parceiro. O blinkabum pode ter até quatro sinos parceiros por vez, e cada um aumenta o dano de fogo de suas pancadas em +1d6."
+        "texto": "Um dos sinos do blinkabum cresce e se transforma em um parceiro. O blinkabum pode ter até quatro sinos parceiros por vez, e cada um aumenta o dano de fogo de suas pancadas em +1d6.",
+        "html": "<p>Um dos sinos do blinkabum cresce e se transforma em um parceiro. O blinkabum pode ter até quatro sinos parceiros por vez, e cada um aumenta o dano de fogo de suas pancadas em +1d6.</p>"
       },
       {
         "nome": "Sino Protetor",
         "acao": "Reação",
-        "texto": "Quando sofre um efeito, o blinkabum pode sacrificar um sino parceiro para ignorar este efeito."
+        "texto": "Quando sofre um efeito, o blinkabum pode sacrificar um sino parceiro para ignorar este efeito.",
+        "html": "<p>Quando sofre um efeito, o blinkabum pode sacrificar um sino parceiro para ignorar este efeito.</p>"
       }
     ],
     "atributos": {
@@ -96,6 +102,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #191",
     "paginaPdf": 42,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

@@ -16,18 +16,20 @@
     "pvTexto": "30",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Pá +9 (1d8+4).",
-    "aDistancia": "Pistola +7 (2d6, 19/x3).",
+    "corpoACorpo": "Pá +9 (1d8+4)",
+    "aDistancia": "Pistola +7 (2d6, 19/x3)",
     "habilidades": [
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+2d6."
+        "texto": "+2d6.",
+        "html": "<p>+2d6.</p>"
       },
       {
         "nome": "Pancada na Cabeça",
         "acao": null,
-        "texto": "Uma criatura atingida por um ataque furtivo do ladrão de túmulos fica inconsciente e caída ou, se estiver envolvida em combate ou outra situação perigosa, fica exausta por 1 rodada, depois fatigada (em ambos os casos, Fort 14 reduz para fatigada por 1d4 rodadas)."
+        "texto": "Uma criatura atingida por um ataque furtivo do ladrão de túmulos fica inconsciente e caída ou, se estiver envolvida em combate ou outra situação perigosa, fica exausta por 1 rodada, depois fatigada (em ambos os casos, Fort 14 reduz para fatigada por 1d4 rodadas).",
+        "html": "<p>Uma criatura atingida por um ataque furtivo do ladrão de túmulos fica inconsciente e caída ou, se estiver envolvida em combate ou outra situação perigosa, fica exausta por 1 rodada, depois fatigada (em ambos os casos, Fort 14 reduz para fatigada por 1d4 rodadas).</p>"
       }
     ],
     "atributos": {
@@ -39,12 +41,13 @@
       "car": 0
     },
     "pericias": "Furtividade +7, Intimidação +4, Ladinagem +9",
-    "equipamento": "Armadura de couro, balas x20, casaco longo, equipamento de viagem, gazua aprimorada, pá (possui as características de uma maça), pistola. Carniçal",
+    "equipamento": "Armadura de couro, balas x20, casaco longo, equipamento de viagem, gazua aprimorada, pá (possui as características de uma maça), pistola",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #208",
     "paginaPdf": 71,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Aprendiz de Necromante",
@@ -63,23 +66,31 @@
     "pvTexto": "33",
     "pm": 18,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Adaga +10 (1d4, 19).",
+    "corpoACorpo": "Adaga +10 (1d4, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Ergam-se!",
         "acao": "Completa, 3 PM",
-        "texto": "O aprendiz de necromante conjura seis mortos-vivos em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada do aprendiz, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6+2 pontos de dano de trevas em uma criatura adjacente. Os mortos-vivos têm For 2, Des 2, Defesa 18, 1 PV e as habilidades de mortos-vivos (veja Tormenta20, p. 284), falham automaticamente em qualquer teste oposto e desaparecem quando mortos ou ao fim da cena. e"
+        "texto": "O aprendiz de necromante conjura seis mortos-vivos em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada do aprendiz, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6+2 pontos de dano de trevas em uma criatura adjacente. Os mortos-vivos têm For 2, Des 2, Defesa 18, 1 PV e as habilidades de mortos-vivos (veja Tormenta20, p. 284), falham automaticamente em qualquer teste oposto e desaparecem quando mortos ou ao fim da cena.",
+        "html": "<p>O aprendiz de necromante conjura seis mortos-vivos em espaços desocupados em alcance curto. Eles agem a partir da próxima rodada do aprendiz, têm deslocamento 9m e podem gastar uma ação padrão para causar 1d6+2 pontos de dano de trevas em uma criatura adjacente. Os mortos-vivos têm For 2, Des 2, Defesa 18, 1 PV e as habilidades de mortos-vivos (veja <em>Tormenta20</em>, p. 284), falham automaticamente em qualquer teste oposto e desaparecem quando mortos ou ao fim da cena.</p>",
+        "magica": true
       },
       {
         "nome": "Sacrificar Servo",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando sofre dano, o aprendiz sacrifica um de seus mortos-vivos conjurados para reduzir esse dano a 0."
+        "texto": "Uma vez por rodada, quando sofre dano, o aprendiz sacrifica um de seus mortos-vivos conjurados para reduzir esse dano a 0.",
+        "html": "<p>Uma vez por rodada, quando sofre dano, o aprendiz sacrifica um de seus mortos-vivos conjurados para reduzir esse dano a 0.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um mago de 2º nível (CD 18, 20 para necromancia*). • Amedrontar* (Padrão, 1 PM) Um animal ou humanoide em alcance curto fica apavorado por 1 rodada e depois abalado (Von muda para abalado por 1d4 rodadas). • Armadura Arcana (Padrão, 1 PM) O necromante recebe +5 na Defesa por um dia."
+        "texto": "Como um mago de 2º nível (CD 18, 20 para necromancia*). • Amedrontar* (Padrão, 1 PM) Um animal ou humanoide em alcance curto fica apavorado por 1 rodada e depois abalado (Von muda para abalado por 1d4 rodadas). • Armadura Arcana (Padrão, 1 PM) O necromante recebe +5 na Defesa por um dia.",
+        "html": "<p>Como um mago de 2º nível (CD 18, 20 para necromancia*).</p><ul><li><em>Amedrontar* (Padrão, 1 PM)</em> Um animal ou humanoide em alcance curto fica apavorado por 1 rodada e depois abalado (Von muda para abalado por 1d4 rodadas).</li><li><em>Armadura Arcana (Padrão, 1 PM)</em> O necromante recebe +5 na Defesa por um dia.</li></ul>",
+        "itens": [
+          "Amedrontar* (Padrão, 1 PM) Um animal ou humanoide em alcance curto fica apavorado por 1 rodada e depois abalado (Von muda para abalado por 1d4 rodadas).",
+          "Armadura Arcana (Padrão, 1 PM) O necromante recebe +5 na Defesa por um dia."
+        ]
       }
     ],
     "atributos": {
@@ -96,7 +107,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #208",
     "paginaPdf": 71,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Agatha Harkness",
@@ -121,37 +133,57 @@
       {
         "nome": "Arcano de Batalha",
         "acao": null,
-        "texto": "Agatha Harkness soma sua Inteligência nas rolagens de dano quando lança magias (já contabilizado)."
+        "texto": "Agatha Harkness soma sua Inteligência nas rolagens de dano quando lança magias (já contabilizado).",
+        "html": "<p>Agatha Harkness soma sua Inteligência nas rolagens de dano quando lança magias (já contabilizado).</p>"
       },
       {
         "nome": "Contramágica Superior",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando vê uma magia ser conjurada, Agatha faz uma contramágica. Se usar Dissipar Magia para isso, ela rola dois dados e usa o melhor resultado."
+        "texto": "Uma vez por rodada, quando vê uma magia ser conjurada, Agatha faz uma contramágica. Se usar Dissipar Magia para isso, ela rola dois dados e usa o melhor resultado.",
+        "html": "<p>Uma vez por rodada, quando vê uma magia ser conjurada, Agatha faz uma contramágica. Se usar <em>Dissipar Magia</em> para isso, ela rola dois dados e usa o melhor resultado.</p>"
       },
       {
         "nome": "Fluxo de Mana",
         "acao": null,
-        "texto": "Agatha pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um)."
+        "texto": "Agatha pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).",
+        "html": "<p>Agatha pode manter dois efeitos sustentados simultaneamente com apenas uma ação livre (mas pagando o custo de cada um).</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "Livre, +4 PM",
-        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Agatha muda a execução dela para livre."
+        "texto": "Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Agatha muda a execução dela para livre.",
+        "html": "<p>Uma vez por rodada, quando lança uma magia com execução de ação completa ou menor, Agatha muda a execução dela para livre.</p>"
       },
       {
         "nome": "Magia Discreta",
         "acao": "Livre, +2 PM",
-        "texto": "Quando lança uma magia, Agatha não precisa gesticular ou falar, e pode lançá-la com as mãos presas, amordaçada etc. Perceber que ela lançou uma magia exige passar em um teste de Misticismo (CD 20)."
+        "texto": "Quando lança uma magia, Agatha não precisa gesticular ou falar, e pode lançá-la com as mãos presas, amordaçada etc. Perceber que ela lançou uma magia exige passar em um teste de Misticismo (CD 20).",
+        "html": "<p>Quando lança uma magia, Agatha não precisa gesticular ou falar, e pode lançá-la com as mãos presas, amordaçada etc. Perceber que ela lançou uma magia exige passar em um teste de Misticismo (CD 20).</p>"
       },
       {
         "nome": "Roubar Feitiços",
         "acao": "Reação, 5 PM",
-        "texto": "Quando passa em um teste de resistência contra uma magia arcana, Agatha recupera metade dos PM gastos naquela magia e a toma para si. A criatura deve fazer um teste de Vontade (CD 50); se falhar, não pode mais lançar essa magia até o fim da cena, e durante esse período ela se torna uma magia conhecida por Agatha."
+        "texto": "Quando passa em um teste de resistência contra uma magia arcana, Agatha recupera metade dos PM gastos naquela magia e a toma para si. A criatura deve fazer um teste de Vontade (CD 50); se falhar, não pode mais lançar essa magia até o fim da cena, e durante esse período ela se torna uma magia conhecida por Agatha.",
+        "html": "<p>Quando passa em um teste de resistência contra uma magia arcana, Agatha recupera metade dos PM gastos naquela magia e a toma para si. A criatura deve fazer um teste de Vontade (CD 50); se falhar, não pode mais lançar essa magia até o fim da cena, e durante esse período ela se torna uma magia conhecida por Agatha.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como uma maga de 17º nível (CD 50, limite de PM 27). • Campo de Força (Reação, 11 PM) Quando sofre dano, Agatha recebe RD 70 contra esse dano. • Controlar o Tempo (Padrão, 15 PM) Agatha controla o tempo ao seu redor (veja Tormenta20, p. 187). • Controlar a Gravidade (Padrão, 10 PM, sustentada) Agatha controla os efeitos da gravidade em um cubo de 12m em alcance médio (veja Tormenta20, p. 186). • Dissipar Magia (Padrão, 3 PM) Agatha escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita). • Marionete (Padrão, 10 PM, sustentada) Agatha controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada. • Raio do Enfraquecimento (Padrão, 8 PM) Criaturas escolhidas em alcance curto ficam exaustas (Fort muda para fatigado). • Pele de Pedra (Padrão, 10 PM) Uma criatura adjacente é transformada em uma estátua de pedra sem consciência por 1d4 rodadas (Fort evita). • Toque da Morte (Padrão, 25 PM) Inimigos em alcance curto sofrem 10d8+28 pontos de dano de trevas. Um inimigo com menos da metade de seus PV em vez disso deve fazer um teste de Fortitude. Se passar, sofre o dano normal. Se falhar, seus PV são reduzidos a –10. • Toque Vampírico (Padrão, 19 PM) Agatha faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 20d6+10 pontos de dano de trevas e recupera pontos de vida em valor igual à metade desse dano de trevas. • Velocidade (Padrão, 10 PM, sustentada) Agatha pode executar uma ação padrão adicional por turno."
+        "texto": "Como uma maga de 17º nível (CD 50, limite de PM 27). • Campo de Força (Reação, 11 PM) Quando sofre dano, Agatha recebe RD 70 contra esse dano. • Controlar o Tempo (Padrão, 15 PM) Agatha controla o tempo ao seu redor (veja Tormenta20, p. 187). • Controlar a Gravidade (Padrão, 10 PM, sustentada) Agatha controla os efeitos da gravidade em um cubo de 12m em alcance médio (veja Tormenta20, p. 186). • Dissipar Magia (Padrão, 3 PM) Agatha escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas. • Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita). • Marionete (Padrão, 10 PM, sustentada) Agatha controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada. • Raio do Enfraquecimento (Padrão, 8 PM) Criaturas escolhidas em alcance curto ficam exaustas (Fort muda para fatigado). • Pele de Pedra (Padrão, 10 PM) Uma criatura adjacente é transformada em uma estátua de pedra sem consciência por 1d4 rodadas (Fort evita). • Toque da Morte (Padrão, 25 PM) Inimigos em alcance curto sofrem 10d8+28 pontos de dano de trevas. Um inimigo com menos da metade de seus PV em vez disso deve fazer um teste de Fortitude. Se passar, sofre o dano normal. Se falhar, seus PV são reduzidos a –10. • Toque Vampírico (Padrão, 19 PM) Agatha faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 20d6+10 pontos de dano de trevas e recupera pontos de vida em valor igual à metade desse dano de trevas. • Velocidade (Padrão, 10 PM, sustentada) Agatha pode executar uma ação padrão adicional por turno.",
+        "html": "<p>Como uma maga de 17º nível (CD 50, limite de PM 27).</p><ul><li><em>Campo de Força (Reação, 11 PM)</em> Quando sofre dano, Agatha recebe RD 70 contra esse dano.</li><li><em>Controlar o Tempo (Padrão, 15 PM)</em> Agatha controla o tempo ao seu redor (veja <em>Tormenta20</em>, p. 187).</li><li><em>Controlar a Gravidade (Padrão, 10 PM, sustentada)</em> Agatha controla os efeitos da gravidade em um cubo de 12m em alcance médio (veja <em>Tormenta20</em>, p. 186).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Agatha escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.</li><li><em>Enfeitiçar (Padrão, 1 PM)</em> Um humanoide em alcance curto fica enfeitiçado (Von evita).</li><li><em>Marionete (Padrão, 10 PM, sustentada)</em> Agatha controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada.</li><li><em>Raio do Enfraquecimento (Padrão, 8 PM)</em> Criaturas escolhidas em alcance curto ficam exaustas (Fort muda para fatigado).</li><li><em>Pele de Pedra (Padrão, 10 PM)</em> Uma criatura adjacente é transformada em uma estátua de pedra sem consciência por 1d4 rodadas (Fort evita).</li><li><em>Toque da Morte (Padrão, 25 PM)</em> Inimigos em alcance curto sofrem 10d8+28 pontos de dano de trevas. Um inimigo com menos da metade de seus PV em vez disso deve fazer um teste de Fortitude. Se passar, sofre o dano normal. Se falhar, seus PV são reduzidos a –10.</li><li><em>Toque Vampírico (Padrão, 19 PM)</em> Agatha faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 20d6+10 pontos de dano de trevas e recupera pontos de vida em valor igual à metade desse dano de trevas.</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Agatha pode executar uma ação padrão adicional por turno.</li></ul>",
+        "itens": [
+          "Campo de Força (Reação, 11 PM) Quando sofre dano, Agatha recebe RD 70 contra esse dano.",
+          "Controlar o Tempo (Padrão, 15 PM) Agatha controla o tempo ao seu redor (veja Tormenta20, p. 187).",
+          "Controlar a Gravidade (Padrão, 10 PM, sustentada) Agatha controla os efeitos da gravidade em um cubo de 12m em alcance médio (veja Tormenta20, p. 186).",
+          "Dissipar Magia (Padrão, 3 PM) Agatha escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias nesse alvo com CD igual ou menor que o resultado do teste são dissipadas.",
+          "Enfeitiçar (Padrão, 1 PM) Um humanoide em alcance curto fica enfeitiçado (Von evita).",
+          "Marionete (Padrão, 10 PM, sustentada) Agatha controla as ações físicas de uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se passar, a magia é anulada.",
+          "Raio do Enfraquecimento (Padrão, 8 PM) Criaturas escolhidas em alcance curto ficam exaustas (Fort muda para fatigado).",
+          "Pele de Pedra (Padrão, 10 PM) Uma criatura adjacente é transformada em uma estátua de pedra sem consciência por 1d4 rodadas (Fort evita).",
+          "Toque da Morte (Padrão, 25 PM) Inimigos em alcance curto sofrem 10d8+28 pontos de dano de trevas. Um inimigo com menos da metade de seus PV em vez disso deve fazer um teste de Fortitude. Se passar, sofre o dano normal. Se falhar, seus PV são reduzidos a –10.",
+          "Toque Vampírico (Padrão, 19 PM) Agatha faz um ataque corpo a corpo. Se acertar, além do dano normal, causa 20d6+10 pontos de dano de trevas e recupera pontos de vida em valor igual à metade desse dano de trevas.",
+          "Velocidade (Padrão, 10 PM, sustentada) Agatha pode executar uma ação padrão adicional por turno."
+        ]
       }
     ],
     "atributos": {
@@ -168,6 +200,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #208",
     "paginaPdf": 96,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   }
 ]

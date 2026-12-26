@@ -33,7 +33,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #157",
     "paginaPdf": 83,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Sargento Mercenário",
@@ -58,17 +59,20 @@
       {
         "nome": "“De pé, seu preguiçoso!”",
         "acao": "movimento, 1 PM",
-        "texto": "O sargento mercenário reanima um aliado vivo com 0 ou menos PV em alcance curto. O aliado acorda estável e com um total de 2d6 PV"
+        "texto": "O sargento mercenário reanima um aliado vivo com 0 ou menos PV em alcance curto. O aliado acorda estável e com um total de 2d6 PV",
+        "html": "<p>O sargento mercenário reanima um aliado vivo com 0 ou menos PV em alcance curto. O aliado acorda estável e com um total de 2d6 PV</p>"
       },
       {
         "nome": "“Lutem, infelizes!”",
         "acao": "movimento, 1 PM",
-        "texto": "O sargento mercenário concede +1 em testes de ataque e rolagens de dano para todos os aliados em alcance médio até o fim da cena"
+        "texto": "O sargento mercenário concede +1 em testes de ataque e rolagens de dano para todos os aliados em alcance médio até o fim da cena",
+        "html": "<p>O sargento mercenário concede +1 em testes de ataque e rolagens de dano para todos os aliados em alcance médio até o fim da cena</p>"
       },
       {
         "nome": "“Mexam-se!”",
         "acao": "movimento, 1 PM",
-        "texto": "O sargento mercenário aumenta em 6m o deslocamento de todos os aliados em alcance médio por 1 rodada"
+        "texto": "O sargento mercenário aumenta em 6m o deslocamento de todos os aliados em alcance médio por 1 rodada",
+        "html": "<p>O sargento mercenário aumenta em 6m o deslocamento de todos os aliados em alcance médio por 1 rodada</p>"
       }
     ],
     "atributos": {
@@ -85,7 +89,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #157",
     "paginaPdf": 84,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Carcereiro Mercenário",
@@ -104,23 +109,26 @@
     "pvTexto": "55",
     "pm": 11,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Ferro em brasa +13 (1d6+4 mais 1d6 fogo) e gancho de carne +13 (1d6+4, x3).",
+    "corpoACorpo": "Ferro em brasa +13 (1d6+4 mais 1d6 fogo) e gancho de carne +13 (1d6+4, x3)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Bater Onde Machuca",
         "acao": null,
-        "texto": "A margem de ameaça dos ataques do carcereiro mercenário contra criaturas vivas aumenta em +2."
+        "texto": "A margem de ameaça dos ataques do carcereiro mercenário contra criaturas vivas aumenta em +2.",
+        "html": "<p>A margem de ameaça dos ataques do carcereiro mercenário contra criaturas vivas aumenta em +2.</p>"
       },
       {
         "nome": "Essência do Medo",
         "acao": "padrão, 1+ PM",
-        "texto": "O carcereiro mercenário lança Amedrontar (CD 18)."
+        "texto": "O carcereiro mercenário lança Amedrontar (CD 18).",
+        "html": "<p>O carcereiro mercenário lança <em>Amedrontar</em> (CD 18).</p>"
       },
       {
         "nome": "Saborear o Tormento",
         "acao": null,
-        "texto": "O carcereiro mercenário recebe +2 nos testes de ataque e nas rolagens de dano contra criaturas sob efeito de uma condição de medo."
+        "texto": "O carcereiro mercenário recebe +2 nos testes de ataque e nas rolagens de dano contra criaturas sob efeito de uma condição de medo.",
+        "html": "<p>O carcereiro mercenário recebe +2 nos testes de ataque e nas rolagens de dano contra criaturas sob efeito de uma condição de medo.</p>"
       }
     ],
     "atributos": {
@@ -137,7 +145,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #157",
     "paginaPdf": 85,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Espião Mercenário",
@@ -162,17 +171,25 @@
       {
         "nome": "Poderes",
         "acao": null,
-        "texto": "Vitalidade Ataque Furtivo O espião mercenário causa +2d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que esteja flanqueando."
+        "texto": "Vitalidade."
+      },
+      {
+        "nome": "Ataque Furtivo",
+        "acao": null,
+        "texto": "O espião mercenário causa +2d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que esteja flanqueando.",
+        "html": "<p>O espião mercenário causa +2d6 pontos de dano com ataques corpo a corpo, ou à distância em alcance curto, contra alvos desprevenidos ou que esteja flanqueando.</p>"
       },
       {
         "nome": "Covardia",
         "acao": null,
-        "texto": "Sempre que o espião mercenário chegar à metade dos seus PV, tentará fugir dos inimigos e se esconder. Se for encurralado e não tiver mais como fugir, lutará, recebendo +2 em testes de resistência e de ataque, em rolagens de dano e na Defesa."
+        "texto": "Sempre que o espião mercenário chegar à metade dos seus PV, tentará fugir dos inimigos e se esconder. Se for encurralado e não tiver mais como fugir, lutará, recebendo +2 em testes de resistência e de ataque, em rolagens de dano e na Defesa.",
+        "html": "<p>Sempre que o espião mercenário chegar à metade dos seus PV, tentará fugir dos inimigos e se esconder. Se for encurralado e não tiver mais como fugir, lutará, recebendo +2 em testes de resistência e de ataque, em rolagens de dano e na Defesa.</p>"
       },
       {
         "nome": "Mordida Infecciosa",
         "acao": null,
-        "texto": "Uma criatura atingida pela mordida do espião mercenário contrai a doença febre do esgoto (Fortitude CD 19 evita)."
+        "texto": "Uma criatura atingida pela mordida do espião mercenário contrai a doença febre do esgoto (Fortitude CD 19 evita).",
+        "html": "<p>Uma criatura atingida pela mordida do espião mercenário contrai a doença febre do esgoto (Fortitude CD 19 evita).</p>"
       }
     ],
     "atributos": {
@@ -189,7 +206,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #157",
     "paginaPdf": 85,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Vidente Mercenário",
@@ -208,28 +226,35 @@
     "pvTexto": "60",
     "pm": 41,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Adaga +14 (1d4, 19).",
+    "corpoACorpo": "Adaga +14 (1d4, 19)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "Poder",
+        "nome": "Poder Mágico x2",
         "acao": null,
-        "texto": "Mágico x2"
+        "texto": "O vidente mercenário tem duas vezes o poder Poder Mágico."
       },
       {
         "nome": "Diabretes Sombrios",
         "acao": "padrão, 2 PM",
-        "texto": "o vidente evoca 1d4+1 diabretes feitos de sombras que aparecem em espaços desocupados em alcance curto. No início do turno do vidente, cada diabrete ataca um inimigo adjacente. Se não for possível, o diabrete se move (eles têm deslocamento 9m) até o inimigo mais próximo. Cada diabrete causa 1d6+1 pontos de dano de trevas. Eles têm For 14, Des 14, 6 PV e não têm valor de Defesa ou testes de resistência (qualquer efeito os acerta automaticamente). Eles desaparecem quando morrem ou no fim da cena."
+        "texto": "o vidente evoca 1d4+1 diabretes feitos de sombras que aparecem em espaços desocupados em alcance curto. No início do turno do vidente, cada diabrete ataca um inimigo adjacente. Se não for possível, o diabrete se move (eles têm deslocamento 9m) até o inimigo mais próximo. Cada diabrete causa 1d6+1 pontos de dano de trevas. Eles têm For 14, Des 14, 6 PV e não têm valor de Defesa ou testes de resistência (qualquer efeito os acerta automaticamente). Eles desaparecem quando morrem ou no fim da cena.",
+        "html": "<p>o vidente evoca 1d4+1 diabretes feitos de sombras que aparecem em espaços desocupados em alcance curto. No início do turno do vidente, cada diabrete ataca um inimigo adjacente. Se não for possível, o diabrete se move (eles têm deslocamento 9m) até o inimigo mais próximo. Cada diabrete causa 1d6+1 pontos de dano de trevas. Eles têm For 14, Des 14, 6 PV e não têm valor de Defesa ou testes de resistência (qualquer efeito os acerta automaticamente). Eles desaparecem quando morrem ou no fim da cena.</p>"
       },
       {
         "nome": "Magia Acelerada",
         "acao": "livre, 4 PM",
-        "texto": "Quando lança uma magia com execução de ação completa ou menor, o vidente mercenário muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada."
+        "texto": "Quando lança uma magia com execução de ação completa ou menor, o vidente mercenário muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada.",
+        "html": "<p>Quando lança uma magia com execução de ação completa ou menor, o vidente mercenário muda a execução dela para livre. Ele só pode usar este poder uma vez por rodada.</p>"
       },
       {
         "nome": "Sombras Profanas",
         "acao": null,
-        "texto": "O custo da magia Escuridão do vidente mercenário é reduzido em −1 PM. Magias 1º - Armadura Arcana, Aviso, Escuridão, Imagem Espelhada, Seta Infalível de Talude; 2º - Relâmpago, Runa de Proteção, Toque Vampírico; CD 21."
+        "texto": "O custo da magia Escuridão do vidente mercenário é reduzido em −1 PM."
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Armadura Arcana, Aviso, Escuridão, Imagem Espelhada, Seta Infalível de Talude; 2º — Relâmpago, Runa de Proteção, Toque Vampírico; CD 21."
       }
     ],
     "atributos": {
@@ -242,11 +267,12 @@
     },
     "pericias": "Enganação +13, Furtividade +16, Misticismo +15",
     "equipamento": "Adaga, essência de mana",
-    "tesouro": "Padrão Gorlogg",
+    "tesouro": "Padrão",
     "avisos": [],
     "fonte": "Dragão Brasil #157",
     "paginaPdf": 86,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Capitão Mercenário",
@@ -265,33 +291,38 @@
     "pvTexto": "156",
     "pm": 14,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Machado de guerra +22 (3d6+21, x3).",
-    "aDistancia": "Rocha +13 (2d6+10, alcance médio).",
+    "corpoACorpo": "Machado de guerra +22 (3d6+21, x3)",
+    "aDistancia": "Rocha +13 (2d6+10, alcance médio)",
     "habilidades": [
       {
         "nome": "Poderes",
         "acao": null,
-        "texto": "Ataque Poderoso (já contabilizado), Estilo de Duas Mãos, Foco em Arma (machado de guerra)"
+        "texto": "Ataque Poderoso (já contabilizado), Estilo de Duas Mãos, Foco em Arma (machado de guerra)",
+        "html": "<p>Ataque Poderoso (já contabilizado), Estilo de Duas Mãos, Foco em Arma (machado de guerra)</p>"
       },
       {
         "nome": "Comandar",
         "acao": "movimento, 1 PM",
-        "texto": "O capitão mercenário grita ordens para seus aliados em alcance médio, concedendo a eles +1 em testes de perícia até o final da cena."
+        "texto": "O capitão mercenário grita ordens para seus aliados em alcance médio, concedendo a eles +1 em testes de perícia até o final da cena.",
+        "html": "<p>O capitão mercenário grita ordens para seus aliados em alcance médio, concedendo a eles +1 em testes de perícia até o final da cena.</p>"
       },
       {
         "nome": "Durão",
         "acao": "reação, 2 PM",
-        "texto": "O capitão mercenário reduz à metade um dano que tenha sofrido."
+        "texto": "O capitão mercenário reduz à metade um dano que tenha sofrido.",
+        "html": "<p>O capitão mercenário reduz à metade um dano que tenha sofrido.</p>"
       },
       {
         "nome": "Tornado de Dor",
         "acao": "padrão, 2 PM",
-        "texto": "O capitão mercenário desfere uma série de golpes giratórios. Ele faz um ataque e compara o resultado contra a Defesa de cada inimigo adjacente; se acertar alguém, faz uma única rolagem de dano com um bônus cumulativo de +2 para cada acerto e a aplica em cada inimigo atingido."
+        "texto": "O capitão mercenário desfere uma série de golpes giratórios. Ele faz um ataque e compara o resultado contra a Defesa de cada inimigo adjacente; se acertar alguém, faz uma única rolagem de dano com um bônus cumulativo de +2 para cada acerto e a aplica em cada inimigo atingido.",
+        "html": "<p>O capitão mercenário desfere uma série de golpes giratórios. Ele faz um ataque e compara o resultado contra a Defesa de cada inimigo adjacente; se acertar alguém, faz uma única rolagem de dano com um bônus cumulativo de +2 para cada acerto e a aplica em cada inimigo atingido.</p>"
       },
       {
         "nome": "Varrer",
         "acao": "livre",
-        "texto": "Uma vez por rodada, quando o capitão mercenário derruba uma criatura com um ataque de tacape (reduzindo seus PV para 0 ou menos), ele pode realizar um ataque adicional contra outra criatura em seu alcance. Esse ataque usa os mesmos bônus de ataque e dano, mas os dados devem ser rolados novamente."
+        "texto": "Uma vez por rodada, quando o capitão mercenário derruba uma criatura com um ataque de tacape (reduzindo seus PV para 0 ou menos), ele pode realizar um ataque adicional contra outra criatura em seu alcance. Esse ataque usa os mesmos bônus de ataque e dano, mas os dados devem ser rolados novamente.",
+        "html": "<p>Uma vez por rodada, quando o capitão mercenário derruba uma criatura com um ataque de tacape (reduzindo seus PV para 0 ou menos), ele pode realizar um ataque adicional contra outra criatura em seu alcance. Esse ataque usa os mesmos bônus de ataque e dano, mas os dados devem ser rolados novamente.</p>"
       }
     ],
     "atributos": {
@@ -308,6 +339,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #157",
     "paginaPdf": 86,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

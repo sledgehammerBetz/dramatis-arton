@@ -16,23 +16,26 @@
     "pvTexto": "6",
     "pm": 0,
     "deslocamento": "9m (6q), escavação 6m (4q)",
-    "corpoACorpo": "Lança +9 (1d6+2) e mordida +9(1d6+2).",
+    "corpoACorpo": "Lança +9 (1d6+2) e mordida +9(1d6+2)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "DANÇA DA AREIA",
+        "nome": "Dança da Areia",
         "acao": null,
-        "texto": "Se o ferani tiver se deslocado pelo menos 6m sem passar pelo mesmo espaço duas vezes, ele recebe +1d4 em suas rolagens de dano contra alvos em alcance curto até o fim do seu turno."
+        "texto": "Se o ferani tiver se deslocado pelo menos 6m sem passar pelo mesmo espaço duas vezes, ele recebe +1d4 em suas rolagens de dano contra alvos em alcance curto até o fim do seu turno.",
+        "html": "<p>Se o ferani tiver se deslocado pelo menos 6m sem passar pelo mesmo espaço duas vezes, ele recebe +1d4 em suas rolagens de dano contra alvos em alcance curto até o fim do seu turno.</p>"
       },
       {
-        "nome": "MAU CHEIRO",
-        "acao": "PADRÃO",
-        "texto": "O ferani expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fort CD 13 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno."
+        "nome": "Mau Cheiro",
+        "acao": "Padrão",
+        "texto": "O ferani expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fort CD 13 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. Veneno.",
+        "html": "<p>O ferani expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto ficam enjoadas por 1d6 rodadas (Fort CD 13 evita). Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia. <em>Veneno</em>.</p>"
       },
       {
-        "nome": "SANGUE FRIO",
+        "nome": "Sangue Frio",
         "acao": null,
-        "texto": "O ferani sofre 1 ponto de dano adicional por dado de dano de frio."
+        "texto": "O ferani sofre 1 ponto de dano adicional por dado de dano de frio.",
+        "html": "<p>O ferani sofre 1 ponto de dano adicional por dado de dano de frio.</p>"
       }
     ],
     "atributos": {
@@ -49,12 +52,13 @@
     "avisos": [],
     "fonte": "Dragão Brasil #219",
     "paginaPdf": 84,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Hornet",
     "nd": "11",
-    "tipo": "Monstro (kaijin) Médio [solo]",
+    "tipo": "Monstro (kaijin) Médio",
     "pagina": 102,
     "iniciativa": 24,
     "percepcao": 18,
@@ -68,43 +72,50 @@
     "pvTexto": "550",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Agulha x4 +34 (1d12+20, 18/x3).",
+    "corpoACorpo": "Agulha x4 +34 (1d12+20, 18/x3)",
     "aDistancia": "",
     "habilidades": [
       {
-        "nome": "AGILIDADE INSETOIDE",
+        "nome": "Agilidade Insetoide",
         "acao": null,
-        "texto": "Hornet pode fazer uma ação padrão adicional por turno."
+        "texto": "Hornet pode fazer uma ação padrão adicional por turno.",
+        "html": "<p>Hornet pode fazer uma ação padrão adicional por turno.</p>"
       },
       {
-        "nome": "AGULHA E LINHA",
+        "nome": "Agulha e Linha",
         "acao": null,
-        "texto": "A arma mágica de Hornet, Agulha, permite que ela faça ataques corpo a corpo em alcance curto e puxe sua arma de volta como ação livre ou reação. Além disso, Hornet recebe +5 em testes de manobras e em testes de Acrobacia e Atletismo em que Agulha possa ser útil (como alcançar um local alto)."
+        "texto": "A arma mágica de Hornet, Agulha, permite que ela faça ataques corpo a corpo em alcance curto e puxe sua arma de volta como ação livre ou reação. Além disso, Hornet recebe +5 em testes de manobras e em testes de Acrobacia e Atletismo em que Agulha possa ser útil (como alcançar um local alto).",
+        "html": "<p>A arma mágica de Hornet, Agulha, permite que ela faça ataques corpo a corpo em alcance curto e puxe sua arma de volta como ação livre ou reação. Além disso, Hornet recebe +5 em testes de manobras e em testes de Acrobacia e Atletismo em que Agulha possa ser útil (como alcançar um local alto).</p>"
       },
       {
-        "nome": "DISPARO DE SEDA",
-        "acao": "PADRÃO",
-        "texto": "Hornet pode fazer um ataque corpo a corpo em alcance longo com sua Agulha. Recarga (acertar um ataque)."
+        "nome": "Disparo de Seda",
+        "acao": "Padrão",
+        "texto": "Hornet pode fazer um ataque corpo a corpo em alcance longo com sua Agulha. Recarga (acertar um ataque).",
+        "html": "<p>Hornet pode fazer um ataque corpo a corpo em alcance longo com sua Agulha. <em>Recarga (acertar um ataque)</em>.</p>"
       },
       {
-        "nome": "NOVA ARMA MÁGICA: AGULHA DUALIDADE NOBRE",
+        "nome": "Dualidade Nobre",
         "acao": null,
-        "texto": "Como uma criatura de origem Uma longa agulha de metal prateado, amarrada a um fio de seda etérea que nunca se rompe nem se desgasta. Quando empunhada, a Agulha se adequa magicamente ao tamanho do usuário, ajustando seu tamanho adequado sem sofrer nenhuma mudança em suas estatísticas. Seu portador pode usar da seda para fazer ataques corpo a corpo em alcance curto, puxando a arma de volta como ação livre ou reação. Além disso, recebe +5 em testes de manobras e em testes de Acrobacia e Atletismo em que Agulha possa ser útil (como alcançar um local alto). A Agulha também fornece as seguintes habilidades mágicas: • DISPARO DE SEDA: você pode gastar uma ação padrão e 3 PM para fazer um ataque corpo a corpo em alcance longo com a Agulha. • LAÇO DE SEDA: você pode gastar uma ação padrão e 1 PM ou mais para curar 1d8+1 PV para cada PM gasto (até o limite de 10 PM), de si mesmo ou de um aliado adjacente. • TEIA DE SEDA: você pode gastar uma ação padrão e 4 PM para criar um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Reflexos CD Des evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD Des). Arma Exótica • Corpo a Corpo Duas Mãos • T$ 50.000 • Dano 1d12 Crítico 18/x3 • Perfuração • 2 Espaços mágica nobre, mesmo sendo uma kaijin, Hornet mais fascina do que assusta. Criaturas que têm medo de seres da Tormenta e semelhantes (como lefou) sofrem –5 em testes de perícias baseadas em Carisma e de Vontade contra Hornet."
+        "texto": "Como uma criatura de origem mágica nobre, mesmo sendo uma kaijin, Hornet mais fascina do que assusta. Criaturas que têm medo de seres da Tormenta e semelhantes (como lefou) sofrem –5 em testes de perícias baseadas em Carisma e de Vontade contra Hornet.",
+        "html": "<p>Como uma criatura de origem mágica nobre, mesmo sendo uma kaijin, Hornet mais fascina do que assusta. Criaturas que têm medo de seres da Tormenta e semelhantes (como lefou) sofrem –5 em testes de perícias baseadas em Carisma e de Vontade contra Hornet.</p>"
       },
       {
-        "nome": "LAÇO DE SEDA",
-        "acao": "PADRÃO",
-        "texto": "Hornet pode curar 10d8+10 PV de si mesma ou de um aliado adjacente. Recarga (acertar um ataque)."
+        "nome": "Laço de Seda",
+        "acao": "Padrão",
+        "texto": "Hornet pode curar 10d8+10 PV de si mesma ou de um aliado adjacente. Recarga (acertar um ataque).",
+        "html": "<p>Hornet pode curar 10d8+10 PV de si mesma ou de um aliado adjacente. <em>Recarga (acertar um ataque)</em>.</p>"
       },
       {
-        "nome": "PERFURAR",
+        "nome": "Perfurar",
         "acao": null,
-        "texto": "Se Hornet acerta os dois ataques com Agulha em uma mesma criatura no mesmo turno, causa mais 2d10+20 pontos de dano."
+        "texto": "Se Hornet acerta os dois ataques com Agulha em uma mesma criatura no mesmo turno, causa mais 2d10+20 pontos de dano.",
+        "html": "<p>Se Hornet acerta os dois ataques com Agulha em uma mesma criatura no mesmo turno, causa mais 2d10+20 pontos de dano.</p>"
       },
       {
-        "nome": "TEIA DE SEDA",
-        "acao": "PADRÃO",
-        "texto": "Hornet cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Reflexos CD 31 evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD 31). Recarga (acertar um ataque)."
+        "nome": "Teia de Seda",
+        "acao": "Padrão",
+        "texto": "Hornet cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Reflexos CD 31 evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD 31). Recarga (acertar um ataque).",
+        "html": "<p>Hornet cria um cubo de terreno difícil de 6m em alcance curto. Criaturas na área, ou que comecem seu turno em seu interior, ficam enredadas e imóveis (Reflexos CD 31 evita). Uma criatura pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo (CD 31). <em>Recarga (acertar um ataque)</em>.</p>"
       }
     ],
     "atributos": {
@@ -121,6 +132,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #219",
     "paginaPdf": 102,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

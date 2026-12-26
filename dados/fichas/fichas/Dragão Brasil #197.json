@@ -16,28 +16,38 @@
     "pvTexto": "280",
     "pm": 55,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Duas garras +24 (1d6+19) e mordida +24 (1d8+19).",
+    "corpoACorpo": "Duas garras +24 (1d6+19) e mordida +24 (1d8+19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Líder da Matilha",
         "acao": null,
-        "texto": "A categoria de atitude inicial de cães e lobos com o lobisomem bárbaro é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118)."
+        "texto": "A categoria de atitude inicial de cães e lobos com o lobisomem bárbaro é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118).",
+        "html": "<p>A categoria de atitude inicial de cães e lobos com o lobisomem bárbaro é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja <em>Tormenta20</em>, p. 118).</p>"
       },
       {
         "nome": "Lobo em Pele de… Lobo",
         "acao": "Completa",
-        "texto": "O lobisomem muda entre suas formas humanoide, animal ou híbrida. Na forma humanoide, não pode usar seus ataques de garra e mordida e perde sua cura acelerada. Na forma animal suas estatísticas mudam para de um lobo das cavernas (veja Tormenta20, p. 292), não pode falar ou lançar magias mas não muda os PV, Defesa e resistências. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30)."
+        "texto": "O lobisomem muda entre suas formas humanoide, animal ou híbrida. Na forma humanoide, não pode usar seus ataques de garra e mordida e perde sua cura acelerada. Na forma animal suas estatísticas mudam para de um lobo das cavernas (veja Tormenta20, p. 292), não pode falar ou lançar magias mas não muda os PV, Defesa e resistências. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).",
+        "html": "<p>O lobisomem muda entre suas formas humanoide, animal ou híbrida. Na forma humanoide, não pode usar seus ataques de garra e mordida e perde sua cura acelerada. Na forma animal suas estatísticas mudam para de um lobo das cavernas (veja <em>Tormenta20</em>, p. 292), não pode falar ou lançar magias mas não muda os PV, Defesa e resistências. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).</p>"
       },
       {
         "nome": "Maldição da Licantropia",
         "acao": null,
-        "texto": "Um humanoide atingido pela mordida do lobisomem sofre a maldição licantropia (Fort CD 32 evita)."
+        "texto": "Um humanoide atingido pela mordida do lobisomem sofre a maldição licantropia (Fort CD 32 evita).",
+        "html": "<p>Um humanoide atingido pela mordida do lobisomem sofre a maldição licantropia (Fort CD 32 evita).</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um clérigo de 10º nível (CD 32). • Anular a Luz (Padrão, 6 PM) Magias de até 3º círculo numa área de 6m de raio são dissipadas se o lobisomem passar num teste de Religião contra a CD de cada uma. Aliados na área são protegidos por uma aura sombria e recebem +4 na Defesa até o fim da cena. Inimigos na área ficam enjoados por 1d4 rodadas (apenas uma vez por cena). • Escuridão (Padrão, 3 PM) Um objeto em alcance curto emana sombras em uma área com 6m de raio. Criaturas na área recebem camuflagem total por escuridão total. As sombras bloqueiam a visão na área e através dela. O lobisomem pode enxergar normalmente nessa área. • Potência Divina (Padrão, 6 PM, sustentada) O lobisomem se transforma em uma criatura Grande. Ele recebe Força +4, redução de dano 10 e o dano de seus ataques aumenta em um passo, mas ele não pode lançar magias. • Toque Vampírico (Padrão, 9 PM) O lobisomem faz um ataque com sua garra. Se acertar, além do dano da arma ele causa 10d6 pontos de dano de trevas e recupera pontos de vida iguais à metade desse dano de trevas."
+        "texto": "Como um clérigo de 10º nível (CD 32). • Anular a Luz (Padrão, 6 PM) Magias de até 3º círculo numa área de 6m de raio são dissipadas se o lobisomem passar num teste de Religião contra a CD de cada uma. Aliados na área são protegidos por uma aura sombria e recebem +4 na Defesa até o fim da cena. Inimigos na área ficam enjoados por 1d4 rodadas (apenas uma vez por cena). • Escuridão (Padrão, 3 PM) Um objeto em alcance curto emana sombras em uma área com 6m de raio. Criaturas na área recebem camuflagem total por escuridão total. As sombras bloqueiam a visão na área e através dela. O lobisomem pode enxergar normalmente nessa área. • Potência Divina (Padrão, 6 PM, sustentada) O lobisomem se transforma em uma criatura Grande. Ele recebe Força +4, redução de dano 10 e o dano de seus ataques aumenta em um passo, mas ele não pode lançar magias. • Toque Vampírico (Padrão, 9 PM) O lobisomem faz um ataque com sua garra. Se acertar, além do dano da arma ele causa 10d6 pontos de dano de trevas e recupera pontos de vida iguais à metade desse dano de trevas.",
+        "html": "<p>Como um clérigo de 10º nível (CD 32).</p><ul><li><em>Anular a Luz (Padrão, 6 PM)</em> Magias de até 3º círculo numa área de 6m de raio são dissipadas se o lobisomem passar num teste de Religião contra a CD de cada uma. Aliados na área são protegidos por uma aura sombria e recebem +4 na Defesa até o fim da cena. Inimigos na área ficam enjoados por 1d4 rodadas (apenas uma vez por cena).</li><li><em>Escuridão (Padrão, 3 PM)</em> Um objeto em alcance curto emana sombras em uma área com 6m de raio. Criaturas na área recebem camuflagem total por escuridão total. As sombras bloqueiam a visão na área e através dela. O lobisomem pode enxergar normalmente nessa área.</li><li><em>Potência Divina (Padrão, 6 PM, sustentada)</em> O lobisomem se transforma em uma criatura Grande. Ele recebe Força +4, redução de dano 10 e o dano de seus ataques aumenta em um passo, mas ele não pode lançar magias.</li><li><em>Toque Vampírico (Padrão, 9 PM)</em> O lobisomem faz um ataque com sua garra. Se acertar, além do dano da arma ele causa 10d6 pontos de dano de trevas e recupera pontos de vida iguais à metade desse dano de trevas.</li></ul>",
+        "itens": [
+          "Anular a Luz (Padrão, 6 PM) Magias de até 3º círculo numa área de 6m de raio são dissipadas se o lobisomem passar num teste de Religião contra a CD de cada uma. Aliados na área são protegidos por uma aura sombria e recebem +4 na Defesa até o fim da cena. Inimigos na área ficam enjoados por 1d4 rodadas (apenas uma vez por cena).",
+          "Escuridão (Padrão, 3 PM) Um objeto em alcance curto emana sombras em uma área com 6m de raio. Criaturas na área recebem camuflagem total por escuridão total. As sombras bloqueiam a visão na área e através dela. O lobisomem pode enxergar normalmente nessa área.",
+          "Potência Divina (Padrão, 6 PM, sustentada) O lobisomem se transforma em uma criatura Grande. Ele recebe Força +4, redução de dano 10 e o dano de seus ataques aumenta em um passo, mas ele não pode lançar magias.",
+          "Toque Vampírico (Padrão, 9 PM) O lobisomem faz um ataque com sua garra. Se acertar, além do dano da arma ele causa 10d6 pontos de dano de trevas e recupera pontos de vida iguais à metade desse dano de trevas."
+        ]
       }
     ],
     "atributos": {
@@ -54,7 +64,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #197",
     "paginaPdf": 27,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Guepardo",
@@ -79,17 +90,20 @@
       {
         "nome": "Arrancada",
         "acao": "Livre",
-        "texto": "Até o final do turno, o deslocamento do guepardomen para corrida e investida se torna 36m. Recarga (1h de descanso)."
+        "texto": "Até o final do turno, o deslocamento do guepardomen para corrida e investida se torna 36m. Recarga (1h de descanso).",
+        "html": "<p>Até o final do turno, o deslocamento do guepardomen para corrida e investida se torna 36m. <em>Recarga (1h de descanso)</em>.</p>"
       },
       {
         "nome": "Bote",
         "acao": "Completa",
-        "texto": "O guepardo faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo."
+        "texto": "O guepardo faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo.",
+        "html": "<p>O guepardo faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo.</p>"
       },
       {
         "nome": "Sangramento",
         "acao": null,
-        "texto": "Uma criatura que sofra dano do ataque de mordida do guepardo fica sangrando."
+        "texto": "Uma criatura que sofra dano do ataque de mordida do guepardo fica sangrando.",
+        "html": "<p>Uma criatura que sofra dano do ataque de mordida do guepardo fica sangrando.</p>"
       }
     ],
     "atributos": {
@@ -106,7 +120,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #197",
     "paginaPdf": 28,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Guepardomem Bandoleiro",
@@ -131,37 +146,44 @@
       {
         "nome": "Arrancada",
         "acao": "Livre",
-        "texto": "Até o final do turno, o deslocamento do guepardomen bandoleiro para corrida e investida se torna 36m. Recarga (1h de descanso)."
+        "texto": "Até o final do turno, o deslocamento do guepardomen bandoleiro para corrida e investida se torna 36m. Recarga (1h de descanso).",
+        "html": "<p>Até o final do turno, o deslocamento do guepardomen bandoleiro para corrida e investida se torna 36m. <em>Recarga (1h de descanso)</em>.</p>"
       },
       {
         "nome": "Bênção da Teriantropia",
         "acao": null,
-        "texto": "Quando a lua cheia não está visível, o guepardomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra e mordida, perde sua cura acelerada e também as memórias do que fez enquanto estava na forma de guepardomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30)."
+        "texto": "Quando a lua cheia não está visível, o guepardomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra e mordida, perde sua cura acelerada e também as memórias do que fez enquanto estava na forma de guepardomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).",
+        "html": "<p>Quando a lua cheia não está visível, o guepardomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra e mordida, perde sua cura acelerada e também as memórias do que fez enquanto estava na forma de guepardomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).</p>"
       },
       {
         "nome": "Bote",
         "acao": "Completa",
-        "texto": "O guepardomen faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo."
+        "texto": "O guepardomen faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo.",
+        "html": "<p>O guepardomen faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo.</p>"
       },
       {
         "nome": "Líder do Bando",
         "acao": null,
-        "texto": "A categoria de atitude inicial de felinos com o guepardomen é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118)."
+        "texto": "A categoria de atitude inicial de felinos com o guepardomen é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118).",
+        "html": "<p>A categoria de atitude inicial de felinos com o guepardomen é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja <em>Tormenta20</em>, p. 118).</p>"
       },
       {
         "nome": "Maldição da Teriantropia",
         "acao": null,
-        "texto": "Um humanoide atingido pela mordida do guepardomem sofre a maldição teriantropia (Fort CD 18 evita)."
+        "texto": "Um humanoide atingido pela mordida do guepardomem sofre a maldição teriantropia (Fort CD 18 evita).",
+        "html": "<p>Um humanoide atingido pela mordida do guepardomem sofre a maldição teriantropia (Fort CD 18 evita).</p>"
       },
       {
         "nome": "Sangramento",
         "acao": null,
-        "texto": "Uma criatura que sofra dano do ataque de mordida do guepardomen fica sangrando."
+        "texto": "Uma criatura que sofra dano do ataque de mordida do guepardomen fica sangrando.",
+        "html": "<p>Uma criatura que sofra dano do ataque de mordida do guepardomen fica sangrando.</p>"
       },
       {
         "nome": "Só na Maldade",
         "acao": "Livre",
-        "texto": "O guepardomem recebe +5 em testes de manobra e, quando tem sucesso com uma manobra, pode fazer um ataque de mordida imediatamente."
+        "texto": "O guepardomem recebe +5 em testes de manobra e, quando tem sucesso com uma manobra, pode fazer um ataque de mordida imediatamente.",
+        "html": "<p>O guepardomem recebe +5 em testes de manobra e, quando tem sucesso com uma manobra, pode fazer um ataque de mordida imediatamente.</p>"
       }
     ],
     "atributos": {
@@ -178,7 +200,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #197",
     "paginaPdf": 28,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Irmão Mais Velho",
@@ -203,37 +226,44 @@
       {
         "nome": "Arrancada",
         "acao": "Livre",
-        "texto": "Até o final do turno, o deslocamento do guepardomen irmão mais velho para corrida e investida se torna 36m. Recarga (1h de descanso)."
+        "texto": "Até o final do turno, o deslocamento do guepardomen irmão mais velho para corrida e investida se torna 36m. Recarga (1h de descanso).",
+        "html": "<p>Até o final do turno, o deslocamento do guepardomen irmão mais velho para corrida e investida se torna 36m. <em>Recarga (1h de descanso)</em>.</p>"
       },
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+6d6."
+        "texto": "+6d6.",
+        "html": "<p>+6d6.</p>"
       },
       {
         "nome": "Bênção da Teriantropia",
         "acao": null,
-        "texto": "Quando a lua cheia não está visível, o guepardomem irmão mais velho assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra e mordida, perde sua arrancada e cura acelerada e também as memórias do que fez enquanto estava na forma de guepardomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30)."
+        "texto": "Quando a lua cheia não está visível, o guepardomem irmão mais velho assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra e mordida, perde sua arrancada e cura acelerada e também as memórias do que fez enquanto estava na forma de guepardomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).",
+        "html": "<p>Quando a lua cheia não está visível, o guepardomem irmão mais velho assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra e mordida, perde sua arrancada e cura acelerada e também as memórias do que fez enquanto estava na forma de guepardomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).</p>"
       },
       {
         "nome": "Bote",
         "acao": "Completa",
-        "texto": "O guepardomen faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo. Além disso, a vítima fica surpreendida contra esses ataques (Von CD 28 evita)."
+        "texto": "O guepardomen faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo. Além disso, a vítima fica surpreendida contra esses ataques (Von CD 28 evita).",
+        "html": "<p>O guepardomen faz uma investida e ataca com sua mordida e suas duas garras. Os três ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo. Além disso, a vítima fica surpreendida contra esses ataques (Von CD 28 evita).</p>"
       },
       {
         "nome": "Líder do Bando",
         "acao": null,
-        "texto": "A categoria de atitude inicial de felinos com o guepardomen é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118)."
+        "texto": "A categoria de atitude inicial de felinos com o guepardomen é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118).",
+        "html": "<p>A categoria de atitude inicial de felinos com o guepardomen é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja <em>Tormenta20</em>, p. 118).</p>"
       },
       {
         "nome": "Maldição da Teriantropia",
         "acao": null,
-        "texto": "Um humanoide atingido pela mordida do irmão mais velho sofre a maldição teriantropia (Fortitude CD 28 evita)."
+        "texto": "Um humanoide atingido pela mordida do irmão mais velho sofre a maldição teriantropia (Fortitude CD 28 evita).",
+        "html": "<p>Um humanoide atingido pela mordida do irmão mais velho sofre a maldição teriantropia (Fortitude CD 28 evita).</p>"
       },
       {
         "nome": "Sangramento",
         "acao": null,
-        "texto": "Uma criatura que sofra dano do ataque de mordida do guepardomen fica sangrando."
+        "texto": "Uma criatura que sofra dano do ataque de mordida do guepardomen fica sangrando.",
+        "html": "<p>Uma criatura que sofra dano do ataque de mordida do guepardomen fica sangrando.</p>"
       }
     ],
     "atributos": {
@@ -250,7 +280,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #197",
     "paginaPdf": 28,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Ratosomem Espião",
@@ -275,22 +306,26 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+1d6."
+        "texto": "+1d6.",
+        "html": "<p>+1d6.</p>"
       },
       {
         "nome": "Bênção da Teriantropia",
         "acao": null,
-        "texto": "Quando é tocado pela luz do sol, o ratosomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra nem seu ataque furtivo, perde sua cura acelerada e também as memórias do que fez enquanto estava na forma de ratosomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30)."
+        "texto": "Quando é tocado pela luz do sol, o ratosomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra nem seu ataque furtivo, perde sua cura acelerada e também as memórias do que fez enquanto estava na forma de ratosomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).",
+        "html": "<p>Quando é tocado pela luz do sol, o ratosomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra nem seu ataque furtivo, perde sua cura acelerada e também as memórias do que fez enquanto estava na forma de ratosomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).</p>"
       },
       {
         "nome": "Líder da Rataria",
         "acao": null,
-        "texto": "A categoria de atitude inicial de ratos com o ratosomem é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118)."
+        "texto": "A categoria de atitude inicial de ratos com o ratosomem é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118).",
+        "html": "<p>A categoria de atitude inicial de ratos com o ratosomem é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja <em>Tormenta20</em>, p. 118).</p>"
       },
       {
         "nome": "Maldição da Teriantropia",
         "acao": null,
-        "texto": "Um humanoide atingido pela mordida do ratosomem sofre a maldição teriantropia (Fort CD 16 evita)."
+        "texto": "Um humanoide atingido pela mordida do ratosomem sofre a maldição teriantropia (Fort CD 16 evita).",
+        "html": "<p>Um humanoide atingido pela mordida do ratosomem sofre a maldição teriantropia (Fort CD 16 evita).</p>"
       }
     ],
     "atributos": {
@@ -307,7 +342,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #197",
     "paginaPdf": 29,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Rei dos Ratos",
@@ -332,27 +368,32 @@
       {
         "nome": "Ataque Furtivo",
         "acao": null,
-        "texto": "+8d6."
+        "texto": "+8d6.",
+        "html": "<p>+8d6.</p>"
       },
       {
         "nome": "Bênção da Teriantropia",
         "acao": null,
-        "texto": "Quando é tocado pela luz do sol, o ratosomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra nem seu ataque furtivo, perde sua cura acelerada e também as memórias do que fez enquanto estava na forma de ratosomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30)."
+        "texto": "Quando é tocado pela luz do sol, o ratosomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra nem seu ataque furtivo, perde sua cura acelerada e também as memórias do que fez enquanto estava na forma de ratosomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).",
+        "html": "<p>Quando é tocado pela luz do sol, o ratosomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques de garra nem seu ataque furtivo, perde sua cura acelerada e também as memórias do que fez enquanto estava na forma de ratosomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).</p>"
       },
       {
         "nome": "Líder da Rataria",
         "acao": null,
-        "texto": "A categoria de atitude inicial de ratos com o ratosomen é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118)."
+        "texto": "A categoria de atitude inicial de ratos com o ratosomen é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118).",
+        "html": "<p>A categoria de atitude inicial de ratos com o ratosomen é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja <em>Tormenta20</em>, p. 118).</p>"
       },
       {
         "nome": "Maldição da Teriantropia",
         "acao": null,
-        "texto": "Um humanoide atingido pela mordida do ratosomem sofre a maldição teriantropia — (Fortitude CD 22 evita)."
+        "texto": "Um humanoide atingido pela mordida do ratosomem sofre a maldição teriantropia — (Fortitude CD 22 evita).",
+        "html": "<p>Um humanoide atingido pela mordida do ratosomem sofre a maldição teriantropia — (Fortitude CD 22 evita).</p>"
       },
       {
         "nome": "Mudança Teriantrópica",
         "acao": "Completa",
-        "texto": "O ratosomem se transforma em um rato gigante. Nessa forma suas estatísticas mudam para as de um rato gigante (veja Tormenta20, p. 286). Ele mantem seus PV, Defesa e resistências, mas não pode falar."
+        "texto": "O ratosomem se transforma em um rato gigante. Nessa forma suas estatísticas mudam para as de um rato gigante (veja Tormenta20, p. 286). Ele mantem seus PV, Defesa e resistências, mas não pode falar.",
+        "html": "<p>O ratosomem se transforma em um rato gigante. Nessa forma suas estatísticas mudam para as de um rato gigante (veja <em>Tormenta20</em>, p. 286). Ele mantem seus PV, Defesa e resistências, mas não pode falar.</p>"
       }
     ],
     "atributos": {
@@ -369,7 +410,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #197",
     "paginaPdf": 29,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Selakomem Incontrolável",
@@ -394,32 +436,38 @@
       {
         "nome": "Bênção da Teriantropia",
         "acao": null,
-        "texto": "Quando a lua cheia não está visível, o selakomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques mordida, perde seus dentes afiados e cura acelerada e também as memórias do que fez enquanto estava na forma de selakomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30)."
+        "texto": "Quando a lua cheia não está visível, o selakomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques mordida, perde seus dentes afiados e cura acelerada e também as memórias do que fez enquanto estava na forma de selakomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).",
+        "html": "<p>Quando a lua cheia não está visível, o selakomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques mordida, perde seus dentes afiados e cura acelerada e também as memórias do que fez enquanto estava na forma de selakomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).</p>"
       },
       {
         "nome": "Bote de Mandíbula",
         "acao": "Completa",
-        "texto": "O selakomem faz uma investida contra uma criatura. Se acertar esse ataque, ele causa +3d6 pontos de dano e a vítima fica sangrando."
+        "texto": "O selakomem faz uma investida contra uma criatura. Se acertar esse ataque, ele causa +3d6 pontos de dano e a vítima fica sangrando.",
+        "html": "<p>O selakomem faz uma investida contra uma criatura. Se acertar esse ataque, ele causa +3d6 pontos de dano e a vítima fica sangrando.</p>"
       },
       {
         "nome": "Dentes Afiados",
         "acao": null,
-        "texto": "Os ataques do selakomem ignoram 5 pontos de redução de dano de seus alvos."
+        "texto": "Os ataques do selakomem ignoram 5 pontos de redução de dano de seus alvos.",
+        "html": "<p>Os ataques do selakomem ignoram 5 pontos de redução de dano de seus alvos.</p>"
       },
       {
         "nome": "Faro do Caçador",
         "acao": null,
-        "texto": "O selakomem não fica desprevenido contra inimigos que estejam sangrando."
+        "texto": "O selakomem não fica desprevenido contra inimigos que estejam sangrando.",
+        "html": "<p>O selakomem não fica desprevenido contra inimigos que estejam sangrando.</p>"
       },
       {
         "nome": "Líder do Cardume",
         "acao": null,
-        "texto": "A categoria de atitude inicial de selakos com o selakomem é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118)."
+        "texto": "A categoria de atitude inicial de selakos com o selakomem é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118).",
+        "html": "<p>A categoria de atitude inicial de selakos com o selakomem é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja <em>Tormenta20</em>, p. 118).</p>"
       },
       {
         "nome": "Maldição da Teriantropia",
         "acao": null,
-        "texto": "Um humanoide atingido pela mordida do selakomem sofre a maldição teriantropia (Fort CD 22 evita)."
+        "texto": "Um humanoide atingido pela mordida do selakomem sofre a maldição teriantropia (Fort CD 22 evita).",
+        "html": "<p>Um humanoide atingido pela mordida do selakomem sofre a maldição teriantropia (Fort CD 22 evita).</p>"
       }
     ],
     "atributos": {
@@ -436,7 +484,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #197",
     "paginaPdf": 30,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Selakomem das Cinzas",
@@ -461,42 +510,50 @@
       {
         "nome": "Bênção da Teriantropia",
         "acao": null,
-        "texto": "Quando a lua cheia não está visível, o selakomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques mordida, perde seus dentes afiados e cura acelerada e também as memórias do que fez enquanto estava na forma de selakomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30)."
+        "texto": "Quando a lua cheia não está visível, o selakomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques mordida, perde seus dentes afiados e cura acelerada e também as memórias do que fez enquanto estava na forma de selakomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).",
+        "html": "<p>Quando a lua cheia não está visível, o selakomem assume a forma de um humano comum. Nessa forma, não pode usar seus ataques mordida, perde seus dentes afiados e cura acelerada e também as memórias do que fez enquanto estava na forma de selakomem. Identificar que alguém porta essa maldição sem vê-lo se transformar requer um teste de Religião (CD 30).</p>"
       },
       {
         "nome": "Bote de Mandíbula",
         "acao": "Completa",
-        "texto": "O selakomem faz uma investida contra uma criatura. Se acertar esse ataque, ele causa +12d6 pontos de dano e a vítima fica sangrando."
+        "texto": "O selakomem faz uma investida contra uma criatura. Se acertar esse ataque, ele causa +12d6 pontos de dano e a vítima fica sangrando.",
+        "html": "<p>O selakomem faz uma investida contra uma criatura. Se acertar esse ataque, ele causa +12d6 pontos de dano e a vítima fica sangrando.</p>"
       },
       {
         "nome": "Dentes Afiados",
         "acao": null,
-        "texto": "Os ataques do selakomem ignoram 10 pontos de redução de dano de seus alvos."
+        "texto": "Os ataques do selakomem ignoram 10 pontos de redução de dano de seus alvos.",
+        "html": "<p>Os ataques do selakomem ignoram 10 pontos de redução de dano de seus alvos.</p>"
       },
       {
         "nome": "Faro do Caçador",
         "acao": null,
-        "texto": "O selakomem não fica desprevenido contra inimigos que estejam sangrando."
+        "texto": "O selakomem não fica desprevenido contra inimigos que estejam sangrando.",
+        "html": "<p>O selakomem não fica desprevenido contra inimigos que estejam sangrando.</p>"
       },
       {
         "nome": "Forma de Cinzas",
         "acao": "Padrão",
-        "texto": "O selakomem pode se transformar em uma nuvem de cinzas. Nessa forma, pode ocupar o espaço de criaturas inimigas, tornando-se imune a manobras de combate, e sofre apenas metade do dano de armas. Entretanto, não pode fazer nenhuma ação que exija coordenação e concentração (como usar a perícia Furtividade ou lançar magias). Criaturas dentro do espaço ocupado pelo selakomem são consideradas em condição ruim para lançar magias e sofrem 20d12 pontos de dano de trevas no começo do turno do selakomem (Ref CD 31 reduz à metade)."
+        "texto": "O selakomem pode se transformar em uma nuvem de cinzas. Nessa forma, pode ocupar o espaço de criaturas inimigas, tornando-se imune a manobras de combate, e sofre apenas metade do dano de armas. Entretanto, não pode fazer nenhuma ação que exija coordenação e concentração (como usar a perícia Furtividade ou lançar magias). Criaturas dentro do espaço ocupado pelo selakomem são consideradas em condição ruim para lançar magias e sofrem 20d12 pontos de dano de trevas no começo do turno do selakomem (Ref CD 31 reduz à metade).",
+        "html": "<p>O selakomem pode se transformar em uma nuvem de cinzas. Nessa forma, pode ocupar o espaço de criaturas inimigas, tornando-se imune a manobras de combate, e sofre apenas metade do dano de armas. Entretanto, não pode fazer nenhuma ação que exija coordenação e concentração (como usar a perícia Furtividade ou lançar magias). Criaturas dentro do espaço ocupado pelo selakomem são consideradas em condição ruim para lançar magias e sofrem 20d12 pontos de dano de trevas no começo do turno do selakomem (Ref CD 31 reduz à metade).</p>"
       },
       {
         "nome": "Líder do Cardume",
         "acao": null,
-        "texto": "A categoria de atitude inicial de selakos com o selakomem é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118)."
+        "texto": "A categoria de atitude inicial de selakos com o selakomem é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja Tormenta20, p. 118).",
+        "html": "<p>A categoria de atitude inicial de selakos com o selakomem é melhorada em um passo e ele pode usar Adestramento para mudar atitude e persuasão com essas criaturas (veja <em>Tormenta20</em>, p. 118).</p>"
       },
       {
         "nome": "Maldição da Teriantropia",
         "acao": null,
-        "texto": "Um humanoide atingido pela mordida do selakomem sofre a maldição teriantropia (Fort CD 31 evita)."
+        "texto": "Um humanoide atingido pela mordida do selakomem sofre a maldição teriantropia (Fort CD 31 evita).",
+        "html": "<p>Um humanoide atingido pela mordida do selakomem sofre a maldição teriantropia (Fort CD 31 evita).</p>"
       },
       {
         "nome": "Mudança Teriantrópica",
         "acao": "Completa",
-        "texto": "O selakomem se transforma em um selako. Nessa forma suas estatísticas mudam para as de um selako (Ameaças de Arton), não pode falar ou lançar magias mas não muda os PV, Defesa e resistências."
+        "texto": "O selakomem se transforma em um selako. Nessa forma suas estatísticas mudam para as de um selako (Ameaças de Arton), não pode falar ou lançar magias mas não muda os PV, Defesa e resistências.",
+        "html": "<p>O selakomem se transforma em um selako. Nessa forma suas estatísticas mudam para as de um selako (Ameaças de Arton), não pode falar ou lançar magias mas não muda os PV, Defesa e resistências.</p>"
       }
     ],
     "atributos": {
@@ -513,7 +570,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #197",
     "paginaPdf": 30,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Ponthus, Druida do Oceano",
@@ -532,18 +590,26 @@
     "pvTexto": "50",
     "pm": 24,
     "deslocamento": "9m (6q), natação 9m (6q)",
-    "corpoACorpo": "Pinça do canceronte +10 (1d8+13, x3).",
+    "corpoACorpo": "Pinça do canceronte +10 (1d8+13, x3)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Dependência de Água",
         "acao": null,
-        "texto": "Se ficar um dia sem contato com água, B R E V E S J O R N A D A S Ponthus não recupera PM até voltar para a água."
+        "texto": "Se ficar um dia sem contato com água, Ponthus não recupera PM até voltar para a água.",
+        "html": "<p>Se ficar um dia sem contato com água, Ponthus não recupera PM até voltar para a água.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Como um druida de Oceano de 4º nível (CD 18, limite de PM 4). • Curar Ferimentos (Padrão, 4 PM) Uma criatura em alcance curto cura 5d8+5 pontos de vida. • Despedaçar (Padrão, 3 PM) Um alvo em alcance curto sofre 2d8+4 pontos de dano de impacto, ou o dobro sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Escudo da Fé (Reação, 3 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +3 na Defesa por 1 turno. • Suporte Ambiental (Padrão, 1 PM) Uma criatura adjacente fica imune por um dia aos efeitos de calor e frio extremos, pode respirar na água e não sufoca em fumaça densa."
+        "texto": "Como um druida de Oceano de 4º nível (CD 18, limite de PM 4). • Curar Ferimentos (Padrão, 4 PM) Uma criatura em alcance curto cura 5d8+5 pontos de vida. • Despedaçar (Padrão, 3 PM) Um alvo em alcance curto sofre 2d8+4 pontos de dano de impacto, ou o dobro sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena. • Escudo da Fé (Reação, 3 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +3 na Defesa por 1 turno. • Suporte Ambiental (Padrão, 1 PM) Uma criatura adjacente fica imune por um dia aos efeitos de calor e frio extremos, pode respirar na água e não sufoca em fumaça densa.",
+        "html": "<p>Como um druida de Oceano de 4º nível (CD 18, limite de PM 4).</p><ul><li><em>Curar Ferimentos (Padrão, 4 PM)</em> Uma criatura em alcance curto cura 5d8+5 pontos de vida.</li><li><em>Despedaçar (Padrão, 3 PM)</em> Um alvo em alcance curto sofre 2d8+4 pontos de dano de impacto, ou o dobro sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.</li><li><em>Escudo da Fé (Reação, 3 PM)</em> Quando uma criatura em alcance curto sofre um ataque, ela recebe +3 na Defesa por 1 turno.</li><li><em>Suporte Ambiental (Padrão, 1 PM)</em> Uma criatura adjacente fica imune por um dia aos efeitos de calor e frio extremos, pode respirar na água e não sufoca em fumaça densa.</li></ul>",
+        "itens": [
+          "Curar Ferimentos (Padrão, 4 PM) Uma criatura em alcance curto cura 5d8+5 pontos de vida.",
+          "Despedaçar (Padrão, 3 PM) Um alvo em alcance curto sofre 2d8+4 pontos de dano de impacto, ou o dobro sem aplicar RD se for um construto ou um objeto mundano Pequeno, e fica atordoado (Fort reduz à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.",
+          "Escudo da Fé (Reação, 3 PM) Quando uma criatura em alcance curto sofre um ataque, ela recebe +3 na Defesa por 1 turno.",
+          "Suporte Ambiental (Padrão, 1 PM) Uma criatura adjacente fica imune por um dia aos efeitos de calor e frio extremos, pode respirar na água e não sufoca em fumaça densa."
+        ]
       }
     ],
     "atributos": {
@@ -560,6 +626,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #197",
     "paginaPdf": 38,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   }
 ]

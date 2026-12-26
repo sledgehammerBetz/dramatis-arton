@@ -16,33 +16,38 @@
     "pvTexto": "620",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Katana x2 +36 (2d10+60, 17) ou Tetsubo x2 +38 (4d6+64, x2).",
-    "aDistancia": "Arcabuz +34 (2d10+50, 19/x3).",
+    "corpoACorpo": "Katana x2 +36 (2d10+60, 17) ou Tetsubo x2 +38 (4d6+64, x2)",
+    "aDistancia": "Arcabuz +34 (2d10+50, 19/x3)",
     "habilidades": [
       {
         "nome": "Código do Samurai",
         "acao": null,
-        "texto": "Yasuke sempre mantém sua palavra e nunca recusa um pedido de ajuda de alguém inocente a não ser que vá de encontro às ordens do seu senhor. Além disso, ele nunca mente, trapaceia ou rouba."
+        "texto": "Yasuke sempre mantém sua palavra e nunca recusa um pedido de ajuda de alguém inocente a não ser que vá de encontro às ordens do seu senhor. Além disso, ele nunca mente, trapaceia ou rouba.",
+        "html": "<p>Yasuke sempre mantém sua palavra e nunca recusa um pedido de ajuda de alguém inocente a não ser que vá de encontro às ordens do seu senhor. Além disso, ele nunca mente, trapaceia ou rouba.</p>"
       },
       {
         "nome": "Derrubar Aprimorado",
         "acao": "Livre",
-        "texto": "Se Yasuke acertar um ataque com o tetsubo, pode usar a manobra derrubar (teste +40)."
+        "texto": "Se Yasuke acertar um ataque com o tetsubo, pode usar a manobra derrubar (teste +40).",
+        "html": "<p>Se Yasuke acertar um ataque com o tetsubo, pode usar a manobra derrubar (teste +40).</p>"
       },
       {
         "nome": "Iaijutsu",
         "acao": null,
-        "texto": "Yasuke pode sacar ou guardar itens como uma ação livre. Além disso, quando faz um teste de iniciativa, recebe +1 em testes de ataque e rolagens de dano para cada 10 pontos no teste, mas apenas para ataques corpo a corpo feitos com armas que sacou na mesma rodada em que fez o ataque. O bônus dura por 1 rodada."
+        "texto": "Yasuke pode sacar ou guardar itens como uma ação livre. Além disso, quando faz um teste de iniciativa, recebe +1 em testes de ataque e rolagens de dano para cada 10 pontos no teste, mas apenas para ataques corpo a corpo feitos com armas que sacou na mesma rodada em que fez o ataque. O bônus dura por 1 rodada.",
+        "html": "<p>Yasuke pode sacar ou guardar itens como uma ação livre. Além disso, quando faz um teste de iniciativa, recebe +1 em testes de ataque e rolagens de dano para cada 10 pontos no teste, mas apenas para ataques corpo a corpo feitos com armas que sacou na mesma rodada em que fez o ataque. O bônus dura por 1 rodada.</p>"
       },
       {
         "nome": "Kiai Assustador",
         "acao": "Livre",
-        "texto": "Quando faz um ataque, Yasuke rola dois dados e usa o melhor resultado. Além disso, se acertar o ataque, o alvo e todos os aliados dele em alcance curto, ficam abalados pela cena (Von CD 33 evita). Recarga (fazer um acerto crítico)."
+        "texto": "Quando faz um ataque, Yasuke rola dois dados e usa o melhor resultado. Além disso, se acertar o ataque, o alvo e todos os aliados dele em alcance curto, ficam abalados pela cena (Von CD 33 evita). Recarga (fazer um acerto crítico).",
+        "html": "<p>Quando faz um ataque, Yasuke rola dois dados e usa o melhor resultado. Além disso, se acertar o ataque, o alvo e todos os aliados dele em alcance curto, ficam abalados pela cena (Von CD 33 evita). <em>Recarga (fazer um acerto crítico)</em>.</p>"
       },
       {
         "nome": "Ripostar",
         "acao": "Reação",
-        "texto": "Quando Yasuke é alvo de um ataque corpo a corpo, pode se defender fazendo um teste de ataque oposto. Se passar, Yasuke evita o golpe e desfere um ataque corpo a corpo contra a fonte do golpe que evitou. Recarga (sofrer dano)."
+        "texto": "Quando Yasuke é alvo de um ataque corpo a corpo, pode se defender fazendo um teste de ataque oposto. Se passar, Yasuke evita o golpe e desfere um ataque corpo a corpo contra a fonte do golpe que evitou. Recarga (sofrer dano).",
+        "html": "<p>Quando Yasuke é alvo de um ataque corpo a corpo, pode se defender fazendo um teste de ataque oposto. Se passar, Yasuke evita o golpe e desfere um ataque corpo a corpo contra a fonte do golpe que evitou. <em>Recarga (sofrer dano)</em>.</p>"
       }
     ],
     "atributos": {
@@ -59,6 +64,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #213",
     "paginaPdf": 103,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

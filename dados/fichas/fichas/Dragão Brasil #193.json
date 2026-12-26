@@ -16,13 +16,14 @@
     "pvTexto": "35",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Cimitarra +9 (1d6+5, 18, mais 1d6 fogo e 1d6 contra mortos-vivos).",
+    "corpoACorpo": "Cimitarra +9 (1d6+5, 18, mais 1d6 fogo e 1d6 contra mortos-vivos)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Face Solar",
         "acao": "Movimento",
-        "texto": "Todas as criaturas em alcance curto da estátua ficam ofuscadas por uma rodada (Reflexos CD 14 evita). Uma criatura que falhe duas vezes seguidas no teste de resistência fica cega até o fim da cena. Uma criatura pode fechar os olhos como uma reação para ficar imune a esta habilidade, mas sofrerá os efeitos de estar cego por uma rodada."
+        "texto": "Todas as criaturas em alcance curto da estátua ficam ofuscadas por uma rodada (Reflexos CD 14 evita). Uma criatura que falhe duas vezes seguidas no teste de resistência fica cega até o fim da cena. Uma criatura pode fechar os olhos como uma reação para ficar imune a esta habilidade, mas sofrerá os efeitos de estar cego por uma rodada.",
+        "html": "<p>Todas as criaturas em alcance curto da estátua ficam ofuscadas por uma rodada (Reflexos CD 14 evita). Uma criatura que falhe duas vezes seguidas no teste de resistência fica cega até o fim da cena. Uma criatura pode fechar os olhos como uma reação para ficar imune a esta habilidade, mas sofrerá os efeitos de estar cego por uma rodada.</p>"
       }
     ],
     "atributos": {
@@ -39,7 +40,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #193",
     "paginaPdf": 43,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Anomalocaris",
@@ -58,18 +60,20 @@
     "pvTexto": "65",
     "pm": 0,
     "deslocamento": "6m (4q), nadar 9m (6q), voo 9m (6q)",
-    "corpoACorpo": "Duas presas preênseis +12 (2d6+2 corte).",
+    "corpoACorpo": "Duas presas preênseis +12 (2d6+2 corte)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Bocarra Serrilhada",
         "acao": null,
-        "texto": "Se o anomalocaris acerta os dois ataques de presas preênseis em uma mesma criatura na mesma rodada, a vítima fica sangrando."
+        "texto": "Se o anomalocaris acerta os dois ataques de presas preênseis em uma mesma criatura na mesma rodada, a vítima fica sangrando.",
+        "html": "<p>Se o anomalocaris acerta os dois ataques de presas preênseis em uma mesma criatura na mesma rodada, a vítima fica sangrando.</p>"
       },
       {
         "nome": "Bote",
         "acao": "Completa",
-        "texto": "O anomalocaris faz uma investida com suas duas presas preênseis. Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo."
+        "texto": "O anomalocaris faz uma investida com suas duas presas preênseis. Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo.",
+        "html": "<p>O anomalocaris faz uma investida com suas duas presas preênseis. Os dois ataques recebem o bônus de +2 da investida, mas devem ser feitos contra o mesmo alvo.</p>"
       }
     ],
     "atributos": {
@@ -86,7 +90,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #193",
     "paginaPdf": 46,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Glop Sangrento",
@@ -105,23 +110,26 @@
     "pvTexto": "232",
     "pm": 0,
     "deslocamento": "3m (2q)",
-    "corpoACorpo": "Pancada +17 (2d12+12 mais 4d6 ácido).",
+    "corpoACorpo": "Pancada +17 (2d12+12 mais 4d6 ácido)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Pancada (teste +19). O glop sangrento não ocupa sua pancada enquanto agarra, mas só pode manter uma criatura agarrada por vez."
+        "texto": "Pancada (teste +19). O glop sangrento não ocupa sua pancada enquanto agarra, mas só pode manter uma criatura agarrada por vez.",
+        "html": "<p>Pancada (teste +19). O glop sangrento não ocupa sua pancada enquanto agarra, mas só pode manter uma criatura agarrada por vez.</p>"
       },
       {
         "nome": "Constrição",
         "acao": "Livre",
-        "texto": "No início de cada um de seus turnos, o glop causa 4d12+12 pontos de dano de impacto, mais 4d6 pontos de dano de ácido, na criatura que estiver agarrando."
+        "texto": "No início de cada um de seus turnos, o glop causa 4d12+12 pontos de dano de impacto, mais 4d6 pontos de dano de ácido, na criatura que estiver agarrando.",
+        "html": "<p>No início de cada um de seus turnos, o glop causa 4d12+12 pontos de dano de impacto, mais 4d6 pontos de dano de ácido, na criatura que estiver agarrando.</p>"
       },
       {
         "nome": "Sangue Cáustico",
         "acao": null,
-        "texto": "Qualquer criatura que faça um ataque corpo a corpo contra o glop sangrento sofre 2d6 pontos de dano de ácido (Reflexos CD 20 evita)."
+        "texto": "Qualquer criatura que faça um ataque corpo a corpo contra o glop sangrento sofre 2d6 pontos de dano de ácido (Reflexos CD 20 evita).",
+        "html": "<p>Qualquer criatura que faça um ataque corpo a corpo contra o glop sangrento sofre 2d6 pontos de dano de ácido (Reflexos CD 20 evita).</p>"
       }
     ],
     "atributos": {
@@ -138,7 +146,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #193",
     "paginaPdf": 47,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Incubador",
@@ -157,18 +166,20 @@
     "pvTexto": "293",
     "pm": 0,
     "deslocamento": "9m (6q), natação 9m (6q)",
-    "corpoACorpo": "Quatro ferrões +24 (1d8+6 mais veneno) e mordida +24 (1d10+6).",
+    "corpoACorpo": "Quatro ferrões +24 (1d8+6 mais veneno) e mordida +24 (1d10+6)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Inserir Larva",
         "acao": "Padrão",
-        "texto": "O incubador perfura uma criatura viva indefesa adjacente com o ferrão em sua cauda. A vítima sofre 1d6+6 pontos de dano de perfuração e é infectada por uma larva de incubador (Fortitude CD 24 evita a infecção). Veja o quadro larvas de Incubador."
+        "texto": "O incubador perfura uma criatura viva indefesa adjacente com o ferrão em sua cauda. A vítima sofre 1d6+6 pontos de dano de perfuração e é infectada por uma larva de incubador (Fortitude CD 24 evita a infecção). Veja o quadro larvas de Incubador.",
+        "html": "<p>O incubador perfura uma criatura viva indefesa adjacente com o ferrão em sua cauda. A vítima sofre 1d6+6 pontos de dano de perfuração e é infectada por uma larva de incubador (Fortitude CD 24 evita a infecção). Veja o quadro larvas de Incubador.</p>"
       },
       {
         "nome": "Veneno",
         "acao": null,
-        "texto": "Visco paralisante (fica paralisada por 3 rodadas, Fortitude CD 24 reduz para lenta por 3 rodadas)."
+        "texto": "Visco paralisante (fica paralisada por 3 rodadas, Fortitude CD 24 reduz para lenta por 3 rodadas).",
+        "html": "<p>Visco paralisante (fica paralisada por 3 rodadas, Fortitude CD 24 reduz para lenta por 3 rodadas).</p>"
       }
     ],
     "atributos": {
@@ -185,7 +196,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #193",
     "paginaPdf": 47,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Lursh-Lyin Feral",
@@ -204,23 +216,26 @@
     "pvTexto": "26",
     "pm": 0,
     "deslocamento": "Natação 15m (10q)",
-    "corpoACorpo": "Mordida +16 (2d6+6).",
+    "corpoACorpo": "Mordida +16 (2d6+6)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Mordida (teste +18)."
+        "texto": "Mordida (teste +18).",
+        "html": "<p>Mordida (teste +18).</p>"
       },
       {
         "nome": "Frenesi Sangrento",
         "acao": null,
-        "texto": "Sempre que causa dano com sua mordida, o lursh-lyin feral recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena."
+        "texto": "Sempre que causa dano com sua mordida, o lursh-lyin feral recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena.",
+        "html": "<p>Sempre que causa dano com sua mordida, o lursh-lyin feral recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena.</p>"
       },
       {
         "nome": "Língua Evisceradora",
         "acao": "Livre",
-        "texto": "No início de cada um dos seus turnos, o lursh-lyin causa 4d6+6 pontos de dano de perfuração na criatura que estiver agarrando. Para cada resultado 6 nessa rolagem de dano, a vítima sofre uma penalidade cumulativa de –1 em testes até o fim da cena (esta penalidade é um efeito de metabolismo)."
+        "texto": "No início de cada um dos seus turnos, o lursh-lyin causa 4d6+6 pontos de dano de perfuração na criatura que estiver agarrando. Para cada resultado 6 nessa rolagem de dano, a vítima sofre uma penalidade cumulativa de –1 em testes até o fim da cena (esta penalidade é um efeito de metabolismo).",
+        "html": "<p>No início de cada um dos seus turnos, o lursh-lyin causa 4d6+6 pontos de dano de perfuração na criatura que estiver agarrando. Para cada resultado 6 nessa rolagem de dano, a vítima sofre uma penalidade cumulativa de –1 em testes até o fim da cena (esta penalidade é um efeito de metabolismo).</p>"
       }
     ],
     "atributos": {
@@ -237,7 +252,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #193",
     "paginaPdf": 48,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Lursh-Lyin Barão",
@@ -256,18 +272,26 @@
     "pvTexto": "156",
     "pm": 0,
     "deslocamento": "9m (6q), natação 12m (8q)",
-    "corpoACorpo": "Mordida +17 (1d6+10) e duas garras +17 (1d4+10).",
+    "corpoACorpo": "Mordida +17 (1d6+10) e duas garras +17 (1d4+10)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Frenesi Sangrento",
         "acao": null,
-        "texto": "Sempre que causa dano com sua mordida, o lursh-lyin barão recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena."
+        "texto": "Sempre que causa dano com sua mordida, o lursh-lyin barão recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena.",
+        "html": "<p>Sempre que causa dano com sua mordida, o lursh-lyin barão recebe um bônus cumulativo de +2 em testes de ataque e rolagens de dano até o fim da cena.</p>"
       },
       {
         "nome": "Mutação Rubra",
         "acao": null,
-        "texto": "O lursh-lyin recebe o benefício de uma mutação, escolhida entre as seguintes. • Duas Cabeças Um ataque adicional de mordida e não pode ser flanqueado. • Escamas Reforçadas Sua Defesa se torna 28. • Quatro Braços Dois ataques adicionais de garra. • Vômito Cáustico (Movimento) O lursh-lyin regurgita um líquido cáustico em uma criatura adjacente, que sofre 4d4 pontos de dano de ácido, mais 2d4 pontos de dano de ácido na rodada seguinte (Reflexos CD 18 reduz o dano inicial e subsequente à metade). Recarga (acertar um ataque de mordida)."
+        "texto": "O lursh-lyin recebe o benefício de uma mutação, escolhida entre as seguintes. • Duas Cabeças Um ataque adicional de mordida e não pode ser flanqueado. • Escamas Reforçadas Sua Defesa se torna 28. • Quatro Braços Dois ataques adicionais de garra. • Vômito Cáustico (Movimento) O lursh-lyin regurgita um líquido cáustico em uma criatura adjacente, que sofre 4d4 pontos de dano de ácido, mais 2d4 pontos de dano de ácido na rodada seguinte (Reflexos CD 18 reduz o dano inicial e subsequente à metade). Recarga (acertar um ataque de mordida).",
+        "html": "<p>O lursh-lyin recebe o benefício de uma mutação, escolhida entre as seguintes.</p><ul><li><em>Duas Cabeças</em> Um ataque adicional de mordida e não pode ser flanqueado.</li><li><em>Escamas Reforçadas</em> Sua Defesa se torna 28.</li><li><em>Quatro Braços</em> Dois ataques adicionais de garra.</li><li><em>Vômito Cáustico (Movimento)</em> O lursh-lyin regurgita um líquido cáustico em uma criatura adjacente, que sofre 4d4 pontos de dano de ácido, mais 2d4 pontos de dano de ácido na rodada seguinte (Reflexos CD 18 reduz o dano inicial e subsequente à metade). Recarga (acertar um ataque de mordida).</li></ul>",
+        "itens": [
+          "Duas Cabeças Um ataque adicional de mordida e não pode ser flanqueado.",
+          "Escamas Reforçadas Sua Defesa se torna 28.",
+          "Quatro Braços Dois ataques adicionais de garra.",
+          "Vômito Cáustico (Movimento) O lursh-lyin regurgita um líquido cáustico em uma criatura adjacente, que sofre 4d4 pontos de dano de ácido, mais 2d4 pontos de dano de ácido na rodada seguinte (Reflexos CD 18 reduz o dano inicial e subsequente à metade). Recarga (acertar um ataque de mordida)."
+        ]
       }
     ],
     "atributos": {
@@ -284,7 +308,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #193",
     "paginaPdf": 48,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Trilobita",
@@ -303,7 +328,7 @@
     "pvTexto": "11",
     "pm": 0,
     "deslocamento": "9m (6q), nadar 9m (6q)",
-    "corpoACorpo": "Mordida +11 (2d6+2 mais 2d4 ácido).",
+    "corpoACorpo": "Mordida +11 (2d6+2 mais 2d4 ácido)",
     "aDistancia": "",
     "habilidades": [
       {
@@ -331,7 +356,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #193",
     "paginaPdf": 49,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Enxame Trilobita",
@@ -356,7 +382,7 @@
       {
         "nome": "Enxame",
         "acao": null,
-        "texto": "6d6 perfuração mais 6d4 ácido."
+        "texto": "O enxame causa 6d6 pontos de dano de perfuração mais 6d4 pontos de dano de ácido a qualquer personagem em seu espaço."
       },
       {
         "nome": "Aparição Paralisante",
@@ -388,7 +414,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #193",
     "paginaPdf": 49,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Nautilon",
@@ -407,23 +434,26 @@
     "pvTexto": "130",
     "pm": 0,
     "deslocamento": "Natação 12m (8q), voo 12m (8q)",
-    "corpoACorpo": "Dois tentáculos +16 (2d6+5, alcance 4,5m).",
+    "corpoACorpo": "Dois tentáculos +16 (2d6+5, alcance 4,5m)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Tentáculo (teste +20). O nautilon não ocupa um tentáculo enquanto agarra, mas só pode manter uma criatura agarrada por vez."
+        "texto": "Tentáculo (teste +20). O nautilon não ocupa um tentáculo enquanto agarra, mas só pode manter uma criatura agarrada por vez.",
+        "html": "<p>Tentáculo (teste +20). O nautilon não ocupa um tentáculo enquanto agarra, mas só pode manter uma criatura agarrada por vez.</p>"
       },
       {
         "nome": "Bicada Atroz",
         "acao": "Livre",
-        "texto": "No início de cada um dos seus turnos, o nautilon causa 4d6+5 pontos de dano de corte na criatura que estiver agarrando."
+        "texto": "No início de cada um dos seus turnos, o nautilon causa 4d6+5 pontos de dano de corte na criatura que estiver agarrando.",
+        "html": "<p>No início de cada um dos seus turnos, o nautilon causa 4d6+5 pontos de dano de corte na criatura que estiver agarrando.</p>"
       },
       {
         "nome": "Onda Tentacular",
         "acao": "Padrão",
-        "texto": "O nautilon projeta seus múltiplos tentáculos contra tudo que estiver à sua frente. Ele faz um único ataque de tentáculo e compara o resultado com a Defesa de cada inimigo em um cone de 4,5m. Então, ele faz uma rolagem de dano, com um bônus cumulativo de +2 para cada acerto, e aplica o resultado em cada inimigo atingido."
+        "texto": "O nautilon projeta seus múltiplos tentáculos contra tudo que estiver à sua frente. Ele faz um único ataque de tentáculo e compara o resultado com a Defesa de cada inimigo em um cone de 4,5m. Então, ele faz uma rolagem de dano, com um bônus cumulativo de +2 para cada acerto, e aplica o resultado em cada inimigo atingido.",
+        "html": "<p>O nautilon projeta seus múltiplos tentáculos contra tudo que estiver à sua frente. Ele faz um único ataque de tentáculo e compara o resultado com a Defesa de cada inimigo em um cone de 4,5m. Então, ele faz uma rolagem de dano, com um bônus cumulativo de +2 para cada acerto, e aplica o resultado em cada inimigo atingido.</p>"
       }
     ],
     "atributos": {
@@ -440,7 +470,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #193",
     "paginaPdf": 50,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Shirosaki Ichiro",
@@ -449,48 +480,54 @@
     "pagina": 55,
     "iniciativa": 13,
     "percepcao": 11,
-    "sentidos": "visão no escuro, redução de corte, frio e perfuração 5",
+    "sentidos": "visão no escuro",
     "defesa": 41,
     "fort": 24,
     "ref": 18,
     "von": 11,
-    "defesas": "",
+    "defesas": "redução de corte, frio e perfuração 5",
     "pv": 550,
     "pvTexto": "550",
     "pm": 0,
     "deslocamento": "12m",
-    "corpoACorpo": "Lua de Sangue x2 (1d8+12, 17/x3, mais 4d10 trevas) ou duas garras +27 (1d8+8).",
+    "corpoACorpo": "Lua de Sangue x2 +27 (1d8+12, 17/x3, mais 4d10 trevas) ou duas garras +27 (1d8+8)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Kessen Tanjou Ryu Satsujinken Ougi - Akatsuki Yami",
         "acao": "Livre",
-        "texto": "Quando faz um acerto crítico com Lua de Sangue, Shirosaki dispara uma onda de energia em formato de lua contra um alvo em alcance curto. Essa onda funciona como um ataque com Lua de Sangue."
+        "texto": "Quando faz um acerto crítico com Lua de Sangue, Shirosaki dispara uma onda de energia em formato de lua contra um alvo em alcance curto. Essa onda funciona como um ataque com Lua de Sangue.",
+        "html": "<p>Quando faz um acerto crítico com <em>Lua de Sangue</em>, Shirosaki dispara uma onda de energia em formato de lua contra um alvo em alcance curto. Essa onda funciona como um ataque com <em>Lua de Sangue</em>.</p>"
       },
       {
         "nome": "Kessen Tanjou Ryu Satsujinken - Shingetsu",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, Shirosaki pode fazer um ataque com Lua de Sangue contra uma criatura que se aproxime a 1,5m dele ou contra uma criatura adjacente que se afaste dele. Ele não pode usar esta habilidade se o seu deslocamento estiver reduzido por qualquer motivo."
+        "texto": "Uma vez por rodada, Shirosaki pode fazer um ataque com Lua de Sangue contra uma criatura que se aproxime a 1,5m dele ou contra uma criatura adjacente que se afaste dele. Ele não pode usar esta habilidade se o seu deslocamento estiver reduzido por qualquer motivo.",
+        "html": "<p>Uma vez por rodada, Shirosaki pode fazer um ataque com <em>Lua de Sangue</em> contra uma criatura que se aproxime a 1,5m dele ou contra uma criatura adjacente que se afaste dele. Ele não pode usar esta habilidade se o seu deslocamento estiver reduzido por qualquer motivo.</p>"
       },
       {
         "nome": "Kessen Tanjou Ryu Satsujinken - Gesshoku",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando Shirosaki sofre dano, ele pode se mover para qualquer lugar dentro do seu alcance curto. Ele não pode usar essa habilidade se tiver o deslocamento reduzido de qualquer forma ou se não estiver portando Lua de Sangue."
+        "texto": "Uma vez por rodada, quando Shirosaki sofre dano, ele pode se mover para qualquer lugar dentro do seu alcance curto. Ele não pode usar essa habilidade se tiver o deslocamento reduzido de qualquer forma ou se não estiver portando Lua de Sangue.",
+        "html": "<p>Uma vez por rodada, quando Shirosaki sofre dano, ele pode se mover para qualquer lugar dentro do seu alcance curto. Ele não pode usar essa habilidade se tiver o deslocamento reduzido de qualquer forma ou se não estiver portando <em>Lua de Sangue</em>.</p>"
       },
       {
         "nome": "Kessen Tanjou Ryu Satsujinken - Mikazuki",
         "acao": "Padrão",
-        "texto": "Shirosaki faz um ataque com Lua de Sangue contra uma criatura em alcance curto. Se ele acertar, a criatura é puxada até 1,5m dele (Reflexos CD 28 evita)."
+        "texto": "Shirosaki faz um ataque com Lua de Sangue contra uma criatura em alcance curto. Se ele acertar, a criatura é puxada até 1,5m dele (Reflexos CD 28 evita).",
+        "html": "<p>Shirosaki faz um ataque com <em>Lua de Sangue</em> contra uma criatura em alcance curto. Se ele acertar, a criatura é puxada até 1,5m dele (Reflexos CD 28 evita).</p>"
       },
       {
         "nome": "Kessen Tanjou Ryu Satsujinken - Mangetsu",
         "acao": "Padrão",
-        "texto": "Shirosaki segura Lua Vermelha pelas faixas que envolvem seu cabo e roda a espada em um grande arco; qualquer criatura em alcance curto sofre 1d8 pontos de dano de corte e 2d10 de trevas. (Reflexos CD 28 evita) Shirosaki continua girando a espada, causando dano em todos que encerrem seus turnos dentro de seu alcance curto, parando apenas se for atordoado, derrubado ou desarmado."
+        "texto": "Shirosaki segura Lua Vermelha pelas faixas que envolvem seu cabo e roda a espada em um grande arco; qualquer criatura em alcance curto sofre 1d8 pontos de dano de corte e 2d10 de trevas. (Reflexos CD 28 evita) Shirosaki continua girando a espada, causando dano em todos que encerrem seus turnos dentro de seu alcance curto, parando apenas se for atordoado, derrubado ou desarmado.",
+        "html": "<p>Shirosaki segura Lua Vermelha pelas faixas que envolvem seu cabo e roda a espada em um grande arco; qualquer criatura em alcance curto sofre 1d8 pontos de dano de corte e 2d10 de trevas. (Reflexos CD 28 evita) Shirosaki continua girando a espada, causando dano em todos que encerrem seus turnos dentro de seu alcance curto, parando apenas se for atordoado, derrubado ou desarmado.</p>"
       },
       {
         "nome": "Espada do Ressentimento",
         "acao": null,
-        "texto": "Caso não esteja empunhando Lua de Sangue, Shirosaki sofre -15 na Defesa."
+        "texto": "Caso não esteja empunhando Lua de Sangue, Shirosaki sofre -15 na Defesa.",
+        "html": "<p>Caso não esteja empunhando <em>Lua de Sangue</em>, Shirosaki sofre -15 na Defesa.</p>"
       }
     ],
     "atributos": {
@@ -507,6 +544,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #193",
     "paginaPdf": 55,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

@@ -16,13 +16,20 @@
     "pvTexto": "6",
     "pm": 0,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Chifres +7 (1d6+4).",
-    "aDistancia": "Arco curto +9 (1d6+6).",
+    "corpoACorpo": "Chifres +7 (1d6+4)",
+    "aDistancia": "Arco curto +9 (1d6+6)",
     "habilidades": [
       {
         "nome": "Flautista Mágico",
         "acao": "Padrão",
-        "texto": "O sátiro lança uma das seguintes magias como um bardo, com os efeitos descritos, mas sem gastar PM (CD 13). Ele só pode usar esta habilidade se estiver empunhando sua flauta. • Amedrontar Um animal ou humanoide em alcance curto fica apavorado por 1 rodada e depois abalado (Von reduz para abalado por 1d4 rodadas). • Enfeitiçar Um animal ou humanoide em alcance curto fica enfeitiçado (Von anula). • Hipnotismo Um animal ou humanoide em alcance curto fica fascinado (Von anula e deixa imune por 1 dia). • Sono Um humanoide em alcance curto fica inconsciente e caído ou, se estiver em combate, exausto por 1 rodada e então fatigado (Von reduz para fatigado por 1d4 rodadas em ambos os casos)."
+        "texto": "O sátiro lança uma das seguintes magias como um bardo, com os efeitos descritos, mas sem gastar PM (CD 13). Ele só pode usar esta habilidade se estiver empunhando sua flauta. • Amedrontar Um animal ou humanoide em alcance curto fica apavorado por 1 rodada e depois abalado (Von reduz para abalado por 1d4 rodadas). • Enfeitiçar Um animal ou humanoide em alcance curto fica enfeitiçado (Von anula). • Hipnotismo Um animal ou humanoide em alcance curto fica fascinado (Von anula e deixa imune por 1 dia). • Sono Um humanoide em alcance curto fica inconsciente e caído ou, se estiver em combate, exausto por 1 rodada e então fatigado (Von reduz para fatigado por 1d4 rodadas em ambos os casos).",
+        "html": "<p>O sátiro lança uma das seguintes magias como um bardo, com os efeitos descritos, mas sem gastar PM (CD 13). Ele só pode usar esta habilidade se estiver empunhando sua flauta.</p><ul><li><em>Amedrontar</em> Um animal ou humanoide em alcance curto fica apavorado por 1 rodada e depois abalado (Von reduz para abalado por 1d4 rodadas).</li><li><em>Enfeitiçar</em> Um animal ou humanoide em alcance curto fica enfeitiçado (Von anula).</li><li>Hipnotismo Um animal ou humanoide em alcance curto fica fascinado (Von anula e deixa imune por 1 dia).</li><li><em>Sono</em> Um humanoide em alcance curto fica inconsciente e caído ou, se estiver em combate, exausto por 1 rodada e então fatigado (Von reduz para fatigado por 1d4 rodadas em ambos os casos).</li></ul>",
+        "itens": [
+          "Amedrontar Um animal ou humanoide em alcance curto fica apavorado por 1 rodada e depois abalado (Von reduz para abalado por 1d4 rodadas).",
+          "Enfeitiçar Um animal ou humanoide em alcance curto fica enfeitiçado (Von anula).",
+          "Hipnotismo Um animal ou humanoide em alcance curto fica fascinado (Von anula e deixa imune por 1 dia).",
+          "Sono Um humanoide em alcance curto fica inconsciente e caído ou, se estiver em combate, exausto por 1 rodada e então fatigado (Von reduz para fatigado por 1d4 rodadas em ambos os casos)."
+        ]
       }
     ],
     "atributos": {
@@ -39,7 +46,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #217",
     "paginaPdf": 76,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Grumete-Piranha",
@@ -58,13 +66,14 @@
     "pvTexto": "6",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Duas adagas +10 (1d4+4, 19).",
+    "corpoACorpo": "Duas adagas +10 (1d4+4, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Dentes Afiados",
         "acao": "Reação",
-        "texto": "Uma vez por rodada, quando uma criatura adjacente erra um ataque contra o grumete-piranha por 5 ou mais, sofre 1d4+4 pontos de dano de corte."
+        "texto": "Uma vez por rodada, quando uma criatura adjacente erra um ataque contra o grumete-piranha por 5 ou mais, sofre 1d4+4 pontos de dano de corte.",
+        "html": "<p>Uma vez por rodada, quando uma criatura adjacente erra um ataque contra o grumete-piranha por 5 ou mais, sofre 1d4+4 pontos de dano de corte.</p>"
       }
     ],
     "atributos": {
@@ -81,7 +90,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #217",
     "paginaPdf": 77,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Recruta Purista Ginete",
@@ -100,23 +110,26 @@
     "pvTexto": "8",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Alabarda +9 (1d10+7, x3).",
+    "corpoACorpo": "Alabarda +9 (1d10+7, x3)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Cavaleiro Iniciante",
         "acao": null,
-        "texto": "O purista passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano."
+        "texto": "O purista passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano.",
+        "html": "<p>O purista passa automaticamente em testes de Cavalgar para não cair da montaria quando sofre dano.</p>"
       },
       {
         "nome": "Corcel Roubado",
         "acao": null,
-        "texto": "O purista cavalga um cavalo de guerra (veja Tormenta20, p. 262). Enquanto ele estiver montado, seu deslocamento se torna 12m e ele recebe uma ação de movimento extra por turno (apenas para se deslocar)."
+        "texto": "O purista cavalga um cavalo de guerra (veja Tormenta20, p. 262). Enquanto ele estiver montado, seu deslocamento se torna 12m e ele recebe uma ação de movimento extra por turno (apenas para se deslocar).",
+        "html": "<p>O purista cavalga um cavalo de guerra (veja <em>Tormenta20</em>, p. 262). Enquanto ele estiver montado, seu deslocamento se torna 12m e ele recebe uma ação de movimento extra por turno (apenas para se deslocar).</p>"
       },
       {
         "nome": "Ódio Puro",
         "acao": null,
-        "texto": "O recruta purista ginete recebe +5 em testes de Vontade quando está seguindo ordens de um superior e +2 em rolagens de dano contra humanoides não humanos."
+        "texto": "O recruta purista ginete recebe +5 em testes de Vontade quando está seguindo ordens de um superior e +2 em rolagens de dano contra humanoides não humanos.",
+        "html": "<p>O recruta purista ginete recebe +5 em testes de Vontade quando está seguindo ordens de um superior e +2 em rolagens de dano contra humanoides não humanos.</p>"
       }
     ],
     "atributos": {
@@ -133,7 +146,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #217",
     "paginaPdf": 77,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Patrulha Purista",
@@ -152,18 +166,20 @@
     "pvTexto": "27",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "[bando] Alabarda +15 (2d10+14, x3).",
+    "corpoACorpo": "Alabarda +15 (2d10+14, x3)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Bando",
         "acao": null,
-        "texto": "Se um ataque da patrulha purista exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque da patrulha errar, ela ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área. Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno)."
+        "texto": "Se um ataque da patrulha purista exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque da patrulha errar, ela ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área. Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).",
+        "html": "<p>Se um ataque da patrulha purista exceder a Defesa do inimigo por 10 ou mais, ele causa o dobro do dano. Se um ataque da patrulha errar, ela ainda assim causa metade do dano. Um bando é imune a manobras de combate e efeitos que afetam apenas uma criatura e não causam dano, mas sofre 50% a mais de dano de efeitos de área. Um personagem com o poder Trespassar que acerte a criatura pode usá-lo para fazer um ataque adicional contra ela (mas apenas uma vez por turno).</p>"
       },
       {
         "nome": "Ódio Puro",
         "acao": null,
-        "texto": "Os puristas recebem +5 em testes de Vontade quando estão seguindo ordens de um superior e +2 em rolagens de dano contra humanoides não humanos."
+        "texto": "Os puristas recebem +5 em testes de Vontade quando estão seguindo ordens de um superior e +2 em rolagens de dano contra humanoides não humanos.",
+        "html": "<p>Os puristas recebem +5 em testes de Vontade quando estão seguindo ordens de um superior e +2 em rolagens de dano contra humanoides não humanos.</p>"
       }
     ],
     "atributos": {
@@ -180,6 +196,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #217",
     "paginaPdf": 77,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   }
 ]

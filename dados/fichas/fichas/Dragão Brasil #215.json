@@ -16,18 +16,20 @@
     "pvTexto": "3",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Ataque desarmado +5 (1d3+1, não letal).",
+    "corpoACorpo": "Ataque desarmado +5 (1d3+1, não letal)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Abraço Apertado",
         "acao": "Livre",
-        "texto": "Se o suplicante acerta um ataque desarmado, pode fazer a manobra agarrar (teste +7)."
+        "texto": "Se o suplicante acerta um ataque desarmado, pode fazer a manobra agarrar (teste +7).",
+        "html": "<p>Se o suplicante acerta um ataque desarmado, pode fazer a manobra agarrar (teste +7).</p>"
       },
       {
         "nome": "Culpa Acachapante",
         "acao": null,
-        "texto": "Se uma criatura reduz o suplicante a 0 PV ou menos com dano letal, ela fica abalada e alquebrada até o dia seguinte (Von CD 12 muda a duração para 1 rodada)."
+        "texto": "Se uma criatura reduz o suplicante a 0 PV ou menos com dano letal, ela fica abalada e alquebrada até o dia seguinte (Von CD 12 muda a duração para 1 rodada).",
+        "html": "<p>Se uma criatura reduz o suplicante a 0 PV ou menos com dano letal, ela fica abalada e alquebrada até o dia seguinte (Von CD 12 muda a duração para 1 rodada).</p>"
       }
     ],
     "atributos": {
@@ -44,7 +46,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #215",
     "paginaPdf": 74,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Edmond Gillern",
@@ -63,13 +66,14 @@
     "pvTexto": "35",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Espada longa +9 (1d8+10, 19).",
+    "corpoACorpo": "Espada longa +9 (1d8+10, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Interpor-se",
         "acao": "Reação",
-        "texto": "Se estiver adjacente à Sarriel quanto ele sofre dano, Edmond sofre todo o dano que Sarriel sofreria."
+        "texto": "Se estiver adjacente à Sarriel quanto ele sofre dano, Edmond sofre todo o dano que Sarriel sofreria.",
+        "html": "<p>Se estiver adjacente à Sarriel quanto ele sofre dano, Edmond sofre todo o dano que Sarriel sofreria.</p>"
       }
     ],
     "atributos": {
@@ -80,13 +84,14 @@
       "sab": 0,
       "car": 3
     },
-    "pericias": "Diplomacia +5, Nobreza +3, Guerra +3,",
+    "pericias": "Diplomacia +5, Nobreza +3, Guerra +3",
     "equipamento": "Escudo pesado reforçado, espada longa certeira",
     "tesouro": "Dobro",
     "avisos": [],
     "fonte": "Dragão Brasil #215",
     "paginaPdf": 74,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Sarriel de Marah",
@@ -111,17 +116,21 @@
       {
         "nome": "Amor Encarnado",
         "acao": null,
-        "texto": "Quando faz um teste de perícia baseada em Carisma, Sarriel rola dois dados e usa o melhor resultado."
+        "texto": "Quando faz um teste de perícia baseada em Carisma, Sarriel rola dois dados e usa o melhor resultado.",
+        "html": "<p>Quando faz um teste de perícia baseada em Carisma, Sarriel rola dois dados e usa o melhor resultado.</p>"
       },
       {
         "nome": "Aura Pacífica",
         "acao": null,
-        "texto": "Sarriel emana uma aura de calmaria de 9m de raio. Criaturas nessa área sofrem –5 em testes de ataque e rolagens de dano."
+        "texto": "Sarriel emana uma aura de calmaria de 9m de raio. Criaturas nessa área sofrem –5 em testes de ataque e rolagens de dano.",
+        "html": "<p>Sarriel emana uma aura de calmaria de 9m de raio. Criaturas nessa área sofrem –5 em testes de ataque e rolagens de dano.</p>"
       },
       {
         "nome": "Dominar Sentimentos",
         "acao": "Padrão",
-        "texto": "Sarriel fala e gesticula para uma criatura inteligente (Int –3 ou maior) em alcance curto. O alvo fica enfeitiçado ou fascinado até o final da cena, à escolha de Sarriel (Von CD 18 evita e deixa imune a esta habilidade até o fim da cena) e"
+        "texto": "Sarriel fala e gesticula para uma criatura inteligente (Int –3 ou maior) em alcance curto. O alvo fica enfeitiçado ou fascinado até o final da cena, à escolha de Sarriel (Von CD 18 evita e deixa imune a esta habilidade até o fim da cena)",
+        "html": "<p>Sarriel fala e gesticula para uma criatura inteligente (Int –3 ou maior) em alcance curto. O alvo fica enfeitiçado ou fascinado até o final da cena, à escolha de Sarriel (Von CD 18 evita e deixa imune a esta habilidade até o fim da cena)</p>",
+        "magica": true
       }
     ],
     "atributos": {
@@ -138,7 +147,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #215",
     "paginaPdf": 74,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Stitch",
@@ -156,39 +166,45 @@
     "pv": 650,
     "pvTexto": "650",
     "pm": 0,
-    "deslocamento": "15m (10q), escalada 15m (10q)",
-    "corpoACorpo": "Garra x4 +37 (4d8+15, 19).",
-    "aDistancia": "Cuspe ácido x4 +37 (6d6+15 ácido, x3).",
+    "deslocamento": "15m (10q), escalada 15m",
+    "corpoACorpo": "Garra x4 +37 (4d8+15, 19)",
+    "aDistancia": "Cuspe ácido x4 +37 (6d6+15 ácido, x3)",
     "habilidades": [
       {
         "nome": "Aparência Inofensiva",
         "acao": null,
-        "texto": "A primeira criatura inteligente (Int –3 ou maior) que atacar Stitch em uma cena deve fazer um teste de Vontade (CD 35). Se falhar, perderá sua ação."
+        "texto": "A primeira criatura inteligente (Int –3 ou maior) que atacar Stitch em uma cena deve fazer um teste de Vontade (CD 35). Se falhar, perderá sua ação.",
+        "html": "<p>A primeira criatura inteligente (Int –3 ou maior) que atacar Stitch em uma cena deve fazer um teste de Vontade (CD 35). Se falhar, perderá sua ação.</p>"
       },
       {
         "nome": "Aprendizado Rápido",
         "acao": "Completa",
-        "texto": "Stitch se torna treinado em uma perícia a sua escolha ou recebe uma proficiência a sua escolha, até usar essa habilidade novamente."
+        "texto": "Stitch se torna treinado em uma perícia a sua escolha ou recebe uma proficiência a sua escolha, até usar essa habilidade novamente.",
+        "html": "<p>Stitch se torna treinado em uma perícia a sua escolha ou recebe uma proficiência a sua escolha, até usar essa habilidade novamente.</p>"
       },
       {
         "nome": "Bocarra Alienígena",
         "acao": "Padrão",
-        "texto": "Stitch engole um item adjacente que não esteja sendo empunhado. Ele só pode engolir um item por vez. Além disso, ele pode escolher digerir o item (se este for mundano) como uma ação completa, destruindo-o, ou pode vomitar o item intacto como uma ação padrão."
+        "texto": "Stitch engole um item adjacente que não esteja sendo empunhado. Ele só pode engolir um item por vez. Além disso, ele pode escolher digerir o item (se este for mundano) como uma ação completa, destruindo-o, ou pode vomitar o item intacto como uma ação padrão.",
+        "html": "<p>Stitch engole um item adjacente que não esteja sendo empunhado. Ele só pode engolir um item por vez. Além disso, ele pode escolher digerir o item (se este for mundano) como uma ação completa, destruindo-o, ou pode vomitar o item intacto como uma ação padrão.</p>"
       },
       {
         "nome": "Densidade Extrema",
         "acao": null,
-        "texto": "Stitch é incapaz de boiar ou nadar, afundando e se afogando em qualquer ambiente aquático. Além disso, ao ser atingido por água ou efeitos de água, fica abalado."
+        "texto": "Stitch é incapaz de boiar ou nadar, afundando e se afogando em qualquer ambiente aquático. Além disso, ao ser atingido por água ou efeitos de água, fica abalado.",
+        "html": "<p>Stitch é incapaz de boiar ou nadar, afundando e se afogando em qualquer ambiente aquático. Além disso, ao ser atingido por água ou efeitos de água, fica abalado.</p>"
       },
       {
         "nome": "Quatro Braços",
         "acao": "Livre",
-        "texto": "Se Stich acerta todos os ataques de pancada em uma mesma criatura na mesma rodada, ele rasga a vítima, causando mais 4d8 pontos de dano de corte."
+        "texto": "Se Stich acerta todos os ataques de pancada em uma mesma criatura na mesma rodada, ele rasga a vítima, causando mais 4d8 pontos de dano de corte.",
+        "html": "<p>Se Stich acerta todos os ataques de pancada em uma mesma criatura na mesma rodada, ele rasga a vítima, causando mais 4d8 pontos de dano de corte.</p>"
       },
       {
         "nome": "Nível de Raiva",
         "acao": "Movimento",
-        "texto": "Stitch entra em fúria e recebe +5 em testes de ataque e rolagens de dano. Além disso, ignora redução de dano de objetos, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade ou distinguir amigos de inimigos)."
+        "texto": "Stitch entra em fúria e recebe +5 em testes de ataque e rolagens de dano. Além disso, ignora redução de dano de objetos, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade ou distinguir amigos de inimigos).",
+        "html": "<p>Stitch entra em fúria e recebe +5 em testes de ataque e rolagens de dano. Além disso, ignora redução de dano de objetos, mas não pode fazer nenhuma ação que exija calma e concentração (como usar a perícia Furtividade ou distinguir amigos de inimigos).</p>"
       }
     ],
     "atributos": {
@@ -201,10 +217,11 @@
     },
     "pericias": "Acrobacia +17, Atletismo +25, Conhecimento +17, Enganação +15, Furtividade +17, Ladinagem +17",
     "equipamento": "",
-    "tesouro": "Um instrumento musical e um item de vestuário. ■",
+    "tesouro": "Um instrumento musical e um item de vestuário.",
     "avisos": [],
     "fonte": "Dragão Brasil #215",
     "paginaPdf": 95,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

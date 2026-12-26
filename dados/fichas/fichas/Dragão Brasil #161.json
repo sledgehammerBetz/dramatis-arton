@@ -16,23 +16,26 @@
     "pvTexto": "63",
     "pm": 9,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Toque da Ruína +14 (1d8+14 trevas, x3). Uma criatura atingida precisa fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e o Eco recebe 10 PV e 5 PM temporários.",
-    "aDistancia": "Disparo Sombrio +11 (1d10+11 trevas 19, x2). Uma criatura atingida precisa fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e o Eco recebe 10 PV e 5 PM temporários.",
+    "corpoACorpo": "Toque da Ruína +14 (1d8+14 trevas, x3). Uma criatura atingida precisa fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e o Eco recebe 10 PV e 5 PM temporários",
+    "aDistancia": "Disparo Sombrio +11 (1d10+11 trevas 19, x2). Uma criatura atingida precisa fazer um teste de Fortitude (CD 21). Se falhar, fica fraca e o Eco recebe 10 PV e 5 PM temporários",
     "habilidades": [
       {
         "nome": "Movimentação Sombria",
         "acao": "movimento, 1 PM",
-        "texto": "O Eco se teletransporta 12m para um espaço adjacente a outra criatura (ocupando o espaço da sombra dela)."
+        "texto": "O Eco se teletransporta 12m para um espaço adjacente a outra criatura (ocupando o espaço da sombra dela).",
+        "html": "<p>O Eco se teletransporta 12m para um espaço adjacente a outra criatura (ocupando o espaço da sombra dela).</p>"
       },
       {
         "nome": "Abraço da Noite",
         "acao": "movimento, 2 PM",
-        "texto": "O Eco fica com camuflagem até o começo do seu próximo turno ou receber dano de luz."
+        "texto": "O Eco fica com camuflagem até o começo do seu próximo turno ou receber dano de luz.",
+        "html": "<p>O Eco fica com camuflagem até o começo do seu próximo turno ou receber dano de luz.</p>"
       },
       {
         "nome": "Vulnerabilidade",
         "acao": null,
-        "texto": "Todo Eco recebe +50% de dano de luz."
+        "texto": "Todo Eco recebe +50% de dano de luz.",
+        "html": "<p>Todo Eco recebe +50% de dano de luz.</p>"
       }
     ],
     "atributos": {
@@ -49,7 +52,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 43,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Arlong",
@@ -68,23 +72,26 @@
     "pvTexto": "160",
     "pm": 16,
     "deslocamento": "9m, Natação 18m",
-    "corpoACorpo": "Mordida +24 (14d6+10) ou dois kiribachi +26 (3d8+12).",
+    "corpoACorpo": "Mordida +24 (14d6+10) ou dois kiribachi +26 (3d8+12)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Dardo Tubarão",
         "acao": "padrão, 2 PM",
-        "texto": "Arlong se move 9m em linha reta, através da água ou do ar. Qualquer alvo em seu caminho sofre um ataque por mordida."
+        "texto": "Arlong se move 9m em linha reta, através da água ou do ar. Qualquer alvo em seu caminho sofre um ataque por mordida.",
+        "html": "<p>Arlong se move 9m em linha reta, através da água ou do ar. Qualquer alvo em seu caminho sofre um ataque por mordida.</p>"
       },
       {
         "nome": "Força das Profundezas",
         "acao": "padrão, 2 PM",
-        "texto": "Arlong faz uma jogada de manobra (+26) contra o alvo. Caso tenha sucesso, toma dele um item mundano sem aprimoramentos e o destrói. Alternativamente, ele pode atacar um objeto qualquer e causar dano dobrado."
+        "texto": "Arlong faz uma jogada de manobra (+26) contra o alvo. Caso tenha sucesso, toma dele um item mundano sem aprimoramentos e o destrói. Alternativamente, ele pode atacar um objeto qualquer e causar dano dobrado.",
+        "html": "<p>Arlong faz uma jogada de manobra (+26) contra o alvo. Caso tenha sucesso, toma dele um item mundano sem aprimoramentos e o destrói. Alternativamente, ele pode atacar um objeto qualquer e causar dano dobrado.</p>"
       },
       {
         "nome": "Sede de Sangue",
         "acao": "passivo, 1 PM",
-        "texto": "Sempre que causa dano a um humanoide, Arlong pode gastar 1 PM para recuperar um ponto de vida por nível do alvo."
+        "texto": "Sempre que causa dano a um humanoide, Arlong pode gastar 1 PM para recuperar um ponto de vida por nível do alvo.",
+        "html": "<p>Sempre que causa dano a um humanoide, Arlong pode gastar 1 PM para recuperar um ponto de vida por nível do alvo.</p>"
       }
     ],
     "atributos": {
@@ -96,12 +103,13 @@
       "car": 16
     },
     "pericias": "",
-    "equipamento": "Kiribachi (tridente brutal) 3D&T | 19N Características: F5 (corte), H3, R4, A2, PdF0; 20 PVs, 20 PMs. Perícias: Manipulação. Vantagens: Anfíbio, Ataque Especial (Shark on Darts; Força, Aproximação), Riqueza. Desvantagens: Má Fama, Monstruoso. Equipamento: kiribachi (F+1, brutal)",
+    "equipamento": "Kiribachi (tridente brutal)",
     "tesouro": "",
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 48,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Odara",
@@ -120,23 +128,26 @@
     "pvTexto": "33",
     "pm": 6,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Bordão +4 (1d8+1) e cascos +4 (1d8+1).",
+    "corpoACorpo": "Bordão +4 (1d8+1) e cascos +4 (1d8+1)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "1º — Armamento da Natureza, Controlar Plan tas, Curar Ferimentos; CD 14"
+        "texto": "1º — Armamento da Natureza, Controlar Plantas, Curar Ferimentos; CD 14",
+        "html": "<p>1º — Armamento da Natureza, Controlar Plantas, Curar Ferimentos; CD 14</p>"
       },
       {
         "nome": "Medo De Altura",
         "acao": null,
-        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura, Odara fica abalada."
+        "texto": "Se estiver adjacente a uma queda de 3m ou mais de altura, Odara fica abalada.",
+        "html": "<p>Se estiver adjacente a uma queda de 3m ou mais de altura, Odara fica abalada.</p>"
       },
       {
         "nome": "Voz Da Natureza",
         "acao": null,
-        "texto": "Odara está sempre sob efeito da magia Voz Divina, apenas para falar com animais."
+        "texto": "Odara está sempre sob efeito da magia Voz Divina, apenas para falar com animais.",
+        "html": "<p>Odara está sempre sob efeito da magia <em>Voz Divina</em>, apenas para falar com animais.</p>"
       }
     ],
     "atributos": {
@@ -148,12 +159,13 @@
       "car": 14
     },
     "pericias": "Religião +6, Sobrevivência +6",
-    "equipamento": "Bordão aumentado, gibão de peles re forçado, símbolo de Allihanna",
+    "equipamento": "Bordão aumentado, gibão de peles reforçado, símbolo de Allihanna",
     "tesouro": "Metade",
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 55,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Lisandra, a Druida",
@@ -172,38 +184,44 @@
     "pvTexto": "30",
     "pm": 13,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Espadão de Madeira +6 (1d10+7, 19).",
+    "corpoACorpo": "Espadão de Madeira +6 (1d10+7, 19)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Amiga das Plantas",
         "acao": null,
-        "texto": "Lisandra pode lançar a magia Controlar Plantas (atributo-chave Sabedoria), com seu custo diminuido em –1 PM."
+        "texto": "Lisandra pode lançar a magia Controlar Plantas (atributo-chave Sabedoria), com seu custo diminuido em –1 PM.",
+        "html": "<p>Lisandra pode lançar a magia Controlar Plantas (atributo-chave Sabedoria), com seu custo diminuido em –1 PM.</p>"
       },
       {
         "nome": "Armadura de Allihanna",
         "acao": "Movimento, 1PM",
-        "texto": "Lisandra pode gastar uma ação de movimento e 1 PM para transformar sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena."
+        "texto": "Lisandra pode gastar uma ação de movimento e 1 PM para transformar sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena.",
+        "html": "<p>Lisandra pode gastar uma ação de movimento e 1 PM para transformar sua pele em casca de árvore, recebendo +2 na Defesa até o fim da cena.</p>"
       },
       {
         "nome": "Caminho dos Ermos",
         "acao": null,
-        "texto": "Lisandra pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento e a CD para rastreá-lo aumenta em +10. Esta habilidade só funciona em terrenos naturais."
+        "texto": "Lisandra pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento e a CD para rastreá-lo aumenta em +10. Esta habilidade só funciona em terrenos naturais.",
+        "html": "<p>Lisandra pode atravessar terrenos difíceis sem sofrer redução em seu deslocamento e a CD para rastreá-lo aumenta em +10. Esta habilidade só funciona em terrenos naturais.</p>"
       },
       {
         "nome": "Empatia Selvagem",
         "acao": null,
-        "texto": "Lisandra pode se comunicar com animais por meio de linguagem corporal e vocalizações. Ela pode usar Adestramento para mudar atitude e pedir favores de animais."
+        "texto": "Lisandra pode se comunicar com animais por meio de linguagem corporal e vocalizações. Ela pode usar Adestramento para mudar atitude e pedir favores de animais.",
+        "html": "<p>Lisandra pode se comunicar com animais por meio de linguagem corporal e vocalizações. Ela pode usar Adestramento para mudar atitude e pedir favores de animais.</p>"
       },
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "1º — Armamento da Natureza, Controlar Plantas, Curar Ferimentos; CD 12"
+        "texto": "1º — Armamento da Natureza, Controlar Plantas, Curar Ferimentos; CD 12",
+        "html": "<p>1º — Armamento da Natureza, Controlar Plantas, Curar Ferimentos; CD 12</p>"
       },
       {
         "nome": "Voz Da Natureza",
         "acao": null,
-        "texto": "Lisandra está sempre sob efeito da magia Voz Divina, apenas para falar com animais."
+        "texto": "Lisandra está sempre sob efeito da magia Voz Divina, apenas para falar com animais.",
+        "html": "<p>Lisandra está sempre sob efeito da magia <em>Voz Divina</em>, apenas para falar com animais.</p>"
       }
     ],
     "atributos": {
@@ -220,7 +238,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 56,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Tork, Troglodita Anão",
@@ -239,33 +258,38 @@
     "pvTexto": "45",
     "pm": 9,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Machado Garra da Lagosta-Demônio +11 (1d12+13, x4).",
-    "aDistancia": "Machado Garra da Lagosta-Demônio +8 (1d12+8, x4).",
+    "corpoACorpo": "Machado Garra da Lagosta-Demônio +11 (1d12+13, x4)",
+    "aDistancia": "Machado Garra da Lagosta-Demônio +8 (1d12+8, x4)",
     "habilidades": [
       {
         "nome": "Ataque Especial",
         "acao": "Livre, 1 PM",
-        "texto": "Quando faz um ataque, Tork pode gastar 1 PM para receber +4 no teste de ataque ou na rolagem de dano."
+        "texto": "Quando faz um ataque, Tork pode gastar 1 PM para receber +4 no teste de ataque ou na rolagem de dano.",
+        "html": "<p>Quando faz um ataque, Tork pode gastar 1 PM para receber +4 no teste de ataque ou na rolagem de dano.</p>"
       },
       {
         "nome": "Força Assustadora",
         "acao": null,
-        "texto": "Tork usa seu modificador de Força no lugar de Carisma para Intimidação."
+        "texto": "Tork usa seu modificador de Força no lugar de Carisma para Intimidação.",
+        "html": "<p>Tork usa seu modificador de Força no lugar de Carisma para Intimidação.</p>"
       },
       {
         "nome": "Fúria",
         "acao": "Livre, 2 PM",
-        "texto": "Tork entra em fúria até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração."
+        "texto": "Tork entra em fúria até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração.",
+        "html": "<p>Tork entra em fúria até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração.</p>"
       },
       {
-        "nome": "TESOUROS ANCESTRAIS Mau Cheiro",
+        "nome": "Mau Cheiro",
         "acao": "Padrão, 2 PM",
-        "texto": "Tork expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto devem passar em um teste de Fortitude contra veneno (CD 15) ou ficarão enjoadas durante 1d6 rodadas. Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia."
+        "texto": "Tork expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto devem passar em um teste de Fortitude contra veneno (CD 15) ou ficarão enjoadas durante 1d6 rodadas. Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia.",
+        "html": "<p>Tork expele um gás fétido. Todas as criaturas (exceto trogs) em alcance curto devem passar em um teste de Fortitude contra veneno (CD 15) ou ficarão enjoadas durante 1d6 rodadas. Uma criatura que passe no teste de resistência fica imune a esta habilidade por um dia.</p>"
       },
       {
         "nome": "Sangue Frio",
         "acao": null,
-        "texto": "Tork sofre 1 ponto de dano adicional por dado de dano de frio."
+        "texto": "Tork sofre 1 ponto de dano adicional por dado de dano de frio.",
+        "html": "<p>Tork sofre 1 ponto de dano adicional por dado de dano de frio.</p>"
       }
     ],
     "atributos": {
@@ -282,7 +306,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 56,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Lobo das Uivantes",
@@ -301,23 +326,26 @@
     "pvTexto": "91",
     "pm": 7,
     "deslocamento": "15m (10q)",
-    "corpoACorpo": "Mordida +11 (2d6+4 mais 2d6 de frio).",
+    "corpoACorpo": "Mordida +11 (2d6+4 mais 2d6 de frio)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Derrubar",
         "acao": "Livre",
-        "texto": "Se o lobo acerta um ataque de mordida, pode fazer a manobra derrubar (bônus +13)."
+        "texto": "Se o lobo acerta um ataque de mordida, pode fazer a manobra derrubar (bônus +13).",
+        "html": "<p>Se o lobo acerta um ataque de mordida, pode fazer a manobra derrubar (bônus +13).</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão, 2 PM",
-        "texto": "O lobo sopra ar gelado em um cone com alcance curto. Criaturas na área sofrem 3d6+3 pontos de dano de frio e ficam lentas (Ref CD 16 reduz o dano à metade e evita a lentidão)."
+        "texto": "O lobo sopra ar gelado em um cone com alcance curto. Criaturas na área sofrem 3d6+3 pontos de dano de frio e ficam lentas (Ref CD 16 reduz o dano à metade e evita a lentidão).",
+        "html": "<p>O lobo sopra ar gelado em um cone com alcance curto. Criaturas na área sofrem 3d6+3 pontos de dano de frio e ficam lentas (Ref CD 16 reduz o dano à metade e evita a lentidão).</p>"
       },
       {
         "nome": "Táticas de Alcatéia",
         "acao": null,
-        "texto": "Quando flanqueia um inimigo, o lobo recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano)."
+        "texto": "Quando flanqueia um inimigo, o lobo recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano).",
+        "html": "<p>Quando flanqueia um inimigo, o lobo recebe +2 no teste de ataque e na rolagem de dano (além do bônus normal por flanquear, para um total de +4 no ataque e +2 no dano).</p>"
       }
     ],
     "atributos": {
@@ -334,7 +362,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 57,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Urso Branco",
@@ -359,12 +388,14 @@
       {
         "nome": "Constrição",
         "acao": "Livre",
-        "texto": "No início de cada um de seus turnos, o urso branco causa 2d8+8 pontos de dano de impacto em qualquer criatura que esteja agarrando."
+        "texto": "No início de cada um de seus turnos, o urso branco causa 2d8+8 pontos de dano de impacto em qualquer criatura que esteja agarrando.",
+        "html": "<p>No início de cada um de seus turnos, o urso branco causa 2d8+8 pontos de dano de impacto em qualquer criatura que esteja agarrando.</p>"
       },
       {
         "nome": "Derrubar",
         "acao": "Livre",
-        "texto": "Se o urso branco acerta os dois ataques de garra em uma mesma criatura na mesma rodada, ele a agarra automaticamente."
+        "texto": "Se o urso branco acerta os dois ataques de garra em uma mesma criatura na mesma rodada, ele a agarra automaticamente.",
+        "html": "<p>Se o urso branco acerta os dois ataques de garra em uma mesma criatura na mesma rodada, ele a agarra automaticamente.</p>"
       }
     ],
     "atributos": {
@@ -381,7 +412,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 57,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Toscos (Médio)",
@@ -400,18 +432,20 @@
     "pvTexto": "21",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Arma exótica +5 (2d4+4, 19) ou mordida +5 (1d6+2) e 2 garras +5 (1d4+2).",
+    "corpoACorpo": "Arma exótica +5 (2d4+4, 19) ou mordida +5 (1d6+2) e 2 garras +5 (1d4+2)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Frenesi",
         "acao": "Livre",
-        "texto": "Após receber dano o tosco menor entra em frenesi até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração."
+        "texto": "Após receber dano o tosco menor entra em frenesi até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração.",
+        "html": "<p>Após receber dano o tosco menor entra em frenesi até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração.</p>"
       },
       {
         "nome": "Maestria com armas",
         "acao": null,
-        "texto": "Toscos menores são instintivamente proficientes com qualquer arma que tenham em mãos."
+        "texto": "Toscos menores são instintivamente proficientes com qualquer arma que tenham em mãos.",
+        "html": "<p>Toscos menores são instintivamente proficientes com qualquer arma que tenham em mãos.</p>"
       }
     ],
     "atributos": {
@@ -428,7 +462,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 58,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Tosco",
@@ -447,18 +482,20 @@
     "pvTexto": "48",
     "pm": 0,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "Arma exótica +10 (1d10+7, x3) ou mordida +10 (1d6+5) e 2 garras +10 (1d4+5).",
+    "corpoACorpo": "Arma exótica +10 (1d10+7, x3) ou mordida +10 (1d6+5) e 2 garras +10 (1d4+5)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Frenesi",
         "acao": "Livre",
-        "texto": "Após receber dano, o tosco entra em frenesi até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração."
+        "texto": "Após receber dano, o tosco entra em frenesi até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração.",
+        "html": "<p>Após receber dano, o tosco entra em frenesi até o fim da cena, ou até passar uma rodada inteira sem atacar ou ser alvo de um efeito (ataque, habilidade, magia...) hostil. Ele recebe +2 nos testes de ataque e rolagens de dano corpo a corpo, mas não pode fazer nenhuma ação que exija calma e concentração.</p>"
       },
       {
         "nome": "Maestria com armas",
         "acao": null,
-        "texto": "Toscos são instintivamente proficientes com qualquer arma que tenham em mãos."
+        "texto": "Toscos são instintivamente proficientes com qualquer arma que tenham em mãos.",
+        "html": "<p>Toscos são instintivamente proficientes com qualquer arma que tenham em mãos.</p>"
       }
     ],
     "atributos": {
@@ -475,7 +512,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 58,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "Serpente Guardiã",
@@ -494,18 +532,20 @@
     "pvTexto": "104",
     "pm": 0,
     "deslocamento": "6m (4q), escalar 9m (6q),",
-    "corpoACorpo": "4 Cimitarras +11 (1d8+5, 19) e Mordida +12 (1d8+3 mais 2d12 de veneno).",
+    "corpoACorpo": "4 Cimitarras +11 (1d8+5, 19) e Mordida +12 (1d8+3 mais 2d12 de veneno)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Se a serpente guardiã acerta um ataque de mordida, pode fazer a manobra agarrar (bônus +13)."
+        "texto": "Se a serpente guardiã acerta um ataque de mordida, pode fazer a manobra agarrar (bônus +13).",
+        "html": "<p>Se a serpente guardiã acerta um ataque de mordida, pode fazer a manobra agarrar (bônus +13).</p>"
       },
       {
         "nome": "Constrição",
         "acao": "Livre",
-        "texto": "No início de cada um de seus turnos, a serpente guardiã causa 2d8+3 pontos de dano de impacto em qualquer criatura que esteja agarrando"
+        "texto": "No início de cada um de seus turnos, a serpente guardiã causa 2d8+3 pontos de dano de impacto em qualquer criatura que esteja agarrando",
+        "html": "<p>No início de cada um de seus turnos, a serpente guardiã causa 2d8+3 pontos de dano de impacto em qualquer criatura que esteja agarrando</p>"
       }
     ],
     "atributos": {
@@ -518,11 +558,12 @@
     },
     "pericias": "Furtividade +9",
     "equipamento": "Cimitarra aumentada e atroz x4",
-    "tesouro": "Nenhum O Alto-Sacerdote Ao contrário do que possa parecer, não se trata de Nekapeth, ainda que ele possa querer deixar esse tipo de impressão transparecer durante a aventura. Ou não, e ele está nos enganando também desde o início!",
+    "tesouro": "Nenhum",
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 58,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   },
   {
     "nome": "O Alto-Sacerdote",
@@ -541,18 +582,26 @@
     "pvTexto": "144",
     "pm": 16,
     "deslocamento": "9m (6q), escalar 6m (4q)",
-    "corpoACorpo": "Adaga +14 (1d4+3 mais 2d12 de veneno, 19) e Mordida +13 (1d6+2 mais 2d12 de veneno).",
-    "aDistancia": "Adaga +14 (1d4+3 mais 2d12 de veneno, 19).",
+    "corpoACorpo": "Adaga +14 (1d4+3 mais 2d12 de veneno, 19) e Mordida +13 (1d6+2 mais 2d12 de veneno)",
+    "aDistancia": "Adaga +14 (1d4+3 mais 2d12 de veneno, 19)",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": "Livre",
-        "texto": "Se o alto sacerdote acerta um ataque de mordida, pode fazer a manobra agarrar (bônus +13)."
+        "texto": "Se o alto sacerdote acerta um ataque de mordida, pode fazer a manobra agarrar (bônus +13).",
+        "html": "<p>Se o alto sacerdote acerta um ataque de mordida, pode fazer a manobra agarrar (bônus +13).</p>"
       },
       {
         "nome": "Constrição",
         "acao": "Livre",
-        "texto": "No início de cada um de seus turnos, a serpente guardiã causa 2d6+2 pontos de dano de impacto em qualquer criatura que esteja agarrando Magias 1º — Arma Mágica, Comando, Curar Ferimentos, Escuridão; 2º — Enxame de Pestes, Miasma Mefítico; CD 18"
+        "texto": "No início de cada um de seus turnos, a serpente guardiã causa 2d6+2 pontos de dano de impacto em qualquer criatura que esteja agarrando",
+        "html": "<p>No início de cada um de seus turnos, a serpente guardiã causa 2d6+2 pontos de dano de impacto em qualquer criatura que esteja agarrando</p>"
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "1º — Arma Mágica, Comando, Curar Ferimentos, Escuridão; 2º — Enxame de Pestes, Miasma Mefítico; CD 18",
+        "html": "<p>1º — <em>Arma Mágica</em>, <em>Comando</em>, <em>Curar Ferimentos</em>, <em>Escuridão</em>; 2º — <em>Enxame de Pestes</em>, <em>Miasma Mefítico</em>; CD 18</p>"
       }
     ],
     "atributos": {
@@ -569,6 +618,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #161",
     "paginaPdf": 58,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]

@@ -16,18 +16,20 @@
     "pvTexto": "35",
     "pm": 0,
     "deslocamento": "6m (4q)",
-    "corpoACorpo": "Duas pancadas +9 (1d8+3).",
+    "corpoACorpo": "Duas pancadas +9 (1d8+3)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Engrenagens Soltas",
         "acao": null,
-        "texto": "Quando sofre um acerto crítico ou se for atingido em pontos frágeis (Defesa 21), o autômato de segurança tomba como uma pilha de sucata. Ele fica caído e vulnerável, falha automaticamente em testes de Reflexos e precisa gastar uma ação de movimento para se remontar e encerrar estes efeitos."
+        "texto": "Quando sofre um acerto crítico ou se for atingido em pontos frágeis (Defesa 21), o autômato de segurança tomba como uma pilha de sucata. Ele fica caído e vulnerável, falha automaticamente em testes de Reflexos e precisa gastar uma ação de movimento para se remontar e encerrar estes efeitos.",
+        "html": "<p>Quando sofre um acerto crítico ou se for atingido em pontos frágeis (Defesa 21), o autômato de segurança tomba como uma pilha de sucata. Ele fica caído e vulnerável, falha automaticamente em testes de Reflexos e precisa gastar uma ação de movimento para se remontar e encerrar estes efeitos.</p>"
       },
       {
         "nome": "Golpe Atordoante",
         "acao": null,
-        "texto": "Uma criatura que sofra dano da pancada do autômato de segurança fica atordoada (Fort CD 14 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena."
+        "texto": "Uma criatura que sofra dano da pancada do autômato de segurança fica atordoada (Fort CD 14 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.",
+        "html": "<p>Uma criatura que sofra dano da pancada do autômato de segurança fica atordoada (Fort CD 14 evita). Uma criatura só pode ser atordoada por esta habilidade uma vez por cena.</p>"
       }
     ],
     "atributos": {
@@ -44,12 +46,13 @@
     "avisos": [],
     "fonte": "Dragão Brasil #224",
     "paginaPdf": 82,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Sir Duncan",
     "nd": "3",
-    "tipo": "Humano médio",
+    "tipo": "Humanoide (humano) médio",
     "pagina": 102,
     "iniciativa": 5,
     "percepcao": 5,
@@ -69,22 +72,26 @@
       {
         "nome": "Carga Montada",
         "acao": null,
-        "texto": "Quando está montado e faz uma investida, o dano de Sir Duncan aumenta em +2d6."
+        "texto": "Quando está montado e faz uma investida, o dano de Sir Duncan aumenta em +2d6.",
+        "html": "<p>Quando está montado e faz uma investida, o dano de Sir Duncan aumenta em +2d6.</p>"
       },
       {
         "nome": "Durão",
         "acao": null,
-        "texto": "O primeiro dano que Sir Duncan sofre em cada rodada é reduzido à metade."
+        "texto": "O primeiro dano que Sir Duncan sofre em cada rodada é reduzido à metade.",
+        "html": "<p>O primeiro dano que Sir Duncan sofre em cada rodada é reduzido à metade.</p>"
       },
       {
         "nome": "Montaria",
         "acao": null,
-        "texto": "Se estiver montado, o deslocamento de Sir Duncan muda para 12m, e ele pode fazer uma ação de movimento extra por rodada, mas apenas para se deslocar."
+        "texto": "Se estiver montado, o deslocamento de Sir Duncan muda para 12m, e ele pode fazer uma ação de movimento extra por rodada, mas apenas para se deslocar.",
+        "html": "<p>Se estiver montado, o deslocamento de Sir Duncan muda para 12m, e ele pode fazer uma ação de movimento extra por rodada, mas apenas para se deslocar.</p>"
       },
       {
         "nome": "Parceiro Egg",
         "acao": null,
-        "texto": "Uma vez por rodada, Sir Duncan pode rolar novamente um teste de resistência ou Percepção."
+        "texto": "Uma vez por rodada, Sir Duncan pode rolar novamente um teste de resistência ou Percepção.",
+        "html": "<p>Uma vez por rodada, Sir Duncan pode rolar novamente um teste de resistência ou Percepção.</p>"
       }
     ],
     "atributos": {
@@ -101,6 +108,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #224",
     "paginaPdf": 102,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   }
 ]

@@ -16,23 +16,26 @@
     "pvTexto": "340",
     "pm": 0,
     "deslocamento": "12m (8q), voo 24m (16q)",
-    "corpoACorpo": "Mordida +27 (2d8+16, 19) e cauda +27 (2d6+16).",
+    "corpoACorpo": "Mordida +27 (2d8+16, 19) e cauda +27 (2d6+16)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Investida Aérea",
         "acao": null,
-        "texto": "Quando faz uma investida em voo com sua mordida, o dragão causa +2d8 pontos de dano."
+        "texto": "Quando faz uma investida em voo com sua mordida, o dragão causa +2d8 pontos de dano.",
+        "html": "<p>Quando faz uma investida em voo com sua mordida, o dragão causa +2d8 pontos de dano.</p>"
       },
       {
         "nome": "Sopro",
         "acao": "Padrão",
-        "texto": "Todas as criaturas em um cone de 9m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 27 reduz o dano à metade e evita a condição). Recarga (movimento)."
+        "texto": "Todas as criaturas em um cone de 9m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 27 reduz o dano à metade e evita a condição). Recarga (movimento).",
+        "html": "<p>Todas as criaturas em um cone de 9m sofrem 6d12 pontos de dano de fogo e ficam em chamas (Ref CD 27 reduz o dano à metade e evita a condição). <em>Recarga (movimento)</em>.</p>"
       },
       {
         "nome": "Varrer",
         "acao": "Livre",
-        "texto": "Uma vez por rodada, quando o dragão faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance."
+        "texto": "Uma vez por rodada, quando o dragão faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.",
+        "html": "<p>Uma vez por rodada, quando o dragão faz um ataque corpo a corpo e reduz os pontos de vida do alvo para 0 ou menos, pode realizar um ataque adicional contra outra criatura dentro do seu alcance.</p>"
       }
     ],
     "atributos": {
@@ -49,7 +52,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #184",
     "paginaPdf": 14,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Daemon Targaryen",
@@ -74,17 +78,20 @@
       {
         "nome": "Ataque Subjugante",
         "acao": null,
-        "texto": "Quando Daemon acerta um ataque corpo a corpo em uma criatura, ela fica atordoada (Fort CD 28 evita a condição e a criatura não pode mais ser afetada por esta habilidade nesta cena)."
+        "texto": "Quando Daemon acerta um ataque corpo a corpo em uma criatura, ela fica atordoada (Fort CD 28 evita a condição e a criatura não pode mais ser afetada por esta habilidade nesta cena).",
+        "html": "<p>Quando Daemon acerta um ataque corpo a corpo em uma criatura, ela fica atordoada (Fort CD 28 evita a condição e a criatura não pode mais ser afetada por esta habilidade nesta cena).</p>"
       },
       {
         "nome": "Cavaleiro Dracônico",
         "acao": null,
-        "texto": "Quando combate em conjunto com o dragão Caraxes, Daemon e sua montaria agem no mesmo turno, como uma criatura com duas ações padrão e duas ações de movimento e o deslocamento do dragão. Além disso, enquanto estiver cavalgando seu dragão, Daemon pode transferir metade de todo dano sofrido para ele."
+        "texto": "Quando combate em conjunto com o dragão Caraxes, Daemon e sua montaria agem no mesmo turno, como uma criatura com duas ações padrão e duas ações de movimento e o deslocamento do dragão. Além disso, enquanto estiver cavalgando seu dragão, Daemon pode transferir metade de todo dano sofrido para ele.",
+        "html": "<p>Quando combate em conjunto com o dragão Caraxes, Daemon e sua montaria agem no mesmo turno, como uma criatura com duas ações padrão e duas ações de movimento e o deslocamento do dragão. Além disso, enquanto estiver cavalgando seu dragão, Daemon pode transferir metade de todo dano sofrido para ele.</p>"
       },
       {
         "nome": "Comandar",
         "acao": "Padrão",
-        "texto": "Os aliados em alcance médio de Daemon recebem +5 em testes de ataque e rolagens de dano até o final da rodada."
+        "texto": "Os aliados em alcance médio de Daemon recebem +5 em testes de ataque e rolagens de dano até o final da rodada.",
+        "html": "<p>Os aliados em alcance médio de Daemon recebem +5 em testes de ataque e rolagens de dano até o final da rodada.</p>"
       }
     ],
     "atributos": {
@@ -101,12 +108,13 @@
     "avisos": [],
     "fonte": "Dragão Brasil #184",
     "paginaPdf": 14,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
     "nome": "Rhaenyra Targaryen",
     "nd": "4",
-    "tipo": "Humanoide (humano) Médio (Especial)",
+    "tipo": "Humanoide (humano) Médio",
     "pagina": 14,
     "iniciativa": 7,
     "percepcao": 9,
@@ -126,22 +134,26 @@
       {
         "nome": "Aparência Majestosa",
         "acao": "Reação",
-        "texto": "Quando uma criatura inteligente (Int -3 ou mais) ataca Rhaenyra, deve passar em um teste de Vontade (CD 25) ou não conseguirá machucá-la e perderá a ação. Uma criatura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena."
+        "texto": "Quando uma criatura inteligente (Int -3 ou mais) ataca Rhaenyra, deve passar em um teste de Vontade (CD 25) ou não conseguirá machucá-la e perderá a ação. Uma criatura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena.",
+        "html": "<p>Quando uma criatura inteligente (Int -3 ou mais) ataca Rhaenyra, deve passar em um teste de Vontade (CD 25) ou não conseguirá machucá-la e perderá a ação. Uma criatura que passe no teste de Vontade não é mais afetada por esta habilidade até o fim da cena.</p>"
       },
       {
         "nome": "Cavaleira Dracônica",
         "acao": null,
-        "texto": "Quando combate em conjunto seu dragão, Syrax, Rhaenyra e ele agem no mesmo turno, como uma criatura com duas ações padrão e duas ações de movimento, e o deslocamento do dragão. Além disso, enquanto estiver cavalgando seu dragão, Rhaenyra pode transferir metade de todo dano sofrido para ele."
+        "texto": "Quando combate em conjunto seu dragão, Syrax, Rhaenyra e ele agem no mesmo turno, como uma criatura com duas ações padrão e duas ações de movimento, e o deslocamento do dragão. Além disso, enquanto estiver cavalgando seu dragão, Rhaenyra pode transferir metade de todo dano sofrido para ele.",
+        "html": "<p>Quando combate em conjunto seu dragão, Syrax, Rhaenyra e ele agem no mesmo turno, como uma criatura com duas ações padrão e duas ações de movimento, e o deslocamento do dragão. Além disso, enquanto estiver cavalgando seu dragão, Rhaenyra pode transferir metade de todo dano sofrido para ele.</p>"
       },
       {
         "nome": "Manipulação Sagaz",
         "acao": "Reação",
-        "texto": "Quando realizar testes de Diplomacia, Enganação, Intimidação ou Intuição, Rhaenyra rola dois dados e fica com o melhor resultado."
+        "texto": "Quando realizar testes de Diplomacia, Enganação, Intimidação ou Intuição, Rhaenyra rola dois dados e fica com o melhor resultado.",
+        "html": "<p>Quando realizar testes de Diplomacia, Enganação, Intimidação ou Intuição, Rhaenyra rola dois dados e fica com o melhor resultado.</p>"
       },
       {
         "nome": "Palavras Afiadas",
         "acao": "Padrão",
-        "texto": "Rhaenyra consegue submeter criaturas inteligentes (Int -3 ou mais) em alcance curto a sua vontade. Rhaenyra faz um teste de Diplomacia oposto à Vontade da criatura. Se ela vencer, a criatura sofre 6d6 pontos de dano psíquico não letal, e se ela perder, a criatura sofre metade deste dano. Caso a criatura seja reduzida a 0 ou menos PV, em vez de cair inconsciente, ela se rende."
+        "texto": "Rhaenyra consegue submeter criaturas inteligentes (Int -3 ou mais) em alcance curto a sua vontade. Rhaenyra faz um teste de Diplomacia oposto à Vontade da criatura. Se ela vencer, a criatura sofre 6d6 pontos de dano psíquico não letal, e se ela perder, a criatura sofre metade deste dano. Caso a criatura seja reduzida a 0 ou menos PV, em vez de cair inconsciente, ela se rende.",
+        "html": "<p>Rhaenyra consegue submeter criaturas inteligentes (Int -3 ou mais) em alcance curto a sua vontade. Rhaenyra faz um teste de Diplomacia oposto à Vontade da criatura. Se ela vencer, a criatura sofre 6d6 pontos de dano psíquico não letal, e se ela perder, a criatura sofre metade deste dano. Caso a criatura seja reduzida a 0 ou menos PV, em vez de cair inconsciente, ela se rende.</p>"
       }
     ],
     "atributos": {
@@ -158,7 +170,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #184",
     "paginaPdf": 14,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "special"
   },
   {
     "nome": "Bando de Cães da Cólera",
@@ -177,23 +190,26 @@
     "pvTexto": "50",
     "pm": 0,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "Mordida +12 (2d6+6).",
+    "corpoACorpo": "Mordida +12 (2d6+6)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Ataque em Bando",
         "acao": null,
-        "texto": "Se um ataque dos cães da cólera exceder a Defesa do inimigo por 10 ou mais, causa o dobro do dano (inclusive bônus numéricos e dados extras). Se um ataque errar, ainda assim causa metade do dano."
+        "texto": "Se um ataque dos cães da cólera exceder a Defesa do inimigo por 10 ou mais, causa o dobro do dano (inclusive bônus numéricos e dados extras). Se um ataque errar, ainda assim causa metade do dano.",
+        "html": "<p>Se um ataque dos cães da cólera exceder a Defesa do inimigo por 10 ou mais, causa o dobro do dano (inclusive bônus numéricos e dados extras). Se um ataque errar, ainda assim causa metade do dano.</p>"
       },
       {
         "nome": "Forma Coletiva",
         "acao": null,
-        "texto": "O bando de cães da cólera é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de B R E V E S J O R N A D A S dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acertá-los pode usar este poder uma vez por turno, pagando seu custo normal."
+        "texto": "O bando de cães da cólera é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia Raio do Enfraquecimento, mas sofre 50% a mais de dano de efeitos de área, como uma Bola de Fogo. Um personagem com o poder Trespassar que acertá-los pode usar este poder uma vez por turno, pagando seu custo normal.",
+        "html": "<p>O bando de cães da cólera é imune a efeitos que afetam apenas uma criatura e não causam dano, como a magia <em>Raio do Enfraquecimento</em>, mas sofre 50% a mais de dano de efeitos de área, como uma <em>Bola de Fogo</em>. Um personagem com o poder Trespassar que acertá-los pode usar este poder uma vez por turno, pagando seu custo normal.</p>"
       },
       {
         "nome": "Invisibilidade",
         "acao": "movimento",
-        "texto": "Os cães da cólera tornam-se completamente invisíveis. Eles recebem camuflagem total, +10 em testes de Furtividade contra ouvir e criaturas que não possam vê-los ficam desprevenidas contra seus ataques. Este efeito termina se fizerem uma ação hostil contra uma criatura, como a ação agredir. Recarga (padrão)."
+        "texto": "Os cães da cólera tornam-se completamente invisíveis. Eles recebem camuflagem total, +10 em testes de Furtividade contra ouvir e criaturas que não possam vê-los ficam desprevenidas contra seus ataques. Este efeito termina se fizerem uma ação hostil contra uma criatura, como a ação agredir. Recarga (padrão).",
+        "html": "<p>Os cães da cólera tornam-se completamente invisíveis. Eles recebem camuflagem total, +10 em testes de Furtividade contra ouvir e criaturas que não possam vê-los ficam desprevenidas contra seus ataques. Este efeito termina se fizerem uma ação hostil contra uma criatura, como a ação agredir. <em>Recarga (padrão)</em>.</p>"
       }
     ],
     "atributos": {
@@ -210,7 +226,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #184",
     "paginaPdf": 28,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   },
   {
     "nome": "Carvão Animado",
@@ -229,13 +246,14 @@
     "pvTexto": "7",
     "pm": 0,
     "deslocamento": "1,5m (1q)",
-    "corpoACorpo": "Pancada +12 (1d6+10).",
+    "corpoACorpo": "Pancada +12 (1d6+10)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Pegando Fogo",
         "acao": null,
-        "texto": "Caso sofra dano de fogo, o carvão animado entra em combustão, queimando a si mesmo e todos ao seu redor. Criaturas adjacentes à criatura ficam em chamas (Reflexos CD 13 evita a condição)."
+        "texto": "Caso sofra dano de fogo, o carvão animado entra em combustão, queimando a si mesmo e todos ao seu redor. Criaturas adjacentes à criatura ficam em chamas (Reflexos CD 13 evita a condição).",
+        "html": "<p>Caso sofra dano de fogo, o carvão animado entra em combustão, queimando a si mesmo e todos ao seu redor. Criaturas adjacentes à criatura ficam em chamas (Reflexos CD 13 evita a condição).</p>"
       }
     ],
     "atributos": {
@@ -252,7 +270,8 @@
     "avisos": [],
     "fonte": "Dragão Brasil #184",
     "paginaPdf": 29,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "lackey"
   },
   {
     "nome": "Hesti, Chama-Viva",
@@ -271,18 +290,20 @@
     "pvTexto": "70",
     "pm": 0,
     "deslocamento": "3m (2q)",
-    "corpoACorpo": "Duas labaredas +14 (2d6+10 fogo).",
+    "corpoACorpo": "Duas labaredas +14 (2d6+10 fogo)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Agarrar Aprimorado",
         "acao": null,
-        "texto": "Se acertar uma criatura com uma de suas labaredas, Hesti poderá fazer uma manobra de agarrar como uma ação livre (teste +16)."
+        "texto": "Se acertar uma criatura com uma de suas labaredas, Hesti poderá fazer uma manobra de agarrar como uma ação livre (teste +16).",
+        "html": "<p>Se acertar uma criatura com uma de suas labaredas, Hesti poderá fazer uma manobra de agarrar como uma ação livre (teste +16).</p>"
       },
       {
         "nome": "Aura de Calor",
         "acao": null,
-        "texto": "No início de cada turno de Hesti, todas as criaturas a até 9m sofrem 2d6 pontos de dano de fogo. Além disso, Hesti tem camuflagem contra todos os ataques."
+        "texto": "No início de cada turno de Hesti, todas as criaturas a até 9m sofrem 2d6 pontos de dano de fogo. Além disso, Hesti tem camuflagem contra todos os ataques.",
+        "html": "<p>No início de cada turno de Hesti, todas as criaturas a até 9m sofrem 2d6 pontos de dano de fogo. Além disso, Hesti tem camuflagem contra todos os ataques.</p>"
       }
     ],
     "atributos": {
@@ -299,10 +320,11 @@
     "avisos": [],
     "fonte": "Dragão Brasil #184",
     "paginaPdf": 29,
-    "nivel": 2
+    "nivel": 2,
+    "papel": "solo"
   },
   {
-    "nome": "G.l.e.c.o.",
+    "nome": "G.L.E.C.O.",
     "nd": "17",
     "tipo": "Construto Minúsculo",
     "pagina": 30,
@@ -318,37 +340,41 @@
     "pvTexto": "714",
     "pm": 0,
     "deslocamento": "12m (8q)",
-    "corpoACorpo": "garra x2 +45 (6d12+10, 18) e cauda +45 (12d12+20, alcance curto).",
+    "corpoACorpo": "garra x2 +45 (6d12+10, 18) e cauda +45 (12d12+20, alcance curto)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Camuflagem Ártica",
         "acao": null,
-        "texto": "Criaturas no alcance curto de um G.L.E.C.O. têm direito a um teste de Percepção (CD 46) para detectá-lo em terreno ártico. Além desse alcance, falham automaticamente. Essa habilidade só funciona se o G.L.E.C.O. ainda não tiver realizado nenhuma ação no encontro ou se estiver em condições de visibilidade ruins (como em uma tempestade)."
+        "texto": "Criaturas no alcance curto de um G.L.E.C.O. têm direito a um teste de Percepção (CD 46) para detectá-lo em terreno ártico. Além desse alcance, falham automaticamente. Essa habilidade só funciona se o G.L.E.C.O. ainda não tiver realizado nenhuma ação no encontro ou se estiver em condições de visibilidade ruins (como em uma tempestade).",
+        "html": "<p>Criaturas no alcance curto de um G.L.E.C.O. têm direito a um teste de Percepção (CD 46) para detectá-lo em terreno ártico. Além desse alcance, falham automaticamente. Essa habilidade só funciona se o G.L.E.C.O. ainda não tiver realizado nenhuma ação no encontro ou se estiver em condições de visibilidade ruins (como em uma tempestade).</p>"
       },
       {
         "nome": "Choro Merencório",
         "acao": "reação",
-        "texto": "Quando sofre um acerto crítico, o G.L.E.C.O. emite um choro triste. O atacante é consumido pela tristeza e começa a chorar, ficando atordoado e vulnerável por 1 rodada e sofrendo 10d6 de dano mental. Vontade nega a condição e corta o dano pela metade, CD 46."
+        "texto": "Quando sofre um acerto crítico, o G.L.E.C.O. emite um choro triste. O atacante é consumido pela tristeza e começa a chorar, ficando atordoado e vulnerável por 1 rodada e sofrendo 10d6 de dano mental. Vontade nega a condição e corta o dano pela metade, CD 46.",
+        "html": "<p>Quando sofre um acerto crítico, o G.L.E.C.O. emite um choro triste. O atacante é consumido pela tristeza e começa a chorar, ficando atordoado e vulnerável por 1 rodada e sofrendo 10d6 de dano mental. Vontade nega a condição e corta o dano pela metade, CD 46.</p>"
       },
       {
         "nome": "Tempestade de Lágrimas",
         "acao": "livre",
-        "texto": "Quando obtém um acerto crítico, o G.L.E.C.O. cobre toda a área dentro do seu alcance médio com uma tempestade de lágrimas. A tempestade tem os mesmos efeitos de uma tempestade comum (-10 em testes de Percepção, -5 em ataques à distância, apaga chamas, dissipa névoas). Uma criatura que comece seu turno dentro da área da tempestade fica propensa à tristeza, sofrendo -5 em seus testes de Vontade. No início de cada rodada, uma criatura aleatória (exceto o G.L.E.C.O.) é atingida por um relâmpago de tristeza, sofrendo 10d6 de dano mental (Vontade metade, CD 46)."
+        "texto": "Quando obtém um acerto crítico, o G.L.E.C.O. cobre toda a área dentro do seu alcance médio com uma tempestade de lágrimas. A tempestade tem os mesmos efeitos de uma tempestade comum (-10 em testes de Percepção, -5 em ataques à distância, apaga chamas, dissipa névoas). Uma criatura que comece seu turno dentro da área da tempestade fica propensa à tristeza, sofrendo -5 em seus testes de Vontade. No início de cada rodada, uma criatura aleatória (exceto o G.L.E.C.O.) é atingida por um relâmpago de tristeza, sofrendo 10d6 de dano mental (Vontade metade, CD 46).",
+        "html": "<p>Quando obtém um acerto crítico, o G.L.E.C.O. cobre toda a área dentro do seu alcance médio com uma tempestade de lágrimas. A tempestade tem os mesmos efeitos de uma tempestade comum (-10 em testes de Percepção, -5 em ataques à distância, apaga chamas, dissipa névoas). Uma criatura que comece seu turno dentro da área da tempestade fica propensa à tristeza, sofrendo -5 em seus testes de Vontade. No início de cada rodada, uma criatura aleatória (exceto o G.L.E.C.O.) é atingida por um relâmpago de tristeza, sofrendo 10d6 de dano mental (Vontade metade, CD 46).</p>"
       },
       {
         "nome": "Vingança Lacrimal",
         "acao": "livre",
-        "texto": "Quando seus pontos de vida chegam abaixo de 300, G.L.E.C.O. passa a verter lágrimas brilhantes. Seus ataques passam a causar 5d6 pontos de dano mental adicionais."
+        "texto": "Quando seus pontos de vida chegam abaixo de 300, G.L.E.C.O. passa a verter lágrimas brilhantes. Seus ataques passam a causar 5d6 pontos de dano mental adicionais.",
+        "html": "<p>Quando seus pontos de vida chegam abaixo de 300, G.L.E.C.O. passa a verter lágrimas brilhantes. Seus ataques passam a causar 5d6 pontos de dano mental adicionais.</p>"
       }
     ],
     "atributos": {
-      "for": 30,
-      "des": 30,
-      "con": 20,
-      "int": 16,
-      "sab": 16,
-      "car": 18
+      "for": 10,
+      "des": 10,
+      "con": 5,
+      "int": 3,
+      "sab": 3,
+      "car": 4
     },
     "pericias": "",
     "equipamento": "",
@@ -356,6 +382,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #184",
     "paginaPdf": 30,
-    "nivel": 2
+    "nivel": 2,
+    "papel": null
   }
 ]

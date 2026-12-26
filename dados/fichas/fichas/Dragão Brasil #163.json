@@ -11,23 +11,77 @@
     "fort": 23,
     "ref": 23,
     "von": 14,
-    "defesas": ".",
+    "defesas": "",
     "pv": 240,
     "pvTexto": "240",
     "pm": 103,
     "deslocamento": "9m (6q)",
-    "corpoACorpo": "espada longa +27 (1d8+9, 18).",
+    "corpoACorpo": "espada longa +27 (1d8+9, 18)",
     "aDistancia": "",
     "habilidades": [
       {
         "nome": "Ária da Tristeza",
         "acao": "Passivo",
-        "texto": "Quando um ataque à distância erra Alucard, ele o absorve com seu escudo e recupera 2 PM. Sinfonia da Noite (Reação, 5 PM): Usando seu escudo, Alucard se defende contra um ataque físico, ignorando todo o dano. Rondó de Sangue (Completa, 3PM): Alucard se move rapidamente para as costas de um alvo em alcance curto e faz dois ataques com sua espada, retornando imediatamente para o ponto de partida em seguida. O alvo é considerado desprevenido. Drenar Sangue (Padrão): Alucard drena sangue de uma criatura viva que esteja agarrando. Isso exige um acerto num ataque desarmado (bônus de +20) e causa 4d6 pontos de dano. Para cada ponto de dano causado, o dhampir recupera 1 PV. Forma de Morcego (Padrão): Alucard se transforma em um morcego. Ele adquire tamanho Minúsculo (o que fornece +5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de voo 12m e percepção às cegas. Seu equipamento é absorvido retornando quando ele volta ao normal) e suas outras estatísticas não são alteradas. A transformação dura quanto tempo ele desejar, mas termina caso faça um ataque, lance uma magia ou sofra dano. Forma de Lobo (Movimento, 3 PM): Alucard se transforma em lobo, percorre 18 metros em linha reta e faz um ataque contra cada criatura pela qual passar, causando dano igual a um ataque com espada. Forma de Névoa (Padrão, 2 PM, Sustentada): Alucard se transforma em névoa, ocupando o mesmo espaço normal. Isso dura uma rodada e pode ser sustentado no começo da próxima rodada. Nessa forma ele ganha deslocamento de voo de 4,5m, é imune a dano físico e pode gastar +2PM para se transformar em névoa cáustica."
+        "texto": "Quando um ataque à distância erra Alucard, ele o absorve com seu escudo e recupera 2 PM.",
+        "html": "<p>Quando um ataque à distância erra Alucard, ele o absorve com seu escudo e recupera 2 PM.</p>"
+      },
+      {
+        "nome": "Sinfonia da Noite",
+        "acao": "Reação, 5 PM",
+        "texto": "Usando seu escudo, Alucard se defende contra um ataque físico, ignorando todo o dano.",
+        "html": "<p>Usando seu escudo, Alucard se defende contra um ataque físico, ignorando todo o dano.</p>"
+      },
+      {
+        "nome": "Rondó de Sangue",
+        "acao": "Completa, 3PM",
+        "texto": "Alucard se move rapidamente para as costas de um alvo em alcance curto e faz dois ataques com sua espada, retornando imediatamente para o ponto de partida em seguida. O alvo é considerado desprevenido.",
+        "html": "<p>Alucard se move rapidamente para as costas de um alvo em alcance curto e faz dois ataques com sua espada, retornando imediatamente para o ponto de partida em seguida. O alvo é considerado desprevenido.</p>"
+      },
+      {
+        "nome": "Drenar Sangue",
+        "acao": "Padrão",
+        "texto": "Alucard drena sangue de uma criatura viva que esteja agarrando. Isso exige um acerto num ataque desarmado (bônus de +20) e causa 4d6 pontos de dano. Para cada ponto de dano causado, o dhampir recupera 1 PV.",
+        "html": "<p>Alucard drena sangue de uma criatura viva que esteja agarrando. Isso exige um acerto num ataque desarmado (bônus de +20) e causa 4d6 pontos de dano. Para cada ponto de dano causado, o dhampir recupera 1 PV.</p>"
+      },
+      {
+        "nome": "Forma de Morcego",
+        "acao": "Padrão",
+        "texto": "Alucard se transforma em um morcego. Ele adquire tamanho Minúsculo (o que fornece +5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de voo 12m e percepção às cegas. Seu equipamento é absorvido retornando quando ele volta ao normal) e suas outras estatísticas não são alteradas. A transformação dura quanto tempo ele desejar, mas termina caso faça um ataque, lance uma magia ou sofra dano.",
+        "html": "<p>Alucard se transforma em um morcego. Ele adquire tamanho Minúsculo (o que fornece +5 em Furtividade e –5 em testes de manobra) e recebe deslocamento de voo 12m e percepção às cegas. Seu equipamento é absorvido retornando quando ele volta ao normal) e suas outras estatísticas não são alteradas. A transformação dura quanto tempo ele desejar, mas termina caso faça um ataque, lance uma magia ou sofra dano.</p>"
+      },
+      {
+        "nome": "Forma de Lobo",
+        "acao": "Movimento, 3 PM",
+        "texto": "Alucard se transforma em lobo, percorre 18 metros em linha reta e faz um ataque contra cada criatura pela qual passar, causando dano igual a um ataque com espada.",
+        "html": "<p>Alucard se transforma em lobo, percorre 18 metros em linha reta e faz um ataque contra cada criatura pela qual passar, causando dano igual a um ataque com espada.</p>"
+      },
+      {
+        "nome": "Forma de Névoa",
+        "acao": "Padrão, 2 PM, Sustentada",
+        "texto": "Alucard se transforma em névoa, ocupando o mesmo espaço normal. Isso dura uma rodada e pode ser sustentado no começo da próxima rodada. Nessa forma ele ganha deslocamento de voo de 4,5m, é imune a dano físico e pode gastar +2PM para se transformar em névoa cáustica.",
+        "html": "<p>Alucard se transforma em névoa, ocupando o mesmo espaço normal. Isso dura uma rodada e pode ser sustentado no começo da próxima rodada. Nessa forma ele ganha deslocamento de voo de 4,5m, é imune a dano físico e pode gastar +2PM para se transformar em névoa cáustica.</p>"
       },
       {
         "nome": "Fogo Infernal",
         "acao": "Padrão, 6 PM",
-        "texto": ": Alucard se teleporta como a magia salto dimensional. Quando chega ao destino, dispara uma bola de fogo. Metamorfose Sombria (Padrão, Sustentada, 3 PM): Alucard recebe todas as imunidades de um morto-vivo, cura acelerada 10 e resistência a dano 10. Magias: Alucard pode conjurar mísseis mágicos e vitalidade fantasma. Ele pode usar todos os aprimoramentos dessas magias. CD 29 para resistir."
+        "texto": "Alucard se teleporta como a magia salto dimensional. Quando chega ao destino, dispara uma bola de fogo."
+      },
+      {
+        "nome": "Metamorfose Sombria",
+        "acao": "Padrão, Sustentada, 3 PM",
+        "texto": "Alucard recebe todas as imunidades de um morto-vivo, cura acelerada 10 e resistência a dano 10.",
+        "html": "<p>Alucard recebe todas as imunidades de um morto-vivo, cura acelerada 10 e resistência a dano 10.</p>"
+      },
+      {
+        "nome": "Magias",
+        "acao": null,
+        "texto": "Alucard pode conjurar mísseis mágicos e vitalidade fantasma. Ele pode usar todos os aprimoramentos dessas magias. CD 29 para resistir.",
+        "html": "<p>Alucard pode conjurar mísseis mágicos e vitalidade fantasma. Ele pode usar todos os aprimoramentos dessas magias. CD 29 para resistir.</p>"
+      },
+      {
+        "nome": "Outras Magias",
+        "acao": null,
+        "texto": "1º — Seta Infalível de Talude; 2º — Vitalidade Fantasma. CD 29."
       }
     ],
     "atributos": {
@@ -44,6 +98,7 @@
     "avisos": [],
     "fonte": "Dragão Brasil #163",
     "paginaPdf": 48,
-    "nivel": 4
+    "nivel": 4,
+    "papel": null
   }
 ]
