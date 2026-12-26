@@ -152,7 +152,7 @@
    "nivel": 1,
    "defesa": 11,
    "pv": 11,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -324,7 +324,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 39,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ahik Gravardes",
@@ -401,7 +401,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 70,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Alcateia",
@@ -456,7 +456,7 @@
    "nivel": 1,
    "defesa": 10,
    "pv": 5,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Alenka",
@@ -544,7 +544,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 250,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -699,7 +699,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 209,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ameba Gigante Jovem",
@@ -710,7 +710,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 126,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Amrynn Arquinavegante",
@@ -847,7 +847,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 48,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ankhenaten, a Rainha de Antylia",
@@ -900,7 +900,7 @@
    "nivel": 1,
    "defesa": 29,
    "pv": 222,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Anshira",
@@ -1070,7 +1070,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 140,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Arcano de Guerra Adepto",
@@ -1322,7 +1322,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 145,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Arraia-seca",
@@ -1573,7 +1573,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 51,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -1635,7 +1635,7 @@
    "nivel": 1,
    "defesa": 55,
    "pv": 700,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Astérios de Tauron",
@@ -1668,7 +1668,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 170,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Autômato de Segurança",
@@ -2055,7 +2055,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 50,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bandido de Estrada",
@@ -2088,7 +2088,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 30,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bandido Goblin",
@@ -2326,7 +2326,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 50,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Fim dos Tempos Arco 2",
@@ -2397,7 +2397,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 10,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bandoleiro Sátiro",
@@ -2430,7 +2430,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 220,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -2483,7 +2483,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 98,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Basilisco",
@@ -2585,7 +2585,7 @@
    "nivel": 1,
    "defesa": 66,
    "pv": 2400,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Beluhga, a Dragoa-Rainha do Gelo",
@@ -2629,7 +2629,7 @@
    "nivel": 1,
    "defesa": 66,
    "pv": 3200,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Benthos, Dragão-Rei dos Mares",
@@ -2700,7 +2700,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 11,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Besteiro Veterano",
@@ -2753,7 +2753,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 63,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bianco",
@@ -2775,7 +2775,7 @@
    "nivel": 1,
    "defesa": 49,
    "pv": 694,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bispo de Guerra",
@@ -2797,7 +2797,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 460,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Blinkabum",
@@ -2907,7 +2907,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 7,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Bruxa Goblin",
@@ -3081,7 +3081,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 38,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Caçador de Condenados",
@@ -3189,7 +3189,7 @@
    "nivel": 1,
    "defesa": 10,
    "pv": 3,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #220",
@@ -3471,7 +3471,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 110,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Capelão de Guerra",
@@ -3562,7 +3562,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 195,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -3757,7 +3757,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 180,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Carcereiro Comum",
@@ -3768,7 +3768,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Carcereiro Mercenário",
@@ -3790,7 +3790,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cardume Carnívoro",
@@ -3801,7 +3801,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 30,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cardume de Aquin’ne",
@@ -3812,7 +3812,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cardume de Mega-selakos",
@@ -4046,7 +4046,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 90,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cativo",
@@ -4057,7 +4057,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Catóblepa",
@@ -4079,7 +4079,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 145,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cavaleiro Capanga",
@@ -4090,7 +4090,7 @@
    "nivel": 1,
    "defesa": 35,
    "pv": 50,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cavaleiro Corrompido",
@@ -4101,7 +4101,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 56,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cavaleiro da Lua",
@@ -4209,7 +4209,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 270,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cavaleiro Finntroll",
@@ -4569,7 +4569,7 @@
    "nivel": 1,
    "defesa": 36,
    "pv": 500,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Centurião",
@@ -4710,7 +4710,7 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 614,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Chapéu-Preto",
@@ -4732,7 +4732,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 9,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -4808,7 +4808,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 36,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Chibi-Kabuto",
@@ -4841,7 +4841,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 56,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Fim dos Tempos Arco 1",
@@ -4925,7 +4925,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 42,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Clérigo de Hynnin",
@@ -4967,7 +4967,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 400,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Cocatriz",
@@ -5123,7 +5123,7 @@
    "nivel": 1,
    "defesa": 42,
    "pv": 250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Companhia Blindada de Elite",
@@ -5180,7 +5180,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 365,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Conselho Finntroll",
@@ -5299,7 +5299,7 @@
    "nivel": 1,
    "defesa": 35,
    "pv": 360,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Coronel Dietrich Kranz",
@@ -5354,7 +5354,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 24,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -5484,7 +5484,7 @@
    "nivel": 1,
    "defesa": 61,
    "pv": 1250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Criança do Solo Mudo",
@@ -5867,7 +5867,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 155,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Darkazimm, o Dabbus Aprisionado",
@@ -5988,7 +5988,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Demônio da Pólvora",
@@ -6193,7 +6193,7 @@
    "nivel": 1,
    "defesa": 39,
    "pv": 173,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Dom Lefou IX",
@@ -6405,7 +6405,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 650,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #15 - Fortaleza Sanguinária",
@@ -6480,7 +6480,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 21,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Dragão Feral",
@@ -7090,7 +7090,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 60,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Elfo Lanceiro Arcano",
@@ -7222,7 +7222,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 140,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Emissária Deturpada",
@@ -7287,17 +7287,6 @@
    "defesa": 21,
    "pv": 98,
    "noModulo": true
-  },
-  {
-   "nome": "Encontro Madame Margebell",
-   "nd": "7",
-   "tipo": "Humanoide (humana) Média",
-   "fonte": "T20 - Fim dos Tempos Arco 2",
-   "pagina": 111,
-   "nivel": 1,
-   "defesa": 27,
-   "pv": 98,
-   "noModulo": false
   },
   {
    "nome": "Engenho de Guerra Goblin",
@@ -7447,7 +7436,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Enxame de Dragões do Esgoto Alfa",
@@ -7458,7 +7447,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 320,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Enxame de Gali-Gali",
@@ -7808,7 +7797,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 75,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Espião Mercenário",
@@ -8005,7 +7994,7 @@
    "nivel": 1,
    "defesa": 37,
    "pv": 66,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ezequias Heldret",
@@ -8089,7 +8078,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 5,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -8343,7 +8332,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 21,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -8450,7 +8439,7 @@
    "nivel": 1,
    "defesa": 43,
    "pv": 420,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Fobossuco",
@@ -8836,7 +8825,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gárgula de Topiária Grande",
@@ -8933,7 +8922,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 64,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gaspard Galuff",
@@ -8997,7 +8986,7 @@
    "nivel": 1,
    "defesa": 65,
    "pv": 750,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "General Supremo Hermann Von Krauser",
@@ -9039,7 +9028,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 435,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gigante Bicéfalo",
@@ -9556,7 +9545,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 24,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Goblin",
@@ -9671,7 +9660,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Goblin Salteador",
@@ -9948,7 +9937,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 55,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -10077,7 +10066,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 72,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #157",
@@ -10185,7 +10174,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 600,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Greng",
@@ -10282,7 +10271,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 70,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Grumete-Piranha",
@@ -10397,7 +10386,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 9,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Guarda de Malpetrim",
@@ -10459,7 +10448,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 52,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #157",
@@ -10479,7 +10468,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 28,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guerra Artoniana",
@@ -10506,7 +10495,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 1,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Guarda-costas Real",
@@ -10517,7 +10506,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 70,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -10621,7 +10610,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 20,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Guardião do Lamento Abissal",
@@ -10676,7 +10665,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Guerreiro de Chifres",
@@ -10740,7 +10729,7 @@
    "nivel": 1,
    "defesa": 44,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Gwendolynn",
@@ -10751,7 +10740,7 @@
    "nivel": 1,
    "defesa": 55,
    "pv": 710,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Haku",
@@ -10923,7 +10912,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 390,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Hennd Kalamar",
@@ -11126,7 +11115,7 @@
    "nivel": 1,
    "defesa": 54,
    "pv": 820,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Hippossauro",
@@ -11426,7 +11415,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 66,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Humano Matador",
@@ -11499,7 +11488,7 @@
    "nivel": 1,
    "defesa": 38,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ídolo Fullgori",
@@ -11552,7 +11541,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 265,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Incubador",
@@ -11585,7 +11574,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 310,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ingram Brassbones",
@@ -11620,7 +11609,7 @@
    "nivel": 1,
    "defesa": 26,
    "pv": 98,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Iniciada de Sszzaas",
@@ -11752,7 +11741,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 12,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Fim dos Tempos Arco 2",
@@ -11913,7 +11902,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 290,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Jaren",
@@ -11975,7 +11964,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Jean Jacket",
@@ -12461,7 +12450,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 245,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guerra Artoniana",
@@ -12602,7 +12591,7 @@
    "nivel": 1,
    "defesa": 31,
    "pv": 250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Khirollandra",
@@ -12640,7 +12629,7 @@
    "nivel": 1,
    "defesa": 28,
    "pv": 232,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Khovantir",
@@ -12992,7 +12981,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 40,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ladrão de Partes",
@@ -13050,7 +13039,7 @@
    "nivel": 1,
    "defesa": 40,
    "pv": 290,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lady Dimitrescu",
@@ -13083,7 +13072,7 @@
    "nivel": 1,
    "defesa": 60,
    "pv": 725,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -13156,7 +13145,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 250,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lamashtu",
@@ -13718,7 +13707,7 @@
    "nivel": 1,
    "defesa": 61,
    "pv": 1650,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -13974,7 +13963,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 280,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lorde Seyrus",
@@ -13996,7 +13985,7 @@
    "nivel": 1,
    "defesa": 63,
    "pv": 740,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Lorde Wynborn",
@@ -14127,6 +14116,17 @@
    ]
   },
   {
+   "nome": "Madame Margebell",
+   "nd": "7",
+   "tipo": "Humanoide (humana) Média",
+   "fonte": "T20 - Fim dos Tempos Arco 2",
+   "pagina": 111,
+   "nivel": 1,
+   "defesa": 27,
+   "pv": 98,
+   "noModulo": true
+  },
+  {
    "nome": "Madhallaidh de Allihana",
    "nd": "2",
    "tipo": "Elfa Média",
@@ -14177,7 +14177,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 36,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mago da Corte",
@@ -14188,7 +14188,7 @@
    "nivel": 1,
    "defesa": 33,
    "pv": 220,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -14609,7 +14609,7 @@
    "nivel": 1,
    "defesa": 54,
    "pv": 660,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -14706,7 +14706,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 14,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -14729,6 +14729,17 @@
    "noModulo": false
   },
   {
+   "nome": "Mazynne",
+   "nd": "4",
+   "tipo": "Humanoide (anã) Médio",
+   "fonte": "T20 - Fim dos Tempos Arco 2",
+   "pagina": 120,
+   "nivel": 1,
+   "defesa": 20,
+   "pv": 80,
+   "noModulo": true
+  },
+  {
    "nome": "Mecanículo",
    "nd": "2",
    "tipo": "Construto Pequeno",
@@ -14737,7 +14748,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 32,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #180",
@@ -14867,7 +14878,7 @@
    "nivel": 1,
    "defesa": 12,
    "pv": 11,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -14898,7 +14909,7 @@
    "nivel": 1,
    "defesa": 10,
    "pv": 11,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -15028,7 +15039,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 152,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #16 - Coroa de Fogo",
@@ -15097,7 +15108,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 90,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Dragão Brasil #209",
@@ -15139,7 +15150,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 76,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Metaliano",
@@ -15150,7 +15161,7 @@
    "nivel": 1,
    "defesa": 43,
    "pv": 540,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mévio",
@@ -15183,7 +15194,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 70,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -15355,7 +15366,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 42,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mirminoide Trabalhador",
@@ -15366,7 +15377,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 8,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Mithanar",
@@ -15441,7 +15452,7 @@
    "nivel": 1,
    "defesa": 34,
    "pv": 80,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Monge do Sonho",
@@ -15463,7 +15474,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 72,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Morcego Atroz",
@@ -15995,7 +16006,7 @@
    "nivel": 1,
    "defesa": 19,
    "pv": 102,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Nezumi Brutamontes",
@@ -16050,7 +16061,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 96,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Niele, a Arquimaga",
@@ -16149,7 +16160,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 120,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "O Alto-Sacerdote",
@@ -16171,7 +16182,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "O Mandaloriano",
@@ -16484,7 +16495,7 @@
    "nivel": 1,
    "defesa": 11,
    "pv": 6,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Fim dos Tempos Arco 1",
@@ -16551,7 +16562,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 1,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Orc Furioso",
@@ -16668,7 +16679,7 @@
    "nivel": 1,
    "defesa": 61,
    "pv": 780,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Orquídea-Carnívora",
@@ -16680,17 +16691,6 @@
    "defesa": 36,
    "pv": 400,
    "noModulo": true
-  },
-  {
-   "nome": "Os Anões Mazynne",
-   "nd": "4",
-   "tipo": "Humanoide (anã) Médio",
-   "fonte": "T20 - Fim dos Tempos Arco 2",
-   "pagina": 120,
-   "nivel": 1,
-   "defesa": 20,
-   "pv": 80,
-   "noModulo": false
   },
   {
    "nome": "Ossada",
@@ -16812,7 +16812,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 115,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Pamgra",
@@ -16845,7 +16845,7 @@
    "nivel": 1,
    "defesa": 45,
    "pv": 420,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guerra Artoniana",
@@ -16914,7 +16914,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 17,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Pégaso",
@@ -17337,7 +17337,7 @@
    "nivel": 1,
    "defesa": 13,
    "pv": 11,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Prislanya",
@@ -17511,7 +17511,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 11,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -17659,7 +17659,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 70,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Rainha Mirminoide",
@@ -17670,7 +17670,7 @@
    "nivel": 1,
    "defesa": 49,
    "pv": 530,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Rakkas",
@@ -17681,7 +17681,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 240,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Raposa Bucaneira",
@@ -18022,7 +18022,7 @@
    "nivel": 1,
    "defesa": 29,
    "pv": 64,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Replicoide Paollus",
@@ -18033,7 +18033,7 @@
    "nivel": 1,
    "defesa": 32,
    "pv": 340,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Ressecado Líder",
@@ -18229,7 +18229,7 @@
    "nivel": 1,
    "defesa": 52,
    "pv": 560,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Rodrocentar",
@@ -18273,7 +18273,7 @@
    "nivel": 1,
    "defesa": 12,
    "pv": 120,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Rornagar, O Conquistador Esquecido",
@@ -18326,7 +18326,7 @@
    "nivel": 1,
    "defesa": 9,
    "pv": 9,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -18346,7 +18346,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 47,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -18743,7 +18743,7 @@
    "nivel": 1,
    "defesa": 20,
    "pv": 80,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sargento da Guarda",
@@ -19140,7 +19140,7 @@
    "nivel": 1,
    "defesa": 41,
    "pv": 650,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guerra Artoniana",
@@ -19160,7 +19160,7 @@
    "nivel": 1,
    "defesa": 39,
    "pv": 385,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sereia Feiticeira",
@@ -19346,7 +19346,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 252,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Shinobi do “Clã da Lótus”",
@@ -19379,7 +19379,7 @@
    "nivel": 1,
    "defesa": 45,
    "pv": 510,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Shirosaki Ichiro",
@@ -19527,7 +19527,7 @@
    "nivel": 1,
    "defesa": 65,
    "pv": 860,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sir Androwe Heribran",
@@ -19538,7 +19538,7 @@
    "nivel": 1,
    "defesa": 35,
    "pv": 310,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sir Daran Jamak",
@@ -19624,7 +19624,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 450,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sislach Narsogg",
@@ -19635,7 +19635,7 @@
    "nivel": 1,
    "defesa": 48,
    "pv": 535,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sislach Rawia",
@@ -19646,7 +19646,7 @@
    "nivel": 1,
    "defesa": 50,
    "pv": 810,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Sislach Vissanzi",
@@ -19657,7 +19657,7 @@
    "nivel": 1,
    "defesa": 43,
    "pv": 510,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Slark",
@@ -19737,7 +19737,7 @@
    "nivel": 1,
    "defesa": 16,
    "pv": 10,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Soldado de Ahlen",
@@ -19749,6 +19749,17 @@
    "defesa": 18,
    "pv": 20,
    "noModulo": false
+  },
+  {
+   "nome": "Soldado de Lorelei",
+   "nd": "2",
+   "tipo": "Humanoide (humano) Médio",
+   "fonte": "T20 - Fim dos Tempos Arco 1",
+   "pagina": 103,
+   "nivel": 1,
+   "defesa": 21,
+   "pv": 32,
+   "noModulo": true
   },
   {
    "nome": "Soldado Devotado",
@@ -19770,7 +19781,7 @@
    "nivel": 1,
    "defesa": 17,
    "pv": 15,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Soldado Mecânico",
@@ -19914,17 +19925,6 @@
    ]
   },
   {
-   "nome": "Soldados de Lorelei",
-   "nd": "2",
-   "tipo": "Humanoide (humano) Médio",
-   "fonte": "T20 - Fim dos Tempos Arco 1",
-   "pagina": 103,
-   "nivel": 1,
-   "defesa": 21,
-   "pv": 32,
-   "noModulo": false
-  },
-  {
    "nome": "Sombra",
    "nd": "4",
    "tipo": "Morto-vivo 9, Médio",
@@ -20057,7 +20057,7 @@
    "nivel": 1,
    "defesa": 27,
    "pv": 330,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "Revista T20 #13 - Ninho Cálido",
@@ -20217,7 +20217,7 @@
    "nivel": 1,
    "defesa": 25,
    "pv": 180,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "T’Peel",
@@ -20371,7 +20371,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 32,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -20433,7 +20433,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 180,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tenente Onírico",
@@ -20613,7 +20613,7 @@
    "nivel": 1,
    "defesa": 70,
    "pv": 1999,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Theo",
@@ -20657,7 +20657,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 163,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Thuvalinn Letra Fria",
@@ -20774,7 +20774,7 @@
    "nivel": 1,
    "defesa": 15,
    "pv": 16,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tirano das Águas Barão",
@@ -20785,7 +20785,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 156,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tirano do Terceiro",
@@ -20882,7 +20882,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 260,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Tosco",
@@ -20970,7 +20970,7 @@
    "nivel": 1,
    "defesa": 35,
    "pv": 95,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Trilobita",
@@ -21363,7 +21363,7 @@
    "nivel": 1,
    "defesa": 23,
    "pv": 52,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Turba de Zumbis",
@@ -21544,7 +21544,7 @@
    "nivel": 1,
    "defesa": 68,
    "pv": 6000,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Uriel D’ohr Vousharr",
@@ -21718,7 +21718,7 @@
    "nivel": 1,
    "defesa": 24,
    "pv": 95,
-   "noModulo": false,
+   "noModulo": true,
    "substitui": [
     {
      "fonte": "T20 - Guia de NPCs (1ª versão)",
@@ -21849,7 +21849,7 @@
    "nivel": 1,
    "defesa": 60,
    "pv": 860,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Varghar",
@@ -22134,7 +22134,7 @@
    "nivel": 1,
    "defesa": 22,
    "pv": 99,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Vidente Mercenário",
@@ -22156,7 +22156,7 @@
    "nivel": 1,
    "defesa": 30,
    "pv": 50,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Violeta",
@@ -22200,7 +22200,7 @@
    "nivel": 1,
    "defesa": 48,
    "pv": 420,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Voraci Guarda",
@@ -22383,7 +22383,7 @@
    "nivel": 1,
    "defesa": 21,
    "pv": 55,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Xamã de Sarana",
@@ -22515,7 +22515,7 @@
    "nivel": 1,
    "defesa": 14,
    "pv": 7,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zairon, Ladrão de Magia",
@@ -22601,7 +22601,7 @@
    "nivel": 1,
    "defesa": 18,
    "pv": 32,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zarnee Cuprumzior Zrik",
@@ -22674,7 +22674,7 @@
    "nivel": 1,
    "defesa": 55,
    "pv": 660,
-   "noModulo": false
+   "noModulo": true
   },
   {
    "nome": "Zulanaszz",

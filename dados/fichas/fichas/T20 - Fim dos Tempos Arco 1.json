@@ -506,8 +506,7 @@
       {
         "nome": "Anatomia Insana",
         "acao": null,
-        "texto": "Gaspar tem 25% de chance de ignorar o dano adicional de um acerto crítico ou ataque furtivo",
-        "html": "<p>Gaspar tem 25% de chance de ignorar o dano adicional de um acerto crítico ou ataque furtivo</p>"
+        "texto": "Gaspar tem 25% de chance de ignorar o dano adicional de um acerto crítico ou ataque furtivo."
       },
       {
         "nome": "Golpe Avassalador",
@@ -727,7 +726,7 @@
     "papel": "lackey"
   },
   {
-    "nome": "Soldados de Lorelei",
+    "nome": "Soldado de Lorelei",
     "nd": "2",
     "tipo": "Humanoide (humano) Médio",
     "pagina": 103,
@@ -746,12 +745,6 @@
     "corpoACorpo": "Espada bastarda +12 (1d10+10, 19).",
     "aDistancia": "Besta pesada +9 (1d12, 19).",
     "habilidades": [
-      {
-        "nome": "Ataque à Distância",
-        "acao": null,
-        "texto": "Besta pesada +9 (1d12, 19).",
-        "html": "<p>Besta pesada +9 (1d12, 19).</p>"
-      },
       {
         "nome": "Lutar em Formação",
         "acao": null,
@@ -794,7 +787,7 @@
     "fort": 10,
     "ref": 7,
     "von": 15,
-    "defesas": "+imunidade a medo, resistência a magia divina +5, resistência a Tormenta +10",
+    "defesas": "imunidade a medo, resistência a magia divina +5, resistência a Tormenta +10",
     "pv": 110,
     "pvTexto": "110",
     "pm": 24,
@@ -805,12 +798,12 @@
       {
         "nome": "Magias",
         "acao": null,
-        "texto": "Lorelei lança magias como um clérigo de 5º nível (CD 18). • Bênção(Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. • Curar Ferimentos(Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Soco de Arsenal(Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão).",
-        "html": "<p>Lorelei lança magias como um clérigo de 5º nível (CD 18).</p><ul><li><em>Bênção(Padrão, 3 PM)</em> Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.</li><li><em>Curar Ferimentos(Padrão, 5 PM)</em> Uma criatura adjacente cura 6d8+6 PV.</li><li><em>Soco de Arsenal(Padrão, 5 PM)</em> Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão).</li></ul>",
+        "texto": "Lorelei lança magias como um clérigo de 5º nível (CD 18). • Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena. • Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV. • Soco de Arsenal (Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão).",
+        "html": "<p>Lorelei lança magias como um clérigo de 5º nível (CD 18).</p><ul><li><em>Bênção (Padrão, 3 PM)</em> Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.</li><li><em>Curar Ferimentos (Padrão, 5 PM)</em> Uma criatura adjacente cura 6d8+6 PV.</li><li><em>Soco de Arsenal (Padrão, 5 PM)</em> Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão).</li></ul>",
         "itens": [
-          "Bênção(Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.",
-          "Curar Ferimentos(Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV.",
-          "Soco de Arsenal(Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão)."
+          "Bênção (Padrão, 3 PM) Aliados em alcance curto recebem +2 em testes de ataque e rolagens de dano até o fim da cena.",
+          "Curar Ferimentos (Padrão, 5 PM) Uma criatura adjacente cura 6d8+6 PV.",
+          "Soco de Arsenal (Padrão, 5 PM) Uma criatura em alcance médio sofre 5d6+5 pontos de dano de impacto e é empurrada 3m na direção oposta (Fortitude reduz o dano à metade e evita o empurrão)."
         ]
       }
     ],

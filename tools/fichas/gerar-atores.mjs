@@ -275,7 +275,8 @@ function gerar(ficha, pasta) {
 /** Campanhas publicadas em várias revistas: os atores ficam juntos numa pasta com o nome da campanha. */
 const CAMPANHAS = {
   "Duelo de Dragões": n => n >= 1 && n <= 20,
-  "Fulgor dos Deuses": n => n >= 21 && n <= 29
+  "Fulgor dos Deuses": n => n >= 21 && n <= 29,
+  "Fim dos Tempos": ["T20 - Fim dos Tempos Arco 1", "T20 - Fim dos Tempos Arco 2"]
 };
 const FICHAS = path.join(ROOT, "dados", "fichas", "fichas");
 const lerLivro = f => { const d = JSON.parse(fs.readFileSync(path.join(FICHAS, f), "utf8")); return Array.isArray(d) ? d : d.fichas; };
@@ -283,7 +284,7 @@ const lerLivro = f => { const d = JSON.parse(fs.readFileSync(path.join(FICHAS, f
 const [livro, ...opcoes] = process.argv.slice(2);
 if (!livro) { console.error('Diga o livro ou a campanha: node tools/fichas/gerar-atores.mjs "T20 - Bestiário de Arton"'); process.exit(1); }
 const daCampanha = CAMPANHAS[livro];
-const arquivos = daCampanha ? fs.readdirSync(FICHAS).filter(f => daCampanha(Number(f.match(/^Revista T20 #(\d+)/)?.[1]))).sort() : [`${livro}.json`];
+const arquivos = Array.isArray(daCampanha) ? daCampanha.map(l => `${l}.json`) : daCampanha ? fs.readdirSync(FICHAS).filter(f => daCampanha(Number(f.match(/^Revista T20 #(\d+)/)?.[1]))).sort() : [`${livro}.json`];
 const fichas = arquivos.flatMap(lerLivro);
 const nomePasta = livro.replace(/^T20 - /, ""), dir = path.join(SRC, PACK, nomePasta), pasta = id(`pasta/${livro}`);
 

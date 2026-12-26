@@ -3,10 +3,12 @@ import { juntar } from "./parser.mjs";
 /** Monta os campos das fichas a partir da leitura por fontes (livro-fontes.py). */
 const ROTULOS = [
   ["iniciativa", /^Iniciativa$/], ["defesa", /^Defesa$/], ["pv", /^Pontos de [Vv]ida$/], ["deslocamento", /^Deslocamento$/], ["pm", /^Pontos de (?:Mana|Magia)$/i],
-  ["corpoACorpo", /^Corpo a Corpo(?: ?(?:\/|ou) ?À Distância)?(?: \[Bando\])?$/i], ["aDistancia", /^[ÀA] Distância(?: \[Bando\])?$/i], ["atributos", /^For\s*[−–—-]?\s*\d*\s*,/], ["pericias", /^Perícias$/],
+  ["corpoACorpo", /^Corpo a Corpo(?: ?(?:\/|ou) ?À Distância)?(?: \[Bando\])?$/i], ["aDistancia", /^(?:Ataque )?[ÀA] Distância(?: \[Bando\])?$/i], ["atributos", /^For\s*[−–—-]?\s*\d*\s*,/], ["pericias", /^Perícias?$/],
   ["equipamento", /^Equipamentos?$/], ["tesouro", /^Tesouro$/], ["parceiro", /^(?:Parceir[oa]|Aliad[oa]|Familiar)(?:\s*\([^)]*\))?:?$/]
 ];
-const rotulo = t => ROTULOS.find(([, re]) => re.test(t))?.[0];
+const rotulo = t => ROTULOS.find(([, re]) => re.test(t.normalize("NFC")))?.[0];
+const ACOES = "(?:Padrão|Movimento|Complet[ao]|Reação|Livre)";
+const MAGIA_SOLTA = new RegExp(`^\\s*\\p{Lu}[^.]*\\(${ACOES}\\b[^)]*\\)?`, "u"), SEM_ESPACO = new RegExp(`(\\p{L})\\((?=${ACOES}\\b)`, "gu");
 const escapar = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 /** Junta linhas partidas. Um hífen no fim da linha só fica se a palavra com hífen existir no livro. */
@@ -93,7 +95,15 @@ export function montarFicha(leitura, emendar) {
     if (/\[Bando\]/i.test(p.nome)) seq.unshift(["[Bando] ", "n"]);
     if (p.campo === "tesouro") { ficha.tesouro ??= plano(seq).replace(/^[.\s]+/, "").replace(/\.?\s*\*\s*(?=Veja|Durante|Antes).*$|\.$/, ""); continue; }
     if (p.campo) { ficha[p.campo] ??= plano(seq).replace(/\.$/, p.campo.startsWith("corpo") || p.campo.startsWith("aDist") ? "." : ""); continue; }
-    const cab = p.nome.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
+    let cab = p.nome.match(/^(.*?)\s*\(([^)]*)\)\s*$/);
+    // A ação às vezes ficou fora do negrito do nome: "Foco em Enganação" + "(Reação, 1 PM) Quando…".
+    const solta = !cab && seq[0]?.[0].match(new RegExp(`^\\s*\\((${ACOES}[^)]*)\\)\\s*`));
+    if (solta) { cab = [, p.nome, solta[1]]; seq[0][0] = seq[0][0].slice(solta[0].length); }
+    // Lista de magias em texto corrido: cada nome em itálico com a execução começa um item.
+    if (/^Magias/.test(p.nome) && !seq.some(s => s[0].includes("•"))) {
+      for (let i = seq.length - 1; i >= 0; i--) if (seq[i][1] === "i" && MAGIA_SOLTA.test(seq[i][0])) seq.splice(i, 0, [" • ", "n"]);
+    }
+    for (const s of seq) s[0] = s[0].replace(SEM_ESPACO, "$1 (");
     const itens = [];
     let alvo = [];
     const intro = alvo;

@@ -13307,12 +13307,6 @@
         "acao": null,
         "texto": "O tentacute pode fazer uma ação de movimento adicional por rodada, mas somente para se deslocar.",
         "html": "<p>O tentacute pode fazer uma ação de movimento adicional por rodada, mas somente para se deslocar.</p>"
-      },
-      {
-        "nome": "Perícia",
-        "acao": null,
-        "texto": "Furtividade + 14.",
-        "html": "<p>Furtividade + 14.</p>"
       }
     ],
     "atributos": {
@@ -13323,7 +13317,7 @@
       "sab": 4,
       "car": -2
     },
-    "pericias": "",
+    "pericias": "Furtividade + 14",
     "equipamento": "",
     "tesouro": "Nenhum",
     "avisos": [],
@@ -13375,12 +13369,6 @@
         "acao": null,
         "texto": "A tropa pode fazer uma ação de movimento adicional por rodada, mas somente para se deslocar.",
         "html": "<p>A tropa pode fazer uma ação de movimento adicional por rodada, mas somente para se deslocar.</p>"
-      },
-      {
-        "nome": "Perícia",
-        "acao": null,
-        "texto": "Furtividade + 10.",
-        "html": "<p>Furtividade + 10.</p>"
       }
     ],
     "atributos": {
@@ -13391,7 +13379,7 @@
       "sab": 4,
       "car": -2
     },
-    "pericias": "",
+    "pericias": "Furtividade + 10",
     "equipamento": "",
     "tesouro": "Nenhum",
     "avisos": [],
