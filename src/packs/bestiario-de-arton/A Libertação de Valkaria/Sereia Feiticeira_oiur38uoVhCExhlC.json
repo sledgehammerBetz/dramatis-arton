@@ -1150,9 +1150,13 @@
       "_key": "!actors.items!oiur38uoVhCExhlC.v4mz6wKwdoE5sjk8"
     },
     {
-      "type": "poder",
-      "name": "Adaga Mental*",
-      "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
+      "name": "Adaga Mental",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/adaga-mental.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 500000,
+      "flags": {},
       "system": {
         "description": {
           "value": "<p>Uma criatura em alcance curto sofre 6d6 pontos de dano psíquico e fica atordoada por 1 rodada (Von reduz o dano à metade e evita a condição). Uma criatura só pode ser atordoada por esta magia uma vez por cena.</p>",
@@ -1175,8 +1179,15 @@
           "value": null,
           "units": ""
         },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
         "efeito": "",
         "alcance": "short",
+        "alvo": "",
         "area": "",
         "resistencia": {
           "pericia": "",
@@ -1199,19 +1210,21 @@
             "versatil": ""
           }
         ],
-        "tipo": "ability",
-        "subtipo": "",
+        "tipo": "arc",
+        "circulo": 1,
+        "preparada": false,
+        "escola": "enc",
+        "chatFlavor": "",
         "origin": "",
         "tags": [],
-        "rolltags": [],
-        "chatFlavor": "",
         "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
         "automationtags": []
       },
-      "effects": [],
-      "folder": null,
-      "sort": 500000,
-      "flags": {},
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
@@ -1224,13 +1237,17 @@
       "ownership": {
         "default": 0
       },
-      "_id": "Hv4VeJXNHXKWZrC7",
-      "_key": "!actors.items!oiur38uoVhCExhlC.Hv4VeJXNHXKWZrC7"
+      "_id": "jvJ07jHSfgh1o4KR",
+      "_key": "!actors.items!oiur38uoVhCExhlC.jvJ07jHSfgh1o4KR"
     },
     {
-      "type": "poder",
-      "name": "Comando*",
-      "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
+      "name": "Comando",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/comando.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 600000,
+      "flags": {},
       "system": {
         "description": {
           "value": "<p>No início do seu próximo turno, três criaturas em alcance curto ficam pasmas por 1 rodada (Von evita). Este efeito só pode ser usado uma vez por cena contra uma mesma criatura.</p>",
@@ -1253,8 +1270,15 @@
           "value": null,
           "units": ""
         },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
         "efeito": "",
         "alcance": "short",
+        "alvo": "",
         "area": "",
         "resistencia": {
           "pericia": "",
@@ -1263,19 +1287,21 @@
           "txt": "Vontade evita"
         },
         "rolls": [],
-        "tipo": "ability",
-        "subtipo": "",
+        "tipo": "div",
+        "circulo": 1,
+        "preparada": false,
+        "escola": "enc",
+        "chatFlavor": "",
         "origin": "",
         "tags": [],
-        "rolltags": [],
-        "chatFlavor": "",
         "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
         "automationtags": []
       },
-      "effects": [],
-      "folder": null,
-      "sort": 600000,
-      "flags": {},
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
@@ -1288,8 +1314,8 @@
       "ownership": {
         "default": 0
       },
-      "_id": "FyQiXZIhxZmx7J0v",
-      "_key": "!actors.items!oiur38uoVhCExhlC.FyQiXZIhxZmx7J0v"
+      "_id": "wuMkVzFO2P7E5Pp1",
+      "_key": "!actors.items!oiur38uoVhCExhlC.wuMkVzFO2P7E5Pp1"
     },
     {
       "name": "Despedaçar",
@@ -1383,9 +1409,13 @@
       "_key": "!actors.items!oiur38uoVhCExhlC.VMx7vL4wq1h5wYFQ"
     },
     {
-      "type": "poder",
-      "name": "Sono*",
-      "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
+      "name": "Sono",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/sono.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 800000,
+      "flags": {},
       "system": {
         "description": {
           "value": "<p>Todas criaturas em alcance curto ficam exaustas por 1d4+1 rodadas (Von reduz para fatigado por 1d4 rodadas).</p>",
@@ -1408,8 +1438,15 @@
           "value": null,
           "units": ""
         },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
         "efeito": "",
         "alcance": "short",
+        "alvo": "",
         "area": "",
         "resistencia": {
           "pericia": "",
@@ -1418,19 +1455,21 @@
           "txt": "Vontade parcial"
         },
         "rolls": [],
-        "tipo": "ability",
-        "subtipo": "",
+        "tipo": "arc",
+        "circulo": 1,
+        "preparada": false,
+        "escola": "enc",
+        "chatFlavor": "",
         "origin": "",
         "tags": [],
-        "rolltags": [],
-        "chatFlavor": "",
         "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
         "automationtags": []
       },
-      "effects": [],
-      "folder": null,
-      "sort": 800000,
-      "flags": {},
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
@@ -1443,8 +1482,8 @@
       "ownership": {
         "default": 0
       },
-      "_id": "C4XMDboAxC6hlm4J",
-      "_key": "!actors.items!oiur38uoVhCExhlC.C4XMDboAxC6hlm4J"
+      "_id": "Ln0Th1Bz6xBBVIRr",
+      "_key": "!actors.items!oiur38uoVhCExhlC.Ln0Th1Bz6xBBVIRr"
     },
     {
       "type": "poder",

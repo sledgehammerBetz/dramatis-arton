@@ -532,7 +532,7 @@
       "luta": {
         "value": 0,
         "atributo": "for",
-        "outros": 0,
+        "outros": 18,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -610,7 +610,7 @@
       "pont": {
         "value": 0,
         "atributo": "des",
-        "outros": 0,
+        "outros": 18,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -827,52 +827,125 @@
   },
   "items": [
     {
-      "type": "poder",
-      "name": "Ataque Furtivo",
-      "img": "systems/tormenta20/icons/poderes/ameacas/ataque-furtivo.webp",
+      "folder": null,
+      "name": "Adaga",
+      "type": "arma",
+      "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
       "system": {
         "description": {
-          "value": "<p>+5d6.</p>",
+          "value": "",
           "unidentified": ""
         },
         "source": "Fim dos Tempos Arco 2 (pág. 226)",
-        "ativacao": {
-          "execucao": "passive",
-          "custo": 0,
-          "qtd": "",
-          "condicao": "",
-          "special": ""
+        "equipado": 0,
+        "equipado2": {
+          "slot": 0,
+          "type": "hand"
         },
-        "duracao": {
+        "carregado": true,
+        "peso": 0,
+        "espacos": 0,
+        "qtd": 1,
+        "preco": 0,
+        "pv": {
           "value": 0,
-          "units": "",
-          "special": ""
+          "max": 0
         },
-        "range": {
-          "value": null,
-          "units": ""
-        },
-        "efeito": "",
+        "rd": 0,
+        "rolls": [
+          {
+            "name": "Ataque",
+            "key": "ataque0",
+            "type": "ataque",
+            "parts": [
+              [
+                "1d20",
+                ""
+              ],
+              [
+                "luta",
+                ""
+              ],
+              [
+                "0",
+                ""
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          },
+          {
+            "name": "Dano",
+            "key": "dano1",
+            "type": "dano",
+            "parts": [
+              [
+                "2d4+16",
+                "perfuracao"
+              ],
+              [
+                "3d6",
+                "eletricidade"
+              ],
+              [
+                "",
+                ""
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          }
+        ],
+        "criticoM": 18,
+        "criticoX": 2,
         "alcance": "",
-        "area": "",
-        "resistencia": {
-          "pericia": "",
-          "atributo": "",
-          "bonus": 0,
-          "txt": ""
+        "tipoUso": "sim",
+        "propriedades": {
+          "ada": false,
+          "agi": false,
+          "alo": false,
+          "dup": false,
+          "ver": false,
+          "des": false,
+          "hib": false
         },
-        "rolls": [],
-        "tipo": "ability",
-        "subtipo": "",
         "origin": "",
         "tags": [],
-        "rolltags": [],
         "chatFlavor": "",
+        "ativacao": {
+          "custo": 0,
+          "condicao": "",
+          "execucao": "",
+          "qtd": "",
+          "special": ""
+        },
+        "consume": {
+          "amount": null,
+          "mpMultiplier": false,
+          "type": "",
+          "target": ""
+        },
         "chatGif": "",
+        "upgrades": {
+          "melhoria1": "",
+          "melhoria2": "",
+          "melhoria3": "",
+          "melhoria4": "",
+          "material": "",
+          "encanto1": "",
+          "encanto2": "",
+          "encanto3": ""
+        },
+        "ataques": 2,
+        "proficiencia": "simples",
+        "proposito": "corpo-a-corpo",
+        "empunhadura": "leve",
+        "size": "normal",
+        "rolltags": [],
+        "enableAutoUpgrades": false,
         "automationtags": []
       },
       "effects": [],
-      "folder": null,
       "sort": 100000,
       "flags": {},
       "_stats": {
@@ -887,56 +960,125 @@
       "ownership": {
         "default": 0
       },
-      "_id": "5oV4XTbSXCDprSH9",
-      "_key": "!actors.items!CeL0UEv391BA2078.5oV4XTbSXCDprSH9"
+      "_id": "1ZyqxnIonJJ6ubED",
+      "_key": "!actors.items!CeL0UEv391BA2078.1ZyqxnIonJJ6ubED"
     },
     {
-      "type": "poder",
-      "name": "Armamento Embutido",
-      "img": "icons/magic/symbols/cog-shield-white-blue.webp",
+      "folder": null,
+      "name": "Canhão Peitoral",
+      "type": "arma",
+      "img": "icons/skills/ranged/cannon-barrel-firing-yellow.webp",
       "system": {
         "description": {
-          "value": "<p>Na primeira vez em cada cena em que Lakshrimi ataca com seu canhão peitoral, seu alvo fica surpreendido contra esse ataque.</p>",
+          "value": "",
           "unidentified": ""
         },
         "source": "Fim dos Tempos Arco 2 (pág. 226)",
-        "ativacao": {
-          "execucao": "passive",
-          "custo": 0,
-          "qtd": "",
-          "condicao": "",
-          "special": ""
+        "equipado": 0,
+        "equipado2": {
+          "slot": 0,
+          "type": "hand"
         },
-        "duracao": {
+        "carregado": true,
+        "peso": 0,
+        "espacos": 0,
+        "qtd": 1,
+        "preco": 0,
+        "pv": {
           "value": 0,
-          "units": "",
-          "special": ""
+          "max": 0
         },
-        "range": {
-          "value": null,
-          "units": ""
+        "rd": 0,
+        "rolls": [
+          {
+            "name": "Ataque",
+            "key": "ataque0",
+            "type": "ataque",
+            "parts": [
+              [
+                "1d20",
+                ""
+              ],
+              [
+                "pont",
+                ""
+              ],
+              [
+                "0",
+                ""
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          },
+          {
+            "name": "Dano",
+            "key": "dano1",
+            "type": "dano",
+            "parts": [
+              [
+                "5d12",
+                "impacto"
+              ],
+              [
+                "",
+                ""
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          }
+        ],
+        "criticoM": 19,
+        "criticoX": 3,
+        "alcance": "short",
+        "tipoUso": "sim",
+        "propriedades": {
+          "ada": false,
+          "agi": false,
+          "alo": false,
+          "dup": false,
+          "ver": false,
+          "des": false,
+          "hib": false
         },
-        "efeito": "",
-        "alcance": "",
-        "area": "",
-        "resistencia": {
-          "pericia": "",
-          "atributo": "",
-          "bonus": 0,
-          "txt": ""
-        },
-        "rolls": [],
-        "tipo": "ability",
-        "subtipo": "",
         "origin": "",
         "tags": [],
-        "rolltags": [],
         "chatFlavor": "",
+        "ativacao": {
+          "custo": 0,
+          "condicao": "",
+          "execucao": "",
+          "qtd": "",
+          "special": ""
+        },
+        "consume": {
+          "amount": null,
+          "mpMultiplier": false,
+          "type": "",
+          "target": ""
+        },
         "chatGif": "",
+        "upgrades": {
+          "melhoria1": "",
+          "melhoria2": "",
+          "melhoria3": "",
+          "melhoria4": "",
+          "material": "",
+          "encanto1": "",
+          "encanto2": "",
+          "encanto3": ""
+        },
+        "ataques": 2,
+        "proficiencia": "natural",
+        "proposito": "disparo",
+        "empunhadura": "leve",
+        "size": "normal",
+        "rolltags": [],
+        "enableAutoUpgrades": false,
         "automationtags": []
       },
       "effects": [],
-      "folder": null,
       "sort": 200000,
       "flags": {},
       "_stats": {
@@ -951,21 +1093,21 @@
       "ownership": {
         "default": 0
       },
-      "_id": "kN6An1E8oljRz4w7",
-      "_key": "!actors.items!CeL0UEv391BA2078.kN6An1E8oljRz4w7"
+      "_id": "vIsncvb91f9rZsAT",
+      "_key": "!actors.items!CeL0UEv391BA2078.vIsncvb91f9rZsAT"
     },
     {
       "type": "poder",
-      "name": "Convidar Amigos",
-      "img": "icons/magic/symbols/runes-star-magenta.webp",
+      "name": "Ataque Furtivo",
+      "img": "systems/tormenta20/icons/poderes/ameacas/ataque-furtivo.webp",
       "system": {
         "description": {
-          "value": "<p>Lakshrimi usa o cristal rosado em seu corpo para invocar um replicoide convidado (veja a seguir) que ainda não esteja em combate. O replicoide surge em um espaço desocupado em até 9m e pode atacar a partir da próxima rodada. <em>Recarga (movimento)</em>.</p>",
+          "value": "<p>+5d6.</p>",
           "unidentified": ""
         },
         "source": "Fim dos Tempos Arco 2 (pág. 226)",
         "ativacao": {
-          "execucao": "full",
+          "execucao": "passive",
           "custo": 0,
           "qtd": "",
           "condicao": "",
@@ -1015,8 +1157,136 @@
       "ownership": {
         "default": 0
       },
-      "_id": "FODS09hEVVxn1YSu",
-      "_key": "!actors.items!CeL0UEv391BA2078.FODS09hEVVxn1YSu"
+      "_id": "QAGcOpmObkt9ZUGq",
+      "_key": "!actors.items!CeL0UEv391BA2078.QAGcOpmObkt9ZUGq"
+    },
+    {
+      "type": "poder",
+      "name": "Armamento Embutido",
+      "img": "icons/magic/symbols/cog-shield-white-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>Na primeira vez em cada cena em que Lakshrimi ataca com seu canhão peitoral, seu alvo fica surpreendido contra esse ataque.</p>",
+          "unidentified": ""
+        },
+        "source": "Fim dos Tempos Arco 2 (pág. 226)",
+        "ativacao": {
+          "execucao": "passive",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "efeito": "",
+        "alcance": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "ability",
+        "subtipo": "",
+        "origin": "",
+        "tags": [],
+        "rolltags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "automationtags": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "DrYsum8athLCOGnx",
+      "_key": "!actors.items!CeL0UEv391BA2078.DrYsum8athLCOGnx"
+    },
+    {
+      "type": "poder",
+      "name": "Convidar Amigos",
+      "img": "icons/magic/symbols/runes-star-magenta.webp",
+      "system": {
+        "description": {
+          "value": "<p>Lakshrimi usa o cristal rosado em seu corpo para invocar um replicoide convidado (veja a seguir) que ainda não esteja em combate. O replicoide surge em um espaço desocupado em até 9m e pode atacar a partir da próxima rodada. <em>Recarga (movimento)</em>.</p>",
+          "unidentified": ""
+        },
+        "source": "Fim dos Tempos Arco 2 (pág. 226)",
+        "ativacao": {
+          "execucao": "full",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "efeito": "",
+        "alcance": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "ability",
+        "subtipo": "",
+        "origin": "",
+        "tags": [],
+        "rolltags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "automationtags": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "CdhIqz5uCl3gsJSl",
+      "_key": "!actors.items!CeL0UEv391BA2078.CdhIqz5uCl3gsJSl"
     },
     {
       "type": "poder",
@@ -1079,7 +1349,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 400000,
+      "sort": 600000,
       "flags": {},
       "_stats": {
         "compendiumSource": null,
@@ -1093,8 +1363,8 @@
       "ownership": {
         "default": 0
       },
-      "_id": "sZyLA9gvVBnR0HEp",
-      "_key": "!actors.items!CeL0UEv391BA2078.sZyLA9gvVBnR0HEp"
+      "_id": "tCfyNAKEqCNFXYs8",
+      "_key": "!actors.items!CeL0UEv391BA2078.tCfyNAKEqCNFXYs8"
     },
     {
       "type": "poder",
@@ -1161,7 +1431,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 500000,
+      "sort": 700000,
       "flags": {},
       "_stats": {
         "compendiumSource": null,
@@ -1175,8 +1445,8 @@
       "ownership": {
         "default": 0
       },
-      "_id": "uFqFs3mcmKAm9m4A",
-      "_key": "!actors.items!CeL0UEv391BA2078.uFqFs3mcmKAm9m4A"
+      "_id": "UDLj35nED2tPeAwE",
+      "_key": "!actors.items!CeL0UEv391BA2078.UDLj35nED2tPeAwE"
     },
     {
       "type": "poder",
@@ -1239,7 +1509,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 600000,
+      "sort": 800000,
       "flags": {},
       "_stats": {
         "compendiumSource": null,
@@ -1253,8 +1523,8 @@
       "ownership": {
         "default": 0
       },
-      "_id": "75Hu7sJ3iyzyKzUJ",
-      "_key": "!actors.items!CeL0UEv391BA2078.75Hu7sJ3iyzyKzUJ"
+      "_id": "PmxCOwhuO9sn50AQ",
+      "_key": "!actors.items!CeL0UEv391BA2078.PmxCOwhuO9sn50AQ"
     },
     {
       "type": "poder",
@@ -1303,7 +1573,7 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 700000,
+      "sort": 900000,
       "flags": {},
       "_stats": {
         "compendiumSource": null,
@@ -1317,8 +1587,8 @@
       "ownership": {
         "default": 0
       },
-      "_id": "E7gyOTyHZtW4t5b1",
-      "_key": "!actors.items!CeL0UEv391BA2078.E7gyOTyHZtW4t5b1"
+      "_id": "wAsLpeDmK34ilelU",
+      "_key": "!actors.items!CeL0UEv391BA2078.wAsLpeDmK34ilelU"
     }
   ],
   "effects": [],

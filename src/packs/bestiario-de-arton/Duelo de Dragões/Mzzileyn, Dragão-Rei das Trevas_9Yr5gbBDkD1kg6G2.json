@@ -1628,7 +1628,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
       "system": {
         "description": {
-          "value": "<p>Como um conjurador arcano de 20º nível (CD 50).</p><ul><li><em>Crânio Voador de Vladislav* (Padrão, 10 PM)</em> Um crânio de energia negativa que causa 8d8+27 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Mzzileyn escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas.</li><li><em>Legião (Padrão, 15 PM, sustentada)</em> Mzzileyn domina a mente de até 10 criaturas em alcance médio. Elas obedecem cegamente aos seus comandos, exceto ordens claramente suicidas. Um alvo tem direito a um teste de Vontade no final de cada um de seus turnos para se livrar do efeito. Alvos que passarem no teste ficam abalados por 1 rodada enquanto recuperam a consciência.</li><li><em>Marionete (Padrão, 10 PM, sustentada)</em> Mzzileyn controla uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se falhar, ela pode ser manipulada para se movimentar, lutar, usar habilidades de combate, qualquer coisa de que seja fisicamente capaz até o final do seu turno. Se o dragão perder linha de visão do alvo, não poderá controlá-lo — mas ele estará paralisado até que o dragão recupere o controle ou a magia termine.</li><li><em>Névoa (Padrão, 5 PM)</em> Mzzileyn cria uma nuvem de 6m de raio em um espaço em alcance curto. Criaturas que comecem seus turnos dentro da nuvem ficam enjoadas. Além disso, a nuvem concede camuflagem para o dragão e seus aliados. Um vento forte dispersa a nuvem em 4 rodadas e um vendaval a dispersa em 1 rodada.</li><li><em>Poeira da Podridão (Padrão, 14 PM)</em> Mzzileyn manifesta uma nuvem de poeira de 6m de raio em alcance médio. Ao lançar a magia, e no começo de seus turnos, criaturas na área sofrem 5d8+59 de dano de trevas e não podem recuperar PV por 1 rodada (Fortitude reduz o dano à metade e evita a penalidade de recuperação de PV).</li><li><em>Sombra Assassina (Padrão, 25 PM)</em> Mzzileyn faz duplicatas de sombras de todas as criaturas em alcance curto. As duplicatas de sombras seguem automaticamente os alvos. Sempre que uma criatura faz uma ação hostil — fazer um ataque, usar uma habilidade, lançar uma magia — sua sombra imediatamente realiza a mesma ação contra ela, usando as mesmas estatísticas e rolagens. As sombras podem ser atacadas, têm as mesmas estatísticas dos alvos e são destruídas quando chegam a 0 PV (Vontade faz com que as sombras desapareçam ao final do turno de cada alvo).</li><li><em>Toque Vampírico (Padrão, 9 PM)</em> Mzzileyn envolve suas garras com energia profana e faz um ataque. Se acertar, causa o dano de suas garras +10d6+19 pontos de dano de trevas e recupera PV iguais a metade do dano da magia.</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Mzzileyn pode executar uma ação padrão adicional por turno.</li></ul>",
+          "value": "<p>Como um conjurador arcano de 20º nível (CD 50).</p>",
           "unidentified": ""
         },
         "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 20)",
@@ -1657,21 +1657,7 @@
           "bonus": 0,
           "txt": ""
         },
-        "rolls": [
-          {
-            "name": "Dano",
-            "key": "dano0",
-            "type": "dano",
-            "parts": [
-              [
-                "8d8+27",
-                "trevas"
-              ]
-            ],
-            "adaptavel": "",
-            "versatil": ""
-          }
-        ],
+        "rolls": [],
         "tipo": "ability",
         "subtipo": "",
         "origin": "",
@@ -1699,6 +1685,713 @@
       },
       "_id": "DndzgKrb60NAFC1d",
       "_key": "!actors.items!9Yr5gbBDkD1kg6G2.DndzgKrb60NAFC1d"
+    },
+    {
+      "name": "Crânio Voador de Vladislav",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/cranio-voador.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1100000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Um crânio de energia negativa que causa 8d8+27 pontos de dano de trevas em uma criatura em alcance médio e deixa o alvo e todas as criaturas a 3m dele abaladas (Fort reduz à metade e evita a condição).</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 20)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 10,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "medium",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": "Fortitude reduz à metade"
+        },
+        "rolls": [
+          {
+            "name": "Dano",
+            "key": "dano0",
+            "type": "dano",
+            "parts": [
+              [
+                "8d8+27",
+                "trevas"
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          }
+        ],
+        "tipo": "arc",
+        "circulo": 2,
+        "preparada": false,
+        "escola": "nec",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "Ixzx3RS8w8QOUNiH",
+      "_key": "!actors.items!9Yr5gbBDkD1kg6G2.Ixzx3RS8w8QOUNiH"
+    },
+    {
+      "name": "Dissipar Magia",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/dissipar-magia.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1200000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Mzzileyn escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 20)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 3,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "medium",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "uni",
+        "circulo": 2,
+        "preparada": false,
+        "escola": "abj",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "fgMKlLJ4G6Art0K1",
+      "_key": "!actors.items!9Yr5gbBDkD1kg6G2.fgMKlLJ4G6Art0K1"
+    },
+    {
+      "name": "Legião",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/legiao.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1300000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Mzzileyn domina a mente de até 10 criaturas em alcance médio. Elas obedecem cegamente aos seus comandos, exceto ordens claramente suicidas. Um alvo tem direito a um teste de Vontade no final de cada um de seus turnos para se livrar do efeito. Alvos que passarem no teste ficam abalados por 1 rodada enquanto recuperam a consciência.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 20)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 15,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "sust",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "medium",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "arc",
+        "circulo": 5,
+        "preparada": false,
+        "escola": "enc",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "AF88ej7VvDKXuU5j",
+      "_key": "!actors.items!9Yr5gbBDkD1kg6G2.AF88ej7VvDKXuU5j"
+    },
+    {
+      "name": "Marionete",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/marionete.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1400000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Mzzileyn controla uma criatura em alcance médio. Ao sofrer a magia, e no início de cada um de seus turnos, a vítima faz um teste de Fortitude. Se falhar, ela pode ser manipulada para se movimentar, lutar, usar habilidades de combate, qualquer coisa de que seja fisicamente capaz até o final do seu turno. Se o dragão perder linha de visão do alvo, não poderá controlá-lo — mas ele estará paralisado até que o dragão recupere o controle ou a magia termine.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 20)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 10,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "sust",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "medium",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "arc",
+        "circulo": 4,
+        "preparada": false,
+        "escola": "enc",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "0cEze3f2xCUUeKpg",
+      "_key": "!actors.items!9Yr5gbBDkD1kg6G2.0cEze3f2xCUUeKpg"
+    },
+    {
+      "name": "Névoa",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/nevoa.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1500000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Mzzileyn cria uma nuvem de 6m de raio em um espaço em alcance curto. Criaturas que comecem seus turnos dentro da nuvem ficam enjoadas. Além disso, a nuvem concede camuflagem para o dragão e seus aliados. Um vento forte dispersa a nuvem em 4 rodadas e um vendaval a dispersa em 1 rodada.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 20)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 5,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "short",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "uni",
+        "circulo": 1,
+        "preparada": false,
+        "escola": "con",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "djLByXywEtm4ZNLA",
+      "_key": "!actors.items!9Yr5gbBDkD1kg6G2.djLByXywEtm4ZNLA"
+    },
+    {
+      "name": "Poeira da Podridão",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/poeira-da-podridao.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1600000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Mzzileyn manifesta uma nuvem de poeira de 6m de raio em alcance médio. Ao lançar a magia, e no começo de seus turnos, criaturas na área sofrem 5d8+59 de dano de trevas e não podem recuperar PV por 1 rodada (Fortitude reduz o dano à metade e evita a penalidade de recuperação de PV).</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 20)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 14,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "medium",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": "Fortitude reduz à metade"
+        },
+        "rolls": [],
+        "tipo": "div",
+        "circulo": 3,
+        "preparada": false,
+        "escola": "nec",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "fF7emYefqPoAz8OW",
+      "_key": "!actors.items!9Yr5gbBDkD1kg6G2.fF7emYefqPoAz8OW"
+    },
+    {
+      "name": "Sombra Assassina",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/sombra-assassina.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1700000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Mzzileyn faz duplicatas de sombras de todas as criaturas em alcance curto. As duplicatas de sombras seguem automaticamente os alvos. Sempre que uma criatura faz uma ação hostil — fazer um ataque, usar uma habilidade, lançar uma magia — sua sombra imediatamente realiza a mesma ação contra ela, usando as mesmas estatísticas e rolagens. As sombras podem ser atacadas, têm as mesmas estatísticas dos alvos e são destruídas quando chegam a 0 PV (Vontade faz com que as sombras desapareçam ao final do turno de cada alvo).</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 20)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 25,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "short",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "arc",
+        "circulo": 5,
+        "preparada": false,
+        "escola": "ilu",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "gE22RHIaVvkAAGS9",
+      "_key": "!actors.items!9Yr5gbBDkD1kg6G2.gE22RHIaVvkAAGS9"
+    },
+    {
+      "name": "Toque Vampírico",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/toque-vampirico.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1800000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Mzzileyn envolve suas garras com energia profana e faz um ataque. Se acertar, causa o dano de suas garras +10d6+19 pontos de dano de trevas e recupera PV iguais a metade do dano da magia.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 20)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 9,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "arc",
+        "circulo": 2,
+        "preparada": false,
+        "escola": "nec",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "QShpm6eTFhpAB8Ue",
+      "_key": "!actors.items!9Yr5gbBDkD1kg6G2.QShpm6eTFhpAB8Ue"
+    },
+    {
+      "name": "Velocidade",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/velocidade.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1900000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Mzzileyn pode executar uma ação padrão adicional por turno.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 20)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 10,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "sust",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "arc",
+        "circulo": 2,
+        "preparada": false,
+        "escola": "tra",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "gaOWKeYOGGnq8o7J",
+      "_key": "!actors.items!9Yr5gbBDkD1kg6G2.gaOWKeYOGGnq8o7J"
     }
   ],
   "effects": [],

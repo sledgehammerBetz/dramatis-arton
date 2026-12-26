@@ -1581,7 +1581,7 @@
       "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
       "system": {
         "description": {
-          "value": "<p>Como um conjurador arcano de 20º nível (CD 50).</p><ul><li><em>Campo de Força (Reação, 7 PM)</em> Quando sofre dano, Zadbblein recebe redução de dano 50 contra este dano.</li><li><em>Controlar Plantas (Padrão, 2 PM)</em> Uma área quadrada de 9m de lado de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Fortitude evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.</li><li><em>Dissipar Magia (Padrão, 3 PM)</em> Zadbblein escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas.</li><li><em>Fúria do Panteão (Sustentada, 15 PM)</em> Zadbblein invoca uma nuvem de tempestade violenta que atinge um cubo de 90m em alcance longo, com efeitos variados (veja <em>Tormenta20</em>, p. 194).</li><li><em>Segunda Chance (Padrão, 20 PM)</em> Uma criatura adjacente cura 300 PV e condições (veja <em>Tormenta20</em>, p. 205).</li><li><em>Tempestade Divina (Completa, 9 PM, sustentada)</em> Esta magia só pode ser lançada em ambientes abertos. Uma tempestade preenche um cilindro de 15m de raio e 15m de altura. Nessa área, ataques à distância e testes de percepção sofrem penalidade de –5, chamas são apagadas, névoas são dissipadas, a silhuetas de criaturas invisíveis são reveladas, criaturas Médias ou menores ficam lentas e criaturas voadoras precisam passar num teste de Atletismo por rodada ou caem ao solo (mas podem fazer testes de Acrobacia para reduzir o dano de queda). Além disso, criaturas na área sofrem 2d6 pontos de dano de frio no início de seus turnos.</li><li><em>Terremoto (Padrão, 10 PM)</em> Um tremor de terra que rasga o solo afeta uma esfera com 30m de raio em alcance longo. O terremoto dura 1 rodada, durante a qual criaturas sobre o solo ficam atordoadas (apenas uma vez por cena). Barreiras físicas não interrompem a área do terremoto. O efeito exato depende do terreno (veja <em>Tormenta20</em>, p. 209).</li><li><em>Velocidade (Padrão, 10 PM, sustentada)</em> Zadbblein pode executar uma ação padrão adicional por turno.</li></ul>",
+          "value": "<p>Como um conjurador arcano de 20º nível (CD 50).</p>",
           "unidentified": ""
         },
         "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 24)",
@@ -1610,21 +1610,7 @@
           "bonus": 0,
           "txt": ""
         },
-        "rolls": [
-          {
-            "name": "Dano",
-            "key": "dano0",
-            "type": "dano",
-            "parts": [
-              [
-                "2d6",
-                "frio"
-              ]
-            ],
-            "adaptavel": "",
-            "versatil": ""
-          }
-        ],
+        "rolls": [],
         "tipo": "ability",
         "subtipo": "",
         "origin": "",
@@ -1652,6 +1638,636 @@
       },
       "_id": "G3OLSLG32eu2nHEi",
       "_key": "!actors.items!ZnaGwXAIEfB0OkWi.G3OLSLG32eu2nHEi"
+    },
+    {
+      "name": "Campo de Força",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/campo-de-forca.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1000000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Quando sofre dano, Zadbblein recebe redução de dano 50 contra este dano.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 24)",
+        "ativacao": {
+          "execucao": "reaction",
+          "custo": 7,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "arc",
+        "circulo": 2,
+        "preparada": false,
+        "escola": "abj",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "dzQtPRMiZKuCfHBA",
+      "_key": "!actors.items!ZnaGwXAIEfB0OkWi.dzQtPRMiZKuCfHBA"
+    },
+    {
+      "name": "Controlar Plantas",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/controlar-plantas.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1100000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Uma área quadrada de 9m de lado de vegetação em alcance curto se torna terreno difícil. Criaturas na área quando a magia é lançada ou no início de seus próprios turnos ficam enredadas e imóveis (Fortitude evita). Uma vítima pode se libertar com uma ação padrão e um teste de Acrobacia ou Atletismo.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 24)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 2,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "short",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": "Fortitude evita"
+        },
+        "rolls": [],
+        "tipo": "div",
+        "circulo": 1,
+        "preparada": false,
+        "escola": "tra",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "IYBRBw8uExrjy4dN",
+      "_key": "!actors.items!ZnaGwXAIEfB0OkWi.IYBRBw8uExrjy4dN"
+    },
+    {
+      "name": "Dissipar Magia",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/dissipar-magia.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1200000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Zadbblein escolhe uma criatura, objeto ou esfera de 3m em alcance médio e faz um teste de Misticismo. Todas as magias no alvo escolhido com CD menor que o resultado do teste são dissipadas.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 24)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 3,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "medium",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "uni",
+        "circulo": 2,
+        "preparada": false,
+        "escola": "abj",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "V8o7aBt6hXs7fQr7",
+      "_key": "!actors.items!ZnaGwXAIEfB0OkWi.V8o7aBt6hXs7fQr7"
+    },
+    {
+      "name": "Fúria do Panteão",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/furia-do-panteao.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1300000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Zadbblein invoca uma nuvem de tempestade violenta que atinge um cubo de 90m em alcance longo, com efeitos variados (veja Tormenta20, p. 194).</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 24)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 15,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "long",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "div",
+        "circulo": 5,
+        "preparada": false,
+        "escola": "evo",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "DOkIt8T7y19qQKOu",
+      "_key": "!actors.items!ZnaGwXAIEfB0OkWi.DOkIt8T7y19qQKOu"
+    },
+    {
+      "name": "Segunda Chance",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/segunda-chance.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1400000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Uma criatura adjacente cura 300 PV e condições (veja Tormenta20, p. 205).</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 24)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 20,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "touch",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "div",
+        "circulo": 5,
+        "preparada": false,
+        "escola": "evo",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "QsNdXujYMaiynmM8",
+      "_key": "!actors.items!ZnaGwXAIEfB0OkWi.QsNdXujYMaiynmM8"
+    },
+    {
+      "name": "Tempestade Divina",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/tempestade-divina.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1500000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Esta magia só pode ser lançada em ambientes abertos. Uma tempestade preenche um cilindro de 15m de raio e 15m de altura. Nessa área, ataques à distância e testes de percepção sofrem penalidade de –5, chamas são apagadas, névoas são dissipadas, a silhuetas de criaturas invisíveis são reveladas, criaturas Médias ou menores ficam lentas e criaturas voadoras precisam passar num teste de Atletismo por rodada ou caem ao solo (mas podem fazer testes de Acrobacia para reduzir o dano de queda). Além disso, criaturas na área sofrem 2d6 pontos de dano de frio no início de seus turnos.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 24)",
+        "ativacao": {
+          "execucao": "full",
+          "custo": 9,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "sust",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [
+          {
+            "name": "Dano",
+            "key": "dano0",
+            "type": "dano",
+            "parts": [
+              [
+                "2d6",
+                "frio"
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          }
+        ],
+        "tipo": "div",
+        "circulo": 2,
+        "preparada": false,
+        "escola": "evo",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "EC6RjrVFpqIrr30G",
+      "_key": "!actors.items!ZnaGwXAIEfB0OkWi.EC6RjrVFpqIrr30G"
+    },
+    {
+      "name": "Terremoto",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/terremoto.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1600000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Um tremor de terra que rasga o solo afeta uma esfera com 30m de raio em alcance longo. O terremoto dura 1 rodada, durante a qual criaturas sobre o solo ficam atordoadas (apenas uma vez por cena). Barreiras físicas não interrompem a área do terremoto. O efeito exato depende do terreno (veja Tormenta20, p. 209).</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 24)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 10,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "inst",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "long",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "div",
+        "circulo": 4,
+        "preparada": false,
+        "escola": "evo",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "aEpHDaKHBP4L0RDH",
+      "_key": "!actors.items!ZnaGwXAIEfB0OkWi.aEpHDaKHBP4L0RDH"
+    },
+    {
+      "name": "Velocidade",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/velocidade.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1700000,
+      "flags": {},
+      "system": {
+        "description": {
+          "value": "<p>Zadbblein pode executar uma ação padrão adicional por turno.</p>",
+          "unidentified": ""
+        },
+        "source": "Revista T20 #19 - As Trevas Jazem Além da Floresta (pág. 24)",
+        "ativacao": {
+          "execucao": "action",
+          "custo": 10,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "sust",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
+        "efeito": "",
+        "alcance": "",
+        "alvo": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "arc",
+        "circulo": 2,
+        "preparada": false,
+        "escola": "tra",
+        "chatFlavor": "",
+        "origin": "",
+        "tags": [],
+        "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
+        "automationtags": []
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "fJBZ8soo8Z2l9iao",
+      "_key": "!actors.items!ZnaGwXAIEfB0OkWi.fJBZ8soo8Z2l9iao"
     }
   ],
   "effects": [],

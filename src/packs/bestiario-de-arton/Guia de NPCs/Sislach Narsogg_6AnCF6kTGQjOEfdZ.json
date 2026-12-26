@@ -1360,9 +1360,13 @@
       "_key": "!actors.items!6AnCF6kTGQjOEfdZ.SkhCtEdM9N5eqkBT"
     },
     {
-      "type": "poder",
-      "name": "Amedrontar*",
-      "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
+      "name": "Amedrontar",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/amedrontar.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 800000,
+      "flags": {},
       "system": {
         "description": {
           "value": "<p>Criaturas à escolha de Narsogg em alcance curto ficam apavoradas por 1d4+1 rodadas e depois abaladas (Von reduz para abalada).</p>",
@@ -1385,8 +1389,15 @@
           "value": null,
           "units": ""
         },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
         "efeito": "",
         "alcance": "short",
+        "alvo": "",
         "area": "",
         "resistencia": {
           "pericia": "",
@@ -1395,19 +1406,21 @@
           "txt": "Vontade parcial"
         },
         "rolls": [],
-        "tipo": "ability",
-        "subtipo": "",
+        "tipo": "arc",
+        "circulo": 1,
+        "preparada": false,
+        "escola": "nec",
+        "chatFlavor": "",
         "origin": "",
         "tags": [],
-        "rolltags": [],
-        "chatFlavor": "",
         "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
         "automationtags": []
       },
-      "effects": [],
-      "folder": null,
-      "sort": 800000,
-      "flags": {},
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
@@ -1420,13 +1433,17 @@
       "ownership": {
         "default": 0
       },
-      "_id": "h2CqmvjO3Ryb2Fcv",
-      "_key": "!actors.items!6AnCF6kTGQjOEfdZ.h2CqmvjO3Ryb2Fcv"
+      "_id": "A25tA2RwROFWMkPe",
+      "_key": "!actors.items!6AnCF6kTGQjOEfdZ.A25tA2RwROFWMkPe"
     },
     {
-      "type": "poder",
-      "name": "Ferver Sangue*",
-      "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
+      "name": "Ferver Sangue",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/ferver-sangue.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 900000,
+      "flags": {},
       "system": {
         "description": {
           "value": "<p>Narsogg faz o sangue de uma criatura em alcance curto entrar em ebulição. Quando a magia é lançada, e no início de cada um de seus turnos, o alvo sofre 7d8 pontos de dano de fogo e fica enjoado por 1 rodada (Fort reduz à metade e evita a condição). Se o alvo passar em dois testes de Fortitude seguidos, dissipa a magia. Se o alvo for reduzido a 0 PV pelo dano desta magia, seu corpo explode, matando-o e causando 6d6 pontos de dano de fogo em todas as criaturas a até 3m (Ref reduz à metade). Não afeta criaturas sem sangue, como construtos ou mortos-vivos.</p>",
@@ -1449,8 +1466,15 @@
           "value": null,
           "units": ""
         },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
         "efeito": "",
         "alcance": "short",
+        "alvo": "",
         "area": "",
         "resistencia": {
           "pericia": "",
@@ -1486,19 +1510,21 @@
             "versatil": ""
           }
         ],
-        "tipo": "ability",
-        "subtipo": "",
+        "tipo": "arc",
+        "circulo": 3,
+        "preparada": false,
+        "escola": "nec",
+        "chatFlavor": "",
         "origin": "",
         "tags": [],
-        "rolltags": [],
-        "chatFlavor": "",
         "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
         "automationtags": []
       },
-      "effects": [],
-      "folder": null,
-      "sort": 900000,
-      "flags": {},
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
@@ -1511,13 +1537,17 @@
       "ownership": {
         "default": 0
       },
-      "_id": "XYg8No91rC5w6Eke",
-      "_key": "!actors.items!6AnCF6kTGQjOEfdZ.XYg8No91rC5w6Eke"
+      "_id": "Tl1iBVqxk2b0MWvM",
+      "_key": "!actors.items!6AnCF6kTGQjOEfdZ.Tl1iBVqxk2b0MWvM"
     },
     {
-      "type": "poder",
-      "name": "Tentáculos de Trevas*",
-      "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
+      "name": "Tentáculos de Trevas",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/tentaculos-de-trevas.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1000000,
+      "flags": {},
       "system": {
         "description": {
           "value": "<p>Até o fim da cena, tentáculos surgem em uma esfera de 9m em alcance médio e tentam agarrar todas as criaturas na área. Ao lançar a magia e no início de cada um de seus turnos, Narsogg faz um teste da manobra agarrar (usando Misticismo) contra cada criatura na área. Se ele passar, a criatura é agarrada; se já está agarrada, é esmagada, sofrendo 12d6+12 pontos de dano de trevas. A área conta como terreno difícil e os tentáculos são imunes a dano.</p>",
@@ -1540,8 +1570,15 @@
           "value": null,
           "units": ""
         },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
         "efeito": "",
         "alcance": "medium",
+        "alvo": "",
         "area": "",
         "resistencia": {
           "pericia": "",
@@ -1564,19 +1601,21 @@
             "versatil": ""
           }
         ],
-        "tipo": "ability",
-        "subtipo": "",
+        "tipo": "arc",
+        "circulo": 3,
+        "preparada": false,
+        "escola": "nec",
+        "chatFlavor": "",
         "origin": "",
         "tags": [],
-        "rolltags": [],
-        "chatFlavor": "",
         "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
         "automationtags": []
       },
-      "effects": [],
-      "folder": null,
-      "sort": 1000000,
-      "flags": {},
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
@@ -1589,13 +1628,17 @@
       "ownership": {
         "default": 0
       },
-      "_id": "f9cZuTxmoFqBaaQ1",
-      "_key": "!actors.items!6AnCF6kTGQjOEfdZ.f9cZuTxmoFqBaaQ1"
+      "_id": "nWvJbJ43N6XNPH0a",
+      "_key": "!actors.items!6AnCF6kTGQjOEfdZ.nWvJbJ43N6XNPH0a"
     },
     {
-      "type": "poder",
-      "name": "Toque Vampírico*",
-      "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
+      "name": "Toque Vampírico",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/toque-vampirico.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 1100000,
+      "flags": {},
       "system": {
         "description": {
           "value": "<p>Narsogg faz um ataque com Avir. Se acertar, além do dano normal, causa 18d6+16 pontos de dano de trevas e recupera metade desse dano de trevas em pontos de vida.</p>",
@@ -1618,8 +1661,15 @@
           "value": null,
           "units": ""
         },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
         "efeito": "",
         "alcance": "",
+        "alvo": "",
         "area": "",
         "resistencia": {
           "pericia": "",
@@ -1642,19 +1692,21 @@
             "versatil": ""
           }
         ],
-        "tipo": "ability",
-        "subtipo": "",
+        "tipo": "arc",
+        "circulo": 2,
+        "preparada": false,
+        "escola": "nec",
+        "chatFlavor": "",
         "origin": "",
         "tags": [],
-        "rolltags": [],
-        "chatFlavor": "",
         "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
         "automationtags": []
       },
-      "effects": [],
-      "folder": null,
-      "sort": 1100000,
-      "flags": {},
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
@@ -1667,8 +1719,8 @@
       "ownership": {
         "default": 0
       },
-      "_id": "QEBlCCtVBxXpEJiM",
-      "_key": "!actors.items!6AnCF6kTGQjOEfdZ.QEBlCCtVBxXpEJiM"
+      "_id": "Ic2wQIn7Agi3jNTA",
+      "_key": "!actors.items!6AnCF6kTGQjOEfdZ.Ic2wQIn7Agi3jNTA"
     }
   ],
   "effects": [],

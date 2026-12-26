@@ -269,6 +269,8 @@ function gerar(ficha, pasta) {
     const m = linha.match(/^(.+?) \(([^,)]+)(?:, (\d+) PM)?,?\s*([^)]*)\)\s*([\s\S]*)$/);
     if (!m) throw new Error(`Magia que não consegui ler em ${ficha.nome}: ${linha.slice(0, 80)}`);
     let [, nome, acao, custo, resto, texto] = m;
+    // O asterisco remete a uma nota de rodapé ("*Veja Ameaças de Arton").
+    nome = nome.replace(/\*$/, "");
     // Livro sem a execução: "Localização (12 PM)".
     if (/^\d+ PM$/.test(acao)) [acao, custo] = ["Padrão", parseInt(acao, 10)];
     const oficial = magiaOficial(nome);

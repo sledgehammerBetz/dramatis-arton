@@ -1234,7 +1234,7 @@
       "_key": "!actors.items!orNgoZtzk0WgiShO.t8hFo0YhqgRgcWL9"
     },
     {
-      "name": "Crânio Voador de Vladislav*",
+      "name": "Crânio Voador de Vladislav",
       "type": "magia",
       "img": "systems/tormenta20/icons/magias/cranio-voador.webp",
       "effects": [],
@@ -1321,8 +1321,8 @@
       "ownership": {
         "default": 0
       },
-      "_id": "4V8XMLy6tf2BeqbK",
-      "_key": "!actors.items!orNgoZtzk0WgiShO.4V8XMLy6tf2BeqbK"
+      "_id": "WVmJ9QLBSMViecIE",
+      "_key": "!actors.items!orNgoZtzk0WgiShO.WVmJ9QLBSMViecIE"
     },
     {
       "name": "Salto Dimensional",
@@ -1402,9 +1402,13 @@
       "_key": "!actors.items!orNgoZtzk0WgiShO.SMn9dAMoUBTAHO19"
     },
     {
-      "type": "poder",
-      "name": "Tentáculos de Trevas*",
-      "img": "systems/tormenta20/icons/poderes/ameacas/magias.webp",
+      "name": "Tentáculos de Trevas",
+      "type": "magia",
+      "img": "systems/tormenta20/icons/magias/tentaculos-de-trevas.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 900000,
+      "flags": {},
       "system": {
         "description": {
           "value": "<p>Até o fim da cena, tentáculos surgem em uma esfera de 9m em alcance médio e tentam agarrar todas as criaturas na área. Ao lançar a magia e no início de cada um de seus turnos, Vlad faz um teste da manobra agarrar (usando Misticismo) contra cada criatura na área. Se ele passar, a criatura é agarrada; se a vítima já está agarrada, é esmagada, sofrendo 10d6 pontos de dano de trevas. A área conta como terreno difícil e os tentáculos são imunes a dano.</p>",
@@ -1427,8 +1431,15 @@
           "value": null,
           "units": ""
         },
+        "consume": {
+          "type": "",
+          "target": "",
+          "amount": null,
+          "mpMultiplier": false
+        },
         "efeito": "",
         "alcance": "medium",
+        "alvo": "",
         "area": "",
         "resistencia": {
           "pericia": "",
@@ -1451,19 +1462,21 @@
             "versatil": ""
           }
         ],
-        "tipo": "ability",
-        "subtipo": "",
+        "tipo": "arc",
+        "circulo": 3,
+        "preparada": false,
+        "escola": "nec",
+        "chatFlavor": "",
         "origin": "",
         "tags": [],
-        "rolltags": [],
-        "chatFlavor": "",
         "chatGif": "",
+        "rolltags": [],
+        "equipado2": {
+          "slot": 0,
+          "type": ""
+        },
         "automationtags": []
       },
-      "effects": [],
-      "folder": null,
-      "sort": 900000,
-      "flags": {},
       "_stats": {
         "compendiumSource": null,
         "duplicateSource": null,
@@ -1476,8 +1489,8 @@
       "ownership": {
         "default": 0
       },
-      "_id": "tsW6jsGFAi2PhSLQ",
-      "_key": "!actors.items!orNgoZtzk0WgiShO.tsW6jsGFAi2PhSLQ"
+      "_id": "fSdOMPor1dzjsq0D",
+      "_key": "!actors.items!orNgoZtzk0WgiShO.fSdOMPor1dzjsq0D"
     }
   ],
   "effects": [],

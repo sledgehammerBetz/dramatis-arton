@@ -532,7 +532,7 @@
       "luta": {
         "value": 0,
         "atributo": "for",
-        "outros": 0,
+        "outros": 19,
         "treinado": false,
         "st": false,
         "pda": false,
@@ -827,6 +827,143 @@
   },
   "items": [
     {
+      "folder": null,
+      "name": "Adaga",
+      "type": "arma",
+      "img": "systems/tormenta20/icons/itens/equipamentos/adaga.webp",
+      "system": {
+        "description": {
+          "value": "",
+          "unidentified": ""
+        },
+        "source": "Fim dos Tempos Arco 2 (pág. 226)",
+        "equipado": 0,
+        "equipado2": {
+          "slot": 0,
+          "type": "hand"
+        },
+        "carregado": true,
+        "peso": 0,
+        "espacos": 0,
+        "qtd": 1,
+        "preco": 0,
+        "pv": {
+          "value": 0,
+          "max": 0
+        },
+        "rd": 0,
+        "rolls": [
+          {
+            "name": "Ataque",
+            "key": "ataque0",
+            "type": "ataque",
+            "parts": [
+              [
+                "1d20",
+                ""
+              ],
+              [
+                "luta",
+                ""
+              ],
+              [
+                "0",
+                ""
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          },
+          {
+            "name": "Dano",
+            "key": "dano1",
+            "type": "dano",
+            "parts": [
+              [
+                "2d4+12",
+                "perfuracao"
+              ],
+              [
+                "3d6",
+                "eletricidade"
+              ],
+              [
+                "",
+                ""
+              ]
+            ],
+            "adaptavel": "",
+            "versatil": ""
+          }
+        ],
+        "criticoM": 19,
+        "criticoX": 2,
+        "alcance": "",
+        "tipoUso": "sim",
+        "propriedades": {
+          "ada": false,
+          "agi": false,
+          "alo": false,
+          "dup": false,
+          "ver": false,
+          "des": false,
+          "hib": false
+        },
+        "origin": "",
+        "tags": [],
+        "chatFlavor": "",
+        "ativacao": {
+          "custo": 0,
+          "condicao": "",
+          "execucao": "",
+          "qtd": "",
+          "special": ""
+        },
+        "consume": {
+          "amount": null,
+          "mpMultiplier": false,
+          "type": "",
+          "target": ""
+        },
+        "chatGif": "",
+        "upgrades": {
+          "melhoria1": "",
+          "melhoria2": "",
+          "melhoria3": "",
+          "melhoria4": "",
+          "material": "",
+          "encanto1": "",
+          "encanto2": "",
+          "encanto3": ""
+        },
+        "ataques": 2,
+        "proficiencia": "simples",
+        "proposito": "corpo-a-corpo",
+        "empunhadura": "leve",
+        "size": "normal",
+        "rolltags": [],
+        "enableAutoUpgrades": false,
+        "automationtags": []
+      },
+      "effects": [],
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "oEBq2Im1KlYs16Gb",
+      "_key": "!actors.items!7I4dmldBQWlE89VL.oEBq2Im1KlYs16Gb"
+    },
+    {
       "type": "poder",
       "name": "Armamento Embutido",
       "img": "icons/magic/symbols/cog-shield-white-blue.webp",
@@ -917,70 +1054,6 @@
       },
       "effects": [],
       "folder": null,
-      "sort": 100000,
-      "flags": {},
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.348",
-        "systemId": "tormenta20",
-        "systemVersion": "1.5.012",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
-      },
-      "_id": "t3pS7yWbnPIC4XNx",
-      "_key": "!actors.items!7I4dmldBQWlE89VL.t3pS7yWbnPIC4XNx"
-    },
-    {
-      "type": "poder",
-      "name": "Ataque Furtivo",
-      "img": "systems/tormenta20/icons/poderes/ameacas/ataque-furtivo.webp",
-      "system": {
-        "description": {
-          "value": "<p>+4d6.</p>",
-          "unidentified": ""
-        },
-        "source": "Fim dos Tempos Arco 2 (pág. 226)",
-        "ativacao": {
-          "execucao": "passive",
-          "custo": 0,
-          "qtd": "",
-          "condicao": "",
-          "special": ""
-        },
-        "duracao": {
-          "value": 0,
-          "units": "",
-          "special": ""
-        },
-        "range": {
-          "value": null,
-          "units": ""
-        },
-        "efeito": "",
-        "alcance": "",
-        "area": "",
-        "resistencia": {
-          "pericia": "",
-          "atributo": "",
-          "bonus": 0,
-          "txt": ""
-        },
-        "rolls": [],
-        "tipo": "ability",
-        "subtipo": "",
-        "origin": "",
-        "tags": [],
-        "rolltags": [],
-        "chatFlavor": "",
-        "chatGif": "",
-        "automationtags": []
-      },
-      "effects": [],
-      "folder": null,
       "sort": 200000,
       "flags": {},
       "_stats": {
@@ -995,21 +1068,21 @@
       "ownership": {
         "default": 0
       },
-      "_id": "HeixE2bzzIQwaUSY",
-      "_key": "!actors.items!7I4dmldBQWlE89VL.HeixE2bzzIQwaUSY"
+      "_id": "LrbUAmjCCE0d4dU6",
+      "_key": "!actors.items!7I4dmldBQWlE89VL.LrbUAmjCCE0d4dU6"
     },
     {
       "type": "poder",
-      "name": "Convidar Amigos",
-      "img": "icons/magic/symbols/runes-star-magenta.webp",
+      "name": "Ataque Furtivo",
+      "img": "systems/tormenta20/icons/poderes/ameacas/ataque-furtivo.webp",
       "system": {
         "description": {
-          "value": "<p>O replicoide usa o cristal rosado em seu corpo para invocar um replicoide convidado que ainda não esteja em combate. O replicoide surge em um espaço desocupado em até 9m e pode atacar a partir da próxima rodada. <em>Recarga (movimento)</em>.</p>",
+          "value": "<p>+4d6.</p>",
           "unidentified": ""
         },
         "source": "Fim dos Tempos Arco 2 (pág. 226)",
         "ativacao": {
-          "execucao": "full",
+          "execucao": "passive",
           "custo": 0,
           "qtd": "",
           "condicao": "",
@@ -1059,21 +1132,21 @@
       "ownership": {
         "default": 0
       },
-      "_id": "BmV3TFiYpKQR5e1T",
-      "_key": "!actors.items!7I4dmldBQWlE89VL.BmV3TFiYpKQR5e1T"
+      "_id": "tNPwgUY4ZT46CfZi",
+      "_key": "!actors.items!7I4dmldBQWlE89VL.tNPwgUY4ZT46CfZi"
     },
     {
       "type": "poder",
-      "name": "Cópia Programada",
-      "img": "icons/magic/symbols/cog-shield-white-blue.webp",
+      "name": "Convidar Amigos",
+      "img": "icons/magic/symbols/runes-star-magenta.webp",
       "system": {
         "description": {
-          "value": "<p>O replicoide é programado para emular de forma quase perfeita uma vítima específica. Ele recebe +10 em Diplomacia, Enganação e Nobreza e +10 adicional em testes de Enganação para se passar por essa vítima (já contabilizados). A critério do mestre, um replicoide pode receber esses bônus em perícias diferentes que representem as habilidades da criatura que ele está replicando.</p>",
+          "value": "<p>O replicoide usa o cristal rosado em seu corpo para invocar um replicoide convidado que ainda não esteja em combate. O replicoide surge em um espaço desocupado em até 9m e pode atacar a partir da próxima rodada. <em>Recarga (movimento)</em>.</p>",
           "unidentified": ""
         },
         "source": "Fim dos Tempos Arco 2 (pág. 226)",
         "ativacao": {
-          "execucao": "passive",
+          "execucao": "full",
           "custo": 0,
           "qtd": "",
           "condicao": "",
@@ -1123,8 +1196,72 @@
       "ownership": {
         "default": 0
       },
-      "_id": "vxQEwfnbcHjsItTl",
-      "_key": "!actors.items!7I4dmldBQWlE89VL.vxQEwfnbcHjsItTl"
+      "_id": "CxrmQ6AwQDAhqdY2",
+      "_key": "!actors.items!7I4dmldBQWlE89VL.CxrmQ6AwQDAhqdY2"
+    },
+    {
+      "type": "poder",
+      "name": "Cópia Programada",
+      "img": "icons/magic/symbols/cog-shield-white-blue.webp",
+      "system": {
+        "description": {
+          "value": "<p>O replicoide é programado para emular de forma quase perfeita uma vítima específica. Ele recebe +10 em Diplomacia, Enganação e Nobreza e +10 adicional em testes de Enganação para se passar por essa vítima (já contabilizados). A critério do mestre, um replicoide pode receber esses bônus em perícias diferentes que representem as habilidades da criatura que ele está replicando.</p>",
+          "unidentified": ""
+        },
+        "source": "Fim dos Tempos Arco 2 (pág. 226)",
+        "ativacao": {
+          "execucao": "passive",
+          "custo": 0,
+          "qtd": "",
+          "condicao": "",
+          "special": ""
+        },
+        "duracao": {
+          "value": 0,
+          "units": "",
+          "special": ""
+        },
+        "range": {
+          "value": null,
+          "units": ""
+        },
+        "efeito": "",
+        "alcance": "",
+        "area": "",
+        "resistencia": {
+          "pericia": "",
+          "atributo": "",
+          "bonus": 0,
+          "txt": ""
+        },
+        "rolls": [],
+        "tipo": "ability",
+        "subtipo": "",
+        "origin": "",
+        "tags": [],
+        "rolltags": [],
+        "chatFlavor": "",
+        "chatGif": "",
+        "automationtags": []
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 500000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "tormenta20",
+        "systemVersion": "1.5.012",
+        "lastModifiedBy": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_id": "DoFMBAeC9Jfdzt0g",
+      "_key": "!actors.items!7I4dmldBQWlE89VL.DoFMBAeC9Jfdzt0g"
     }
   ],
   "effects": [],
