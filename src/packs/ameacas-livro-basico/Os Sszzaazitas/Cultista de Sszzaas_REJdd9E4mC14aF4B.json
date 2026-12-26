@@ -148,7 +148,7 @@
       "img": "icons/magic/symbols/runes-star-magenta.webp",
       "system": {
         "description": {
-          "value": "A cultista de Sszzaas lança magias como uma clériga de 7º nível (CD 22). 1º — Arma Mágica, Comando, Curar Ferimentos, Escuridão; 2º — Enxame de Pestes, Miasma Mefítico",
+          "value": "A cultista de Sszzaas lança magias como uma clériga de 7º nível (CD 26). 1º — Arma Mágica, Comando, Curar Ferimentos, Escuridão; 2º — Enxame de Pestes, Miasma Mefítico",
           "unidentified": ""
         },
         "source": "",
@@ -254,7 +254,7 @@
       "flags": {},
       "system": {
         "description": {
-          "value": "Uma criatura em alcance curto fica atordoada por uma rodada (apenas uma vez por cena; Fort CD 22 evita)",
+          "value": "Uma criatura em alcance curto fica atordoada por uma rodada (apenas uma vez por cena; Fort CD 26 evita)",
           "unidentified": ""
         },
         "source": "Tormenta20 — Edição Jogo do Ano, p. 29",
@@ -317,7 +317,7 @@
       "img": "icons/creatures/abilities/stinger-poison-green.webp",
       "system": {
         "description": {
-          "value": "Perde 2d12 pontos de vida durante 3 rodadas (Fort CD 22 reduz para uma rodada).",
+          "value": "Perde 2d12 pontos de vida durante 3 rodadas (Fort CD 26 reduz para uma rodada).",
           "unidentified": ""
         },
         "source": "",
@@ -2854,7 +2854,7 @@
       }
     },
     "attributes": {
-      "cd": 22,
+      "cd": 26,
       "pv": {
         "value": 160,
         "min": -500,

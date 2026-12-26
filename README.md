@@ -8,33 +8,36 @@ Projeto pessoal e sem fins lucrativos. Continua o [Bestiário de Arton](https://
 
 | Compêndio | Pack | Tipo | Documentos |
 |---|---|---|---|
-| Bestiário de Arton | `bestiario-de-arton` | Fichas | 1.667 |
-| Ameaças (Livro Básico) | `ameacas-livro-basico` | Fichas | 83 |
+| Livro Básico | `ameacas-livro-basico` | Fichas | 83 |
+| Ameaças de Arton | `ameacas-de-arton` | Fichas | 414 |
+| Bestiário de Arton | `bestiario-de-arton` | Fichas | 181 |
+| Deuses de Arton | `deuses-de-arton` | Fichas | 74 |
+| Guia de NPCs | `guia-de-npcs` | Fichas | 93 |
+| Aventuras e Campanhas | `aventuras-e-campanhas` | Fichas | 512 |
+| Dragão Brasil (#184 a #233) | `dragao-brasil` | Fichas | 253 |
+| Regra antiga (Dragão Brasil #157 a #183 e Blog Jambô) | `regra-antiga` | Fichas | 120 |
 | Habilidades do Bestiário | `habilidades-do-bestiario` | Itens | 83 |
 
-As 181 criaturas do livro *Bestiário de Arton* ficam na pasta `Bestiário de Arton` do compêndio de mesmo nome. Os outros livros e campanhas também têm uma pasta cada:
+Cada livro tem as pastas dele: grupos no Livro Básico e no *Ameaças de Arton*, tipos de criatura no *Bestiário de Arton*, capítulos no *Deuses de Arton*, faixas de ND no *Guia de NPCs* e edições na *Dragão Brasil*. Em Aventuras e Campanhas:
 
 | Pasta | Fichas |
 |---|---|
-| Dragão Brasil (#184 a #233) | 253 |
-| Dragão Brasil (regra antiga, #157 a #183) | 116 |
-| Duelo de Dragões | 113 |
-| Guia de NPCs | 93 |
+| Duelo de Dragões (uma pasta por revista) | 113 |
 | Guerra Artoniana | 79 |
-| Fim dos Tempos | 79 |
+| Fim dos Tempos (uma pasta por arco) | 79 |
 | Só Aventuras | 73 |
 | A Libertação de Valkaria | 66 |
-| Deuses de Arton | 62 |
 | Coração de Rubi | 51 |
-| Fulgor dos Deuses | 39 |
+| Fulgor dos Deuses (uma pasta por revista) | 39 |
 | Uma Visita a Vectora | 6 |
 | Encartes | 4 |
-| Blog Jambô | 4 |
 | Torre dos Pesadelos | 2 |
 
 As fichas da *Dragão Brasil* até a #183 e do Blog Jambô usam a regra anterior ao Jogo do Ano. Nelas o valor do atributo (18) foi convertido para o modificador que o sistema usa (4); Defesa, PV, testes e danos são os impressos.
 
-Uma ficha que já existia continua na pasta onde estava, então a pasta de um livro pode não ter todas as criaturas dele. As outras fichas vieram do módulo original; 247 foram [corrigidas pelos livros](dados/fichas/CORRECOES-DO-MODULO.md).
+Uma criatura que sai em mais de um livro fica só no de maior prioridade. As fichas de *Ameaças de Arton*, do Livro Básico e algumas de *Deuses de Arton* vieram do módulo original; 247 foram [corrigidas pelos livros](dados/fichas/CORRECOES-DO-MODULO.md).
+
+Até a 1.4.0 quase todas as fichas ficavam no compêndio `bestiario-de-arton`. Os links antigos para as fichas da 1.0.0 são redirecionados por `scripts/enderecos-antigos.mjs`.
 
 ## Instalação
 
@@ -96,4 +99,4 @@ Acertos feitos à mão ficam em `tools/fichas/correcoes.json`, não nos arquivos
 
 ### De ficha para ator
 
-`npm run atores -- "T20 - Bestiário de Arton"` cria em `src/packs/bestiario-de-arton/Bestiário de Arton/` um ator para cada ficha do livro que ainda não tem. Para as campanhas publicadas em várias revistas, use o nome dela: `npm run atores -- "Duelo de Dragões"`, `"Fulgor dos Deuses"` ou `"Fim dos Tempos"`. Depois disso o JSON em `src/packs` é a fonte de verdade: pode editar à vontade. Com `--refazer` o comando sobrescreve tudo e apaga essas edições.
+`npm run atores -- "T20 - Bestiário de Arton"` cria um ator para cada ficha do livro que ainda não tem, no compêndio e na pasta que `tools/fichas/destino.mjs` indica. Para as campanhas publicadas em várias revistas, use o nome dela: `npm run atores -- "Duelo de Dragões"`, `"Fulgor dos Deuses"` ou `"Fim dos Tempos"`. Depois disso o JSON em `src/packs` é a fonte de verdade: pode editar à vontade. Com `--refazer` o comando sobrescreve tudo e apaga essas edições.

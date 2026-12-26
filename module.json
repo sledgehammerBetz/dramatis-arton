@@ -2,7 +2,7 @@
   "id": "dramatis-arton",
   "title": "Dramatis Arton",
   "description": "Fichas de criaturas e NPCs de Tormenta20 (Livro Básico, Ameaças de Arton, Bestiário de Arton, Deuses de Arton, Guia de NPCs, aventuras oficiais, Dragão Brasil e Blog Jambô) para o Foundry VTT. Projeto pessoal, sem fins lucrativos, derivado do Bestiário de Arton (mobguilherme e equipe).",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "authors": [
     {
       "name": "Betzfer"
@@ -10,7 +10,7 @@
   ],
   "url": "https://github.com/sledgehammerBetz/dramatis-arton",
   "manifest": "https://github.com/sledgehammerBetz/dramatis-arton/releases/latest/download/module.json",
-  "download": "https://github.com/sledgehammerBetz/dramatis-arton/releases/download/v1.4.0/module.zip",
+  "download": "https://github.com/sledgehammerBetz/dramatis-arton/releases/download/v1.5.0/module.zip",
   "bugs": "https://github.com/sledgehammerBetz/dramatis-arton/issues",
   "compatibility": {
     "minimum": "13",
@@ -27,12 +27,99 @@
       }
     ]
   },
+  "esmodules": [
+    "scripts/enderecos-antigos.mjs"
+  ],
   "packs": [
+    {
+      "name": "ameacas-livro-basico",
+      "label": "Livro Básico",
+      "type": "Actor",
+      "path": "./packs/ameacas-livro-basico",
+      "system": "tormenta20",
+      "locked": true,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "ameacas-de-arton",
+      "label": "Ameaças de Arton",
+      "type": "Actor",
+      "path": "./packs/ameacas-de-arton",
+      "system": "tormenta20",
+      "locked": true,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
     {
       "name": "bestiario-de-arton",
       "label": "Bestiário de Arton",
       "type": "Actor",
       "path": "./packs/bestiario-de-arton",
+      "system": "tormenta20",
+      "locked": true,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "deuses-de-arton",
+      "label": "Deuses de Arton",
+      "type": "Actor",
+      "path": "./packs/deuses-de-arton",
+      "system": "tormenta20",
+      "locked": true,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "guia-de-npcs",
+      "label": "Guia de NPCs",
+      "type": "Actor",
+      "path": "./packs/guia-de-npcs",
+      "system": "tormenta20",
+      "locked": true,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "aventuras-e-campanhas",
+      "label": "Aventuras e Campanhas",
+      "type": "Actor",
+      "path": "./packs/aventuras-e-campanhas",
+      "system": "tormenta20",
+      "locked": true,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "dragao-brasil",
+      "label": "Dragão Brasil",
+      "type": "Actor",
+      "path": "./packs/dragao-brasil",
+      "system": "tormenta20",
+      "locked": true,
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "GAMEMASTER": "OWNER"
+      }
+    },
+    {
+      "name": "regra-antiga",
+      "label": "Regra antiga (Dragão Brasil e Blog)",
+      "type": "Actor",
+      "path": "./packs/regra-antiga",
       "system": "tormenta20",
       "locked": true,
       "ownership": {
@@ -51,18 +138,6 @@
         "PLAYER": "OBSERVER",
         "GAMEMASTER": "OWNER"
       }
-    },
-    {
-      "name": "ameacas-livro-basico",
-      "label": "Ameaças (Livro Básico)",
-      "type": "Actor",
-      "path": "./packs/ameacas-livro-basico",
-      "system": "tormenta20",
-      "locked": true,
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "GAMEMASTER": "OWNER"
-      }
     }
   ],
   "packFolders": [
@@ -71,9 +146,15 @@
       "sorting": "m",
       "color": "#5c3d2b",
       "packs": [
+        "ameacas-livro-basico",
+        "ameacas-de-arton",
         "bestiario-de-arton",
-        "habilidades-do-bestiario",
-        "ameacas-livro-basico"
+        "deuses-de-arton",
+        "guia-de-npcs",
+        "aventuras-e-campanhas",
+        "dragao-brasil",
+        "regra-antiga",
+        "habilidades-do-bestiario"
       ]
     }
   ]

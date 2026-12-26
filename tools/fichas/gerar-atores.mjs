@@ -2,24 +2,19 @@
 // Uso: node tools/fichas/gerar-atores.mjs "T20 - Bestiário de Arton"             (só as que ainda não existem)
 //      node tools/fichas/gerar-atores.mjs "Duelo de Dragões"                       (campanha: junta as revistas dela)
 //      node tools/fichas/gerar-atores.mjs "T20 - Bestiário de Arton" --refazer   (sobrescreve; perde ajustes feitos à mão)
-import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { ROOT, SRC, fillKeys, listJson, safeName } from "../lib.mjs";
 import { lerAtaques, lerDano } from "./ataques.mjs";
+import { criarPastas, destino, id } from "./destino.mjs";
 import { icone, imagem } from "./icones.mjs";
 import { lerPericias, semAcento } from "./pericias.mjs";
 import { nivelDoNd, totais } from "./sistema.mjs";
 
-const PACK = "bestiario-de-arton", COR = "#7a1f1f";
 const ler = f => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), "utf8"));
 const MODELO = ler("./modelo-ator.json"), INDICE = ler("./indice-sistema.json");
 const copia = o => structuredClone(o);
 const escapar = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-
-/** Id de 16 letras sempre igual para a mesma ficha: gerar de novo não troca os ids. */
-const id = texto => [...crypto.createHash("sha256").update(texto).digest()].slice(0, 16)
-  .map(b => "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"[b % 62]).join("");
 
 const TIPOS = { animal: "ani", construto: "con", espirito: "esp", humanoide: "hum", monstro: "mon", "morto-vivo": "mor" };
 /** Regra antiga (nível 4): a linha de tipo traz a raça no lugar do tipo ("Osteon 11, Médio"). */
@@ -158,12 +153,12 @@ function regraAntiga(ficha) {
   ficha.tipo = tipo;
 }
 
-function gerar(ficha, pasta) {
+function gerar(ficha) {
   if (ficha.nivel >= 3) regraAntiga(ficha);
   for (const h of ficha.habilidades) h.html ??= paraHtml(h);
   const fonte = `${ficha.fonte.replace(/^T20 - /, "")} (pág. ${ficha.pagina})`;
   const ator = {
-    folder: pasta, name: ficha.nome, type: "npc", img: imagem(ficha), system: copia(MODELO.system), prototypeToken: copia(MODELO.prototypeToken),
+    folder: null, name: ficha.nome, type: "npc", img: imagem(ficha), system: copia(MODELO.system), prototypeToken: copia(MODELO.prototypeToken),
     items: [], effects: [], flags: { "dramatis-arton": { fonte } }, _stats: copia(MODELO._stats), ownership: { default: 0 }, _id: id(`${ficha.fonte}/${ficha.nome}`), sort: 0
   };
   const s = ator.system, tipo = semAcento(ficha.tipo);
@@ -309,7 +304,7 @@ function gerar(ficha, pasta) {
   return ator;
 }
 
-/** Campanhas publicadas em várias revistas: os atores ficam juntos numa pasta com o nome da campanha. */
+/** Campanhas publicadas em várias revistas: um nome só gera os atores de todas. Onde cada ficha fica está em destino.mjs. */
 const CAMPANHAS = {
   "Duelo de Dragões": (n, f) => /^Revista T20/.test(f) && n <= 20,
   "Fulgor dos Deuses": (n, f) => /^Revista T20/.test(f) && n >= 21,
@@ -326,7 +321,6 @@ if (!livro) { console.error('Diga o livro ou a campanha: node tools/fichas/gerar
 const daCampanha = CAMPANHAS[livro];
 const arquivos = Array.isArray(daCampanha) ? daCampanha.map(l => `${l}.json`) : daCampanha ? fs.readdirSync(FICHAS).filter(f => daCampanha(Number(f.match(/#(\d+)/)?.[1]), f)).sort() : [`${livro}.json`];
 const fichas = arquivos.flatMap(lerLivro);
-const nomePasta = livro.replace(/^T20 - /, ""), dir = path.join(SRC, PACK, nomePasta), pasta = id(`pasta/${livro}`);
 
 // Fichas com o mesmo nome (a personagem volta mais forte em outra aventura): o ND, ou a revista, separa uma da outra.
 const iguais = Map.groupBy(fichas, f => f.nome);
@@ -335,24 +329,33 @@ for (const [nome, grupo] of iguais) {
   const porNd = new Set(grupo.map(f => f.nd)).size === grupo.length;
   for (const f of grupo) f.nome = `${nome} (${porNd ? `ND ${f.nd}` : f.fonte.match(/#\d+/)?.[0] ?? `pág. ${f.pagina}`})`;
 }
-// Fichas que já vieram do módulo original, em outra pasta do compêndio.
-const { noModulo } = ler("./correcoes.json"), outros = listJson(SRC).filter(a => path.dirname(a) !== dir).map(a => JSON.parse(fs.readFileSync(a, "utf8"))).filter(d => d.type === "npc");
+// Fichas que já estão em src/packs, do módulo original ou de outra fonte.
+const { noModulo } = ler("./correcoes.json"), fontes = new Set(fichas.map(f => f.fonte.replace(/^T20 - /, "")));
+const atores = listJson(SRC).map(arquivo => ({ arquivo, doc: JSON.parse(fs.readFileSync(arquivo, "utf8")) })).filter(a => a.doc.type === "npc");
+const fonteDe = d => (d.flags?.["dramatis-arton"]?.fonte ?? "").replace(/ \(pág\. .*$/, "");
+const outros = atores.map(a => a.doc).filter(d => !fontes.has(fonteDe(d))), arquivoDe = new Map(atores.map(a => [a.doc._id, a]));
 const chaveNome = nome => semAcento(nome).replace(/[^a-z0-9]+/g, " ").trim();
 const jaTem = f => outros.some(d => chaveNome(d.name) === chaveNome(noModulo[`${f.fonte}|${f.nome}`] ?? f.nome) && (d.system.attributes.nd === f.nd || (d.system.attributes.pv.max === f.pv && f.pv > 100)));
 
-fs.mkdirSync(dir, { recursive: true });
-const doc = { type: "Actor", folder: null, name: nomePasta, color: COR, sorting: "a", _id: pasta, description: "", sort: 0, flags: {}, _stats: copia(MODELO._stats), _key: `!folders!${pasta}` };
-fs.writeFileSync(path.join(dir, "_Folder.json"), `${JSON.stringify(doc, null, 2)}\n`);
 let feitos = 0, mantidos = 0;
 const deFora = [];
 for (const f of fichas) {
   if (jaTem(f)) { deFora.push(f.nome); continue; }
   // Outra versão da mesma criatura já está no compêndio: o ND separa uma da outra.
   if (outros.some(d => chaveNome(d.name) === chaveNome(f.nome))) f.nome += ` (ND ${f.nd})`;
-  const ator = gerar(f, pasta), arquivo = path.join(dir, `${safeName(ator.name)}_${ator._id}.json`);
-  if (fs.existsSync(arquivo) && !opcoes.includes("--refazer")) { mantidos++; continue; }
+  const ator = gerar(f), jaFeito = arquivoDe.get(ator._id);
+  if (jaFeito && !opcoes.includes("--refazer")) { mantidos++; continue; }
+  // Uma ficha refeita fica na pasta em que já estava, mesmo que alguém a tenha mudado de lugar.
+  let arquivo = jaFeito?.arquivo;
+  if (jaFeito) ator.folder = jaFeito.doc.folder;
+  else {
+    const { pack, pastas } = destino({ fonte: f.fonte.replace(/^T20 - /, ""), pagina: f.pagina, nd: f.nd, tipo: ator.system.detalhes.tipo });
+    const { dir, folder } = criarPastas(pack, pastas, copia(MODELO._stats));
+    ator.folder = folder;
+    arquivo = path.join(dir, `${safeName(ator.name)}_${ator._id}.json`);
+  }
   fs.writeFileSync(arquivo, `${JSON.stringify(ator, null, 2)}\n`);
   feitos++;
 }
-console.log(`${feitos} atores gravados em src/packs/${PACK}/${nomePasta}${mantidos ? `; ${mantidos} já existiam e ficaram como estavam` : ""}.`);
-if (deFora.length) console.log(`Já estavam no compêndio, em outra pasta: ${deFora.join("; ")}.`);
+console.log(`${feitos} atores gravados em src/packs${mantidos ? `; ${mantidos} já existiam e ficaram como estavam` : ""}.`);
+if (deFora.length) console.log(`Já estavam em src/packs, de outra fonte: ${deFora.join("; ")}.`);
